@@ -1,0 +1,2 @@
+! deliberately malformed selection
+assign (segid A and resid 12 and name HA (segid A and resid 24 and name HN) 3.0 1.2 2.0

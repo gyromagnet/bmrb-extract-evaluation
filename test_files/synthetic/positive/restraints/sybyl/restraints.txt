@@ -1,0 +1,3 @@
+# SYBYL restraint-table smoke fixture.
+DISTANCE A:12:HA A:24:HN 1.80 5.00
+DISTANCE A:12:HB2 A:30:HN 1.80 4.50

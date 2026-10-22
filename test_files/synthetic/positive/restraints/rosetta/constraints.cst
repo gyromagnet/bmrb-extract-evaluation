@@ -1,0 +1,3 @@
+# Rosetta constraints: bounded distance plus circular-harmonic dihedral.
+AtomPair HA 12 H 24 BOUNDED 1.8 5.0 0.5 NOE
+Dihedral C 11 N 12 CA 12 C 12 CIRCULARHARMONIC -1.0472 0.1745

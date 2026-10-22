@@ -1,0 +1,4 @@
+# Compact MARDIGRAS-like NOE table: residue/atom pairs followed by a bound.
+12 HA 24 HN 5.00
+12 HB1 30 HN 4.50
+12 HB2 30 HN 4.50

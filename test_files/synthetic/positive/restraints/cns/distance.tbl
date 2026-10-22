@@ -1,0 +1,3 @@
+! CNS distance-restraint syntax, including an OR ambiguity group.
+assign (segid A and resid 12 and name HA) (segid A and resid 24 and name HN) 3.0 1.2 2.0
+assign ((segid A and resid 12 and name HB1) or (segid A and resid 12 and name HB2)) (segid B and resid 3 and name HN) 3.5 1.7 1.5

@@ -1,0 +1,23 @@
+; Minimal GROMACS topology with preprocessor/include syntax
+#define POSRES
+#include "forcefield.itp"
+
+[ moleculetype ]
+; name nrexcl
+Protein 3
+
+[ atoms ]
+; nr type resnr residue atom cgnr charge mass
+1 N  1 ALA N  1 -0.30 14.007
+2 H  1 ALA H  1  0.30  1.008
+
+#ifdef POSRES
+[ position_restraints ]
+1 1 1000 1000 1000
+#endif
+
+[ system ]
+Fixture
+
+[ molecules ]
+Protein 1

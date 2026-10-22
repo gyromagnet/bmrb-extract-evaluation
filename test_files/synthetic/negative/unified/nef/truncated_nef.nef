@@ -1,0 +1,8 @@
+data_bad
+save_nef_molecular_system
+_nef_molecular_system.sf_category nef_molecular_system
+loop_
+_nef_sequence.chain_code
+_nef_sequence.sequence_code
+A 1
+# deliberately missing stop_ and save_

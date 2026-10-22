@@ -1,0 +1,25 @@
+%VERSION  VERSION_STAMP = V0001.000  DATE = 10/01/26  00:00:00
+%FLAG TITLE
+%FORMAT(20a4)
+NMR FIXTURE
+%FLAG POINTERS
+%FORMAT(10I8)
+       2       1       1       0       0       0       0       0       0       0
+       0       1       0       0       0       0       0       0       0       0
+       0       0       0       0       0       0       0       0       0       0
+       0
+%FLAG ATOM_NAME
+%FORMAT(20a4)
+N   H   
+%FLAG CHARGE
+%FORMAT(5E16.8)
+ -5.00000000E+00  5.00000000E+00
+%FLAG MASS
+%FORMAT(5E16.8)
+  1.40070000E+01  1.00800000E+00
+%FLAG RESIDUE_LABEL
+%FORMAT(20a4)
+ALA 
+%FLAG RESIDUE_POINTER
+%FORMAT(10I8)
+       1

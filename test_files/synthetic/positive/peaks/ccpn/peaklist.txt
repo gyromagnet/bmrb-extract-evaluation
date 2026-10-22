@@ -1,0 +1,4 @@
+# CCPN-style exported tabular peak list
+Peak	F1	F2	F3	Height	Volume	Assign_F1	Assign_F2	Assign_F3
+1	8.120	120.400	4.210	8000	120000	A.12.HN	A.12.N	A.12.HA
+2	7.980	118.200	3.850	4000	.	.	A.24.N	.

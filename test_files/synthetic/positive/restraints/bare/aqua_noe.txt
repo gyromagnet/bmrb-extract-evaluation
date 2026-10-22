@@ -1,0 +1,4 @@
+# AQUA-style keyword records; includes chain-aware forms.
+NOEUPP A 12 ALA HA A 24 GLY HN 5.0
+NOELOW A 12 ALA HA A 24 GLY HN 1.8
+NOEUPLO A 13 ALA HB2 B 3 SER H 1.8 4.5

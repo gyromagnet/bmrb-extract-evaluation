@@ -1,0 +1,8 @@
+data_bad
+loop_
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+1 N N
+2 C
+# second row intentionally has too few values

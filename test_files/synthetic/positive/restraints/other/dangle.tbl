@@ -1,0 +1,4 @@
+# Generic columnar restraint intended for the bare/other-format path.
+res1 atom1 res2 atom2 target lower upper
+12 HA 24 HN 3.0 1.8 5.0
+13 HB2 30 HN 3.2 1.8 4.5

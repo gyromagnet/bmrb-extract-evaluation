@@ -1,0 +1,15 @@
+HEADER    NMR FIXTURE
+MODEL        1
+ATOM      1  N   ALA A  10       0.000   0.000   0.000  1.00 10.00           N
+ATOM      2  CA AALA A  10       1.450   0.000   0.000  0.60 11.00           C
+ATOM      3  CA BALA A  10       1.500   0.050   0.000  0.40 12.00           C
+HETATM    4 ZN    ZN B 501       4.000   2.000   1.000  1.00 20.00          ZN
+TER
+ENDMDL
+MODEL        2
+ATOM      5  N   ALA A  10       0.100   0.100   0.100  1.00 10.00           N
+ATOM      6  CA  ALA A  10       1.550   0.100   0.100  1.00 11.00           C
+TER
+ENDMDL
+CONECT    4    2
+END

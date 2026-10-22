@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<distance_restraints>
+  <restraint id="1" lower="1.8" upper="5.0">
+    <assignment chain1="A" residue1="12" atom1="HA" chain2="A" residue2="24" atom2="HN"/>
+  </restraint>
+  <restraint id="2" lower="1.8" upper="6.0">
+    <assignment chain1="A" residue1="12" atom1="HB1" chain2="A" residue2="30" atom2="HN"/>
+    <assignment chain1="A" residue1="12" atom1="HB2" chain2="A" residue2="30" atom2="HN"/>
+  </restraint>
+</distance_restraints>

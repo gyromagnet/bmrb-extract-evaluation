@@ -1,0 +1,4 @@
+# XWinNMR-style text peak list
+# No. F1[ppm] F2[ppm] F3[ppm] Intensity
+1 8.120 120.400 4.210 8000
+2 7.980 118.200 3.850 4000

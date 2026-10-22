@@ -1,0 +1,6 @@
+path	category	format	expected	provenance	source_url	related_upstream_examples	reason
+unified/nef/truncated_nef.nef	unified	NEF	invalid	malformed-derived	https://github.com/NMRExchangeFormat/NEF	-	EOF inside loop/saveframe; parser recovery and useful diagnostics.
+peaks/xml/malformed_xml.xml	peaks	XML peak list	invalid	malformed-derived	https://github.com/wwPDB/py-wwpdb_utils_nmr/tree/master/wwpdb/utils/nmr/pk	-	Mismatched XML closing tags.
+restraints/xplor_nih/xplor_missing_paren.tbl	restraints	XPLOR/CNS	invalid	malformed-derived	https://github.com/wwPDB/py-wwpdb_utils_nmr/blob/master/wwpdb/utils/nmr/mr/XplorMRReader.py	-	Unbalanced selection expression.
+restraints/bare/headerless_ambiguous_table.txt	restraints	bare table	ambiguous	malformed-derived	https://github.com/wwPDB/py-wwpdb_utils_nmr/blob/master/wwpdb/utils/nmr/mr/BareMRReader.py	-	Plausible numeric table without a required header; autodetection ambiguity.
+coordinates/mmcif/mmcif_row_width_mismatch.cif	coordinates	PDBx/mmCIF	invalid	malformed-derived	https://mmcif.wwpdb.org/	-	Loop row with too few values.

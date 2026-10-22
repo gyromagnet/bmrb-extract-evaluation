@@ -1,0 +1,24 @@
+distance=2.8
+  ASP120N ASP34O
+distance=1.8
+  ASP120H ASP34O
+distance=2.8
+  TYR118N SER36O
+distance=1.8
+  TYR118H SER36O
+distance=2.8
+  ARG116N SER38O
+distance=1.8
+  ARG116H SER38O
+distance=2.8
+  ASP34N ASP120O
+distance=1.8
+  ASP34H ASP120O
+distance=2.8
+  SER36N TYR118O
+distance=1.8
+  SER36H TYR118O
+distance=2.8
+  SER38N ARG116O
+distance=1.8
+  SER38H ARG116O

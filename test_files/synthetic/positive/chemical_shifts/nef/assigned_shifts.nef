@@ -1,0 +1,19 @@
+data_fixture_shifts
+save_nef_chemical_shift_list_1
+_nef_chemical_shift_list.sf_category nef_chemical_shift_list
+_nef_chemical_shift_list.sf_framecode nef_chemical_shift_list_1
+loop_
+_nef_chemical_shift.chain_code
+_nef_chemical_shift.sequence_code
+_nef_chemical_shift.residue_name
+_nef_chemical_shift.atom_name
+_nef_chemical_shift.value
+_nef_chemical_shift.value_uncertainty
+_nef_chemical_shift.element
+_nef_chemical_shift.isotope_number
+A 1 ALA HA 4.210 0.020 H 1
+A 1 ALA HB% 1.390 . H 1
+A 2 GLY HA2 3.850 0.020 H 1
+A 2 GLY HA3 3.920 0.020 H 1
+stop_
+save_

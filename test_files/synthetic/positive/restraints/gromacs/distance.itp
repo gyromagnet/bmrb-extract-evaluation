@@ -1,0 +1,5 @@
+; GROMACS distance-restraint directive
+[ distance_restraints ]
+; ai  aj  type index type' low up1 up2 fac
+   1   10     1     0    1  0.18 0.30 0.50 1.0
+   2   11     1     1    1  0.18 0.35 0.55 1.0

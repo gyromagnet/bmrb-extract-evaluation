@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spectrum name="fixture_noesy">
+  <peak number="1" volume="120000" volume_error="5000" intensity="8000">
+    <frequency dimension="1" value="8.120"/>
+    <frequency dimension="2" value="120.400"/>
+    <frequency dimension="3" value="4.210"/>
+    <assignment dimension="1" chain="A" residue="12" atom="HN"/>
+    <assignment dimension="2" chain="A" residue="12" atom="N"/>
+  </peak>
+  <peak number="2" volume="" intensity="4000">
+    <frequency dimension="1" value="7.980"/>
+    <frequency dimension="2" value="118.200"/>
+    <frequency dimension="3" value=""/>
+  </peak>
+</spectrum>
