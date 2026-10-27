@@ -1052,17 +1052,17 @@ archive-derived and diagnostic candidates are also recorded in `suite.json`.
 
 From the backend repository, use the companion runner:
 
-    python build_nmr_submission_suite.py check --out analysis/nmr-packets
+    bmrb-packets check --out analysis/nmr-packets
 
 For one packet:
 
-    python build_nmr_submission_suite.py check --out analysis/nmr-packets --only restraint-cyana
+    bmrb-packets check --out analysis/nmr-packets --only restraint-cyana
 
 To run a packet through local and hosted instances, use `run` with
 `BMRB_EXTRACT_ALLOW_REMOTE=1`. **This creates hosted jobs** and requires explicit
 `--remote` as well. A matched run uses one bundled input set for every instance.
 
-    BMRB_EXTRACT_ALLOW_REMOTE=1 python build_nmr_submission_suite.py run \\
+    BMRB_EXTRACT_ALLOW_REMOTE=1 bmrb-packets run \\
         --out analysis/nmr-packets --only cross-cyana--xeasy --remote
 
 Use `--instances pdbj_local pdbj_hosted bmrb_hosted` (or other subset) as needed.
