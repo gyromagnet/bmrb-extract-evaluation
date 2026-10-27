@@ -1,7 +1,8 @@
 # Repository consolidation
 
 This record describes the ownership migration and recoverable local cleanup.
-Remote branches and main branches were not rewritten or deleted.
+During the initial local consolidation, remote branches and main branches were
+not rewritten or deleted. The subsequent remote retirement is recorded below.
 
 ## Ownership
 
@@ -110,7 +111,43 @@ attempt; preservation.json contains the independent field comparison.
 
 ## Remaining boundaries
 
-Remote branch retirement needs a separate change review. Archived divergent
-Spinbrycg work has not been indiscriminately merged. Legacy backend corpus
+Remote branches supporting open reviews or unresolved divergent work remain.
+Archived divergent Spinbrycg work has not been indiscriminately merged. Legacy backend corpus
 entry points remain temporary adapters. The local pilot is not full scientific
 qualification, hosted equivalence, or a release certification.
+
+## Remote branch retirement
+
+After refreshing origin, 11 backend and 27 Spinbrycg remote branches were
+deleted. Decisions used ancestry, exact merged-review head and merge-commit
+identity, or the backend consolidation content review. Each deletion used an
+exact-head lease and each repository push was atomic. A fresh remote-head
+listing verified deletion and confirmed every retained branch tip was unchanged.
+The evaluation remote already contained only main.
+
+Retained remote branches:
+
+- `bmrb_extract_backend`: `main`
+- `bmrb_extract_backend`: `refactor/pure-nmr-planning`
+- `bmrb_extract_backend`: `test/nmr-real-source-corpus`
+- `spinbrycg`: `feature/phase4-nef-star-prevalidation-20261019`
+- `spinbrycg`: `feature/phase4-nef11-missing-value-lexemes`
+- `spinbrycg`: `feature/phase4-upstream-compat`
+- `spinbrycg`: `main`
+- `bmrb-extract-evaluation`: `main`
+
+The two retained backend feature branches support open reviews 1 and 3.
+Spinbrycg missing-value lexemes supports open review 26; prevalidation and
+upstream compatibility retain unresolved divergent work. Main branches were
+preserved. No replacement refactor branch was published by this cleanup.
+
+Recovery refs are under `refs/archive/remote-cleanup-20261027/` in each local
+repository. The private recovery directory's `remote-cleanup/` subdirectory
+contains verified all-ref bundles, exact-head decisions, review metadata, push
+results and independently refreshed remaining remote heads. For example:
+
+```sh
+git push origin refs/archive/remote-cleanup-20261027/feature/corpus-evidence-cli-progress-20261022:refs/heads/feature/corpus-evidence-cli-progress-20261022
+```
+
+That command restores the recorded branch tip; inspect it before restoring.
