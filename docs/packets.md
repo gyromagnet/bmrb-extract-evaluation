@@ -46,7 +46,12 @@ comparison. Hosted submissions remain opt-in and require explicit authorization.
 5. **Two hosted conversions:** same exact hash manifest submitted independently.
 6. **Scientific comparison:** normalized sequences, atom assignments, peaks, restraints and coordinate correspondence checked against both local and hosted outputs.
 
-Only levels 1–2 have been exercised here with test doubles for the user's unmounted corpus, plus Python unit tests of builder behavior. Levels 3–6 **have not yet been run** on your machine.
+The consolidation acceptance built 144 packets against the real corpus and
+verified parity with the original builder. Installed-wheel construction and a
+selected client dry-run passed. One BMRB-local chemical-shift packet completed;
+its four rows were preserved within the independent checker's 12-field scope.
+This does not qualify every packet, the restraint/peak matrix, coordinate
+geometry, full deposition validity, or either hosted instance.
 
 ## Known limitations to resolve before scientific sign-off
 

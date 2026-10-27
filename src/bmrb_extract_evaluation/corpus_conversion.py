@@ -515,6 +515,17 @@ def _summary(observations: list[dict[str, object]]) -> dict[str, int]:
     }
 
 
+def _print_case_table(selected: list[Case], *, include_workflows: bool) -> None:
+    rows = [(case.path, case.pathway, case.file_type) for case in selected]
+    if include_workflows:
+        rows.extend((f"workflow/{name}", name, "-") for name in ("repl_cs", "bmrbdep_nef", "release_nef"))
+    headers = ("PATH", "PATHWAY", "FILE TYPE")
+    widths = tuple(max(len(row[index]) for row in [headers, *rows]) for index in range(3))
+    print("  ".join(value.ljust(width) for value, width in zip(headers, widths, strict=True)).rstrip())
+    for row in rows:
+        print("  ".join(value.ljust(width) for value, width in zip(row, widths, strict=True)).rstrip())
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--maxit-image", default=DEFAULT_MAXIT_IMAGE)
@@ -534,11 +545,7 @@ def main() -> None:
     if args.limit is not None:
         selected = selected[: args.limit]
     if args.list:
-        for case in selected:
-            print(f"{case.path}\t{case.pathway}\t{case.file_type}")
-        if args.path is None and args.limit is None:
-            for name in ("repl_cs", "bmrbdep_nef", "release_nef"):
-                print(f"workflow/{name}\t{name}\t-")
+        _print_case_table(selected, include_workflows=args.path is None and args.limit is None)
         return
     require_docker_runtime((args.maxit_image, args.utils_nmr_image))
     config = NmrConfig(secret_key="corpus-test-" + "x" * 32, utils_nmr_image=args.utils_nmr_image)

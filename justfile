@@ -39,3 +39,21 @@ collect-packets *args:
 
 evidence *args:
     uv run bmrb-evaluate {{args}}
+
+# Exercise wheels with an isolated environment outside either source checkout.
+installed-check backend_wheel evaluation_wheel corpus_root out:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    verification_root="$(mktemp -d)"
+    trap 'rm -rf "$verification_root"' EXIT
+    cd "$verification_root"
+    uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.architecture
+    uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.build_nmr_submission_suite build --evaluation-root "{{corpus_root}}" --out "{{out}}"
+    uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.build_nmr_submission_suite check --out "{{out}}" --only restraint-cyana
+
+# One explicitly selected local profile; no hosted submissions.
+local-pilot out packet="bmrbdep-nmrstar-shifts":
+    DOCKER_DEFAULT_PLATFORM=linux/amd64 uv run bmrb-packets run --out "{{out}}" --only "{{packet}}" --instances bmrb_local --stop-on-error
+
+preservation summary source output instances="pdbj_local bmrb_local":
+    uv run python -m bmrb_extract_evaluation.corpus_shift_preservation --summary "{{summary}}" --source "{{source}}" --output "{{output}}" --instances {{instances}}

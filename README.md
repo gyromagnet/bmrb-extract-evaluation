@@ -44,3 +44,6 @@ absolute paths when inspecting those earlier attempts.
 Local conversion APIs come from `bmrb_extract`. Spinbrycg remains a separate
 scientific implementation; neither library depends on this repository. Hosted
 submissions require separate explicit operator authorization.
+
+See [repository consolidation](docs/REPOSITORY_CONSOLIDATION.md) for
+branch recovery, ownership boundaries and the bounded acceptance evidence.

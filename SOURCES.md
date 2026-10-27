@@ -14,3 +14,7 @@ Refactoring changes package imports, configurable roots, CLI boundaries and
 validation integration. Packet execution additionally checks input hashes and
 sizes before invoking a client. Collector declarations now have explicit types.
 Scientific preservation scope and fixture content are unchanged.
+
+Corpus table formatting also incorporates the outstanding change from backend
+commit `16e2aa99c2a82d0c40fbbf9b5b7746c1aa64871f`. The old validation branches'
+manifest-routing and workflow helper changes were already present in the baseline.

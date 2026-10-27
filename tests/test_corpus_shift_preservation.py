@@ -163,6 +163,8 @@ def test_attempt_reader_verifies_both_output_hashes_and_detects_corruption(tmp_p
         })
     )
     report = verify_attempt(summary, source_file)
+    selected = verify_attempt(summary, source_file, instances=("bmrb_local",))
+    assert set(selected["comparisons"]) == {"bmrb_local"}
     assert {item["status"] for item in report["comparisons"].values()} == {"preserved"}
     (attempt / "local-profiles/pdbj_local/output/C_8000001_nmr-data.str").write_text("tampered")
     after = verify_attempt(summary, source_file)

@@ -5,7 +5,8 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 ## Consolidation follow-up
 
 - Retire backend compatibility entry points after downstream callers migrate.
-- Review unresolved divergent branch changes against the integration baseline.
+- Review archived divergent Spinbrycg histories against the migration ledger
+  before accepting old capabilities or deleting remote branches.
 - Preserve and classify historical evidence without promoting it to fresh acceptance.
 
 ## Investigate PDBj-hosted discrepancy (PDBJ-0001)

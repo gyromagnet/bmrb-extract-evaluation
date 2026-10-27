@@ -412,7 +412,9 @@ def _read_verified_output(run: dict, instance: str) -> bytes:
     return payload
 
 
-def verify_attempt(summary_path: Path, source_path: Path) -> dict:
+def verify_attempt(
+    summary_path: Path, source_path: Path, *, instances: tuple[str, ...] = ("pdbj_local", "bmrb_local")
+) -> dict:
     """Verify original bytes and output artifacts against the saved attempt."""
     summary = json.loads(summary_path.read_text(encoding="utf-8"))
     original = source_path.read_bytes()
@@ -426,7 +428,7 @@ def verify_attempt(summary_path: Path, source_path: Path) -> dict:
         msg = f"Expected one ledger record for attempt, found {len(matching)}"
         raise ValueError(msg)
     results = {}
-    for instance in ("pdbj_local", "bmrb_local"):
+    for instance in instances:
         try:
             payload = _read_verified_output(matching[0], instance)
             results[instance] = compare_shifts(original.decode("utf-8"), payload.decode("utf-8"))
@@ -446,8 +448,11 @@ def main() -> None:
     parser.add_argument("--summary", type=Path, required=True, help="Final JSON summary from the explicit-file CLI")
     parser.add_argument("--source", type=Path, required=True, help="Original file; SHA-256 verified")
     parser.add_argument("--output", type=Path, help="Write independent comparison JSON")
+    parser.add_argument(
+        "--instances", nargs="+", choices=("pdbj_local", "bmrb_local"), default=["pdbj_local", "bmrb_local"]
+    )
     args = parser.parse_args()
-    report = verify_attempt(args.summary, args.source)
+    report = verify_attempt(args.summary, args.source, instances=tuple(dict.fromkeys(args.instances)))
     rendered = json.dumps(report, sort_keys=True, indent=2) + "\n"
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
