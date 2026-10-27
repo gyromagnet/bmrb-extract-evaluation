@@ -34,3 +34,12 @@ geometry, several reader selectors and real-source correspondence remain open.
 Independent preservation coverage beyond the bounded NMR-STAR shift checker is
 also incomplete. Original source provenance and historical findings remain in
 the corpus manifests and docs/findings; no acceptance claim follows from relocation.
+
+## Defined corpus scope
+
+coverage/scope-v1.toml defines reader and workflow obligations independently of
+the current builder: 17 selected native restraint/peak interactions, individual
+reader controls, no-peak, unified, BMRB-only and replacement workflows. The other
+79 existing pairs are optional stress. This classification is not yet enforced
+by the builder/audit. Topology-dependent positives remain required-but-blocked;
+provisional historical counts do not establish actual pair frequencies.

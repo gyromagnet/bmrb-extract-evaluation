@@ -25,3 +25,14 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 - [ ] Only after evaluating existing failed-session evidence and **explicit operator authorization**, perform a single bounded hosted submission to a specifically selected endpoint if needed. Preserve session credentials privately and record all stage outcomes, including artifact-access failures.
 - [ ] Prepare reproducible packaging, upstream provenance/licensing and a local test matrix once the scientific core has sufficient independent qualification. No GitHub Actions.
 
+
+## Apply workflow-based corpus scope
+
+- Implement a read-only audit against coverage/scope-v1.toml, with separate
+  readiness, provenance, correspondence, diagnostic and preservation results.
+- Pin supported reader inventories and reconcile BIOSYM/CHARMM/ISD and extra
+  peak-reader obligations against current packets and target versions.
+- Establish verified topology/index mappings before qualifying the AMBER common
+  pairs or GROMACS/CHARMM positive reader controls.
+- Recover the historical count source, period and counting unit; obtain actual
+  restraint/peak co-occurrence evidence before calling selected pairs prevalent.

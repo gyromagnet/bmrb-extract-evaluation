@@ -100,3 +100,11 @@ running outside the corpus checkout; use absolute output paths for durable runs.
 The independent shift checker remains an evaluation oracle with explicitly
 bounded semantics. Moving it into the converter or substituting converter
 acceptance for independent expectations would weaken its evidentiary role.
+
+## Test corpus scope
+
+[Corpus scope](docs/CORPUS_SCOPE.md) and [scope-v1.toml](coverage/scope-v1.toml)
+define required workflows, reader coverage, selected interactions and explicit
+exclusions. Every required case retains its place in the denominator while
+prerequisites are blocked. Historical marginal frequencies prioritize tests;
+they do not establish joint workflow frequencies or scientific validity.

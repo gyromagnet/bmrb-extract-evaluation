@@ -24,3 +24,11 @@ fixture IDs, input bytes, upload roles and evidence schemas stable. Validate
 installed wheels independently of either source checkout, then run a bounded
 local conversion. Retain legacy backend entry points for the migration period.
 Reconcile branch differences by content before retiring history or evidence.
+
+## Scope-based qualification
+
+Use coverage/scope-v1.toml to order individual reader and no-peak workflow
+qualification before selected interactions and optional stress. Reconcile its
+reader obligations with each pinned target's capabilities. A later corpus audit
+must join requirements, packet identities and evidence without treating blocked
+or unobserved results as passes. Retain the original 96-pair stress suite.
