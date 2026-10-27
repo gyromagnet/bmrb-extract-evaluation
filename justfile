@@ -18,6 +18,7 @@ check:
     just typecheck
     just test
     just architecture
+    just scope-check
 
 typecheck:
     uv run ty check src tests
@@ -50,10 +51,27 @@ installed-check backend_wheel evaluation_wheel corpus_root out:
     uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.architecture
     uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.build_nmr_submission_suite build --evaluation-root "{{corpus_root}}" --out "{{out}}"
     uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.build_nmr_submission_suite check --out "{{out}}" --only restraint-cyana
+    uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.official_set --out "{{out}}" --output "{{out}}/audit.json" > "{{out}}/audit.stdout.json"
 
 # One explicitly selected local profile; no hosted submissions.
-local-pilot out packet="bmrbdep-nmrstar-shifts":
-    DOCKER_DEFAULT_PLATFORM=linux/amd64 uv run bmrb-packets run --out "{{out}}" --only "{{packet}}" --instances bmrb_local --stop-on-error
+local-pilot out packet="bmrbdep-nmrstar-shifts" suite="official":
+    DOCKER_DEFAULT_PLATFORM=linux/amd64 uv run bmrb-packets run --suite "{{suite}}" --out "{{out}}" --only "{{packet}}" --instances bmrb_local --stop-on-error
 
 preservation summary source output instances="pdbj_local bmrb_local":
     uv run python -m bmrb_extract_evaluation.corpus_shift_preservation --summary "{{summary}}" --source "{{source}}" --output "{{output}}" --instances {{instances}}
+
+# Build the canonical test set, keeping unimplemented obligations in its catalog.
+corpus-build out="analysis/official-packets":
+    uv run bmrb-packets build --suite official --out "{{out}}"
+
+# Optional historical Cartesian matrix and saturation cases.
+corpus-stress-build out="analysis/stress-packets":
+    uv run bmrb-packets build --suite stress --out "{{out}}"
+
+# Read-only readiness report; missing scientific evidence never counts as pass.
+corpus-audit *args:
+    uv run bmrb-corpus-audit {{args}}
+
+# Validate the official contract without generated packets or network access.
+scope-check:
+    uv run bmrb-corpus-audit --validate-contract

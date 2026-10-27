@@ -35,11 +35,25 @@ Independent preservation coverage beyond the bounded NMR-STAR shift checker is
 also incomplete. Original source provenance and historical findings remain in
 the corpus manifests and docs/findings; no acceptance claim follows from relocation.
 
-## Defined corpus scope
+## Official corpus contract
 
-coverage/scope-v1.toml defines reader and workflow obligations independently of
-the current builder: 17 selected native restraint/peak interactions, individual
-reader controls, no-peak, unified, BMRB-only and replacement workflows. The other
-79 existing pairs are optional stress. This classification is not yet enforced
-by the builder/audit. Topology-dependent positives remain required-but-blocked;
-provisional historical counts do not establish actual pair frequencies.
+The packaged scope and official-cases.json are canonical. The default build
+selects 66 candidates with 17 interaction pairs; the explicit stress build keeps
+144 packets and 96 pairs. The catalog retains missing workflows, readers,
+scientific controls, original-source bundles and targeted negatives. Readiness
+reports verify inputs and bind client results to current manifest identities.
+Official execution blocks unverified topology and capability prerequisites.
+
+This makes the scope operational for selection and readiness. Native outcome,
+expected diagnostics, original-source correspondence and scientific preservation
+are not certified by the readiness audit. The corpus remains scientifically
+incomplete; no new hosted operation is authorized or performed by these commands.
+
+Setup acceptance: 120 tests and the canonical gate pass; source/wheel builds
+pass. The official build contains 66 packets and 17 selected interactions, and
+all 66 client dry-runs pass. Its 137 requirements include 70 with built packet
+candidates and 67 without built packets; test-node pointers do not substitute
+for packet or qualification evidence. Twenty-five requirements retain declared
+prerequisite blockers. The installed wheel builds, checks and audits the set
+outside the source checkout. No native conversions or hosted jobs were started
+for this setup. The report is retained at analysis/official-packets/audit.json.

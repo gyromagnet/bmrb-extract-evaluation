@@ -1,8 +1,10 @@
 # Test packet corpus scope
 
-The normative scope is [scope-v1.toml](../coverage/scope-v1.toml). It defines
+The normative scope is [scope-v1.toml](../coverage/scope-v1.toml), with explicit
+case bindings in [official-cases.json](../src/bmrb_extract_evaluation/data/official-cases.json). It defines
 required workflow, reader, interaction and scientific-content coverage. The
-current builder does not enforce it yet. Existing packets are retained; this
+builder defaults to the official selection and the readiness audit retains every
+requirement, including those without a packet binding. Existing packets are retained; this
 scope reclassifies their obligations rather than deleting the 96-pair matrix.
 
 ## Evidence and limits
@@ -126,3 +128,34 @@ correspondence, native outcome, diagnostics and preservation separately.
 Qualify locally first. Three-instance comparison means one explicitly identified
 local profile plus the two hosted targets; additional local deployment profiles
 are separate configuration checks. Nothing here authorizes hosted submissions.
+
+## Official commands and identity
+
+`just corpus-build` produces the official candidate set; `just corpus-stress-build`
+explicitly preserves the original Cartesian matrix. `just scope-check`, included
+in `just check`, verifies that the packaged catalog covers the declared scope.
+`just corpus-audit` reads a built test set and reports missing bindings, blockers,
+input integrity and manifest-bound client outcomes. Use --require-ready for a
+strict readiness gate; normal reporting returns successfully even for an
+incomplete corpus. Neither mode certifies scientific completeness.
+
+The scope and catalog ship inside the wheel. The root scope file links to that
+single packaged copy. Each build writes test-set.json with contract hashes,
+requirement bindings and packet-manifest hashes. An official run rejects stale
+contract or packet identities. Topology-dependent/capability-blocked packets are
+not executed under the official contract. They remain visible in the audit.
+Existing artifacts are retained; build a fresh output directory after a contract
+change. Readiness evidence is accepted only when tied to the current manifest.
+
+Some requirements bind several alternative candidate packets. At least one is
+needed for availability; this does not assert that any candidate satisfies the
+scientific requirement. Targeted negatives without established expectations,
+original-source correspondence and preservation remain unqualified. Test-node
+references are implementation pointers, not evidence of a passing test run.
+
+The current official build also incorporates existing BIOSYM, CHARMM and ISD
+smoke inputs, yielding 66 candidates. These additions do not expand the 17-pair
+selection or establish genuine-format/deposition validity. The resulting 137
+requirements include negative, original-source and scientific obligations that
+still lack packet bindings. Positive and negative candidate bindings both need
+independent expected outcomes before scientific qualification.

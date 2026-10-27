@@ -47,3 +47,33 @@ submissions require separate explicit operator authorization.
 
 See [repository consolidation](docs/REPOSITORY_CONSOLIDATION.md) for
 branch recovery, ownership boundaries and the bounded acceptance evidence.
+
+## Official test set
+
+The canonical requirements are packaged in `data/scope-v1.toml` and
+`data/official-cases.json`. The root coverage/scope-v1.toml links to the packaged
+scope so installed commands and source checkouts use the same contract.
+
+```sh
+just corpus-build
+just packets check --out analysis/official-packets
+just corpus-audit --out analysis/official-packets
+# Optional strict readiness gate; currently fails on missing/blocked obligations.
+just corpus-audit --out analysis/official-packets --require-ready
+# Explicitly opt into the larger historical stress matrix.
+just corpus-stress-build
+```
+
+The official builder currently produces 66 candidate packets, including the 17
+selected interaction pairs. Missing readers, original-source bundles, scientific
+controls and workflow variants remain visible as requirements. Existence and
+client-readiness are separate from scientific qualification. Topology-dependent
+or capability-blocked candidates cannot be executed as official runs; dry-runs
+remain available. An official rebuild requires a fresh directory if the contract
+has changed. Existing historical packet directories can be inspected using
+`bmrb-packets ... --suite stress`; they are not silently promoted to official.
+
+`corpus-audit` is read-only unless --output is explicitly supplied. Reports bind
+client outcomes to packet-manifest hashes and verify input bytes. Native,
+scientific and cross-target evidence still need independent qualification; this
+command does not infer those results from native success or builder flags.

@@ -29,6 +29,6 @@ Reconcile branch differences by content before retiring history or evidence.
 
 Use coverage/scope-v1.toml to order individual reader and no-peak workflow
 qualification before selected interactions and optional stress. Reconcile its
-reader obligations with each pinned target's capabilities. A later corpus audit
-must join requirements, packet identities and evidence without treating blocked
-or unobserved results as passes. Retain the original 96-pair stress suite.
+reader obligations with each pinned target's capabilities. The corpus readiness audit binds requirements and packet identities to client
+results; native/scientific qualification must be incorporated independently
+without treating blocked or unobserved results as passes. Retain the original 96-pair stress suite.

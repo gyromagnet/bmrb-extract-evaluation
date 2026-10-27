@@ -108,3 +108,9 @@ define required workflows, reader coverage, selected interactions and explicit
 exclusions. Every required case retains its place in the denominator while
 prerequisites are blocked. Historical marginal frequencies prioritize tests;
 they do not establish joint workflow frequencies or scientific validity.
+
+The official catalog is packaged alongside the scope and is the canonical case
+registry for selection and readiness reporting. Build snapshots bind both
+contract hashes and packet manifests. Optional stress cases are explicitly
+selected and do not expand the official denominator. Required cases with no
+packet binding remain missing. Client dry-runs do not certify scientific facts.

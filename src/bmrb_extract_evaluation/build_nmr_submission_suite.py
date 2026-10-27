@@ -19,6 +19,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from bmrb_extract_evaluation.official_set import load_contract, verified_index, write_index
 from bmrb_extract_evaluation.packet_execution import run_packets
 
 SYNTHETIC_SHIFT_COLUMNS = 12
@@ -95,6 +96,21 @@ R = (
     ),
     Format("SYBYL", "restraints/sybyl/restraints.txt", "nm-res-syb", "restraints", ("DISTANCE",)),
 )
+# Official reader obligations absent from the historical 12-label stress matrix.
+# These are smoke candidates; independent grammar and atom correspondence remain unchecked.
+OFFICIAL_EXTRA_RESTRAINTS = (
+    Format("BIOSYM", "restraints/biosym/insight_ii.txt", "nm-res-bio", "restraints", ("NOE",)),
+    Format(
+        "CHARMM",
+        "restraints/charmm/noe.str",
+        "nm-res-cha",
+        "restraints",
+        ("ASSIGN SELE",),
+        "Atom correspondence and any required topology remain independently unverified.",
+    ),
+    Format("ISD", "restraints/isd/distance.txt", "nm-res-isd", "restraints", ("12 ALA",)),
+)
+
 P = (
     Format("XEASY", "peaks/xeasy/noesy.peaks", "nm-pea-any", "peaks", ("8.120", "120.400")),
     Format("SPARKY", "peaks/sparky/peaks.list", "nm-pea-any", "peaks", ("8.120", "120.400")),
@@ -534,7 +550,9 @@ def _prepare_reference(out: Path) -> tuple[str, str, set[tuple[str, int, str]]]:
     return cif, shifts, atom_set
 
 
-def synth_packets(evaluation: Path, out: Path, *, matrix: bool, variants: bool) -> list[dict[str, Any]]:
+def synth_packets(
+    evaluation: Path, out: Path, *, matrix: bool, variants: bool, include: frozenset[str] | None = None
+) -> list[dict[str, Any]]:
     cif, shifts, atom_set = _prepare_reference(out)
     result = []
 
@@ -546,6 +564,8 @@ def synth_packets(evaluation: Path, out: Path, *, matrix: bool, variants: bool) 
         *,
         peak_code: str | None = None,
     ) -> None:
+        if include is not None and packet_id not in include:
+            return
         relevant = [*restraints, *peaks]
         caveats = [f"{f.label}: {f.caveat}" for f in relevant if f.caveat]
         caveats += [
@@ -571,7 +591,7 @@ def synth_packets(evaluation: Path, out: Path, *, matrix: bool, variants: bool) 
         )
 
     base = next(x for x in R if x.label == "CNS")
-    for r in R:
+    for r in (*R, *OFFICIAL_EXTRA_RESTRAINTS) if include is not None else R:
         packet(f"restraint-{slug(r.label)}", (r,), (), "restraint-single")
     for p in P:
         packet(f"peak-{slug(p.label)}", (base,), (p,), "peak-single")
@@ -963,7 +983,7 @@ def archive_candidates_as_submittable(out: Path) -> list[dict[str, Any]]:
     return result
 
 
-def source_inventory(evaluation: Path, out: Path) -> None:
+def source_inventory(evaluation: Path, out: Path, *, official: bool = False) -> None:
     """Retain original provenance for the full scraped source catalog."""
     input_manifest = evaluation / "test_files" / "scraped" / "manifest.tsv"
     if not input_manifest.exists():
@@ -974,7 +994,8 @@ def source_inventory(evaluation: Path, out: Path) -> None:
     # A source-backed catalog of all relevant native-format examples.  Presence
     # of a source does not mean its mandatory associated files are present.
     source_formats = {"restraints": {}, "peaks": {}}
-    for group, definitions in (("restraints", R), ("peaks", P)):
+    restraints = (*R, *OFFICIAL_EXTRA_RESTRAINTS) if official else R
+    for group, definitions in (("restraints", restraints), ("peaks", P)):
         for definition in definitions:
             subtype = definition.source.split("/")[1]
             # Dual-dialect XPLOR-NIH/CNS uses CNS-origin examples.
@@ -994,8 +1015,8 @@ def source_inventory(evaluation: Path, out: Path) -> None:
     (out / "real-source-format-coverage.json").write_text(json.dumps(source_formats, indent=2) + "\n")
 
 
-def report_suite(out: Path, packets: list[dict[str, Any]]) -> None:
-    named_restraints = [f.label for f in R]
+def report_suite(out: Path, packets: list[dict[str, Any]], *, official: bool = False) -> None:
+    named_restraints = [f.label for f in ((*R, *OFFICIAL_EXTRA_RESTRAINTS) if official else R)]
     named_peaks = [f.label for f in P]
     generated = [r for r in packets if r["evidence_class"] == "controlled-synthetic"]
     combos = [r for r in generated if r["category"] == "restraint-peak-pair"]
@@ -1031,7 +1052,7 @@ def report_suite(out: Path, packets: list[dict[str, Any]]) -> None:
                 f.write(f"{sha256(file)}  {file.relative_to(out)}\n")
     text = f"""# NMR Extract submission packet suite
 
-Generated packets: **{len(packets)}**. Restraint classes: **{len(R)}** named
+Generated packets: **{len(packets)}**. Restraint labels: **{len(named_restraints)}** named
 (including overlapping XPLOR-NIH/CNS). Peak-list classes: **{len(P)}** named.
 Cross-format pairs: **{len(combos)}**. Additional dialect, selector, multi-file,
 archive-derived and diagnostic candidates are also recorded in `suite.json`.
@@ -1050,13 +1071,13 @@ archive-derived and diagnostic candidates are also recorded in `suite.json`.
 
 ## Dry-run validation
 
-From the backend repository, use the companion runner:
+Use the installed runner with this output directory (add --suite stress for a stress build):
 
-    bmrb-packets check --out analysis/nmr-packets
+    bmrb-packets check --out /path/to/packet-set
 
 For one packet:
 
-    bmrb-packets check --out analysis/nmr-packets --only restraint-cyana
+    bmrb-packets check --out /path/to/packet-set --only restraint-cyana
 
 To run a packet through local and hosted instances, use `run` with
 `BMRB_EXTRACT_ALLOW_REMOTE=1`. **This creates hosted jobs** and requires explicit
@@ -1089,7 +1110,8 @@ def main() -> int:
     parser.add_argument("action", nargs="?", choices=("build", "check", "run"), default="build")
     parser.add_argument("--evaluation-root", type=Path, default=Path.cwd())
     parser.add_argument("--collected", type=Path, default=Path("analysis/submission-packets"))
-    parser.add_argument("--out", type=Path, default=Path("analysis/nmr-packets"))
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--suite", choices=("official", "stress"), default="official")
     parser.add_argument("--no-matrix", action="store_true", help="Skip 12x8 restraint/peak combinations")
     parser.add_argument("--no-variants", action="store_true", help="Skip multi-file and reader selector variants")
     parser.add_argument("--only", nargs="*", help="Packet names for check/run")
@@ -1100,17 +1122,27 @@ def main() -> int:
     parser.add_argument("--instances", nargs="+", choices=("pdbj_local", "bmrb_local", "pdbj_hosted", "bmrb_hosted"))
     parser.add_argument("--stop-on-error", action="store_true")
     args = parser.parse_args()
+    if args.out is None:
+        args.out = Path("analysis/official-packets" if args.suite == "official" else "analysis/stress-packets")
     if args.action == "build":
         if args.remote or args.instances or args.only or args.limit:
             parser.error("Build accepts no run/selection flags")
         evaluation = args.evaluation_root.resolve()
         out = args.out.resolve()
+        if args.suite == "official" and ((out / "test-set.json").exists() or any(out.glob("*/packet.json"))):
+            parser.error("Official packet sets are immutable; build in a fresh --out directory")
         out.mkdir(parents=True, exist_ok=True)
-        packets = synth_packets(evaluation, out, matrix=not args.no_matrix, variants=not args.no_variants)
+        if args.suite == "official" and (args.no_matrix or args.no_variants):
+            parser.error("Official builds cannot omit matrix or variant requirements")
+        include = load_contract().packet_ids if args.suite == "official" else None
+        packets = synth_packets(
+            evaluation, out, matrix=not args.no_matrix, variants=not args.no_variants, include=include
+        )
         packets += negative_packets(evaluation, out)
         packets += unified_packets(evaluation, out)
-        packets += collected_packets(args.collected.resolve(), out)
-        packets += archive_candidates_as_submittable(out)
+        if args.suite == "stress":
+            packets += collected_packets(args.collected.resolve(), out)
+            packets += archive_candidates_as_submittable(out)
         found = {f.parent.name for f in out.glob("*/packet.json")}
         expected = {p["packet_id"] for p in packets}
         stale = found - expected
@@ -1118,15 +1150,20 @@ def main() -> int:
             raise SystemExit(
                 "Output contains stale packet directories; use a fresh --out: " + ", ".join(sorted(stale)[:8])
             )
-        source_inventory(evaluation, out)
-        report_suite(out, packets)
+        source_inventory(evaluation, out, official=args.suite == "official")
+        report_suite(out, packets, official=args.suite == "official")
+        write_index(out, [p["packet_id"] for p in packets], suite_kind=args.suite)
+        print(f"Test set: {args.suite}; official requirements remain unqualified until independently checked")
         print(f"Built {len(packets)} packets: {out}")
         print(
-            f"Named restraint labels: {len(R)}, peak labels: {len(P)}, "
+            f"Named restraint labels: {len(R) + (len(OFFICIAL_EXTRA_RESTRAINTS) if args.suite == 'official' else 0)}, "
+            f"peak labels: {len(P)}, "
             f"cross pairs: {len([x for x in packets if x['category'] == 'restraint-peak-pair'])}"
         )
         print("All results unverified against local/hosted conversion; see suite.json and README.md")
         return 0
+    if args.suite == "official" and verified_index(args.out)["suite_kind"] != "official":
+        parser.error("Select --suite stress explicitly to inspect or run a stress suite")
     return run_packets(args)
 
 

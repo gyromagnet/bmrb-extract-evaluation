@@ -1,0 +1,1307 @@
+{
+  "binding_policy": "Candidates require independent qualification; a binding never proves correctness.",
+  "requirements": [
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/aria-restraint-xml",
+      "intent": "positive",
+      "packet_ids": [
+        "multi-aria-xml"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/cyana-noa",
+      "intent": "positive",
+      "packet_ids": [
+        "multi-cyana-noa"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/olivia",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/sparky-save-ornament",
+      "intent": "positive",
+      "packet_ids": [
+        "variant-sparky-ornament"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/topspin",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/vnmr",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "pinned-target-capability-disposition"
+      ],
+      "group": "capability",
+      "id": "capability/xwinnmr",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "coordinate",
+      "id": "coordinates/mmcif",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cyana"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "coordinate",
+      "id": "coordinates/pdb",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "dialect",
+      "id": "dialect/aria-documentation",
+      "intent": "positive",
+      "packet_ids": [
+        "variant-aria-peak-documented"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/ambiguous-format",
+      "intent": "negative",
+      "packet_ids": [
+        "negative-restraint-ambiguous"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/checksum-mismatch",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": [
+        "tests/test_packet_execution.py::test_modified_packet_never_starts_client"
+      ]
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/duplicate-and-conflicting-observations",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/empty-mandatory-loop",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/malformed-syntax",
+      "intent": "negative",
+      "packet_ids": [
+        "negative-peak-malformed-xml"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/missing-topology",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/multiple-unified-inputs",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/onedep-missing-coordinates",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/onedep-missing-restraints",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/onedep-missing-shifts",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/packet-path-escape",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": [
+        "tests/test_packet_execution.py::test_modified_packet_never_starts_client"
+      ]
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/precision-or-unit-change",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/aria",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/ccpn",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/nmrpipe",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/nmrview",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/pipp",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/ponderosa",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/sparky",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/peaks/xeasy",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/amber",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/aria",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/biosym",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/charmm",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/cns",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/cyana",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/dynamo",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/gromacs",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/isd",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/pales",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/rosetta",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/sybyl",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/talos",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader-negative",
+      "id": "negative/reader/restraints/xplor-nih",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/replacement-missing-original-entry",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/sequence-mismatch",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/unified-plus-separate-inputs",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/unknown-versus-inapplicable",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/unmapped-atom-index",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "negative",
+      "id": "negative/wrong-selector",
+      "intent": "negative",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/bmrb-only-nef",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/bmrb-only-nmr-star",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/onedep-separated",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/onedep-unified-nef",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/onedep-unified-nmr-star",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/reader/amber",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/reader/cns",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/reader/cyana",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/reader/xplor-nih",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "independently-matched-original-source-bundle"
+      ],
+      "group": "original-source",
+      "id": "original-source/replacement-chemical-shifts",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "interaction",
+      "id": "pair/amber/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-amber--aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "interaction",
+      "id": "pair/amber/nmrview",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-amber--nmrview"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "interaction",
+      "id": "pair/amber/sparky",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-amber--sparky"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "interaction",
+      "id": "pair/amber/xeasy",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-amber--xeasy"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/aria/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-aria--aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cns/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cns--aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cns/nmrview",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cns--nmrview"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cns/sparky",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cns--sparky"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cns/xeasy",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cns--xeasy"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cyana/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cyana--aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cyana/nmrview",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cyana--nmrview"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cyana/sparky",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cyana--sparky"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/cyana/xeasy",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-cyana--xeasy"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/xplor-nih/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-xplor-nih--aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/xplor-nih/nmrview",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-xplor-nih--nmrview"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/xplor-nih/sparky",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-xplor-nih--sparky"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "interaction",
+      "id": "pair/xplor-nih/xeasy",
+      "intent": "positive",
+      "packet_ids": [
+        "cross-xplor-nih--xeasy"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "peaks/2d",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "peaks/3d",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "peaks/4d",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/ccpn",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-ccpn"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/nmrpipe",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-nmrpipe"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/nmrview",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-nmrview"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/pipp",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-pipp"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/ponderosa",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-ponderosa"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/sparky",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-sparky"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/peaks/xeasy",
+      "intent": "positive",
+      "packet_ids": [
+        "peak-xeasy"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "reader",
+      "id": "reader/restraints/amber",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-amber"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/biosym",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-biosym"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "reader",
+      "id": "reader/restraints/charmm",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-charmm"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/cns",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cns"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/cyana",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cyana"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/dynamo",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-dynamo"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "reader",
+      "id": "reader/restraints/gromacs",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-gromacs"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/isd",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-isd"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/pales",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-pales"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/rosetta",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-rosetta"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/sybyl",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-sybyl"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/talos",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-talos"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "reader",
+      "id": "reader/restraints/xplor-nih",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-xplor-nih"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow-variant",
+      "id": "replacement/changed",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow-variant",
+      "id": "replacement/unchanged",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/ambiguous-assignments",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/distance-restraints",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cns"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/ensemble-model-consistency",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/modified-or-nonstandard-residue",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/multichain-and-author-numbering",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cyana"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/multiple-peak-lists",
+      "intent": "positive",
+      "packet_ids": [
+        "multi-xeasy-sparky",
+        "multi-aria-nmrview",
+        "multi-nmrpipe-pipp",
+        "multi-ccpn-ponderosa"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/multiple-restraint-lists",
+      "intent": "positive",
+      "packet_ids": [
+        "multi-cyana-upper-lower",
+        "multi-xplor-cns",
+        "multi-aria-cns",
+        "multi-aria-xml",
+        "multi-cyana-noa"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/multiple-shift-lists",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/nucleic-acid",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/protein",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cyana"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "scientific-content",
+      "id": "science/rdc",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-pales"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [
+        "verified-topology-mapping"
+      ],
+      "group": "scientific-content",
+      "id": "science/torsion-restraints",
+      "intent": "positive",
+      "packet_ids": [
+        "multi-amber-distance-dihedral"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/cns-xplor",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-xplor-nih-cns"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/dynamo-talos-pales",
+      "intent": "positive",
+      "packet_ids": [
+        "variant-dynamo-documented",
+        "restraint-talos",
+        "restraint-pales"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/nmrpipe-pipp",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-nmrpipe",
+        "reader-selector-pipp"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/aria",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-aria"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/ccpn",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-ccpn"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/nmrpipe",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-nmrpipe"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/nmrview",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-nmrview"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/pipp",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-pipp"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/ponderosa",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-ponderosa"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/sparky",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-sparky"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "selector",
+      "id": "selector/peak/xeasy",
+      "intent": "positive",
+      "packet_ids": [
+        "reader-selector-xeasy"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow-variant",
+      "id": "unified/nef/with-peaks",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow-variant",
+      "id": "unified/nef/without-peaks",
+      "intent": "positive",
+      "packet_ids": [
+        "unified-nef11-onedep"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow-variant",
+      "id": "unified/nmr-star/with-peaks",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow-variant",
+      "id": "unified/nmr-star/without-peaks",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow",
+      "id": "workflow/bmrb-only-nef",
+      "intent": "positive",
+      "packet_ids": [
+        "bmrbdep-nef11"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow",
+      "id": "workflow/bmrb-only-nmr-star",
+      "intent": "positive",
+      "packet_ids": [
+        "bmrbdep-nmrstar-shifts"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow",
+      "id": "workflow/onedep-separated",
+      "intent": "positive",
+      "packet_ids": [
+        "restraint-cyana"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow",
+      "id": "workflow/onedep-unified-nef",
+      "intent": "positive",
+      "packet_ids": [
+        "unified-nef11-onedep"
+      ],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow",
+      "id": "workflow/onedep-unified-nmr-star",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    },
+    {
+      "blockers": [],
+      "group": "workflow",
+      "id": "workflow/replacement-chemical-shifts",
+      "intent": "positive",
+      "packet_ids": [],
+      "regression_tests": []
+    }
+  ],
+  "schema_version": 1,
+  "scope_id": "bmrb-extract-workflows-v1"
+}

@@ -9,6 +9,7 @@ requires-python = ">=3.13,<3.15"
 dependencies = ["bmrb-extract==0.0.1", "httpx>=0.28,<1"]
 
 [project.scripts]
+bmrb-corpus-audit = "bmrb_extract_evaluation.official_set:main"
 bmrb-evaluate = "bmrb_extract_evaluation.corpus_evidence:main"
 bmrb-packets = "bmrb_extract_evaluation.build_nmr_submission_suite:main"
 bmrb-collect-packets = "bmrb_extract_evaluation.collect_bmrb_packets:main"

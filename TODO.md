@@ -28,8 +28,8 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 
 ## Apply workflow-based corpus scope
 
-- Implement a read-only audit against coverage/scope-v1.toml, with separate
-  readiness, provenance, correspondence, diagnostic and preservation results.
+- Extend the official readiness audit with independently qualified, hash-bound
+  native diagnostics, original-source correspondence and preservation evidence.
 - Pin supported reader inventories and reconcile BIOSYM/CHARMM/ISD and extra
   peak-reader obligations against current packets and target versions.
 - Establish verified topology/index mappings before qualifying the AMBER common

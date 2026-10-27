@@ -10,6 +10,8 @@ import subprocess
 import sys
 from typing import TYPE_CHECKING
 
+from bmrb_extract_evaluation.official_set import execution_blockers
+
 if TYPE_CHECKING:
     import argparse
     from pathlib import Path
@@ -63,6 +65,12 @@ def run_packets(args: argparse.Namespace) -> int:
     code = 0
     summary = []
     for index, path in enumerate(specs, 1):
+        blockers = execution_blockers(out, path.parent.name)
+        if blockers and args.action == "run":
+            print(f"{path.parent.name}: BLOCKED: {', '.join(blockers)}", flush=True)
+            summary.append({"packet": path.parent.name, "status": "blocked", "reason": ", ".join(blockers)})
+            code = 1
+            continue
         meta = json.loads(path.read_text())
         if not meta["self_contained"] or not meta["intake_structure_checked"]:
             print(
@@ -88,7 +96,12 @@ def run_packets(args: argparse.Namespace) -> int:
         print(f"[{index}/{len(specs)}] {path.parent.name}: {shlex.join(argv)}", flush=True)
         completed = subprocess.run(argv, check=False)
         state = "succeeded" if completed.returncode == 0 else "failed"
-        summary.append({"packet": path.parent.name, "status": state, "exit_code": completed.returncode})
+        summary.append({
+            "packet": path.parent.name,
+            "status": state,
+            "exit_code": completed.returncode,
+            "packet_manifest_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        })
         print(f"  {state} (exit={completed.returncode})", flush=True)
         if completed.returncode:
             code = 1

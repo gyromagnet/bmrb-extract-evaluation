@@ -1,4 +1,10 @@
-# BMRB Extract comprehensive packet builder
+# Official packet set and optional stress suite
+
+The default builder now selects the official scope. Use `just corpus-build` for
+66 current candidates and `just corpus-audit` for missing/blocked obligations.
+The original 144-packet matrix below is retained as the explicit stress suite:
+`just corpus-stress-build`. For historical output directories use --suite stress
+when invoking check/run. See CORPUS_SCOPE.md for the canonical requirements.
 
 ## What is implemented
 
