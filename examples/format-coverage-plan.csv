@@ -1,0 +1,23 @@
+category,format,historical_submissions,positive_fixture,upload_code,coverage_note
+restraints,XPLOR-NIH,536,test_files/synthetic/positive/restraints/xplor_nih/distance.tbl,nm-res-xpl,
+restraints,CYANA,430,test_files/synthetic/positive/restraints/cyana/upper.upl,nm-res-cya,
+restraints,CNS,220,test_files/synthetic/positive/restraints/cns/distance.tbl,nm-res-cns,
+restraints,AMBER,127,test_files/synthetic/positive/restraints/amber/distance.rst,nm-res-amb,"Numeric atom indices require a verified matching AMBER topology; this is an intake/conversion probe, not a validated physical restraint."
+restraints,ROSETTA,28,test_files/synthetic/positive/restraints/rosetta/constraints.cst,nm-res-ros,
+restraints,ARIA,15,test_files/synthetic/positive/restraints/aria/ambiguous.assign,nm-res-ari,
+restraints,XPLOR-NIH/CNS,12,test_files/synthetic/positive/restraints/cns/distance.tbl,nm-res-xpl,"The same CNS/XPLOR-family input is submitted under the XPLOR selector, testing selector interoperability; not a distinct file grammar."
+restraints,TALOS,8,test_files/synthetic/positive/restraints/talos/pred.tab,nm-res-dyn,TALOS is a torsion-prediction table; acceptance as restraints is a server behavior to test.
+restraints,PALES,5,test_files/synthetic/positive/restraints/pales/rdc.tbl,nm-res-dyn,The existing backend maps PALES to nm-res-dyn; verify hosted reader selection.
+restraints,DYNAMO,2,test_files/synthetic/positive/restraints/dynamo/noes.tab,nm-res-dyn,
+restraints,GROMACS,1,test_files/synthetic/positive/restraints/gromacs/distance.itp,nm-res-gro,Numeric atom indices require a verified matching topology; no experimental consistency claim.
+restraints,SYBYL,1,test_files/synthetic/positive/restraints/sybyl/restraints.txt,nm-res-syb,
+restraints,Unknown,13,,,Unclassified class; not a specific grammar
+peaks,XEASY,146,test_files/synthetic/positive/peaks/xeasy/noesy.peaks,nm-pea-any,
+peaks,SPARKY,60,test_files/synthetic/positive/peaks/sparky/peaks.list,nm-pea-any,
+peaks,ARIA,36,test_files/synthetic/positive/peaks/aria/peaks.xml,nm-pea-any,
+peaks,NMRVIEW,33,test_files/synthetic/positive/peaks/nmrview/example.xpk,nm-pea-any,
+peaks,PONDEROSA,5,test_files/synthetic/positive/peaks/ponderosa/peaks.list,nm-pea-any,
+peaks,NMRPIPE,5,test_files/synthetic/positive/peaks/nmrpipe/peaks.tab,nm-pea-any,
+peaks,CCPN,4,test_files/synthetic/positive/peaks/ccpn/peaklist.txt,nm-pea-any,
+peaks,PIPP,3,test_files/synthetic/positive/peaks/pipp/peaks.pck,nm-pea-any,
+peaks,Unknown,8,,,Unclassified class; not a specific grammar

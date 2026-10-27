@@ -1,0 +1,52 @@
+[project]
+name = "bmrb-extract-evaluation"
+version = "0.1.0"
+description = "Reproducible submission packets and BMRB Extract differential experiments"
+license = "LGPL-3.0-only"
+license-files = ["LICENSE.md"]
+requires-python = ">=3.13,<3.15"
+# Local conversions use the backend API; hosted adapters use httpx directly.
+dependencies = ["bmrb-extract==0.0.1", "httpx>=0.28,<1"]
+
+[project.scripts]
+bmrb-evaluate = "bmrb_extract_evaluation.corpus_evidence:main"
+bmrb-packets = "bmrb_extract_evaluation.build_nmr_submission_suite:main"
+bmrb-collect-packets = "bmrb_extract_evaluation.collect_bmrb_packets:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+# Development checkout override. Wheel metadata retains the backend version requirement.
+bmrb-extract = { path = "../bmrb_extract_backend", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9", "pytest-cov>=7", "pytest-mock>=3", "pytest-timeout>=2", "pytest-test-categories>=1.2.1", "ruff>=0.15.2", "ty>=0.0.17"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config", "--import-mode=importlib", "--cov=bmrb_extract_evaluation", "--cov-branch", "--cov-report=term", "--timeout=300"]
+markers = ["smoke: CLI integration contract","small: isolated unit check", "medium: filesystem or process contract", "large: external integration"]
+
+[tool.ruff]
+extend = "ruff.default.toml"
+target-version = "py313"
+
+[tool.ruff.lint.extend-per-file-ignores]
+# Preserve the inherited exceptions for fixed-argv execution and observer complexity.
+"src/bmrb_extract_evaluation/corpus_conversion.py" = ["S404", "S603"]
+"src/bmrb_extract_evaluation/corpus_compare_run.py" = ["S404", "S603", "S108", "E501", "C901", "PLR0912", "PLR0915", "PLR0916", "PLW0717", "TRY301", "PLC0415", "TRY004"]
+"src/bmrb_extract_evaluation/corpus_diagnostics.py" = ["PLW0717", "TRY004", "TRY301"]
+"src/bmrb_extract_evaluation/corpus_differential.py" = ["S404", "S603", "E501", "C901", "PLR0912", "PLR0914", "PLR0915", "PLW0717", "TRY004", "TRY300", "TRY301", "PLC0415", "B023"]
+"src/bmrb_extract_evaluation/corpus_hosted.py" = ["TRY004", "PLW0717", "PLR2004", "TRY300", "PLR0914", "PLR0915"]
+"src/bmrb_extract_evaluation/corpus_profiles.py" = ["S404", "S603", "S607"]
+"src/bmrb_extract_evaluation/corpus_versions.py" = ["S404", "S603", "S607", "S310", "TRY004"]
+"src/bmrb_extract_evaluation/corpus_evidence_shared.py" = ["S404"]
+"src/bmrb_extract_evaluation/corpus_evidence.py" = ["S404"]
+"tests/test_corpus_compare_run.py" = ["S105"]
+
+# HTTPS is validated immediately before urllib is called; S310 does not follow that check.
+"src/bmrb_extract_evaluation/collect_bmrb_packets.py" = ["S310"]
+# The interpreter and module are fixed and inputs are argv elements, never shell code.
+"src/bmrb_extract_evaluation/packet_execution.py" = ["S404", "S603"]

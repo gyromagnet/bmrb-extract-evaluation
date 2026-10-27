@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spectrum name="synthetic_15N_NOESY">
+  <peak number="1" reliable="yes">
+    <volume value="120000" error="5000"/>
+    <intensity value="8000" error=""/>
+    <proton1><shift value="8.120" error="0.010"/><assignment><atom segid="A" residue="12" name="H"/></assignment></proton1>
+    <proton2><shift value="4.210" error="0.020"/><assignment><atom segid="A" residue="12" name="HA"/></assignment></proton2>
+    <hetero1><shift value="120.400" error="0.100"/><assignment><atom segid="A" residue="12" name="N"/></assignment></hetero1>
+    <hetero2><shift value="" error=""/></hetero2>
+  </peak>
+</spectrum>

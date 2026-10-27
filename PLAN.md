@@ -16,3 +16,11 @@
 
 1. [ ] Review preservation and scientific validity of converted content
 2. [ ] Assess whether validation reports explain errors clearly and help depositors correct them.
+
+## Repository consolidation
+
+Package the existing experiment code before changing scientific behavior. Keep
+fixture IDs, input bytes, upload roles and evidence schemas stable. Validate
+installed wheels independently of either source checkout, then run a bounded
+local conversion. Retain legacy backend entry points for the migration period.
+Reconcile branch differences by content before retiring history or evidence.

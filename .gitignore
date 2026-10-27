@@ -8,3 +8,12 @@
 __pycache__/
 .DS_Store
 templates
+
+.venv/
+__pycache__/
+*.pyc
+.coverage*
+.pytest_cache/
+.ruff_cache/
+dist/
+analysis/
