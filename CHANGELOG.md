@@ -4,6 +4,9 @@
 
 ### Added
 
+- Retain three complete archived 2BUG ARIA report groups as an explicit reader
+  probe, with matching-context results and extraction limits.
+
 - Retain the complete archived 5NIQ SYBYL table with extraction/transport limits,
   and record rejected constructed candidates and preserved originals accurately.
 

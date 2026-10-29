@@ -58,7 +58,7 @@ Documentation-derived examples remain synthetic, not actual producer runs.
 | CNS / XPLOR | Bounded assign/OR selection checks; unsupported selections fail closed | Pseudoatoms, all ambiguity semantics, weights, bounds and physical geometry |
 | CYANA | Bounded upper-distance row checks | Lower/upper pairing, weights, naming, NOA dialect and physical geometry |
 | SPARKY | Native text candidates retained | Independent producer syntax/assignment checks; ornament candidate remains blocked |
-| ARIA restraints | Existing `.assign` is a CNS-style table, not the ARIA text-report dialect accepted by `nm-res-ari` | Acquire a documented ARIA restraint report; do not broaden the parser to accept this mislabeled fixture |
+| ARIA restraints | Existing `.assign` is a CNS-style table. Three complete archived 2BUG `p/a/c` groups are now retained and accepted in matching context | Full report, assignments, naming, warnings and physical consistency remain unqualified; do not broaden the parser to accept the mislabeled fixture |
 | PONDEROSA | Candidate retained with uncertain producer dialect | Original producer documentation and a genuine output example |
 | PIPP | No dedicated peak reader or selector has been established | Retained required-but-blocked; `nm-pea-pip` identifies NMRPipe, not proof of PIPP support |
 | AMBER / GROMACS / CHARMM | Numeric atom references and topology prerequisites retained | Complete matching topology/index mappings; no unrelated model substitution |
@@ -152,19 +152,31 @@ a SYBYL syntax error at `GLU1'.HA`. Its modified-residue interpretation and
 original producer validity remain unresolved. The identifier has not been
 rewritten, and the parser has not been broadened to guess its meaning.
 
+The first three complete `p/a/c` groups from the 2BUG archive are retained under
+`scraped/restraints/aria/2BUG_first_three_complete_groups.mr`, with extraction
+provenance. The archive response truncates later; this is an intentional excerpt,
+not the complete uploaded file. With 2BUG coordinates and BMRB 6696, the v8
+workflow completed with zero native errors and 18 warnings. The warnings and
+assignment/physical relationships still need review.
+
 ## Completed local checkpoints
 
-The v7 campaign at `analysis/qualification-20261029-v7/` executed 52 packets
+The v7 and latest v8 campaigns (`analysis/qualification-20261029-v8/`) each executed 52 packets
 and retained 14 blocked candidates: 33 native OK, 11 warnings and 8 errors.
 Two native errors belong to intentional negative controls. There were no runtime
 or report-analysis failures. All 50 separately supplied shift inputs matched the
 13-field accounting profile; nine packets matched the broader implemented record
 subset. The source audit still reports 43 failed and 23 unverified candidates;
-none is fully scientifically qualified. The later v8 campaign is separate.
+none is fully scientifically qualified. Both campaigns retain separate immutable input snapshots and per-attempt artifacts.
+The v8 campaign used one recorded converter image,
+`sha256:f81281661d60d9c93c7636fc7fa5881d36e12abf2fa01d8cf844e5b18aac20b9`.
+Its dialect-aware independent syntax pass accepted 232 STAR/CIF files; the
+CHARMM .str script was correctly excluded from STAR interpretation. Syntax
+acceptance does not certify dictionaries, producer semantics or physical validity.
 
 The v7 full fork suite passed 126 tests with no skips. The current v8 suite has
 128 tests, including explicit empty-required-input and unknown-restraint rejection
-checks. Full v8 acceptance is pending. The evaluation checkout passed 155 tests,
+checks. The full v8 suite passed all 128 tests with no skips (717.590 seconds). The evaluation checkout passed 155 tests,
 its architecture/scope gates and package build. The backend schema checkpoint
 passed 43 tests. Expanded Spinbrycg tests passed 494 tests with two optional
 reference-version tests skipped; both pinned reference-oracle workflows passed

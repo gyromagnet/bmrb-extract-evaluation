@@ -40,8 +40,9 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 
 - Replace synthetic inventory geometry with matched, provenance-linked source
   bundles; resolve direct distance contradictions before certifying positives.
-- Acquire genuine ARIA text-report, PONDEROSA, BIOSYM, ISD and SYBYL specimens;
-  keep dialect uncertainty separate from native parser rejection.
+- Qualify complete ARIA reports beyond the retained 2BUG excerpt, resolve the
+  5NIQ modified-residue syntax and 6YEG numbering, and acquire a genuine
+  PONDEROSA specimen; keep dialect uncertainty separate from parser rejection.
 - Certify source-to-output ambiguity, uncertainty, units, list identity and
   coordinate/model preservation beyond the implemented record subsets.
 - Isolate negative controls from unrelated auxiliary-input errors and qualify
