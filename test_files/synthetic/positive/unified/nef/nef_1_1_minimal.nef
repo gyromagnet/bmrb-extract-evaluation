@@ -7,6 +7,9 @@ _nef_nmr_meta_data.format_name nmr_exchange_format
 _nef_nmr_meta_data.format_version 1.1
 _nef_nmr_meta_data.program_name fixture
 _nef_nmr_meta_data.program_version 1
+# Fixed authored fixture metadata; not an acquisition or runtime timestamp.
+_nef_nmr_meta_data.creation_date 2026-10-29T00:00:00Z
+_nef_nmr_meta_data.uuid 60739bd5-ad1f-519f-9b0e-012bbcc8cc4b
 save_
 
 save_nef_molecular_system
@@ -45,6 +48,7 @@ save_
 save_nef_distance_restraint_list_1
 _nef_distance_restraint_list.sf_category nef_distance_restraint_list
 _nef_distance_restraint_list.sf_framecode nef_distance_restraint_list_1
+_nef_distance_restraint_list.potential_type square-well-parabolic
 loop_
 _nef_distance_restraint.index
 _nef_distance_restraint.restraint_id
@@ -57,9 +61,10 @@ _nef_distance_restraint.chain_code_2
 _nef_distance_restraint.sequence_code_2
 _nef_distance_restraint.residue_name_2
 _nef_distance_restraint.atom_name_2
+_nef_distance_restraint.weight
 _nef_distance_restraint.target_value
 _nef_distance_restraint.lower_limit
 _nef_distance_restraint.upper_limit
-1 1 . A 1 ALA H A 2 GLY H 3.0 1.8 5.0
+1 1 . A 1 ALA H A 2 GLY H 1.0 3.0 1.8 5.0
 stop_
 save_

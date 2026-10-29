@@ -121,3 +121,21 @@ PDBj-local candidate does not exactly reproduce hosted PDBj resources.
 5. Produce a minimal independently verifiable regression and a root-cause report. Close as confirmed defect, expected rejection, or inconclusive with evidence; never infer resolution from agreement of native status fields.
 
 Related: [DESIGN.md](../../DESIGN.md), [STATUS.md](../../STATUS.md), [TODO.md](../../TODO.md).
+
+
+## Source review (2026-10-29)
+
+The original 612-byte fixture is now preserved byte-for-byte at
+`test_files/synthetic/negative/chemical_shifts/nmr_star/legacy_saveframe_category.str`.
+Its SHA-256 remains `e60b4f421870ff3a83ecce82fd6239534b2149e8c9d2493861df36cbd50124f3`.
+It uses a legacy unqualified `_Saveframe_category`, omits modern framecode/list
+links and represents an ALA methyl as one ambiguous `HB` observation. It is not
+an independently qualified modern deposition fixture. The current positive
+fixture uses modern saveframe metadata and six explicit atom rows. It is a
+new input, not a replay of the historical four-row comparison.
+
+Fresh local testing of modern shift metadata removes the missing-loop diagnostic.
+That isolates a fixture defect, but does not prove what happened inside hosted
+session 8000200. The source and output access limits above still prevent assigning
+that hosted observation to an upstream implementation bug. See
+[fixture qualification](../FIXTURE_QUALIFICATION.md) for current scope and limits.

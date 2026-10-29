@@ -1,0 +1,5 @@
+VARS   INDEX RESID1 ATOM1 RESID2 ATOM2 DMIN DMAX
+FORMAT %5d   %5d   %4s   %5d   %4s   %6.2f %6.2f
+    1      12 HA       24 HN      1.80   5.00
+    2      12 HB2      30 HN      1.80   4.50
+    2      12 HB3      30 HN      1.80   4.50

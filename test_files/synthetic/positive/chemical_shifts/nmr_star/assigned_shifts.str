@@ -1,6 +1,46 @@
 data_FIXTURE_SHIFTS
+# Synthetic two-residue entity; identifiers are defined within this file.
+save_entity_1
+_Entity.Sf_category entity
+_Entity.Sf_framecode entity_1
+_Entity.ID 1
+_Entity.Name synthetic_AG
+_Entity.Type polymer
+_Entity.Polymer_type polypeptide(L)
+_Entity.Polymer_seq_one_letter_code AG
+loop_
+_Entity_comp_index.ID
+_Entity_comp_index.Auth_seq_ID
+_Entity_comp_index.Comp_ID
+_Entity_comp_index.Entry_ID
+_Entity_comp_index.Entity_ID
+1 1 ALA FIXTURE_SHIFTS 1
+2 2 GLY FIXTURE_SHIFTS 1
+stop_
+save_
+
+save_assembly
+_Assembly.Sf_category assembly
+_Assembly.Sf_framecode assembly
+_Assembly.Entry_ID FIXTURE_SHIFTS
+_Assembly.ID 1
+_Assembly.Name synthetic_AG
+loop_
+_Entity_assembly.ID
+_Entity_assembly.Entity_assembly_name
+_Entity_assembly.Entity_ID
+_Entity_assembly.Entity_label
+_Entity_assembly.Asym_ID
+_Entity_assembly.PDB_chain_ID
+_Entity_assembly.Entry_ID
+_Entity_assembly.Assembly_ID
+1 synthetic_AG 1 $entity_1 A A FIXTURE_SHIFTS 1
+stop_
+save_
+
 save_assigned_chemical_shifts
-_Saveframe_category assigned_chemical_shifts
+_Assigned_chem_shift_list.Sf_category assigned_chemical_shifts
+_Assigned_chem_shift_list.Sf_framecode assigned_chemical_shifts
 _Assigned_chem_shift_list.ID 1
 loop_
 _Atom_chem_shift.ID
@@ -15,9 +55,12 @@ _Atom_chem_shift.Atom_isotope_number
 _Atom_chem_shift.Val
 _Atom_chem_shift.Val_err
 _Atom_chem_shift.Ambiguity_code
-1 1 1 1 1 ALA HA H 1 4.210 0.020 1
-2 1 1 1 1 ALA HB H 1 1.390 . 2
-3 1 1 2 2 GLY HA2 H 1 3.850 0.020 1
-4 1 1 2 2 GLY HA3 H 1 3.920 0.020 1
+_Atom_chem_shift.Assigned_chem_shift_list_ID
+1 1 1 1 1 ALA HA H 1 4.210 0.020 1 1
+2 1 1 1 1 ALA HB1 H 1 1.390 . 1 1
+3 1 1 1 1 ALA HB2 H 1 1.390 . 1 1
+4 1 1 1 1 ALA HB3 H 1 1.390 . 1 1
+5 1 1 2 2 GLY HA2 H 1 3.850 0.020 1 1
+6 1 1 2 2 GLY HA3 H 1 3.920 0.020 1 1
 stop_
 save_

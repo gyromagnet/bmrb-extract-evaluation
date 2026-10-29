@@ -1,5 +1,7 @@
-REMARK TALOS-style predicted torsion table
-VARS RESID RESNAME PHI PSI DPHI DPSI CLASS
-FORMAT %4d %1s %8.2f %8.2f %7.2f %7.2f %8s
-1 A -60.0 -45.0 10.0 10.0 Good
-2 G -75.0 145.0 20.0 20.0 Warn
+REMARK Documented original TALOS summary columns; constructed predictions, not a TALOS calculation
+DATA FIRST_RESID 1
+DATA SEQUENCE AGAAAAAAAAAAAAAAAAAAAAAGAAAAALV
+VARS RESID RESNAME PHI PSI DPHI DPSI DIST COUNT CLASS
+FORMAT %4d %1s %8.2f %8.2f %7.2f %7.2f %7.3f %4d %12s
+12 A -60.0 -45.0 10.0 10.0 0.100 10 Good
+24 G -75.0 145.0 20.0 20.0 0.100 10 Good

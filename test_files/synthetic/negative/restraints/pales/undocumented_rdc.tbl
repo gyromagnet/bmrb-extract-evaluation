@@ -1,0 +1,5 @@
+# PALES/NMRPipe-table-shaped residual dipolar coupling fixture
+VARS   RESID1 RESNAME1 ATOMNAME1 RESID2 RESNAME2 ATOMNAME2 D DERR
+FORMAT %5d    %4s      %4s       %5d    %4s      %4s       %9.3f %8.3f
+   12 ALA N      12 ALA HN      -18.200  0.500
+   24 GLY N      24 GLY HN       10.400  0.500

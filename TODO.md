@@ -11,7 +11,6 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 
 ## Investigate PDBj-hosted discrepancy (PDBJ-0001)
 
-- [ ] Independently assess the 612-byte four-row `assigned_shifts.str` fixture against applicable NMR-STAR structural and mandatory deposition metadata. Record any incompleteness separately from the established row-preservation result.
 - [ ] Using the saved, authorized **existing** PDBj conversion `8000200`, seek a documented **read-only** route to retrieve `C_8000200_nmr-data.str` and `C_8000200_report.json`, including failed-session restrictions. Record endpoint and HTTP status if inaccessible. Never bypass authentication or expose tokens.
 - [ ] Review upstream PDBj converter and hosted submission/validation code for steps that reject, suppress, reassign, or omit `_Atom_chem_shift` rows. Match the actual missing-loop diagnostic to concrete workflow/configuration and input conditions before assigning a root cause.
 - [ ] Compare the existing local output and driver reports with the existing PDBj-hosted preview/report, keeping native validation, content presence, version/resource discrepancies, and input-bundle equivalence separate.
@@ -36,3 +35,14 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
   pairs or GROMACS/CHARMM positive reader controls.
 - Recover the historical count source, period and counting unit; obtain actual
   restraint/peak co-occurrence evidence before calling selected pairs prevalent.
+
+## Source qualification follow-through
+
+- Replace synthetic inventory geometry with matched, provenance-linked source
+  bundles; resolve direct distance contradictions before certifying positives.
+- Acquire genuine ARIA text-report, PONDEROSA, BIOSYM, ISD and SYBYL specimens;
+  keep dialect uncertainty separate from native parser rejection.
+- Certify source-to-output ambiguity, uncertainty, units, list identity and
+  coordinate/model preservation beyond the implemented record subsets.
+- Isolate negative controls from unrelated auxiliary-input errors and qualify
+  their expected diagnostic attribution independently.

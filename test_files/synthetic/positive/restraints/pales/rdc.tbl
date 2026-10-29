@@ -1,5 +1,6 @@
-# PALES/NMRPipe-table-shaped residual dipolar coupling fixture
-VARS   RESID1 RESNAME1 ATOMNAME1 RESID2 RESNAME2 ATOMNAME2 D DERR
-FORMAT %5d    %4s      %4s       %5d    %4s      %4s       %9.3f %8.3f
-   12 ALA N      12 ALA HN      -18.200  0.500
-   24 GLY N      24 GLY HN       10.400  0.500
+REMARK Documented PALES dipolar-coupling input; synthetic Hz observations
+DATA SEQUENCE AGAAAAAAAAAAAAAAAAAAAAAGAAAAALV
+VARS RESID_I RESNAME_I ATOMNAME_I RESID_J RESNAME_J ATOMNAME_J D DD W
+FORMAT %5d %6s %6s %5d %6s %6s %9.3f %9.3f %.2f
+12 ALA N 12 ALA HN -18.200 0.500 1.00
+24 GLY N 24 GLY HN 10.400 0.500 1.00

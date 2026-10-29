@@ -1,3 +1,6 @@
+# Local BMRB conversion image; override from the shell as needed.
+export BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE := env("BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE", "bmrb-extract/utils-nmr:local-fork")
+
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
 help:
@@ -75,3 +78,17 @@ corpus-audit *args:
 # Validate the official contract without generated packets or network access.
 scope-check:
     uv run bmrb-corpus-audit --validate-contract
+
+# Read-only independently scoped source/output preservation checks.
+packet-semantics *args:
+    uv run python -m bmrb_extract_evaluation.packet_semantics {{args}}
+
+negative-xeasy *args:
+    DOCKER_DEFAULT_PLATFORM=linux/amd64 uv run python -m bmrb_extract_evaluation.negative_regressions {{args}}
+
+# Source-format subsets and cross-file geometry; unknown properties prevent qualification.
+packet-source-audit *args:
+    uv run python -m bmrb_extract_evaluation.packet_source_audit {{args}}
+
+packet-inspect *args:
+    uv run python -c 'from bmrb_extract_evaluation.packet_semantics import inspect_main; inspect_main()' {{args}}

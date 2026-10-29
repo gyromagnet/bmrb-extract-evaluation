@@ -776,12 +776,15 @@
       "regression_tests": []
     },
     {
-      "blockers": [],
+      "blockers": [
+        "verified-pipp-peak-reader"
+      ],
       "group": "reader",
       "id": "reader/peaks/pipp",
       "intent": "positive",
       "packet_ids": [
-        "peak-pipp"
+        "peak-pipp",
+        "multi-nmrpipe-pipp"
       ],
       "regression_tests": []
     },
@@ -1123,11 +1126,10 @@
     {
       "blockers": [],
       "group": "selector",
-      "id": "selector/nmrpipe-pipp",
+      "id": "selector/nmrpipe",
       "intent": "positive",
       "packet_ids": [
-        "reader-selector-nmrpipe",
-        "reader-selector-pipp"
+        "reader-selector-nmrpipe"
       ],
       "regression_tests": []
     },
@@ -1172,7 +1174,9 @@
       "regression_tests": []
     },
     {
-      "blockers": [],
+      "blockers": [
+        "verified-pipp-peak-reader"
+      ],
       "group": "selector",
       "id": "selector/peak/pipp",
       "intent": "positive",

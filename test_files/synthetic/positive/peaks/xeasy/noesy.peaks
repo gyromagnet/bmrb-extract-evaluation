@@ -1,4 +1,5 @@
+# Number of dimensions 3
 # XEASY/CYANA peak list: peak positions, color/type fields and intensity
-1 8.120 120.400 4.210 1 U 8.000e+03 0 e 0 0
-2 7.980 118.200 3.850 9 U 4.000e+03 0 e 0 0
-3 7.700 115.100 2.000 8 U 2.000e+03 0 e 0 0
+1 8.120 120.400 4.210 1 U 8.000e+03 0 e 0 0 0 0
+2 7.980 118.200 3.850 9 U 4.000e+03 0 e 0 0 0 0
+3 7.700 115.100 2.000 8 U 2.000e+03 0 e 0 0 0 0

@@ -27,6 +27,7 @@ INTEGER_FIELDS = frozenset({
     "atom_isotope_number",
     "ambiguity_code",
     "ambiguity_set_id",
+    "assigned_chem_shift_list_id",
 })
 CHECK_FIELDS = (
     "id",
@@ -42,6 +43,7 @@ CHECK_FIELDS = (
     "val_err",
     "ambiguity_code",
     "ambiguity_set_id",
+    "assigned_chem_shift_list_id",
     "occupancy",
     "assign_fig_of_merit",
 )
@@ -162,7 +164,9 @@ def _is_control(token: Token) -> bool:
     return lower in {"stop_", "loop_", "global_"} or lower.startswith(("save_", "data_", "_"))
 
 
-def _read_loop(tokens: list[Token], start: int, loop: int) -> tuple[list[ShiftRow], int]:
+def _read_loop(
+    tokens: list[Token], start: int, loop: int, category: str = "_atom_chem_shift"
+) -> tuple[list[ShiftRow], int]:
     i = start + 1
     tags = []
     while i < len(tokens) and tokens[i].bare and tokens[i].value.startswith("_"):
@@ -179,7 +183,7 @@ def _read_loop(tokens: list[Token], start: int, loop: int) -> tuple[list[ShiftRo
         msg = f"Loop at line {tokens[start].line}: incomplete row"
         raise StarFormatError(msg)
     rows = []
-    shift_tags = [tag for tag in tags if tag.startswith("_atom_chem_shift.")]
+    shift_tags = [tag for tag in tags if tag.startswith(category + ".")]
     if shift_tags:
         if len(shift_tags) != len(tags):
             msg = f"Mixed category in chemical-shift loop at line {tokens[start].line}"
@@ -196,8 +200,8 @@ def _read_loop(tokens: list[Token], start: int, loop: int) -> tuple[list[ShiftRo
     return rows, i
 
 
-def shift_rows(source: str) -> list[ShiftRow]:
-    """Return all chemical-shift loop rows; preserve duplicates and source lines."""
+def _category_rows(source: str, category: str) -> list[ShiftRow]:
+    """Read one supported loop category without losing multiplicity or locations."""
     tokens = _Lexer(source).tokenize()
     rows: list[ShiftRow] = []
     loop = 0
@@ -205,11 +209,44 @@ def shift_rows(source: str) -> list[ShiftRow]:
     while i < len(tokens):
         if tokens[i].bare and tokens[i].value.lower() == "loop_":
             loop += 1
-            chunk, i = _read_loop(tokens, i, loop)
+            chunk, i = _read_loop(tokens, i, loop, category)
             rows.extend(chunk)
         else:
             i += 1
     return rows
+
+
+def shift_rows(source: str) -> list[ShiftRow]:
+    """Return all chemical-shift loop rows; preserve duplicates and source lines."""
+    return _category_rows(source, "_atom_chem_shift")
+
+
+def _resolve_entity_ids(source: str, rows: list[ShiftRow]) -> tuple[list[ShiftRow], int]:
+    """Recover a redundant missing Entity_ID only through an unambiguous assembly link.
+
+    Explicit conflicting values and '?' stay unchanged. Never infer an entity
+    from residue names, row position or an arbitrary default.
+    """
+    tokens = _Lexer(source).tokenize()
+    if sum(token.bare and token.value.lower().startswith("data_") for token in tokens) != 1:
+        return rows, 0
+    mappings: dict[str, set[str]] = {}
+    for row in _category_rows(source, "_entity_assembly"):
+        assembly = row.fields.get("id", ".")
+        entity = row.fields.get("entity_id", ".")
+        if assembly not in {".", "?"} and entity not in {".", "?"}:
+            key = _normalize("entity_assembly_id", assembly)
+            mappings.setdefault(key, set()).add(_normalize("entity_id", entity))
+    result, derived = [], 0
+    for row in rows:
+        fields = dict(row.fields)
+        assembly = fields.get("entity_assembly_id", ".")
+        choices = mappings.get(_normalize("entity_assembly_id", assembly), set())
+        if fields.get("entity_id") == "." and len(choices) == 1:
+            fields["entity_id"] = next(iter(choices))
+            derived += 1
+        result.append(ShiftRow(fields, row.line, row.loop))
+    return result, derived
 
 
 def _normalize(field: str, value: str) -> str:
@@ -388,9 +425,19 @@ def _compare_records(source_rows: list[ShiftRow], output_rows: list[ShiftRow], f
 def compare_shifts(source: str, output: str) -> dict:
     """Compare all source rows with all output rows, including multiplicities."""
     try:
-        return _compare_parsed(shift_rows(source), shift_rows(output))
+        source_rows, source_derived = _resolve_entity_ids(source, shift_rows(source))
+        output_rows, output_derived = _resolve_entity_ids(output, shift_rows(output))
+        result = _compare_parsed(source_rows, output_rows)
     except StarFormatError as exc:
         return {"status": "inconclusive", "reason": str(exc)}
+    else:
+        if source_derived or output_derived:
+            result["derived_entity_ids"] = {
+                "source_rows": source_derived,
+                "output_rows": output_derived,
+                "rule": "Entity_assembly_ID joins a unique Entity_assembly.ID -> Entity_ID mapping",
+            }
+        return result
 
 
 def _read_verified_output(run: dict, instance: str) -> bytes:

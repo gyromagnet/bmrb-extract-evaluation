@@ -1,5 +1,5 @@
-VARS   INDEX RESID1 ATOM1 RESID2 ATOM2 DMIN DMAX
-FORMAT %5d   %5d   %4s   %5d   %4s   %6.2f %6.2f
-    1      12 HA       24 HN      1.80   5.00
-    2      12 HB2      30 HN      1.80   4.50
-    2      12 HB3      30 HN      1.80   4.50
+REMARK Original-shaped DYNAMO NOE table using documented columns and synthetic A12/A24 atoms
+VARS INDEX GROUP RESID_I RESNAME_I ATOMNAME_I SEGNAME_I RESID_J RESNAME_J ATOMNAME_J SEGNAME_J D_LO D_HI FC W S
+FORMAT %4d %3d %5d %6s %6s %4s %5d %6s %6s %4s %9.3f %9.3f %.2f %.2f %.2f
+1 1 12 ALA HA A 24 GLY HN A 1.800 5.000 1.00 1.00 1.00
+1 2 12 ALA HB2 A 24 GLY HN A 1.800 5.000 1.00 1.00 1.00

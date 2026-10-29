@@ -22,7 +22,7 @@ from typing import Any
 from bmrb_extract_evaluation.official_set import load_contract, verified_index, write_index
 from bmrb_extract_evaluation.packet_execution import run_packets
 
-SYNTHETIC_SHIFT_COLUMNS = 12
+SYNTHETIC_SHIFT_COLUMNS = 13
 MIN_SYNTHETIC_PPM = -10.0
 MAX_SYNTHETIC_PPM = 300.0
 
@@ -82,7 +82,7 @@ R = (
         "restraints/pales/rdc.tbl",
         "nm-res-dyn",
         "restraints",
-        ("RESID1", "DERR"),
+        ("RESID_I", "DD"),
         "The existing backend maps PALES to nm-res-dyn; verify hosted reader selection.",
     ),
     Format("DYNAMO", "restraints/dynamo/noes.tab", "nm-res-dyn", "restraints", ("VARS", "INDEX")),
@@ -118,7 +118,7 @@ P = (
     Format("NMRVIEW", "peaks/nmrview/example.xpk", "nm-pea-any", "peaks", ("8.120", "120.400")),
     Format("PONDEROSA", "peaks/ponderosa/peaks.list", "nm-pea-any", "peaks", ("8.120", "120.400")),
     Format("NMRPIPE", "peaks/nmrpipe/peaks.tab", "nm-pea-any", "peaks", ("VARS", "8.120")),
-    Format("CCPN", "peaks/ccpn/peaklist.txt", "nm-pea-any", "peaks", ("Peak", "8.120")),
+    Format("CCPN", "peaks/ccpn/peaklist.txt", "nm-pea-any", "peaks", ("Position F1", "8.120")),
     Format("PIPP", "peaks/pipp/peaks.pck", "nm-pea-any", "peaks", ("8.120", "120.400")),
 )
 PEAK_SPECIFIC_CODES = {
@@ -129,9 +129,9 @@ PEAK_SPECIFIC_CODES = {
     "PONDEROSA": "nm-pea-pon",
     "NMRPIPE": "nm-pea-pip",
     "CCPN": "nm-pea-ccp",
-    "PIPP": "nm-pea-pip",
 }
-# NOTE: NMRPIPE/PIPP resolve to the same historical reader-selector code.
+# PIPP remains a required but unsupported peak-family obligation. The pip
+# selector names NMRPipe; no dedicated PIPP peak selector has been established.
 ALTERNATE_RESTRAINTS = (
     Format("CYANA lower", "restraints/cyana/lower.lol", "nm-res-cya", "restraints", ("12 ALA",)),
     Format("AMBER dihedral", "restraints/amber/dihedral.rst", "nm-res-amb", "restraints", ("iat=1,2,3,4",)),
@@ -255,8 +255,62 @@ _atom_site.pdbx_PDB_model_num
                     f"{1 if chain == 'A' else 2} {resid} ? {x:.3f} {y:.3f} {z:.3f} "
                     f"1.00 10.0 {resid} {comp} {chain} {atom} 1"
                 )
-    lines.append("#")
+    lines.extend(("#", _reference_polymer_metadata(residues)))
     return "\n".join(lines) + "\n", available
+
+
+def _reference_polymer_metadata(residues: dict[str, dict[int, str]]) -> str:
+    """Describe the same synthetic entities and atom labels without inferred chain mappings."""
+    lines = ["loop_", "_entity.id", "_entity.type"]
+    chains = sorted(residues)
+    lines.extend(f"{index} polymer" for index, _ in enumerate(chains, 1))
+    lines.extend(["#", "loop_", "_struct_asym.id", "_struct_asym.entity_id"])
+    lines.extend(f"{chain} {index}" for index, chain in enumerate(chains, 1))
+    lines.extend([
+        "#",
+        "loop_",
+        "_entity_poly.entity_id",
+        "_entity_poly.type",
+        "_entity_poly.pdbx_strand_id",
+        "_entity_poly.pdbx_seq_one_letter_code",
+    ])
+    codes = {"ALA": "A", "GLY": "G", "LEU": "L", "VAL": "V"}
+    for index, chain in enumerate(chains, 1):
+        sequence = "".join(codes[residue] for _, residue in sorted(residues[chain].items()))
+        lines.append(f"{index} 'polypeptide(L)' {chain} {sequence}")
+    lines.extend([
+        "#",
+        "loop_",
+        "_entity_poly_seq.entity_id",
+        "_entity_poly_seq.num",
+        "_entity_poly_seq.mon_id",
+        "_entity_poly_seq.hetero",
+    ])
+    for index, chain in enumerate(chains, 1):
+        lines.extend(f"{index} {number} {residue} n" for number, residue in sorted(residues[chain].items()))
+    lines.extend([
+        "#",
+        "loop_",
+        "_pdbx_poly_seq_scheme.asym_id",
+        "_pdbx_poly_seq_scheme.entity_id",
+        "_pdbx_poly_seq_scheme.seq_id",
+        "_pdbx_poly_seq_scheme.mon_id",
+        "_pdbx_poly_seq_scheme.ndb_seq_num",
+        "_pdbx_poly_seq_scheme.pdb_seq_num",
+        "_pdbx_poly_seq_scheme.auth_seq_num",
+        "_pdbx_poly_seq_scheme.pdb_mon_id",
+        "_pdbx_poly_seq_scheme.auth_mon_id",
+        "_pdbx_poly_seq_scheme.pdb_strand_id",
+        "_pdbx_poly_seq_scheme.pdb_ins_code",
+        "_pdbx_poly_seq_scheme.hetero",
+    ])
+    for index, chain in enumerate(chains, 1):
+        lines.extend(
+            f"{chain} {index} {number} {residue} {number} {number} {number} {residue} {residue} {chain} . n"
+            for number, residue in sorted(residues[chain].items())
+        )
+    lines.append("#")
+    return "\n".join(lines)
 
 
 def _model_inventory(model: str) -> tuple[set[tuple[str, int, str, str]], int]:
@@ -337,7 +391,8 @@ def make_reference_shifts(available: set[tuple[str, int, str]]) -> str:
     """
     header = """data_SYNTHETIC_SHIFTS
 save_assigned_chemical_shifts
-_Saveframe_category assigned_chemical_shifts
+_Assigned_chem_shift_list.Sf_category assigned_chemical_shifts
+_Assigned_chem_shift_list.Sf_framecode assigned_chemical_shifts
 _Assigned_chem_shift_list.ID 1
 loop_
 _Atom_chem_shift.ID
@@ -352,6 +407,7 @@ _Atom_chem_shift.Atom_isotope_number
 _Atom_chem_shift.Val
 _Atom_chem_shift.Val_err
 _Atom_chem_shift.Ambiguity_code
+_Atom_chem_shift.Assigned_chem_shift_list_ID
 """
     data = [header.rstrip("\n")]
     row_id = 0
@@ -375,7 +431,7 @@ _Atom_chem_shift.Ambiguity_code
         data.append(
             f"{row_id} {1 if chain == 'A' else 2} {1 if chain == 'A' else 2} "
             f"{resid} {resid} {comp} {atom} {atom[0]} {15 if atom == 'N' else 1} "
-            f"{val:.3f} 0.020 1"
+            f"{val:.3f} 0.020 1 1"
         )
     data += ["stop_", "save_", ""]
     return "\n".join(data)
@@ -414,14 +470,14 @@ def core_inputs(
             "co-cif",
             "reference_model.cif",
             contents=reference_cif,
-            origin="generated:reference_model/v1",
+            origin="generated:reference_model/v2",
         ),
         Input(
             "chemical_shifts",
             "nm-shi",
             "reference_shifts.str",
             contents=reference_str,
-            origin="generated:reference_shifts/v1",
+            origin="generated:reference_shifts/v2",
         ),
     ]
     files += [core_file(f, evaluation) for f in restraints]
@@ -604,7 +660,7 @@ def synth_packets(
                 (base,),
                 (p,),
                 "explicit-reader-selector",
-                peak_code=PEAK_SPECIFIC_CODES[p.label],
+                peak_code=PEAK_SPECIFIC_CODES.get(p.label),
             )
         multi = [
             ("multi-cyana-upper-lower", (R[1], ALTERNATE_RESTRAINTS[0]), ()),
@@ -635,14 +691,14 @@ def synth_packets(
                         "co-cif",
                         "reference_model.cif",
                         contents=cif,
-                        origin="generated:reference_model/v1",
+                        origin="generated:reference_model/v2",
                     ),
                     Input(
                         "chemical_shifts",
                         "nm-shi",
                         "reference_shifts.str",
                         contents=shifts,
-                        origin="generated:reference_shifts/v1",
+                        origin="generated:reference_shifts/v2",
                     ),
                     Input(
                         "restraints",
@@ -674,14 +730,14 @@ def synth_packets(
                         "co-cif",
                         "reference_model.cif",
                         contents=cif,
-                        origin="generated:reference_model/v1",
+                        origin="generated:reference_model/v2",
                     ),
                     Input(
                         "chemical_shifts",
                         "nm-shi",
                         "reference_shifts.str",
                         contents=shifts,
-                        origin="generated:reference_shifts/v1",
+                        origin="generated:reference_shifts/v2",
                     ),
                     core_file(base, evaluation),
                     Input(

@@ -274,3 +274,38 @@ def test_chemical_shift_id_is_preserved_under_row_reordering() -> None:
     result = compare_shifts(original, "\n".join(lines) + "\n")
     assert result["status"] == "preserved"
     assert result["matched_count"] == 4
+
+
+@pytest.mark.small
+@pytest.mark.parametrize(("entity", "expected"), [(".", "preserved"), ("?", "unaccounted"), ("2", "unaccounted")])
+def test_entity_id_recovery_requires_unique_assembly_link(entity: str, expected: str) -> None:
+    source = _star().replace(
+        "_Atom_chem_shift.Comp_index_ID",
+        "_Atom_chem_shift.Entity_ID\n_Atom_chem_shift.Entity_assembly_ID\n_Atom_chem_shift.Comp_index_ID",
+    )
+    for row in DATA:
+        original = " ".join(row)
+        source = source.replace(original, "1 1 " + original)
+    assembly = "save_assembly\nloop_\n_Entity_assembly.ID\n_Entity_assembly.Entity_ID\n1 1\nstop_\nsave_\n"
+    output = source.replace("1 1 ", entity + " 1 ") + assembly
+    report = compare_shifts(source + assembly, output)
+    assert report["status"] == expected
+    if entity == ".":
+        assert report["derived_entity_ids"]["output_rows"] == 4
+
+
+@pytest.mark.small
+@pytest.mark.parametrize("extra", ["1 2\n", ""])
+def test_entity_id_recovery_rejects_ambiguous_or_multiple_entries(extra: str) -> None:
+    source = _star().replace(
+        "_Atom_chem_shift.Comp_index_ID",
+        "_Atom_chem_shift.Entity_ID\n_Atom_chem_shift.Entity_assembly_ID\n_Atom_chem_shift.Comp_index_ID",
+    )
+    for row in DATA:
+        original = " ".join(row)
+        source = source.replace(original, "1 1 " + original)
+    assembly = "save_assembly\nloop_\n_Entity_assembly.ID\n_Entity_assembly.Entity_ID\n1 1\n" + extra + "stop_\nsave_\n"
+    output = source.replace("1 1 ", ". 1 ") + assembly
+    if not extra:
+        output += "data_other\n"
+    assert compare_shifts(source + assembly, output)["status"] == "unaccounted"
