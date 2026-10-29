@@ -19,6 +19,7 @@ The fork is `gyromagnet/py-wwpdb_utils_nmr`, local branch
 | Empty/all-missing saveframe list-ID column | Parent-tag repair indexes an empty Counter and crashes | Record `missing_data` and return failure without inventing an identity |
 | Coordinate sequence has no author residue-name array | Coordinate/NMR comparison aligns the test sequence against itself | Use the coordinate reference sequence; reject false chain matches instead of clamping coverage |
 | Rejected source has an unidentified content subtype | Native `null` violates its own required-object schema and hides the actual diagnostics | Represent unknown explicitly as nullable; retain object validation and count constraints |
+| Required chemical-shift input is an empty list | An omitted-input check is bypassed and later source/type assumptions fail | Reject the empty required list at the same public input boundary as an omitted list; guard unidentified types in legacy validators |
 | Minimal Entity_assembly loop omits nullable Experimental_data_reported | Annotation indexes an absent column and crashes | Add the nullable annotation column; mark only assemblies with observed experimental data |
 | NEF/STAR translation uses `setLog()` without an output-report override | Translation clears the report path; later stages reload stale original-format metadata and may replace converted data | Retain the configured path in both translation directions; honor explicit overrides |
 
@@ -142,6 +143,39 @@ A 6YEG probe finished without a runtime failure but reported sequence mismatches
 and other native errors. The NMR and coordinate sequences have different terminal
 tags and numbering; correspondence requires explicit review before qualification.
 Neither outcome justifies replacing a synthetic positive automatically.
+
+The complete 455-row `5NIQ_Peptide14_restraints.txt` table is now retained under
+`scraped/restraints/sybyl/`, with a companion provenance JSON. Two archive
+responses contain the same table through the explicit mapping-section boundary;
+both responses truncate later in that mapping section. The v8 workflow reports
+a SYBYL syntax error at `GLU1'.HA`. Its modified-residue interpretation and
+original producer validity remain unresolved. The identifier has not been
+rewritten, and the parser has not been broadened to guess its meaning.
+
+## Completed local checkpoints
+
+The v7 campaign at `analysis/qualification-20261029-v7/` executed 52 packets
+and retained 14 blocked candidates: 33 native OK, 11 warnings and 8 errors.
+Two native errors belong to intentional negative controls. There were no runtime
+or report-analysis failures. All 50 separately supplied shift inputs matched the
+13-field accounting profile; nine packets matched the broader implemented record
+subset. The source audit still reports 43 failed and 23 unverified candidates;
+none is fully scientifically qualified. The later v8 campaign is separate.
+
+The v7 full fork suite passed 126 tests with no skips. The current v8 suite has
+128 tests, including explicit empty-required-input and unknown-restraint rejection
+checks. Full v8 acceptance is pending. The evaluation checkout passed 155 tests,
+its architecture/scope gates and package build. The backend schema checkpoint
+passed 43 tests. Expanded Spinbrycg tests passed 494 tests with two optional
+reference-version tests skipped; both pinned reference-oracle workflows passed
+separately. These are local results, not hosted or original-program certification.
+
+The original malformed XEASY probe, run with the repaired supporting inputs,
+reports exactly three expected missing-height/volume errors and no auxiliary
+input errors. Its harness now uses the final attempt ledger row and exact native
+error count; changing file mtimes or adding unrelated errors cannot select a
+stale success. Evaluation test coverage increased from 67% at starting commit
+`54b1e2c` (120 tests) to 68% (155 tests), measured in separate checkouts.
 
 ## Remaining corpus work
 

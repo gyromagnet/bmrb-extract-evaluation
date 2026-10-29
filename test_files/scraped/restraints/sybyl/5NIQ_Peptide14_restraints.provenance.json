@@ -1,0 +1,14 @@
+{
+  "archive_responses_truncated_in_later_mapping_section": true,
+  "extraction": "Table header through the explicit Entry H atom name / Submitted Coord H atom name boundary",
+  "native_disposition": "v8 SYBYL reader rejects GLU1-prime atom selection; validity/mapping is unresolved",
+  "qualification": "Extracted archival specimen, not original-upload byte identity or full scientific validation",
+  "restraint_table_repeated_identically": true,
+  "source_display_hashes": {
+    "5niq-original-display.html": "f917e35f1adc9817720a9fc591ca42614a85a910dabedb1fcd187a05f7933913",
+    "5niq-original-http10.html": "2dd8a8a071449db86feddfa86e27a2683935b0ad4f65e03509ca355e2cfc55cd"
+  },
+  "source_url": "https://restraintsgrid.bmrb.io/NRG/MRGridServlet?pdb_id=5niq&request_type=org_mr_file",
+  "table_data_rows": 455,
+  "table_sha256": "0f586c6acd88183a49f4e11e352644b1287a574c305860bdf536daf2b9c9b590"
+}

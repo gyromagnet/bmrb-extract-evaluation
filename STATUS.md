@@ -5,10 +5,10 @@ The official scope still contains 137 requirements and 66 packet candidates;
 qualified positive depositions**. The [fixture review](docs/FIXTURE_QUALIFICATION.md)
 documents producer contracts, repaired inputs and unresolved consistency gaps.
 
-Local qualification repaired seven confirmed defects in the converter fork:
+Local qualification repaired eight confirmed defects in the converter fork:
 missing experiment-method initialization, the standalone XEASY translator,
 empty parent list identities, self-alignment of the wrong sequence and nullable
-unknown content in diagnostic reports, discarded translation report paths, and absent optional assembly annotation columns. The backend schema is synchronized.
+unknown content in diagnostic reports, discarded translation report paths, absent optional assembly annotation columns, and empty required shift lists. The backend schema is synchronized.
 Original user edits and seed tools were archived before integration.
 
 Source checks now expose geometric contradictions and unsupported dialects.

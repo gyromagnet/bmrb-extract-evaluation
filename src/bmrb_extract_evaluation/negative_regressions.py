@@ -33,7 +33,7 @@ def main() -> int:
         if row.get("path") and row.get("purpose") in {"coordinates", "chemical_shifts", "restraints"}:
             selected.append(f"{row['purpose']}:{row['upload_code']}={packet / row['path']}")
     if not negative.is_file():
-        msg = f"Run repair_xeasy.py first: {negative}"
+        msg = f"Missing preserved negative XEASY fixture: {negative}"
         raise SystemExit(msg)
     if len(selected) < EXPECTED_ERRORS:
         msg = "Expected coordinates, chemical shifts, and restraints in positive XEASY packet"
@@ -49,11 +49,21 @@ def main() -> int:
 
 
 def _check_negative(evidence: Path, returncode: int) -> int:
-    attempts = list((evidence / "attempts").glob("*/status.jsonl"))
-    if not attempts:
-        msg = f"FAIL: no evidence recorded; runner exit {returncode}"
+    ledger = evidence / "runs.jsonl"
+    if not ledger.is_file():
+        msg = f"FAIL: no attempt ledger; runner exit {returncode}"
         raise SystemExit(msg)
-    latest = max(attempts, key=lambda p: p.stat().st_mtime_ns)
+    runs = [json.loads(line) for line in ledger.read_text().splitlines() if line.strip()]
+    if not runs:
+        msg = "FAIL: empty attempt ledger"
+        raise SystemExit(msg)
+    run = runs[-1]
+    observation = run["observations"]["bmrb_local"]
+    attempt_root = (evidence / "attempts").resolve()
+    latest = (attempt_root / run["attempt_id"] / "status.jsonl").resolve()
+    if not latest.is_relative_to(attempt_root):
+        msg = "FAIL: unsafe recorded attempt identity"
+        raise SystemExit(msg)
     events = [json.loads(x) for x in latest.read_text().splitlines() if x.strip()]
     checks = [e for e in events if e.get("instance") == "bmrb_local" and e.get("stage") == "validation"]
     conversions = [e for e in events if e.get("instance") == "bmrb_local" and e.get("stage") == "conversion.nmr"]
@@ -63,7 +73,8 @@ def _check_negative(evidence: Path, returncode: int) -> int:
     good = (
         bool(checks)
         and checks[-1].get("state") == "warning"
-        and "errors=3" in checks[-1].get("detail", "")
+        and observation.get("validation_status") == "warning"
+        and observation.get("validation_errors") == EXPECTED_ERRORS
         and bool(conversions)
         and conversions[-1].get("state") == "completed"
         and not failures

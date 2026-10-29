@@ -4,6 +4,9 @@
 
 ### Added
 
+- Retain the complete archived 5NIQ SYBYL table with extraction/transport limits,
+  and record rejected constructed candidates and preserved originals accurately.
+
 - Collect matching 2MTX coordinates/BMRB data with the archived BIOSYM specimen,
   and type the verified 6YEG ISD subfile explicitly; retain qualification limits.
 
@@ -28,6 +31,9 @@
   blocked obligations remain visible; official runs block unresolved prerequisites.
 
 ### Fixed
+
+- Bind negative XEASY results to the last recorded attempt and exact native
+  error count, preventing stale or unrelated errors from counting as success.
 
 
 - Repair documentation-derived peak and restraint fixtures, modern NMR-STAR

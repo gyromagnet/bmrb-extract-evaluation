@@ -7,6 +7,7 @@ Inputs are classified by **origin**, then (for synthetic files) by **test intent
   - [`manifest.tsv`](scraped/manifest.tsv) records each file's origin and integrity status 
   - [`sources.tsv`](scraped/sources.tsv) tracks format coverage and sources not yet acquired.
 - [`synthetic/positive/`](synthetic/positive/) — authored or reconstructed examples designed to exercise recognized parsing and conversion behavior.
+  - `unqualified-candidate` marks constructed examples rejected by the pinned native reader; they are retained for review and do not establish positive conformance.
   - `valid-shaped` means structurally plausible, **not** necessarily a complete valid deposition.
   - [`synthetic/positive/manifest.tsv`](synthetic/positive/manifest.tsv) — constructed examples intended to exercise supported behavior.
 - [`synthetic/negative/`](synthetic/negative/) — authored invalid or deliberately ambiguous examples designed to test error handling and diagnostics.
