@@ -4,6 +4,9 @@
 
 ### Added
 
+- Collect matching 2MTX coordinates/BMRB data with the archived BIOSYM specimen,
+  and type the verified 6YEG ISD subfile explicitly; retain qualification limits.
+
 
 - Defined a versioned, workflow-based corpus scope with reader obligations,
   selected format interactions, topology prerequisites and explicit exclusions.

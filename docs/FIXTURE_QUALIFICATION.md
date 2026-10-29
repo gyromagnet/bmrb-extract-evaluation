@@ -128,6 +128,21 @@ nonzero for blocked cases or failed validation. Inspect each packet's
 `run-results.json` alone proves scientific correctness. No hosted submissions
 are part of these commands.
 
+## Archived source probes
+
+`just collect-packets --only 2MTX 6YEG --out analysis/real-source-packets`
+retains matching RCSB coordinates, BMRB entries and the vendored extracted
+BIOSYM/ISD restraint specimens. These remain candidates. The archival Grid
+extractions are not claimed byte-identical to original uploaded files.
+
+A local v7 2MTX probe with its BMRB entry finished with zero native errors and
+four warnings. The full BMRB entry itself includes processed restraints, so this
+is a reader/workflow probe rather than an isolated original-data deposition.
+A 6YEG probe finished without a runtime failure but reported sequence mismatches
+and other native errors. The NMR and coordinate sequences have different terminal
+tags and numbering; correspondence requires explicit review before qualification.
+Neither outcome justifies replacing a synthetic positive automatically.
+
 ## Remaining corpus work
 
 Replace the common geometry with provenance-linked, scientifically matched source

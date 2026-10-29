@@ -105,6 +105,7 @@ for pdb in ("6R28", "8ONU"):
 for pdb, bmrb, src in [
     ("1C05", "4577", None),
     ("2HOU", None, None),
+    ("2MTX", "25190", None),
     ("6YEG", "27468", None),
     ("2K2E", None, None),
     ("1BPI", "4968", "scraped/unified/nmr_star/BMRB4968.str"),
@@ -126,8 +127,24 @@ packets["2HOU"]["files"] += [
     spec("2hou_dih.txt", source="scraped/restraints/amber/2hou_dih.txt"),
     spec("2hou_dis.txt", source="scraped/restraints/amber/2hou_dis.txt"),
 ]
+packets["2MTX"]["files"] += [
+    spec(
+        "2MTX_biosym.mr",
+        source="scraped/restraints/biosym/2MTX_biosym.mr",
+        purpose="restraints",
+        code="nm-res-bio",
+        required=False,
+    ),
+]
+
 packets["6YEG"]["files"] += [
-    spec("6YEG_hbonds.txt", source="scraped/restraints/isd/6YEG_hbonds.txt"),
+    spec(
+        "6YEG_hbonds.txt",
+        source="scraped/restraints/isd/6YEG_hbonds.txt",
+        purpose="restraints",
+        code="nm-res-isd",
+        required=False,
+    ),
     spec("6YEG_hbonds_inter.txt", source="scraped/restraints/isd/6YEG_hbonds_inter.txt"),
 ]
 packets["2K2E"]["files"] += [spec("2k2e_ARIA_dihedrals.tbl", source="scraped/restraints/aria/2k2e_ARIA_dihedrals.tbl")]
