@@ -39,6 +39,9 @@
 
 ### Fixed
 
+- Return failure for incomplete, unchecked, non-submittable or empty packet
+  selections, so skipped checks cannot produce a successful acceptance gate.
+
 - Build through the declared isolated backend range instead of the installed
   uv executable's potentially incompatible fast path.
 

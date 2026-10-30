@@ -62,6 +62,9 @@ def run_packets(args: argparse.Namespace) -> int:
         msg = "Remote submission requires BMRB_EXTRACT_ALLOW_REMOTE=1"
         raise SystemExit(msg)
     specs = _selected_packets(args, out)
+    if not specs:
+        msg = "No packet manifests selected"
+        raise ValueError(msg)
     code = 0
     summary = []
     for index, path in enumerate(specs, 1):
@@ -78,6 +81,7 @@ def run_packets(args: argparse.Namespace) -> int:
                 flush=True,
             )
             summary.append({"packet": path.parent.name, "status": "skipped", "reason": "incomplete_or_unchecked"})
+            code = 1
             continue
         items = [
             r
@@ -91,6 +95,7 @@ def run_packets(args: argparse.Namespace) -> int:
         ):
             print(f"[{index}/{len(specs)}] {path.parent.name}: SKIP (no complete submission)", flush=True)
             summary.append({"packet": path.parent.name, "status": "skipped", "reason": "no_submission_pathway"})
+            code = 1
             continue
         argv = _packet_command(args, out, path, meta, items)
         print(f"[{index}/{len(specs)}] {path.parent.name}: {shlex.join(argv)}", flush=True)

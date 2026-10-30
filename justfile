@@ -46,6 +46,7 @@ evidence *args:
     uv run bmrb-evaluate {{args}}
 
 # Exercise wheels with an isolated environment outside either source checkout.
+# corpus_root is the evaluation repository root containing test_files/, not test_files/ itself.
 installed-check backend_wheel evaluation_wheel corpus_root out:
     #!/usr/bin/env bash
     set -euo pipefail

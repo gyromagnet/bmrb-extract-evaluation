@@ -278,3 +278,30 @@ documents several force functions, and its
 supports centroid and weighted constructions. Those capabilities do not identify
 the settings used for this submitted file; no averaging formula or force model
 has been inferred from the mere presence of a wildcard.
+
+
+## Fresh multiphase campaign
+
+`analysis/qualification-20261030-multiphase/campaign-summary.json` binds the final
+52 executable attempts and 14 capability/prerequisite blockers to packet hashes,
+actual output evidence, checker sources and the unchanged v8 converter image.
+There are seven native OK, 37 warning and eight error outcomes, with zero runtime
+or report-analysis failures. Both phases contribute diagnostics; final-only and
+earlier initial-only campaigns are retained as separate historical checkpoints.
+All 50 separate shift inputs match the bounded 13-field profile. The broader
+checker requires native OK as well as supported record subsets, so only one
+packet meets its combined pass criterion after final-phase warnings are retained.
+That change must not be interpreted as newly lost shift data.
+
+Six error packets are positive-intent reader/fixture candidates (ARIA, BIOSYM,
+ISD and SYBYL); two are intentional negatives. Source qualification remains
+43 failed, 23 unverified and zero qualified. No positive scientific packet has
+been replaced from this incomplete baseline.
+
+A subsequent harness repair makes skipped/incomplete checks and empty selections
+fail rather than exit successfully. The campaign's 52 conversions all completed;
+its 14 blockers already returned failure. This exit-status repair does not change
+its native results. A first isolated-wheel check used the data subdirectory in
+place of the repository root and exposed the false-success skip; the corrected
+root produced a real successful dry-run, and skipped-check regressions now guard
+against repeating that acceptance mistake.
