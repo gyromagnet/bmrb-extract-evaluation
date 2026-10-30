@@ -30,6 +30,9 @@ coordinate records, with byte-identical outputs. All 760 distances are retained:
 warnings retain explicit dispositions; full parent force/NOE/torsion/RDC semantics
 and experimental assignment correctness remain open. Evaluation passes 297 tests,
 74% coverage and the architecture/scope/build/isolated-wheel checks.
+The v16 fork repairs author-label loss and randomized extension-tag ordering;
+its full suite passes 137 tests without failures or skips and admits all 43 native
+accelerators. The tested v16 image is active as `local-fork`.
 
 The v10 fork repairs generated dangling shift metadata references and validation
 of NEF-derived molecular tables without redundant Seq_ID. Its full suite passes

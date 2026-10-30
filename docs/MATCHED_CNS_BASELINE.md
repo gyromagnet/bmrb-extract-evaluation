@@ -112,6 +112,10 @@ full dictionary conformance and the experimental correctness of every assignment
 remain open. The strict warning-free explicit-shift qualification gate is unchanged.
 No full-deposition or whole-corpus qualification is issued here.
 
+The final fork passes `just fix`, all 43 compiled parser checks and 137 full-suite
+tests with no failures or skips (249.003 seconds). Its v16 image is active as
+`local-fork`.
+
 Evaluation validation passes 297 tests with no skips, 74% coverage, architecture,
 scope and package-build checks. The isolated wheel check also prepares this
 matched source profile outside either source checkout.
