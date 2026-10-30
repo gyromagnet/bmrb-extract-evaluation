@@ -36,9 +36,9 @@ without treating blocked or unobserved results as passes. Retain the original 96
 ## Close the scientific qualification gaps
 
 Order repairs by shared prerequisite and prove each stage before expanding the
-matrix. The 43 current source-audit failures all include coordinate/restraint
-consistency failures; six also include source-format failures. There are no
-input-integrity failures. Repairing the common scientific baseline therefore
+matrix. The 38 current source-audit failures all include coordinate/restraint
+consistency failures; one also includes deliberately malformed XML. Unsupported
+CNS/XPLOR constructs remain unverified. There are no input-integrity failures. Repairing the common scientific baseline therefore
 has priority over adding more format combinations.
 
 1. Establish one matched original-source OneDep bundle without peaks. Start by

@@ -305,3 +305,27 @@ its native results. A first isolated-wheel check used the data subdirectory in
 place of the repository root and exposed the false-success skip; the corrected
 root produced a real successful dry-run, and skipped-check regressions now guard
 against repeating that acceptance mistake.
+
+
+## Full rebased v9 campaign
+
+The [v9 packet-by-packet review](CORPUS_QUALIFICATION_V9.md) supersedes the native
+full-campaign counts as current evidence. It retains all historical snapshots.
+All 66 candidates were selected: 52 executed and 14 blocked. The seven OK,
+37 warning and eight error outcomes are unchanged from v8; six errors belong to
+positive-intent reader candidates and two to intentional negative controls.
+There were no runtime/report-analysis failures. All 50 separately supplied shift
+inputs pass the bounded 13-field accounting profile.
+
+Independent review reports 38 failed / 28 unverified / zero qualified candidates.
+The former 43/23 classification conflated unsupported CNS/XPLOR constructs with
+invalid source syntax. The repaired audit preserves those constructs as unknown
+and continues checking other files. Independent entity-safe XML parsing confirms
+the deliberately malformed XML control. Native rejection is correctly attributed
+to that input, but its supporting geometry still has an unrelated conflict.
+Neither negative control has been promoted to a positive scientific fixture.
+
+Evaluation validation: 235 tests, no skips with the fresh packet directory
+explicitly configured, 71% coverage, architecture and official-scope checks, and
+package build. These checks do not establish original-program or full scientific
+qualification. The report records per-packet actions and source/output limits.
