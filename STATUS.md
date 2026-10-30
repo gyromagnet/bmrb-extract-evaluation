@@ -13,13 +13,25 @@ absent optional assembly annotation columns, empty required shift lists, and
 unavailable output-statistics metadata rejected by the report schema. The backend schema is synchronized.
 Original user edits and seed tools were archived before integration.
 
-The rebased fork's v9 image passed 133 fork tests and admits all 43 native
-accelerators. The fresh full v9 corpus campaign selected all 66 candidates:
-52 conversions completed (seven native OK, 37 warnings, eight errors), and
-14 remain blocked. There were no runtime/report-analysis failures and no native
-outcome changes from the hash-identical v8 inputs. All 50 separate shift inputs
-pass the bounded 13-field accounting profile. Evaluation passes 235 tests with
-no skips, architecture/scope/build gates and 71% coverage.
+Current focus is the [explicit shift core](docs/SHIFT_CORE_QUALIFICATION.md).
+Two separate constructed seeds pass `explicit-shifts-v1`, each with two distinct,
+byte-identical native attempts. They account for six STAR and three NEF shift
+observations, relationships, precision, uncertainty, missingness and metadata.
+These are scoped scientific conversion controls, not full dictionary/deposition
+certificates or replacements for the 66 official candidates. Two unavailable
+archival calibration/condition references remain explicitly unknown.
+
+The v10 fork repairs generated dangling shift metadata references and validation
+of NEF-derived molecular tables without redundant Seq_ID. Its full suite passes
+135 tests with no skips and admits all 43 native accelerators. The tested v10
+image is active as `local-fork`. Evaluation passes 277 tests with no skips,
+architecture/scope/build gates and 73% coverage; isolated wheels build identical
+core packets and qualify the retained native evidence.
+
+The last full official campaign remains v9: 52 conversions completed (seven
+native OK, 37 warnings, eight errors), and 14 blocked. There were no runtime or
+report-analysis failures and no native outcome changes from hash-identical v8
+inputs. All 50 separate shift inputs pass bounded 13-field accounting.
 
 The [per-packet v9 review](docs/CORPUS_QUALIFICATION_V9.md) records all 66 verdicts:
 38 failed, 28 unverified, zero fully qualified. All 38 failed source audits have

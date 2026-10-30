@@ -35,15 +35,22 @@ without treating blocked or unobserved results as passes. Retain the original 96
 
 ## Close the scientific qualification gaps
 
+Begin with explicit-assignment shifts-only controls and independently verified
+source/output relationships. Require corruption and metamorphic checks,
+hash-bound native evidence and repeatability before expanding the admitted
+semantics. Separate a closed conversion-profile exit from archival deposition
+requirements that the source format or fixture does not provide.
+
+
 Order repairs by shared prerequisite and prove each stage before expanding the
 matrix. The 38 current source-audit failures all include coordinate/restraint
 consistency failures; one also includes deliberately malformed XML. Unsupported
 CNS/XPLOR constructs remain unverified. There are no input-integrity failures. Repairing the common scientific baseline therefore
 has priority over adding more format combinations.
 
-1. Establish one matched original-source OneDep bundle without peaks. Start by
-   reviewing 2MTX/BMRB 25190, whose BIOSYM reader probe has zero native errors.
-   Keep the full original entry immutable. Derive an explicitly documented
+1. Establish one matched original-source OneDep bundle without peaks. Time-box
+   the producer-semantics review of 2MTX/BMRB 25190, whose BIOSYM reader probe has zero native errors.
+   If its producer settings remain unavailable, select a complete, better-documented CNS/CYANA source bundle rather than blocking other readers. Keep the full original entry immutable. Derive an explicitly documented
    shifts-only view when testing separate native restraints, so processed
    restraints in the original entry are not redundantly submitted. Verify all
    retained shift facts, entity references, author numbering and atom naming.

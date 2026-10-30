@@ -1,0 +1,135 @@
+data_nef_c_8000001
+
+save_deposited_data_files
+   _Deposited_data_files.Sf_category                    deposited_data_files
+   _Deposited_data_files.Sf_framecode                   deposited_data_files
+   _Deposited_data_files.Entry_ID                       C_8000001
+   _Deposited_data_files.ID                             1
+   _Deposited_data_files.Atomic_coordinate_file_name    .
+   _Deposited_data_files.Atomic_coordinate_file_syntax  .
+   _Deposited_data_files.Constraint_file_name           .
+   _Deposited_data_files.Constraint_file_syntax         .
+   _Deposited_data_files.Precheck_flag                  .
+   _Deposited_data_files.Validate_flag                  .
+
+   loop_
+      _Upload_data.Data_file_ID
+      _Upload_data.Data_file_name
+      _Upload_data.Data_file_content_type
+      _Upload_data.Data_file_Sf_category
+      _Upload_data.Data_file_syntax
+      _Upload_data.Entry_ID
+      _Upload_data.Deposoted_data_files_ID
+
+     1   00_nef-shifts-only.nef   nmr-chemical-shifts   assembly,assigned_chemical_shifts   'NMR-STAR V3'   C_8000001   1   
+
+   stop_
+
+save_
+
+save_nef_nmr_meta_data
+   _Entry.Sf_category                 entry_information
+   _Entry.Sf_framecode                nef_nmr_meta_data
+   _Entry.ID                          C_8000001
+   _Entry.NMR_STAR_version            3.2.6.0
+   _Entry.Source_data_format          nmr_exchange_format
+   _Entry.Source_data_format_version  1.1
+   _Entry.Generated_software_name     fixture
+   _Entry.Generated_software_version  1
+   _Entry.Generated_date              2026-10-29T00:00:00Z
+   _Entry.UUID                        60739bd5-ad1f-519f-9b0e-012bbcc8cc4b
+
+   loop_
+      _Data_set.Type
+      _Data_set.Count
+      _Data_set.Entry_ID
+
+     assigned_chemical_shifts   1   C_8000001   
+
+   stop_
+
+   loop_
+      _Datum.Type
+      _Datum.Count
+      _Datum.Entry_ID
+
+     '1H chemical shifts'    2   C_8000001   
+     '15N chemical shifts'   1   C_8000001   
+
+   stop_
+
+save_
+
+save_nef_molecular_system
+   _Assembly.Sf_category   assembly
+   _Assembly.Sf_framecode  nef_molecular_system
+   _Assembly.Entry_ID      C_8000001
+   _Assembly.ID            1
+
+   loop_
+      _Chem_comp_assembly.Entity_assembly_ID
+      _Chem_comp_assembly.Comp_index_ID
+      _Chem_comp_assembly.Comp_ID
+      _Chem_comp_assembly.Auth_asym_ID
+      _Chem_comp_assembly.Auth_seq_ID
+      _Chem_comp_assembly.Auth_comp_ID
+      _Chem_comp_assembly.Auth_variant_ID
+      _Chem_comp_assembly.Sequence_linking
+      _Chem_comp_assembly.NEF_index
+      _Chem_comp_assembly.Entry_ID
+      _Chem_comp_assembly.Assembly_ID
+
+     1   1   ALA   A   1   ALA   .   start   1   C_8000001   1   
+     1   2   GLY   A   2   GLY   .   end     2   C_8000001   1   
+
+   stop_
+
+save_
+
+save_nef_chemical_shift_list_1
+   _Assigned_chem_shift_list.Sf_category                  assigned_chemical_shifts
+   _Assigned_chem_shift_list.Sf_framecode                 nef_chemical_shift_list_1
+   _Assigned_chem_shift_list.Entry_ID                     C_8000001
+   _Assigned_chem_shift_list.ID                           1
+   _Assigned_chem_shift_list.Data_file_name               00_nef-shifts-only.nef
+   _Assigned_chem_shift_list.Sample_condition_list_ID .
+   _Assigned_chem_shift_list.Sample_condition_list_label  ?
+   _Assigned_chem_shift_list.Chem_shift_reference_ID .
+   _Assigned_chem_shift_list.Chem_shift_reference_label   ?
+
+   loop_
+      _Atom_chem_shift.ID
+      _Atom_chem_shift.Entity_assembly_ID
+      _Atom_chem_shift.Entity_ID
+      _Atom_chem_shift.Comp_index_ID
+      _Atom_chem_shift.Seq_ID
+      _Atom_chem_shift.Comp_ID
+      _Atom_chem_shift.Atom_ID
+      _Atom_chem_shift.Atom_type
+      _Atom_chem_shift.Atom_isotope_number
+      _Atom_chem_shift.Val
+      _Atom_chem_shift.Val_err
+      _Atom_chem_shift.Assign_fig_of_merit
+      _Atom_chem_shift.Ambiguity_code
+      _Atom_chem_shift.Ambiguity_set_ID
+      _Atom_chem_shift.Occupancy
+      _Atom_chem_shift.Resonance_ID
+      _Atom_chem_shift.Auth_asym_ID
+      _Atom_chem_shift.Auth_seq_ID
+      _Atom_chem_shift.Auth_comp_ID
+      _Atom_chem_shift.Auth_atom_ID
+      _Atom_chem_shift.Original_PDB_strand_ID
+      _Atom_chem_shift.Original_PDB_residue_no
+      _Atom_chem_shift.Original_PDB_residue_name
+      _Atom_chem_shift.Original_PDB_atom_name
+      _Atom_chem_shift.Details
+      _Atom_chem_shift.Entry_ID
+      _Atom_chem_shift.Assigned_chem_shift_list_ID
+
+     1   1   .   1   1   ALA   H   H   1    8.120    0.010   .   1   .   .   .   A   1   ALA   H   A   1   ALA   H   .   C_8000001   1   
+     2   1   .   1   1   ALA   N   N   15   121.40   0.10    .   1   .   .   .   A   1   ALA   N   A   1   ALA   N   .   C_8000001   1   
+     3   1   .   2   2   GLY   H   H   1    8.330    .       .   1   .   .   .   A   2   GLY   H   A   2   GLY   H   .   C_8000001   1   
+
+   stop_
+
+save_

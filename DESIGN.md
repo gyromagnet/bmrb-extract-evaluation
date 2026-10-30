@@ -79,6 +79,13 @@ Exact hosted equivalence depends on upstream versions, resource datasets, config
 
 ## Qualification requirements
 
+Qualification is purpose-scoped and names its executable profile. A constructed
+scientific conversion control may certify all facts admitted by a closed
+profile without certifying experimental provenance or archival completeness.
+Record `profile_qualified` separately from `full_deposition_qualified`; unchecked
+properties and missing archival metadata remain explicit. A profile certificate
+does not promote unrelated official candidates or remove required obligations.
+
 A scientific result is **qualified** only when all applicable evidence exists: independently established fixture expectations; proven accounting for meaningful source facts; structured and explicit diagnostics; verified input bundle identity; output capture and semantic comparison; software/resource provenance; and repeatability or a documented uncertainty. Unavailable output access, unresolved semantic interpretation, or mismatched auxiliary inputs prevents a claim of full equivalence.
 
 See `PLAN.md` for sequence, `STATUS.md` for current state, and `TODO.md` for immediate actions.

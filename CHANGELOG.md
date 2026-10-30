@@ -14,6 +14,12 @@
 
 ### Added
 
+- Added an independently checked, purpose-scoped STAR/NEF shift core with
+  immutable source provenance, scientific corruption/metamorphic tests,
+  hash-bound repeated native evidence and an installed `just shift-core` CLI.
+  Missing archival metadata remains distinct from a conversion-profile pass.
+
+
 - Preserve an offline matched 2MTX/BMRB 25190 source candidate, immutable
   preparation and independent correspondence/BIOSYM geometry reports with
   explicit unchecked semantics and retained violations.

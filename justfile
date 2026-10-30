@@ -104,3 +104,8 @@ matched-bundle *args:
 [positional-arguments]
 biosym-geometry *args:
     uv run python -m bmrb_extract_evaluation.biosym_geometry "$@"
+
+# Explicit-assignment shift controls with independent, hash-bound qualification.
+[positional-arguments]
+shift-core *args:
+    uv run python -m bmrb_extract_evaluation.shift_core "$@"

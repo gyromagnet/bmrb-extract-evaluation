@@ -1,0 +1,20 @@
+{
+  "dictionary_scope": "Closed source vocabulary, primitive scalar types, explicit assignment relationships; not global archive/deposition compliance. Unavailable archival reference metadata remains unknown.",
+  "profile": "explicit-shifts-v1",
+  "references": [
+    {
+      "bytes": 141306,
+      "git_blob_sha1": "e2944ee6a735a072a3d623af3cc61c59fc6bd062",
+      "name": "mmcif_nef_v1_1.dic",
+      "sha256": "05ec7b14b5fab66dcfef4b60bbe2923b1f09fa9b7050100d5a642e514395ef20",
+      "url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/specification/v1_1/mmcif_nef_v1_1.dic"
+    },
+    {
+      "bytes": 5307315,
+      "git_blob_sha1": "4316ffd4a0a9494fb050dfbde3dc9746e207afe3",
+      "name": "NMR-STAR.dic",
+      "sha256": "dc560c038aba99ad7bd7007edb9efbf2498f01042318009263ad2ac552b238fc",
+      "url": "https://raw.githubusercontent.com/bmrb-io/nmr-star-dictionary/9419c5f644e1b021f4c36d1022035c7c3bc7c0ef/NMR-STAR/internal_106_distribution/NMR-STAR.dic"
+    }
+  ]
+}

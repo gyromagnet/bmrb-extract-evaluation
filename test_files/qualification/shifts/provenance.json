@@ -1,0 +1,26 @@
+{
+  "derivative": {
+    "file": "qualification/shifts/nef-shifts-only.nef",
+    "sha256": "bdf61a505d53ca22ba8b0140bbcbc7c68c98e2140eac44f4f809c528b0eef7fe",
+    "transformation": "Retain all bytes preceding save_nef_distance_restraint_list_1; remove that entire final saveframe; normalize final blank lines only. Sequence, shift rows and retained metadata unchanged."
+  },
+  "profile": "explicit-shifts-v1",
+  "purpose": "Constructed scientific conversion controls, not measured experimental depositions",
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "synthetic/positive/unified/nef/nef_1_1_minimal.nef",
+      "sha256": "602c480233e2387943c11ad4b7e1c45d91ae6f9e5a354d172401383ef2c27b34"
+    },
+    {
+      "file": "synthetic/positive/chemical_shifts/nmr_star/assigned_shifts.str",
+      "sha256": "2d2d62eedb6304f8be12ddf4aa70367141fa0dfc2385bfe413a7ecc938d585ca"
+    }
+  ],
+  "star_derivative": {
+    "file": "qualification/shifts/star-shifts-only.str",
+    "sha256": "57437f5c3778e442febfff355b540b7b6a03ac2581ccb00d11442c806ffc3719",
+    "transformation": "Retain every original sequence/shift observation and molecular name; add required Entry_ID and frame-local Sf_ID fields with matching loop pointers, explicit missing Sample_condition_list_ID/Chem_shift_reference_ID, and authored diamagnetic (Paramagnetic=no) state. No numerical observation or assignment changed."
+  },
+  "units": "ppm"
+}

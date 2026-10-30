@@ -38,6 +38,13 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 
 ## Source qualification follow-through
 
+- Establish a complete matched CNS/CYANA source bundle with documented naming,
+  numbering, restraint averaging and violation dispositions. Time-box unresolved
+  2MTX BIOSYM producer settings rather than making them a universal prerequisite.
+- Extend the admitted shift core beyond one A/G chain and list: independently
+  justify calibration/condition metadata, further residues, list mappings and
+  ambiguity forms before issuing broader certificates.
+
 - Close the 2MTX baseline: establish BIOSYM wildcard membership/averaging,
   chirality/force semantics, residual violation and rare-shift warning
   dispositions, and full source/output preservation (including the 24 grouped
