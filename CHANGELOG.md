@@ -4,6 +4,10 @@
 
 ### Fixed
 
+- Accept valid whitespace-separated loop values following a semicolon text
+  delimiter; preserve their tokens and source positions instead of rejecting
+  complete archived NMR-STAR records.
+
 - Independently check XML well-formedness with entity-safe parsing, including
   malformed diagnostic controls; well-formed XML alone does not establish
   producer or schema conformance.

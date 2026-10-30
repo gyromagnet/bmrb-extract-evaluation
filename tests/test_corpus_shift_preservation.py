@@ -309,3 +309,23 @@ def test_entity_id_recovery_rejects_ambiguous_or_multiple_entries(extra: str) ->
     if not extra:
         output += "data_other\n"
     assert compare_shifts(source + assembly, output)["status"] == "unaccounted"
+
+
+@pytest.mark.small
+@pytest.mark.parametrize("tail", [" 7 .\n", "\t7 .\n", " # comment\n7 .\n"])
+def test_semicolon_text_may_be_followed_by_loop_values_on_the_same_line(tail: str) -> None:
+    from bmrb_extract_evaluation.corpus_shift_preservation import _Lexer
+
+    source = "data_x\nloop_\n_x.text\n_x.id\n_x.missing\n;\nmultiline\n;" + tail
+    tokens = _Lexer(source).tokenize()
+    assert [token.value for token in tokens[-3:]] == ["\nmultiline", "7", "."]
+    assert tokens[-3].line == 6
+    assert not tokens[-3].bare
+
+
+@pytest.mark.small
+def test_semicolon_close_still_requires_whitespace() -> None:
+    from bmrb_extract_evaluation.corpus_shift_preservation import StarFormatError, _Lexer
+
+    with pytest.raises(StarFormatError, match="close syntax"):
+        _Lexer("data_x\n_x.text\n;\ntext\n;unseparated\n").tokenize()

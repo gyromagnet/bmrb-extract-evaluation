@@ -102,15 +102,15 @@ class _Lexer:
         if closer < 0:
             msg = f"Unterminated semicolon text at line {here}"
             raise StarFormatError(msg)
-        closing_end = self.source.find("\n", closer + 2)
-        if closing_end < 0:
-            closing_end = len(self.source)
-        if self.source[closer + 2 : closing_end].strip():
+        closing_end = closer + 2
+        # A closing delimiter needs whitespace (or EOF), not a whole line.
+        # Valid STAR loop rows can continue after the closing semicolon.
+        if closing_end < len(self.source) and not self.source[closing_end].isspace():
             msg = f"Unexpected semicolon close syntax at line {here}"
             raise StarFormatError(msg)
         self.line += self.source.count("\n", start, closing_end)
         self.index = closing_end
-        self.line_start = closing_end + 1
+        self.line_start = closer + 1
         return Token(self.source[start + 1 : closer], here, bare=False)
 
     def _quoted(self) -> Token:
