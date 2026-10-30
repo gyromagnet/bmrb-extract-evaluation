@@ -151,3 +151,27 @@ git push origin refs/archive/remote-cleanup-20261027/feature/corpus-evidence-cli
 ```
 
 That command restores the recorded branch tip; inspect it before restoring.
+
+## Publication and cleanup on 2026-10-29
+
+The validated work was published on these active branches:
+
+- Backend: `refactor/evaluation-ownership`.
+- Evaluation: `refactor/evaluation-ownership`.
+- Spinbrycg: `refactor/evaluation-boundary`.
+- Converter fork: `fix/peak-parser-exptl-method`.
+
+The backend's `refactor/pure-nmr-planning` and
+`test/nmr-real-source-corpus` remote heads were retired after verifying that
+both exact tips are ancestors of the published consolidation branch. The
+atomic deletion used exact-head leases. Recovery refs are retained under
+`refs/archive/remote-cleanup-20261029/`; their commits also remain reachable
+from the published consolidation branch. The earlier retained-branch list
+above records the 2026-10-27 snapshot.
+
+The three older Spinbrycg feature branches still contain unique, unresolved
+commits and remain available. The active published branches and each repository's
+main branch remain needed. Each of the four repositories already had only its
+primary worktree; no redundant worktree was found. Spinbrycg's local main was
+fast-forwarded to its existing remote main. No primary worktree or scientific
+evidence directory was removed.
