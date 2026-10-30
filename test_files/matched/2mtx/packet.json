@@ -1,0 +1,30 @@
+{
+  "assessment": "original-source candidate; qualification incomplete",
+  "files": [
+    {
+      "name": "2MTX.cif",
+      "purpose": "coordinates",
+      "sha256": "046c19fa9f12a40e0fa096741cb18ed24deb935fad25346733105798a2296e84",
+      "size": 64429,
+      "upload_code": "co-cif",
+      "url": "https://files.rcsb.org/download/2MTX.cif"
+    },
+    {
+      "name": "bmr25190_3.str",
+      "purpose": "nmr_star",
+      "sha256": "c7c472e3982c053cef224412d1687910b3f1b56fb506ae81754d8af60419d752",
+      "size": 55727,
+      "upload_code": "nm-uni-str",
+      "url": "https://bmrb.io/rest/bmrb/25190/nmr-star3"
+    },
+    {
+      "name": "2MTX_biosym.mr",
+      "purpose": "restraints",
+      "sha256": "0c90b577bdb7f040e84ff99d209ebdfd187ff9119cc7196c8c6375f55f9de290",
+      "size": 12398,
+      "upload_code": "nm-res-bio",
+      "url": null
+    }
+  ],
+  "packet_id": "2MTX"
+}

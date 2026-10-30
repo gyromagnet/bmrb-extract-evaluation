@@ -92,3 +92,13 @@ packet-source-audit *args:
 
 packet-inspect *args:
     uv run python -c 'from bmrb_extract_evaluation.packet_semantics import inspect_main; inspect_main()' {{args}}
+
+# Preserve original source bytes and prove the bounded shift-view/correspondence profile.
+[positional-arguments]
+matched-bundle *args:
+    uv run python -m bmrb_extract_evaluation.matched_bundle "$@"
+
+# Independent BIOSYM geometry observations; unchecked semantics prevent certification.
+[positional-arguments]
+biosym-geometry *args:
+    uv run python -m bmrb_extract_evaluation.biosym_geometry "$@"

@@ -38,8 +38,11 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 
 ## Source qualification follow-through
 
-- Replace synthetic inventory geometry with matched, provenance-linked source
-  bundles; resolve direct distance contradictions before certifying positives.
+- Close the 2MTX baseline: establish BIOSYM wildcard membership/averaging,
+  chirality/force semantics, residual violation and rare-shift warning
+  dispositions, and full source/output preservation (including the 24 grouped
+  methyl author-name normalizations). Then replace synthetic
+  inventory geometry with qualified matched bundles, preserving old snapshots.
 - Qualify complete ARIA reports beyond the retained 2BUG excerpt, resolve the
   5NIQ modified-residue syntax and 6YEG numbering, and acquire a genuine
   PONDEROSA specimen; keep dialect uncertainty separate from parser rejection.

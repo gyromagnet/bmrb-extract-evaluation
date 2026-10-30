@@ -4,6 +4,10 @@
 
 ### Added
 
+- Preserve an offline matched 2MTX/BMRB 25190 source candidate, immutable
+  preparation and independent correspondence/BIOSYM geometry reports with
+  explicit unchecked semantics and retained violations.
+
 - Retain three complete archived 2BUG ARIA report groups as an explicit reader
   probe, with matching-context results and extraction limits.
 

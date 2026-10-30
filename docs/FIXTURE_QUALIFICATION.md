@@ -137,8 +137,10 @@ BIOSYM/ISD restraint specimens. These remain candidates. The archival Grid
 extractions are not claimed byte-identical to original uploaded files.
 
 A local v7 2MTX probe with its BMRB entry finished with zero native errors and
-four warnings. The full BMRB entry itself includes processed restraints, so this
-is a reader/workflow probe rather than an isolated original-data deposition.
+four warnings. Direct inspection now establishes that the original BMRB 25190
+entry has 134 shifts and no restraint loops. The previous claim that it contained
+processed restraints came from converter-merged content and was incorrect. The
+probe remains a reader/workflow observation pending independent qualification.
 A 6YEG probe finished without a runtime failure but reported sequence mismatches
 and other native errors. The NMR and coordinate sequences have different terminal
 tags and numbering; correspondence requires explicit review before qualification.
@@ -202,3 +204,58 @@ mappings; certify full dictionaries and numerical/ambiguity preservation; and
 isolate negative controls from unrelated auxiliary-input errors. All missing and
 blocked obligations stay in the official denominator. Unit-suite success does
 not close these scientific gaps.
+
+
+## Matched-source stage 1
+
+The offline [2MTX candidate](../test_files/matched/2mtx/README.md) now retains the
+original coordinate and BMRB source bytes, the complete archival naming display,
+and the BMRB nomenclature table with hashes and URLs. `just matched-bundle`
+verifies source identities, a bounded identity shifts/metadata view, reciprocal
+PDB/BMRB cross-references and explicit molecular links before preparing a new
+immutable candidate. Unsupported data categories are rejected rather than
+silently stripped. Its 134 shifts resolve to 133 exact names plus the archival
+MET 1 H-to-H1 correspondence. All 162 archived map positions match the deposited
+model within the documented combined printed-rounding tolerance.
+
+`just biosym-geometry` independently reads the documented Wattos Discover numeric
+layouts and BMRB residue-specific prochiral correlations. For these source bytes,
+it retains 143 records: 102 distances, 19 torsions, 21 chirality records and one
+mixing-time record. Of 86 supported exact-atom observations, 49 lie within bounds
+and 37 violate them: 22 distance violations (maximum 0.3967 angstrom) and 15
+torsion violations (maximum 0.8356 degree). The other 57 records remain
+unverified: 35 wildcard distances, 21 chirality records and one mixing-time row.
+No bounds or shifts were changed. These observations do not establish the
+producer's averaging, force functions, absolute chirality or physical fit.
+
+The numeric layout reference is the independently maintained
+[Wattos Discover grammar](https://github.com/bmrb-io/wattos/blob/a0f81655796df5a9d1961fee4ee924cef0d4e2ac/wattos/src/Wattos/Converters/Discover/DiscoverParserAll.jj);
+atom correlations use the retained [BMRB table](https://bmrb.io/ref_info/atom_nom.tbl).
+Neither reference establishes every BIOSYM producer/version behavior.
+Stage 1 remains open until unresolved semantics and native warning dispositions
+are independently justified. The official synthetic packets have not been
+replaced or promoted to qualified positives.
+
+Reading the final conversion phase exposed two diagnostic defects: the backend
+previously analyzed an earlier phase, and the fork's report schema rejected
+unknown output titles, unavailable analysis summaries and unknown assembly
+metadata. The backend now aggregates initial-input and final-output diagnostics,
+deduplicating identical items. Final-only analysis was also insufficient: the
+intentional ambiguous-restraint rejection disappeared after its input was
+excluded from the final output. A final-only campaign was explicitly interrupted
+and retained rather than mixed with a changed client. The fork and bundled client
+schema represent those observed unknown informational fields as null, retaining
+all existing constraints on present values. Required scientific input failures
+remain errors. The first final-report campaign is retained as a failed analysis
+checkpoint; corrected-schema reanalysis is distinct from fresh native execution.
+
+
+The fresh matched-source native attempt completed with zero errors and four
+visible rare-assignment warnings; a fifth raw warning is the documented terminal
+H/H1 naming correspondence. The 134 shift observations and 322 coordinate atoms
+match the bounded inventory profile. The strict 13-field checker is inconclusive
+because the original entry includes additional author/identifier columns. A
+molecular-key comparison (not row order) also finds 24 methyl-proton author names
+normalized from grouped MB/MG/MD forms to individual canonical names. This needs
+an explicit preservation/normalization contract, not an assumption of full
+fidelity. Restraint preservation remains outside the implemented profile.
