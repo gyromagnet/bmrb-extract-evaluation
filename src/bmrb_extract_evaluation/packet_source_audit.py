@@ -19,6 +19,7 @@ from pathlib import Path
 import gemmi
 
 from bmrb_extract_evaluation.packet_semantics import (
+    UnsupportedSourceSemanticsError,
     _cns_restraints,
     _cyana_restraints,
     _num,
@@ -162,8 +163,12 @@ def _native_checks(path: Path, source: str, code: str) -> tuple[list[str], list[
 
 
 def _review(path: Path, source: str, code: str, name: str) -> SourceReview:
+    unsupported = []
     try:
         checked, errors, references = _native_checks(path, source, code)
+    except UnsupportedSourceSemanticsError as exc:
+        checked, errors, references = [], [], [CNS_REFERENCE]
+        unsupported.append(str(exc))
     except (ValueError, RuntimeError, OSError) as exc:
         checked, errors, references = [], [str(exc)], []
     return SourceReview(
@@ -176,6 +181,7 @@ def _review(path: Path, source: str, code: str, name: str) -> SourceReview:
             "complete producer syntax and semantic validation",
             "original-program acceptance",
             "deposition dictionary compliance",
+            *unsupported,
         ),
         tuple(references),
     )
@@ -206,6 +212,15 @@ def _coordinate_positions(paths: list[Path]) -> dict[tuple[str, int, str], gemmi
     return atoms
 
 
+def _direct_restraints(path: Path, code: str) -> list[dict]:
+    if code == "nm-res-cya" and path.suffix == ".upl":
+        return _cyana_restraints(path.read_text(encoding="utf-8"))
+    if code in {"nm-res-cns", "nm-res-xpl"} and path.suffix == ".tbl":
+        return _cns_restraints(path.read_text(encoding="utf-8"))
+    msg = "restraint geometry and atom mapping"
+    raise UnsupportedSourceSemanticsError(msg)
+
+
 def _distance_consistency(packet: Path, entries: list[dict]) -> tuple[list[str], list[str]]:
     coordinates = [packet / row["path"] for row in entries if row.get("purpose") == "coordinates"]
     if not coordinates:
@@ -216,13 +231,10 @@ def _distance_consistency(packet: Path, entries: list[dict]) -> tuple[list[str],
         if row.get("purpose") != "restraints":
             continue
         path = packet / row["path"]
-        code = row.get("upload_code")
-        if code == "nm-res-cya" and path.suffix == ".upl":
-            restraints = _cyana_restraints(path.read_text())
-        elif code in {"nm-res-cns", "nm-res-xpl"} and path.suffix == ".tbl":
-            restraints = _cns_restraints(path.read_text())
-        else:
-            unverified.append(f"{row['path']}: restraint geometry and atom mapping")
+        try:
+            restraints = _direct_restraints(path, row.get("upload_code", ""))
+        except UnsupportedSourceSemanticsError as exc:
+            unverified.append(f"{row['path']}: {exc}")
             continue
         for index, restraint in enumerate(restraints, 1):
             missing = [key for key in (*restraint["left"], *restraint["right"]) if key not in atoms]

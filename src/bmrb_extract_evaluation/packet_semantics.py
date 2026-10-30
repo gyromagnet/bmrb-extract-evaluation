@@ -22,6 +22,10 @@ import gemmi
 from bmrb_extract_evaluation.corpus_shift_preservation import Token, _is_control, _Lexer
 
 
+class UnsupportedSourceSemanticsError(ValueError):
+    """The bounded checker cannot interpret a source construct safely."""
+
+
 @dataclass(frozen=True)
 class Table:
     category: str
@@ -413,7 +417,7 @@ def _cns_selection(text: str) -> list[tuple[str, int, str]]:
     remaining = re.sub(r"[()]|\bor\b", "", pattern.sub("", text), flags=re.IGNORECASE)
     if not matches or remaining.strip():
         msg = f"Unsupported CNS selection; no preservation claim: {text}"
-        raise ValueError(msg)
+        raise UnsupportedSourceSemanticsError(msg)
     return [(c.upper(), int(seq), _normalized_atom(atom)) for c, seq, atom in matches]
 
 
@@ -425,7 +429,7 @@ def _cns_restraints(text: str) -> list[dict[str, Any]]:
             continue
         if not line.lower().startswith("assign"):
             msg = f"Unsupported CNS record: {line}"
-            raise ValueError(msg)
+            raise UnsupportedSourceSemanticsError(msg)
         rest = line[len("assign") :].strip()
         selections = []
         for _ in range(CNS_ENDPOINTS):

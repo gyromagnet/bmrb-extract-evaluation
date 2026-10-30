@@ -104,3 +104,57 @@ def test_model_declares_polymer_sequence_used_for_atom_correspondence(tmp_path: 
     assert tables["entity_poly"][0]["pdbx_seq_one_letter_code"] == "AG"
     assert [row["mon_id"] for row in tables["entity_poly_seq"]] == ["ALA", "GLY"]
     assert tables["struct_asym"][0]["entity_id"] == "1"
+
+
+@pytest.mark.parametrize("extra_direct", [False, True])
+def test_unsupported_wildcard_is_unknown_without_hiding_other_failures(tmp_path: Path, *, extra_direct: bool):
+    from bmrb_extract_evaluation.build_nmr_submission_suite import make_reference_model
+
+    model, _ = make_reference_model({"A": {1: "ALA", 2: "GLY"}})
+    entries = [
+        ("model.cif", model, "coordinates", "co-cif"),
+        (
+            "wildcard.tbl",
+            "assign (segid A and resid 1 and name HB#) (segid A and resid 2 and name HA2) 3 1 1\n",
+            "restraints",
+            "nm-res-xpl",
+        ),
+    ]
+    if extra_direct:
+        entries.append(("direct.upl", "1 ALA HA 2 GLY HA2 0.001\n", "restraints", "nm-res-cya"))
+    files = []
+    for name, body, purpose, code in entries:
+        (tmp_path / name).write_text(body)
+        files.append({
+            "path": name,
+            "purpose": purpose,
+            "upload_code": code,
+            "sha256": hashlib.sha256(body.encode()).hexdigest(),
+        })
+    (tmp_path / "packet.json").write_text(json.dumps({"files": files}))
+    report = audit_packet(tmp_path)
+    wildcard = next(source for source in report.sources if source.path == "wildcard.tbl")
+    assert not wildcard.errors
+    assert any("Unsupported CNS selection" in reason for reason in wildcard.unverified)
+    assert any("Unsupported CNS selection" in reason for reason in report.unverified)
+    assert bool(report.consistency_errors) == extra_direct
+    assert not report.qualified
+
+
+def test_unbalanced_cns_syntax_remains_an_error(tmp_path: Path):
+    source = tmp_path / "broken.tbl"
+    source.write_text("assign (segid A and resid 1 and name HA\n")
+    (tmp_path / "packet.json").write_text(
+        json.dumps({
+            "files": [
+                {
+                    "path": source.name,
+                    "purpose": "restraints",
+                    "upload_code": "nm-res-cns",
+                    "sha256": hashlib.sha256(source.read_bytes()).hexdigest(),
+                }
+            ]
+        })
+    )
+    report = audit_packet(tmp_path)
+    assert "Unbalanced CNS selection" in report.sources[0].errors[0]

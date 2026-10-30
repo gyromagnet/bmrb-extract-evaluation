@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Classify unsupported CNS/XPLOR selections as unverified scientific semantics
+  instead of invalid source syntax. Continue checking other restraint files so
+  an unsupported wildcard cannot hide a measured coordinate/bound conflict.
+
 ### Added
 
 - Preserve an offline matched 2MTX/BMRB 25190 source candidate, immutable
