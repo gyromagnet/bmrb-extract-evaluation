@@ -53,6 +53,8 @@ def test_distance_layout_preserves_all_parameters(tmp_path: Path, width: int):
     "text",
     [
         "wrong header",
+        "!BIOSYM restraint 10\n",
+        "",
         "!BIOSYM restraint 1\n#unknown\n1\n",
         "!BIOSYM restraint 1\n#distance\nbad 1:MET_1:HA 1 2\n",
         "!BIOSYM restraint 1\n#distance\n1:MET_1:H 1:MET_1:HA 1 2 3 4\n",
@@ -185,15 +187,19 @@ def test_audit_and_cli_keep_unknowns_unqualified(
     assert json.loads(report.read_text())["qualified"] is False
 
 
-@pytest.mark.parametrize("mutation", ["model", "duplicate", "sequence"])
+@pytest.mark.parametrize("mutation", ["model", "duplicate", "sequence", "unknown_model", "nonfinite"])
 def test_geometry_rejects_ambiguous_context(sources: dict[str, Path], mutation: str):
     path = sources["coordinates"]
     if mutation == "model":
         text = path.read_text().replace("HA 1 3", "HA 2 3")
+    elif mutation == "unknown_model":
+        text = path.read_text().replace("MET H 1", "MET H .").replace("MET HA 1", "MET HA .")
+    elif mutation == "nonfinite":
+        text = path.read_text().replace("1 0 0 0", "1 NaN 0 0")
     elif mutation == "duplicate":
         text = path.read_text() + "A 1 MET H 1 0 0 0\n"
     else:
         text = path.read_text().replace("1 1 MET", "1 1 ALA")
     path.write_text(text)
-    with pytest.raises(ValueError, match=r"one explicit model|ambiguous|correspondence failed"):
+    with pytest.raises(ValueError, match=r"one explicit model|ambiguous|correspondence failed|Nonfinite coordinate"):
         audit(**sources)

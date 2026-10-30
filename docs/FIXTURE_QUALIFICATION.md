@@ -250,12 +250,31 @@ remain errors. The first final-report campaign is retained as a failed analysis
 checkpoint; corrected-schema reanalysis is distinct from fresh native execution.
 
 
-The fresh matched-source native attempt completed with zero errors and four
-visible rare-assignment warnings; a fifth raw warning is the documented terminal
-H/H1 naming correspondence. The 134 shift observations and 322 coordinate atoms
+The fresh matched-source native attempt completed with zero errors. Each phase
+reports the same four visible rare assignments plus the documented terminal H/H1
+naming warning. Aggregation retains eight visible phase occurrences because
+the report items name different source/output files; these are four assignment
+issues, not eight distinct observations. Only exactly identical diagnostic items
+are deduplicated, without guessing cross-file identity. The 134 shift observations and 322 coordinate atoms
 match the bounded inventory profile. The strict 13-field checker is inconclusive
 because the original entry includes additional author/identifier columns. A
 molecular-key comparison (not row order) also finds 24 methyl-proton author names
 normalized from grouped MB/MG/MD forms to individual canonical names. This needs
 an explicit preservation/normalization contract, not an assumption of full
 fidelity. Restraint preservation remains outside the implemented profile.
+
+
+The repaired malformed-XEASY negative regression also passes against the
+multiphase backend: conversion reaches validation, all three missing-height/volume
+errors are attributed to the preserved malformed peak input, and no unrelated
+auxiliary-input errors occur. This remains a single-cause negative check, not a
+qualification of its supporting model.
+
+The available original Discover manual is release 95.0/3.00 (October 1995),
+whereas the archival upload does not establish its producer release. Its
+[restraint command](https://www.uoxray.uoregon.edu/local/manuals/biosym/discovery/Btcl/Commands/restraint.html)
+documents several force functions, and its
+[pseudoAtom command](https://www.uoxray.uoregon.edu/local/manuals/biosym/discovery/Btcl/Commands/pseudoAtom.html)
+supports centroid and weighted constructions. Those capabilities do not identify
+the settings used for this submitted file; no averaging formula or force model
+has been inferred from the mere presence of a wildcard.

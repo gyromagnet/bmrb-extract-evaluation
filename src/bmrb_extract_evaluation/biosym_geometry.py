@@ -50,7 +50,8 @@ class Record:
 def parse_records(path: Path) -> tuple[Record, ...]:
     """Retain all numeric fields, source locations and section distinctions."""
     text = path.read_text(encoding="utf-8")
-    if not text.startswith("!BIOSYM restraint 1"):
+    header = text.splitlines()[0] if text else ""
+    if header.strip() != "!BIOSYM restraint 1":
         msg = "Expected BIOSYM restraint 1 header"
         raise ValueError(msg)
     records = []
@@ -190,7 +191,7 @@ def audit(shifts: Path, coordinates: Path, restraints: Path, nomenclature: Path)
     """Audit one-chain/model input without converter code or inferred tolerances."""
     cif = coordinate_categories(coordinates)
     models = {row["pdbx_pdb_model_num"] for row in cif["atom_site"]}
-    if len(models) != 1:
+    if len(models) != 1 or any(not model.isdigit() or int(model) < 1 for model in models):
         msg = "BIOSYM geometry profile requires one explicit model"
         raise ValueError(msg)
     index, errors = molecular_index(star_categories(shifts), cif)
@@ -203,7 +204,11 @@ def audit(shifts: Path, coordinates: Path, restraints: Path, nomenclature: Path)
         if key in positions:
             msg = f"Coordinate atom is ambiguous: {key}"
             raise ValueError(msg)
-        positions[key] = gemmi.Position(float(row["cartn_x"]), float(row["cartn_y"]), float(row["cartn_z"]))
+        xyz = (float(row["cartn_x"]), float(row["cartn_y"]), float(row["cartn_z"]))
+        if not all(math.isfinite(value) for value in xyz):
+            msg = f"Nonfinite coordinate position: {key}"
+            raise ValueError(msg)
+        positions[key] = gemmi.Position(*xyz)
     aliases = nomenclature_aliases(nomenclature)
     records = parse_records(restraints)
     observations = [

@@ -225,7 +225,12 @@ def verify_archive_map(mappings: tuple[ArchiveAtomMapping, ...], atoms: tuple[di
     """
     chains = {row["label_asym_id"] for row in atoms}
     models = {row["pdbx_pdb_model_num"] for row in atoms}
-    if len(chains) != 1 or len(models) != 1:
+    if (
+        len(chains) != 1
+        or chains & {".", "?", ""}
+        or len(models) != 1
+        or any(not model.isdigit() or int(model) < 1 for model in models)
+    ):
         return {"verified": False, "errors": ["Archive naming profile requires one chain and one model"]}
     indexed: dict[tuple[str, str, str], list[dict[str, str]]] = {}
     for atom in atoms:

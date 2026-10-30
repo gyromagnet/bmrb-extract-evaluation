@@ -13,7 +13,7 @@ Original user edits and seed tools were archived before integration.
 
 The pinned executable fork suite previously passed 128 tests with no skips;
 the current schema repair passes both focused schema regressions and `just fix`.
-Evaluation now passes 214 tests, architecture/scope/build gates and 71% coverage.
+Evaluation now passes 219 tests, architecture/scope/build gates and 71% coverage.
 The historical v8 local campaign completed
 all 52 executable packets: 33 native OK, 11 warnings and eight errors, with
 no runtime or report-analysis failures. Fourteen candidates remain blocked.

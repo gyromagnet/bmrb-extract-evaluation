@@ -209,7 +209,7 @@ def test_incomplete_or_ambiguous_archival_map_fails(bad: str, tmp_path: Path):
         archive_atom_mappings(path)
 
 
-@pytest.mark.parametrize("model", [CIF + "data_other\n", CIF + "A 1 MET H1 2 0 0 0\n"])
+@pytest.mark.parametrize("model", [CIF + "data_other\n", CIF + "A 1 MET H1 2 0 0 0\n", CIF.replace("H1 1", "H1 .")])
 def test_multiblock_and_multimodel_cases_cannot_reuse_single_model_map(model: str, collection: Path, tmp_path: Path):
     path = collection / "model.cif"
     path.write_text(model)

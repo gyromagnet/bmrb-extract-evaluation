@@ -39,6 +39,9 @@
 
 ### Fixed
 
+- Reject unsupported BIOSYM header versions, missing model identities and
+  nonfinite coordinate positions in matched-source checks.
+
 - Bind negative XEASY results to the last recorded attempt and exact native
   error count, preventing stale or unrelated errors from counting as success.
 
