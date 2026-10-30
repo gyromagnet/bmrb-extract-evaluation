@@ -158,3 +158,22 @@ def test_unbalanced_cns_syntax_remains_an_error(tmp_path: Path):
     )
     report = audit_packet(tmp_path)
     assert "Unbalanced CNS selection" in report.sources[0].errors[0]
+
+
+@pytest.mark.parametrize(
+    "source", ["<peakList><peak>", "<peakList><peak></peakList>", '<!DOCTYPE p [<!ENTITY x "value">]><p>&x;</p>']
+)
+def test_xml_negative_is_rejected_independently_of_native_classification(tmp_path: Path, source: str):
+    path = tmp_path / "unknown.xml"
+    path.write_text(source)
+    checked, errors, _ = _native_checks(path, "unknown.xml", "nm-pea-any")
+    assert checked == ["XML well-formedness"]
+    assert errors[0].startswith("Malformed XML:")
+
+
+def test_well_formed_unknown_xml_does_not_claim_producer_conformance(tmp_path: Path):
+    path = tmp_path / "unknown.xml"
+    path.write_text("<notAnNmrSpectrum />")
+    checked, errors, _ = _native_checks(path, "unknown.xml", "nm-pea-any")
+    assert not errors
+    assert checked == ["XML well-formedness (not schema or producer conformance)"]

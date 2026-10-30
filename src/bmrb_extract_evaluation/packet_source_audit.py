@@ -17,6 +17,8 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 import gemmi
+from defusedxml import ElementTree
+from defusedxml.common import DefusedXmlException
 
 from bmrb_extract_evaluation.packet_semantics import (
     UnsupportedSourceSemanticsError,
@@ -134,6 +136,18 @@ def _table_row_errors(labels: list[str], types: list[str], row: list[str], index
 
 
 def _native_checks(path: Path, source: str, code: str) -> tuple[list[str], list[str], list[str]]:
+    lexical_checks = []
+    if path.suffix.lower() == ".xml":
+        try:
+            ElementTree.fromstring(path.read_text(encoding="utf-8"))
+        except (ElementTree.ParseError, DefusedXmlException) as exc:
+            return ["XML well-formedness"], [f"Malformed XML: {exc}"], []
+        lexical_checks.append("XML well-formedness (not schema or producer conformance)")
+    checked, errors, references = _format_checks(path, source, code)
+    return lexical_checks + checked, errors, references
+
+
+def _format_checks(path: Path, source: str, code: str) -> tuple[list[str], list[str], list[str]]:
     peak_checks = _peak_checks(path, source, code)
     if not (peak_checks[0] or peak_checks[1]):
         peak_checks = _documented_table_checks(path, source)

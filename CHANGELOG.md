@@ -4,6 +4,10 @@
 
 ### Fixed
 
+- Independently check XML well-formedness with entity-safe parsing, including
+  malformed diagnostic controls; well-formed XML alone does not establish
+  producer or schema conformance.
+
 - Classify unsupported CNS/XPLOR selections as unverified scientific semantics
   instead of invalid source syntax. Continue checking other restraint files so
   an unsupported wildcard cannot hide a measured coordinate/bound conflict.

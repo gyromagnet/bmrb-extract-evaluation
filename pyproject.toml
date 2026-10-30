@@ -7,7 +7,13 @@ license-files = ["LICENSE.md"]
 requires-python = ">=3.13,<3.15"
 # Local conversions use the backend API; hosted adapters use httpx directly.
 # Gemmi supplies independent CIF syntax parsing and coordinate inspection.
-dependencies = ["bmrb-extract==0.0.1", "httpx>=0.28,<1", "gemmi>=0.7,<0.8"]
+# Defusedxml supplies bounded XML checks without entity expansion or external references.
+dependencies = [
+    "bmrb-extract==0.0.1",
+    "httpx>=0.28,<1",
+    "gemmi>=0.7,<0.8",
+    "defusedxml>=0.7,<0.8",
+]
 
 [project.scripts]
 bmrb-corpus-audit = "bmrb_extract_evaluation.official_set:main"
