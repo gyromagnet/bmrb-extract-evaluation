@@ -32,8 +32,9 @@ test *args:
 architecture:
     uv run python -m bmrb_extract_evaluation.architecture
 
+# Honor the declared backend range instead of uv's version-specific fast path.
 build:
-    uv build
+    uv build --force-pep517
 
 packets *args:
     uv run bmrb-packets {{args}}

@@ -39,6 +39,9 @@
 
 ### Fixed
 
+- Build through the declared isolated backend range instead of the installed
+  uv executable's potentially incompatible fast path.
+
 - Reject unsupported BIOSYM header versions, missing model identities and
   nonfinite coordinate positions in matched-source checks.
 
