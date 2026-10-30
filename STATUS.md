@@ -13,7 +13,8 @@ absent optional assembly annotation columns, empty required shift lists, and
 unavailable output-statistics metadata rejected by the report schema. The backend schema is synchronized.
 Original user edits and seed tools were archived before integration.
 
-Current focus is the [explicit shift core](docs/SHIFT_CORE_QUALIFICATION.md).
+Current focus is the [matched CNS baseline](docs/MATCHED_CNS_BASELINE.md), extending
+the [explicit shift core](docs/SHIFT_CORE_QUALIFICATION.md).
 Two separate constructed seeds pass `explicit-shifts-v1`, each with two distinct,
 byte-identical native attempts. They account for six STAR and three NEF shift
 observations, relationships, precision, uncertainty, missingness and metadata.
@@ -21,10 +22,18 @@ These are scoped scientific conversion controls, not full dictionary/deposition
 certificates or replacements for the 66 official candidates. Two unavailable
 archival calibration/condition references remain explicitly unknown.
 
+The 2L9R/BMRB 17484 direct CNS hydrogen-bond profile now has immutable public
+sources, an independently checked shift-view extraction and all-model geometry.
+Two v16 attempts preserve 806 shifts, 38 pairs/bounds/weights and all 23,780
+coordinate records, with byte-identical outputs. All 760 distances are retained:
+129 raw violations, three at 0.1–0.2 Å and none above 0.2 Å. Five aggregated native
+warnings retain explicit dispositions; full parent force/NOE/torsion/RDC semantics
+and experimental assignment correctness remain open. Evaluation passes 297 tests,
+74% coverage and the architecture/scope/build/isolated-wheel checks.
+
 The v10 fork repairs generated dangling shift metadata references and validation
 of NEF-derived molecular tables without redundant Seq_ID. Its full suite passes
-135 tests with no skips and admits all 43 native accelerators. The tested v10
-image is active as `local-fork`. Evaluation passes 277 tests with no skips,
+135 tests with no skips and admits all 43 native accelerators. The v10 results remain retained. Evaluation previously passed 277 tests with no skips,
 architecture/scope/build gates and 73% coverage; isolated wheels build identical
 core packets and qualify the retained native evidence.
 

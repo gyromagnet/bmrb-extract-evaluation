@@ -57,6 +57,7 @@ installed-check backend_wheel evaluation_wheel corpus_root out:
     uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.build_nmr_submission_suite build --evaluation-root "{{corpus_root}}" --out "{{out}}"
     uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.build_nmr_submission_suite check --out "{{out}}" --only restraint-cyana
     uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.official_set --out "{{out}}" --output "{{out}}/audit.json" > "{{out}}/audit.stdout.json"
+    uv run --isolated --no-project --with "{{backend_wheel}}" --with "{{evaluation_wheel}}" python -I -m bmrb_extract_evaluation.matched_cns --source "{{corpus_root}}/test_files/matched/2l9r" --out "{{out}}/matched-cns"
 
 # One explicitly selected local profile; no hosted submissions.
 local-pilot out packet="bmrbdep-nmrstar-shifts" suite="official":
@@ -109,3 +110,7 @@ biosym-geometry *args:
 [positional-arguments]
 shift-core *args:
     uv run python -m bmrb_extract_evaluation.shift_core "$@"
+
+# Matched 2L9R direct-atom CNS subset; retains raw violations and parent sources.
+matched-cns *args:
+    uv run python -m bmrb_extract_evaluation.matched_cns {{args}}

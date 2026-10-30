@@ -38,8 +38,9 @@ Only incomplete short-horizon work appears here. Completed outcomes are in [STAT
 
 ## Source qualification follow-through
 
-- Establish a complete matched CNS/CYANA source bundle with documented naming,
-  numbering, restraint averaging and violation dispositions. Time-box unresolved
+- Extend the matched 2L9R CNS hydrogen-bond profile to the parent NOE/torsion/RDC
+  categories; establish full producer potential/averaging semantics and scientific
+  warning dispositions before qualifying a complete deposition. Time-box unresolved
   2MTX BIOSYM producer settings rather than making them a universal prerequisite.
 - Extend the admitted shift core beyond one A/G chain and list: independently
   justify calibration/condition metadata, further residues, list mappings and

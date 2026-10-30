@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Added
+
+- Reproducible matched 2L9R/BMRB 17484 CNS hydrogen-bond subset, immutable public
+  originals, fact-checked RDC exclusions, all-model geometry and independent
+  shift/restraint/coordinate preservation checks. Retain every raw violation and
+  unresolved native warning; do not certify the complete deposition.
+
 ### Fixed
 
 - Accept valid whitespace-separated loop values following a semicolon text
