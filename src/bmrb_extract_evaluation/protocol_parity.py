@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
 VOLATILE = {"token", "session", "session_id", "conversion_id", "csrf", "csrf_token",
-            "cookie", "authorization", "set-cookie", "timestamp", "created_at", "updated_at"}
+            "cookie", "authorization", "set-cookie", "timestamp", "created_at", "updated_at", "secret", "secret_key", "password", "api_key", "access_key", "refresh_token"}
 IGNORED_ENDPOINTS = {"/api/progress", "/api/download", "/api/versions"}
 PROCESS_ENDPOINTS = {"/api/new_consent", "/api/session", "/api/upload", "/api/upload_files", "/api/process"}
 HEX = re.compile(r"^[a-fA-F0-9]{64}$")
@@ -23,7 +23,7 @@ def clean(value: object) -> object:
     """Keep semantic fields only, recursively stripping secrets and volatile IDs."""
     if isinstance(value, dict):
         return {str(k): clean(v) for k, v in sorted(value.items())
-                if str(k).lower() not in VOLATILE and not str(k).lower().endswith("_token")}
+                if str(k).lower() not in VOLATILE and not str(k).lower().endswith(("_token", "_secret", "_password"))}
     if isinstance(value, list):
         return [clean(v) for v in value]
     if isinstance(value, str):
