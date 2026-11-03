@@ -114,3 +114,10 @@ shift-core *args:
 # Matched 2L9R direct-atom CNS subset; retains raw violations and parent sources.
 matched-cns *args:
     uv run python -m bmrb_extract_evaluation.matched_cns {{args}}
+
+# Compare a browser HAR with an opt-in redacted hosted CLI trace.
+protocol-compare har trace output="analysis/protocol-comparison.json":
+    uv run python -m bmrb_extract_evaluation.protocol_parity --har "{{har}}" --trace "{{trace}}" --output "{{output}}"
+
+protocol-test:
+    uv run pytest -q tests/test_protocol_parity.py
