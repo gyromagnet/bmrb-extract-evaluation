@@ -33,6 +33,7 @@ from bmrb_extract_evaluation import corpus_profiles
 from bmrb_extract_evaluation.corpus_compare_run import HOSTS, retain_private_session
 from bmrb_extract_evaluation.corpus_hosted import api, run_case
 from bmrb_extract_evaluation.corpus_progress import StageCallback, StageReporter, follow_local_log
+from bmrb_extract_evaluation.protocol_parity import httpx_hooks
 
 if TYPE_CHECKING:
     from pathlib import Path
@@ -217,6 +218,7 @@ class _HostedExecution:
     folder: Path
     timeout: int
     report: StageCallback
+    capture_http: bool = False
     stage: str = "session.create"
     failed_stage: str | None = None
 
@@ -240,7 +242,9 @@ class _HostedExecution:
         return token
 
     def execute(self) -> dict:
-        with httpx.Client(base_url=HOSTS[self.runner], timeout=45.0, follow_redirects=False) as client:
+        hooks = httpx_hooks(self.folder / "protocol" / f"{self.runner}.jsonl") if self.capture_http else None
+        with httpx.Client(base_url=HOSTS[self.runner], timeout=45.0, follow_redirects=False,
+                          event_hooks=hooks) as client:
             token = self.create_session(client)
             self.stage = "submission.workflow"
             with redirect_stdout(sys.stderr):
@@ -262,11 +266,12 @@ class _HostedExecution:
 
 
 def hosted_run(
-    submission: Submission, runner: str, folder: Path, timeout: int, *, on_stage: StageCallback | None = None
+    submission: Submission, runner: str, folder: Path, timeout: int, *,
+    on_stage: StageCallback | None = None, capture_http: bool = False
 ) -> dict:
     """Create a private hosted session and retain stage-specific failure context."""
     report = on_stage or (lambda _stage, _state, _detail="": None)
-    executor = _HostedExecution(submission, runner, folder, timeout, report)
+    executor = _HostedExecution(submission, runner, folder, timeout, report, capture_http)
     try:
         outcome = executor.execute()
     except (httpx.HTTPError, OSError, ValueError, KeyError) as exc:
@@ -368,6 +373,7 @@ def _one_observation(
     skip_local: bool,
     selected: set[str],
     reporter: StageReporter,
+    capture_http: bool,
 ) -> dict:
     report = reporter.for_instance(instance)
     if instance not in selected:
@@ -392,6 +398,7 @@ def _one_observation(
         folder,
         timeout,
         on_stage=report,
+        capture_http=capture_http,
     )
 
 
@@ -405,6 +412,7 @@ def _observations(
     *,
     remote: bool,
     skip_local: bool,
+    capture_http: bool,
 ) -> dict[str, dict]:
     rows = {}
     for instance in evidence.INSTANCES:
@@ -417,6 +425,7 @@ def _observations(
             skip_local=skip_local,
             selected=selected,
             reporter=reporter,
+            capture_http=capture_http,
         )
         row["environment"] = snapshots[instance]
         row["stage_events"] = reporter.events_for(instance)
@@ -494,6 +503,7 @@ def collect(
     timeout: int,
     instances: tuple[str, ...] | None = None,
     json_events: bool = False,
+    capture_http: bool = False,
 ) -> dict:
     """Run a declared bundle and retain live progress and append-only evidence."""
     selected = _selected_instances(
@@ -521,6 +531,7 @@ def collect(
         reporter,
         remote=remote,
         skip_local=skip_local,
+        capture_http=capture_http,
     )
     actual = {name for name in selected if observations[name].get("collection_status") != "not_run"}
     status = _outcome(observations, actual) if actual else "not_run"
