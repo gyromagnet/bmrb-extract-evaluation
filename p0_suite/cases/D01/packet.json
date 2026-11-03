@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "p0_case": "D01",
+  "target_depsys": "bmrbdep",
+  "workflow": "shifts",
+  "files": [
+    {
+      "name": "assigned_shifts.str",
+      "upload_code": "nm-shi",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/bmrbdep-nmrstar-shifts",
+      "source_name": "assigned_shifts.str",
+      "source_upload_code": "nm-shi",
+      "original_sha256": "e60b4f421870ff3a83ecce82fd6239534b2149e8c9d2493861df36cbd50124f3",
+      "evidence_class": "controlled-synthetic"
+    }
+  ],
+  "blockers": [],
+  "validation": {
+    "manifest": "planned",
+    "source_hashes": "not_checked",
+    "cross_file_semantics": "not_checked",
+    "server": "not_attempted"
+  },
+  "notes": "Manifest-only plan. Native source files not included in this archive.",
+  "required_files": [
+    {
+      "upload_code": "nm-shi",
+      "role": "required workflow input",
+      "minimum": 1
+    }
+  ]
+}

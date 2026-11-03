@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "p0_case": "A07",
+  "target_depsys": "onedep",
+  "workflow": "separated",
+  "files": [
+    {
+      "name": "reference_model.cif",
+      "upload_code": "co-cif",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-amber--nmrview",
+      "source_name": "reference_model.cif",
+      "source_upload_code": "co-cif",
+      "original_sha256": "e7194615925d20ea2eca9edc6b96f1d917ea8bd1ceb24711b4abdd52f0030dd2",
+      "evidence_class": "controlled-synthetic"
+    },
+    {
+      "name": "reference_shifts.str",
+      "upload_code": "nm-shi",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-amber--nmrview",
+      "source_name": "reference_shifts.str",
+      "source_upload_code": "nm-shi",
+      "original_sha256": "5a02ebb3c06847f6caa519fde53a85f5ba8ad2b52745845a3e39cf5b7ee91fc5",
+      "evidence_class": "controlled-synthetic"
+    },
+    {
+      "name": "distance.rst",
+      "upload_code": "nm-res-amb",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-amber--nmrview",
+      "source_name": "distance.rst",
+      "source_upload_code": "nm-res-amb",
+      "original_sha256": "6dc39e7aededc02892680c018a5fc1599cc1732df9ad202828fbe63bd2a3b92c",
+      "evidence_class": "controlled-synthetic"
+    },
+    {
+      "name": "example.xpk",
+      "upload_code": "nm-pea-vie",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-amber--nmrview",
+      "source_name": "example.xpk",
+      "source_upload_code": "nm-pea-any",
+      "original_sha256": "e7a18618f854c17502d712d50cf01d4e0dd16b8e101d55349aa2d08aa2ac412b",
+      "evidence_class": "controlled-synthetic"
+    },
+    {
+      "name": "minimal.prmtop",
+      "upload_code": "nm-aux-amb",
+      "source_packet": "analysis/p0-provisional-sources/A07",
+      "source_name": "minimal.prmtop",
+      "source_upload_code": "nm-aux-amb",
+      "original_sha256": "30ce0219e6c2e85b92d09a43786023b5c4a5efa7733912a216ee5ceb5527688c",
+      "evidence_class": "controlled-synthetic-provisional",
+      "scientific_compatibility": "unverified"
+    }
+  ],
+  "blockers": [
+    "AMBER topology required and must map restraint indices to coordinate atoms",
+    "Provisional companion only: atom/coordinate/assignment compatibility unverified"
+  ],
+  "validation": {
+    "manifest": "planned",
+    "source_hashes": "not_checked",
+    "cross_file_semantics": "not_checked",
+    "server": "not_attempted"
+  },
+  "notes": "Manifest-only plan. Native source files not included in this archive.",
+  "required_files": [
+    {
+      "upload_code": "co-cif",
+      "role": "required workflow input",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-shi",
+      "role": "required workflow input",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-res-amb",
+      "role": "required workflow input",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-aux-amb",
+      "role": "required companion/topology",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-pea-vie",
+      "role": "required workflow input",
+      "minimum": 1
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "p0_case": "A03",
+  "target_depsys": "onedep",
+  "workflow": "accession",
+  "files": [
+    {
+      "name": "reference_model.cif",
+      "upload_code": "co-cif",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-xplor-nih--aria",
+      "source_name": "reference_model.cif",
+      "source_upload_code": "co-cif",
+      "original_sha256": "e7194615925d20ea2eca9edc6b96f1d917ea8bd1ceb24711b4abdd52f0030dd2",
+      "evidence_class": "controlled-synthetic"
+    },
+    {
+      "name": "distance.tbl",
+      "upload_code": "nm-res-xpl",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-xplor-nih--aria",
+      "source_name": "distance.tbl",
+      "source_upload_code": "nm-res-xpl",
+      "original_sha256": "1002bb6bacf6c24fa9bb2a9c627d6d9255dcaf68a6cd8db5ebb3597f00fd0e13",
+      "evidence_class": "controlled-synthetic"
+    }
+  ],
+  "blockers": [
+    "Select and verify a matching real BMRB accession; no shifts file uploaded"
+  ],
+  "validation": {
+    "manifest": "planned",
+    "source_hashes": "not_checked",
+    "cross_file_semantics": "not_checked",
+    "server": "not_attempted"
+  },
+  "notes": "Manifest-only plan. Native source files not included in this archive.",
+  "required_files": [
+    {
+      "upload_code": "co-cif",
+      "role": "required workflow input",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-res-xpl",
+      "role": "required workflow input",
+      "minimum": 1
+    }
+  ],
+  "accession_required": true
+}

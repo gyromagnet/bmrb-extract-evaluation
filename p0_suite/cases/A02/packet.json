@@ -1,0 +1,60 @@
+{
+  "schema_version": 2,
+  "p0_case": "A02",
+  "target_depsys": "onedep",
+  "workflow": "separated",
+  "files": [
+    {
+      "name": "reference_model.pdb",
+      "upload_code": "co-pdb",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-cns--sparky",
+      "source_name": "reference_model.cif",
+      "source_upload_code": "co-cif",
+      "requires_conversion": true
+    },
+    {
+      "name": "reference_shifts.str",
+      "upload_code": "nm-shi",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-cns--sparky",
+      "source_name": "reference_shifts.str",
+      "source_upload_code": "nm-shi",
+      "original_sha256": "5a02ebb3c06847f6caa519fde53a85f5ba8ad2b52745845a3e39cf5b7ee91fc5",
+      "evidence_class": "controlled-synthetic"
+    },
+    {
+      "name": "distance.tbl",
+      "upload_code": "nm-res-cns",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/cross-cns--sparky",
+      "source_name": "distance.tbl",
+      "source_upload_code": "nm-res-cns",
+      "original_sha256": "d0eb12c028f2a75641463e5942489a2456cf26db0f41468d6590d42ae5807415",
+      "evidence_class": "controlled-synthetic"
+    }
+  ],
+  "blockers": [],
+  "validation": {
+    "manifest": "planned",
+    "source_hashes": "not_checked",
+    "cross_file_semantics": "not_checked",
+    "server": "not_attempted",
+    "coordinate_format": "gemmi_identity_roundtrip"
+  },
+  "notes": "Manifest-only plan. Native source files not included in this archive.",
+  "required_files": [
+    {
+      "upload_code": "co-pdb",
+      "role": "required workflow input",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-shi",
+      "role": "required workflow input",
+      "minimum": 1
+    },
+    {
+      "upload_code": "nm-res-cns",
+      "role": "required workflow input",
+      "minimum": 1
+    }
+  ]
+}

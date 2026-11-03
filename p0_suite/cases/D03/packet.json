@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "p0_case": "D03",
+  "target_depsys": "bmrbdep",
+  "workflow": "unified",
+  "files": [
+    {
+      "name": "nef_1_1_minimal.nef",
+      "upload_code": "nm-uni-nef",
+      "source_packet": "analysis/official-packets-xeasy-fixed-v2/bmrbdep-nef11",
+      "source_name": "nef_1_1_minimal.nef",
+      "source_upload_code": "nm-uni-nef",
+      "original_sha256": "5baf719022fc7d52390cbeb56f9df066b000c98c667d15d14830dd3b3f75cebc",
+      "evidence_class": "controlled-synthetic"
+    }
+  ],
+  "blockers": [],
+  "validation": {
+    "manifest": "planned",
+    "source_hashes": "not_checked",
+    "cross_file_semantics": "not_checked",
+    "server": "not_attempted"
+  },
+  "notes": "Manifest-only plan. Native source files not included in this archive.",
+  "required_files": [
+    {
+      "upload_code": "nm-uni-nef",
+      "role": "required workflow input",
+      "minimum": 1
+    }
+  ]
+}

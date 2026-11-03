@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "p0_case": "D02",
+  "target_depsys": "bmrbdep",
+  "workflow": "shifts",
+  "files": [
+    {
+      "name": "TUDOR_4DNOESY_assignedall.proofread.prot",
+      "upload_code": "nm-shi-xea",
+      "local_source": "test_files/scraped/topology/xeasy/TUDOR_4DNOESY_assignedall.proofread.prot",
+      "original_sha256": "1878617904a713a3cb9c32ef5f70cd92038a02f717b3d327f5ab4c818b5a3cab",
+      "evidence_class": "scraped-external"
+    }
+  ],
+  "blockers": [
+    "BMRBdep nm-shi-xea reader acceptance and output semantics not yet validated"
+  ],
+  "validation": {
+    "manifest": "planned",
+    "source_hashes": "verified_at_staging",
+    "cross_file_semantics": "not_checked",
+    "server": "not_attempted"
+  },
+  "notes": "454 parsed, unique XEASY assignment indices; independent reader validation pending.",
+  "required_files": [
+    {
+      "upload_code": "nm-shi-xea",
+      "role": "required workflow input",
+      "minimum": 1
+    }
+  ]
+}
