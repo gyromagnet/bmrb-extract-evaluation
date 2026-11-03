@@ -250,6 +250,7 @@ def _parse_cli() -> tuple[argparse.ArgumentParser, argparse.Namespace]:
     parser.add_argument(
         "--dry-run", action="store_true", help="Validate and display the exact input manifest without running"
     )
+    parser.add_argument("--capture-http", action="store_true", help="Record redacted hosted HTTP request/response trace")
     parser.add_argument("--timeout", type=int, default=900, help="Maximum hosted polling seconds per site")
     return parser, parser.parse_args()
 
@@ -263,6 +264,8 @@ def _check_cli(args: argparse.Namespace, parser: argparse.ArgumentParser) -> Non
         parser.error("Provide a legacy fixture path or --file with --target")
     if not args.file and (args.instances or args.progress_json or args.dry_run):
         parser.error("--instances, --progress-json and --dry-run require --file")
+    if args.capture_http and (not args.file or not args.remote or args.dry_run):
+        parser.error("--capture-http requires explicit --file inputs and --remote")
     if args.dry_run and args.remote:
         parser.error("--dry-run does not submit; omit --remote")
 
@@ -284,6 +287,7 @@ def _dispatch_cli(args: argparse.Namespace) -> dict:
         timeout=args.timeout,
         instances=tuple(args.instances) if args.instances is not None else None,
         json_events=args.progress_json,
+        capture_http=args.capture_http,
     )
 
 
