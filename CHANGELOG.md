@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+### Added
+
+- Stage-wise, **local-only** conversion experiment matrix with immutable
+  source digests and independently auditable per-case packet subsets:
+  standalone shift/model inputs, cross-file baselines, individual peak
+  and restraint additions, and combined synthesis. Execution requires
+  an explicit local target and single case ID.
+- Offline source/coordinate-shift correlation and generated-output
+  qualification report reusing existing source/semantic oracles.
+  Unqualified/ambiguous source mappings and missing outputs remain
+  explicit; the hosted NMR validation API is not a dependency.
+- Hermetic regressions for source tampering, atom/residue mismatches,
+  source-as-output errors, safe planning and local-only execution.
+
 ### Fixed
 
 - Browser runner recognizes the consent-page `Proceed to file upload`
