@@ -1,0 +1,170 @@
+"""Offline browser-smoke contract tests. No Playwright, Docker or hosted I/O."""
+
+from __future__ import annotations
+
+import hashlib
+from typing import TYPE_CHECKING
+
+import pytest
+
+from bmrb_extract_evaluation.browser_smoke import assess
+
+if TYPE_CHECKING:
+    from pathlib import Path
+
+pytestmark = pytest.mark.small
+
+_UPLOAD_NAME = "reference.cif"
+_DATA = b"converted-result"
+
+
+@pytest.fixture
+def upload_case(tmp_path: Path) -> tuple[dict, Path]:
+    folder = tmp_path / "A01"
+    folder.mkdir()
+    (folder / "network.har").write_text('{"log":{"entries":[]}}', encoding="utf-8")
+    (folder / "04_configured.png").write_bytes(b"snapshot")
+    result = {
+        "case": "A01",
+        "target": "onedep",
+        "consent_accepted": True,
+        "session_before_upload": {"status": 200, "body": {"target_depsys": "onedep"}},
+        "files": [{
+            "path": f"files/{_UPLOAD_NAME}",
+            "upload_code": "co-cif",
+            "bytes": 42,
+            "sha256": "a" * 64,
+        }],
+        "server_upload_inventory_after_config": {
+            "status": 200,
+            "body": {"files": [{
+                "ordinal": 1, "original_name": _UPLOAD_NAME,
+                "file_type": "co-cif", "file_size": 42,
+            }]},
+        },
+        "process_enabled": True,
+        "status": "configured_not_submitted",
+        "process_response_count": 0,
+    }
+    return result, folder
+
+
+def _terminal_case(result: dict, folder: Path, *, validation: str, execution: str) -> None:
+    result.update({
+        "status": "terminal_result_captured",
+        "process_response_count": 1,
+        "process_http_status": 202,
+        "progress_terminal": True,
+        "progress_tasks": [{
+            "task": "convert_nmr_data",
+            "status": "completed" if execution == "completed" else "failed",
+            "report_status": validation,
+        }],
+        "progress_task_summary": {
+            "execution_status": execution,
+            "validation_status": validation,
+        },
+        "visible_text": "Conversion finished. Review the results.",
+    })
+    (folder / "05_processing_progress.png").write_bytes(b"progress")
+    (folder / "after_processing.png").write_bytes(b"result")
+
+
+def test_upload_only_matches_real_inventory_field_names(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    report = assess(result, folder, expect="upload")
+    assert report["status"] == "passed"
+    assert report["scientific_verdict"] == "not_assessed"
+
+
+def test_incomplete_inventory_is_not_a_pass(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    result["server_upload_inventory_after_config"]["body"]["files"][0]["file_size"] = 43
+    assert assess(result, folder, expect="upload")["status"] == "inconclusive"
+
+
+def test_duplicate_upload_ordinal_is_not_a_pass(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    inventory = result["server_upload_inventory_after_config"]["body"]["files"]
+    inventory.append(dict(inventory[0]))
+    assert assess(result, folder, expect="upload")["status"] == "inconclusive"
+
+
+def test_upload_only_rejects_unexpected_submission(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    result["process_response_count"] = 1
+    assert assess(result, folder, expect="upload")["status"] == "failed"
+
+
+def test_no_har_means_no_upload_qualification(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    (folder / "network.har").unlink()
+    assert assess(result, folder, expect="upload")["status"] == "inconclusive"
+
+
+def test_success_requires_download_and_visible_ui(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="ok", execution="completed")
+    downloaded = folder / "downloads" / "result.zip"
+    downloaded.parent.mkdir()
+    downloaded.write_bytes(_DATA)
+    result["downloads"] = [{
+        "name": downloaded.name,
+        "sha256": hashlib.sha256(_DATA).hexdigest(),
+        "bytes": len(_DATA),
+    }]
+    report = assess(result, folder, expect="success", visible_phrase="Review the results")
+    assert report["status"] == "passed"
+    assert report["scientific_verdict"] == "not_assessed"
+
+
+def test_success_without_download_stays_inconclusive(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="ok", execution="completed")
+    assert assess(result, folder, expect="success", visible_phrase="Conversion finished")["status"] == "inconclusive"
+
+
+def test_success_with_report_error_fails(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    report = assess(result, folder, expect="success", visible_phrase="Conversion finished")
+    assert report["status"] == "failed"
+
+
+def test_completed_with_validation_error_is_failing_journey(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    report = assess(result, folder, expect="failure", visible_phrase="Review the results")
+    assert report["status"] == "passed"
+    assert report["scientific_verdict"] == "not_assessed"
+
+
+def test_failing_task_is_failing_journey(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="unknown", execution="failed")
+    assert assess(result, folder, expect="failure", visible_phrase="Conversion finished")["status"] == "passed"
+
+
+def test_missing_ui_phrase_never_passes(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    assert assess(result, folder, expect="failure")["status"] == "inconclusive"
+
+
+def test_wrong_ui_phrase_fails(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    assert assess(result, folder, expect="failure", visible_phrase="not-present")["status"] == "failed"
+
+
+def test_pending_tasks_are_not_terminal(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    result["progress_tasks"][0]["status"] = "pending"
+    assert assess(result, folder, expect="failure", visible_phrase="Conversion finished")["status"] == "inconclusive"
+
+
+def test_invalid_expectation_rejected(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    with pytest.raises(ValueError, match="expect must be"):
+        assess(result, folder, expect="scientifically_valid")
