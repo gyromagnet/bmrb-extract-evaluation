@@ -89,6 +89,17 @@ packet-semantics *args:
 negative-xeasy *args:
     DOCKER_DEFAULT_PLATFORM=linux/amd64 uv run python -m bmrb_extract_evaluation.negative_regressions {{args}}
 
+# Local-only, additive file-conversion matrix. Planning does not execute Docker.
+stage-matrix *args:
+    uv run python -m bmrb_extract_evaluation.staged_matrix {{args}}
+
+# Offline source-file, cross-file, and generated-output qualification.
+stage-audit *args:
+    uv run python -m bmrb_extract_evaluation.stage_qualification {{args}}
+
+stage-test:
+    uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_stage_qualification.py tests/test_staged_matrix.py
+
 # Source-format subsets and cross-file geometry; unknown properties prevent qualification.
 packet-source-audit *args:
     uv run python -m bmrb_extract_evaluation.packet_source_audit {{args}}
