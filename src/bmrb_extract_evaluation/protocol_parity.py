@@ -257,11 +257,17 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--har", type=Path, required=True)
     parser.add_argument("--trace", type=Path, required=True)
+    parser.add_argument("--browser-upload-evidence", type=Path)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if not args.har.is_file() or not args.trace.is_file():
         parser.error("Both --har and --trace must refer to existing files")
-    report = compare(read_har(args.har), read_trace(args.trace))
+    browser = read_har(args.har)
+    if args.browser_upload_evidence is not None:
+        from bmrb_extract_evaluation.browser_upload_evidence import apply_upload_evidence
+
+        apply_upload_evidence(browser, args.browser_upload_evidence)
+    report = compare(browser, read_trace(args.trace))
     rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
