@@ -86,9 +86,7 @@ def _qualification_reason(report: dict, tier: str) -> tuple[str, str] | None:
     if not _processing_confirmed(process):
         return "inconclusive", "processing_not_confirmed"
     byte_reason = _byte_reason(unknown, uploads, tier)
-    if byte_reason is not None:
-        return "inconclusive", byte_reason
-    return None
+    return ("inconclusive", byte_reason) if byte_reason is not None else None
 
 
 def assess(report: dict, *, tier: str = "metadata") -> dict:
