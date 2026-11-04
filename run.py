@@ -35,6 +35,9 @@ GROUPS={'co-':'Coordinates','nm-shi':'Assigned chemical shifts','nm-uni':'NMR un
 def now(): return datetime.now(timezone.utc).isoformat()
 def dump(path, obj): path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(obj,indent=2,default=str)+'\n')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def append_jsonl(path, record):
+ with path.open('a',encoding='utf-8') as fp:
+  fp.write(json.dumps(record,sort_keys=True)+chr(10))
 def normalize(s):return ' '.join(s.replace('\xa0',' ').replace('•',' ').split()).lower()
 def group_for(code):
  for prefix,g in GROUPS.items():
@@ -365,8 +368,7 @@ def run_case(browser,args,case,packet):
     fingerprint=json.dumps(projected,sort_keys=True)
     if fingerprint!=previous:
      step('task_transition',tasks=projected)
-     with (folder/'task_states.jsonl').open('a') as f:
-      f.write(json.dumps({'at':now(),'tasks':projected})+chr(10))
+     append_jsonl(folder/'task_states.jsonl',{'at':now(),'tasks':projected})
      previous=fingerprint
      if not progress_ui_captured:
       snapshot(page,folder,'05_processing_progress')
