@@ -102,7 +102,13 @@ def test_har_attachment_and_effective_upload_state(tmp_path):
     assert "secret" not in json.dumps(report)
     assert report["browser_requests"] > report["cli_requests"]
 
-    cli[2]["payload"]["file_type"] = "nm-res-cns"
+    cli[2] = {
+        **cli[2],
+        "payload": {
+            "file_type": "nm-res-cns",
+            "uploads": [{"name": "shifts.str", "size": 10, "sha256": "a" * 64}],
+        },
+    }
     mismatch = compare(browser, cli)
     assert mismatch["status"] == "mismatch"
     assert any(v["field"] == "file_type" for v in mismatch["differences"])
@@ -148,11 +154,11 @@ def test_har_attachment_rejects_path_traversal(tmp_path):
 
 def test_trace_joins_status_without_kind_metadata(tmp_path):
     path = tmp_path / "trace.jsonl"
-    path.write_text("\\n".join(json.dumps(row) for row in [
+    path.write_text("\n".join(json.dumps(row) for row in [
         {"kind": "request", "method": "POST", "path": "/api/process",
          "payload": {}, "query": {}},
         {"kind": "response", "method": "POST", "path": "/api/process", "status": 202},
-    ]) + "\\n")
+    ]) + "\n")
     assert read_trace(path) == [{
         "method": "POST", "path": "/api/process", "query": {},
         "payload": {}, "status": 202
