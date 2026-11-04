@@ -90,9 +90,13 @@ or hosted-vs-extracted-backend certificate.
   request inspection did not expose the three uploaded file payloads.
 - [x] Implement a fail-closed offline browser journey gate and progress/task
   capture in the Playwright runner, separating execution from validation.
-- [ ] Qualify the new smoke gate locally, then obtain one known-positive
-  and one known-negative browser journey with task progress, expected
-  visible UI text, and successfully retrieved positive output.
+- [x] Qualify the smoke gate locally (350 pytest tests passed, one skipped;
+  six runner tests passed; Ruff, ty, architecture and scope passed).
+- [x] Qualify the retained A01 upload-only browser capture using the
+  offline `browser_smoke` upload gate (passed, no unverified requirements).
+- [ ] Obtain one expected-success and one known-negative browser journey
+  with task progress, visible UI text and a downloaded success artifact.
+  A scientifically qualified positive deposition is not yet available.
 - [ ] Verify representative hosted-vs-extracted backend conversion outputs
   under pinned converter and dictionary identities.
 - [ ] Expand protocol fixtures to NEF, NMR-STAR, restraints, and alternate
@@ -280,3 +284,33 @@ compare the saved reports, scientific invariants and resulting artifact
 hashes/semantics. Incomplete identity or scientific evidence remains
 unverified. No complete hosted-versus-extracted certificate is claimed
 by this browser-smoke implementation.
+
+## Smoke qualification evidence: November 4, 2026
+
+On the `verify/browser-smoke` worktree, `just browser-smoke-test`
+passed 25 pytest and six root-runner unit tests; `just check`
+passed 350 tests with one skipped, strict Ruff/ty, architecture and the
+137-requirement scope audit. Overall measured coverage was 75%.
+The independent upload-only capture `p0-upload-integrity-retry/A01`
+passed the `browser_smoke --expect upload` gate with no contradictions
+or unverified fields. This is the **configured UI workflow**, not a
+scientific submission or byte-level proof.
+
+Provisional follow-up candidates from `CORPUS_QUALIFICATION_V9.md`:
+
+- `bmrbdep-nmrstar-shifts` had native `ok` with zero errors and
+  independently preserved shift records in the local v9 campaign. Its
+  source/deposition qualification remains `unverified`. It is an
+  *expected-success browser exercise*, not a scientifically qualified
+  positive deposition.
+- `negative-peak-malformed-xml` had native `error` (two errors) and
+  a failed source audit, offering a bounded malformed-input error
+  exercise. The selected packet and its workflow still require preflight
+  checks before any hosted submission.
+
+Do not assume either result carries over to the deployed converter image.
+Confirm that both packet manifests, target workflows, input file hashes and
+the negative fixture's expected error are suitable before starting
+a live conversion. Run separately if the negative case requires
+`--allow-blocked`, so the success case does not bypass its own guard.
+Neither live case has been run by this qualification.
