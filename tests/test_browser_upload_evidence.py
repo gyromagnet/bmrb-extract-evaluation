@@ -9,6 +9,7 @@ from bmrb_extract_evaluation.browser_upload_evidence import (
     apply_upload_evidence,
     compile_upload_evidence,
     project_upload_request,
+    project_playwright_request,
 )
 from bmrb_extract_evaluation.protocol_parity import compare, normalize
 
@@ -145,3 +146,15 @@ def test_evidence_from_another_har_is_rejected(tmp_path):
     ]}]
     apply_upload_evidence(rows, path, har)
     assert any(row.get("evidence_issue") for row in rows)
+
+
+def test_nonupload_playwright_event_is_ignored():
+    class Request:
+        method = "GET"
+        url = "https://example.org/api/session"
+
+        @property
+        def post_data_buffer(self):
+            raise AssertionError("Must not inspect non-upload request bodies")
+
+    assert project_playwright_request(Request()) is None
