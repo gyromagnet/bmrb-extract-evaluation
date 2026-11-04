@@ -1,5 +1,20 @@
 # Evaluation status
 
+## Current browser/CLI qualification (November 4, 2026)
+
+Upload-only browser A01 is verified for consent, `onedep` target, three
+HTTP 201 uploads, final ordinals and file-type selections; no conversion
+was initiated. Multipart payload hashes are unavailable from Chromium's
+request capture, so strict byte-level equivalence remains inconclusive.
+The browser-smoke work now captures authoritative server task progress,
+records process acceptance separately from validation reports, and adds
+offline upload/success/failure evidence gates with explicit UI-text and
+download assertions. These changes are pending local qualification and
+representative known-positive/negative hosted browser runs. The full
+scientific corpus remains backend-centered; no hosted-vs-extracted
+scientific equivalence is claimed. See
+[docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
+
 The official scope still contains 137 requirements and 66 packet candidates;
 17 selected interactions remain required. Its candidates are **not scientifically
 qualified positive depositions**. The [fixture review](docs/FIXTURE_QUALIFICATION.md)
