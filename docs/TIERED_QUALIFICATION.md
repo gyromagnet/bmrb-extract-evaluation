@@ -668,3 +668,25 @@ Compare `/api/nmr_preview`, `/api/output_statistics`,
 `/api/output_files` and `/api/log?task=convert_nmr_data`
 for that same token. Do not submit production or development
 conversions simply because their health routes pass.
+
+### Source-level validation-display bug candidate (PDBJ-0003)
+
+Additional endpoint isolation confirmed HTTP 500 only for
+`GET /api/nmr_validation`, whereas `nmr_preview` and
+`output_statistics` returned `available=true` and the
+remaining read-only endpoints returned HTTP 200.
+Review of upstream `backend/app/app.py` found a definite
+presentation-code bug: `_nmr_describe` enters its syntax
+error branch for any description containing `Syntax error`,
+then unconditionally indexes `[Syntax error]`. An
+unbracketed description raises `ValueError: substring not found`.
+The observed NMR log has a TOPSPIN syntax-error message
+without that marker, making this a strong causal hypothesis,
+but the **actual deployed traceback and raw report row are
+not yet retained**.
+
+See [PDBJ-0003](findings/PDBJ-0003-nmr-validation-500.md)
+for an upstream patch, tests, and confirmation boundaries.
+The failure should be investigated on the existing PDBj
+session; no additional conversion or full-corpus run is
+required.
