@@ -370,17 +370,23 @@ def run_case(browser,args,case,packet):
    result.get('server_upload_inventory_after_config') or {},
    result['files'],
   )
-  dump(folder/'browser_upload_evidence.json',evidence)
-  result['browser_upload_evidence_status']=evidence['status']
-  result['browser_upload_evidence_issues']=evidence['issues']
   result['finished_at']=now();result['capture_errors']=errors
   try:result['last_url']=page.url
   except Exception:pass
-  dump(folder/'result.json',result)
   try:context.tracing.stop(path=str(folder/'trace.zip'))
   except Exception as exc:
    with (folder/'trace_error.txt').open('w') as fp:fp.write(str(exc))
   context.close()
+  har=folder/'network.har'
+  if har.is_file():
+   evidence['har_sha256']=digest(har)
+  else:
+   evidence['issues'].append('har_unavailable')
+   evidence['status']='inconclusive'
+  dump(folder/'browser_upload_evidence.json',evidence)
+  result['browser_upload_evidence_status']=evidence['status']
+  result['browser_upload_evidence_issues']=evidence['issues']
+  dump(folder/'result.json',result)
  return result
 
 def main():
