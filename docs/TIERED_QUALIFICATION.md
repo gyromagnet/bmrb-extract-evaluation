@@ -139,7 +139,7 @@ just protocol-gate analysis/protocol-comparison-with-bytes.json bytes
 ```
 
 Do not apply the new evidence file to an unrelated or older HAR. The
-byte-aware comparator checks the evidence's ordinal/type inventory against
-the HAR; deliberately mismatched or incomplete evidence remains
+byte-aware comparator checks the evidence's ordinal/type/name inventory and
+final HAR SHA-256 against the selected HAR; deliberately mismatched or incomplete evidence remains
 inconclusive. Full provenance requires retaining the paired trace, HAR,
 packet identity, and per-case evidence together.
