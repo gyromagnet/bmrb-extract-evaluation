@@ -38,6 +38,8 @@ def project_upload_request(method: str, url: str, content_type: str, body: bytes
 
 def project_playwright_request(request: object) -> dict | None:
     """Extract network-boundary evidence; never retain the raw request body."""
+    if request.method != "POST" or urlsplit(request.url).path != "/api/upload":
+        return None
     try:
         return project_upload_request(
             request.method,
