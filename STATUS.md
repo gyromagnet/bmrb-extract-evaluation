@@ -1,5 +1,36 @@
 # Evaluation status
 
+## Local staged file/conversion qualification (November 4, 2026)
+
+A new **local-only** workflow targets the next scientific questions
+without depending on the broken hosted NMR validation presentation
+endpoint. `staged_matrix.py` plans bounded single-file and
+minimum-support conversion experiments, then incremental
+coordinate/shifts + restraint/peak/topology additions and full
+synthesis; it materializes packet subsets with the parent manifest
+hash and never submits remotely. Docker execution requires
+`--execute --allow-local-execution --only eNN`, and only explicit
+local profiles are accepted.
+
+`stage_qualification.py` separates independent per-file source
+checks, source coordinate/restraint consistency, explicit
+chemical-shift/coordinate atom correspondence, and generated
+output preservation using the existing semantic checker. Missing
+hydrogens or undefined chain/assembly mappings remain unverified
+for ordinary source packets; generated synthetic reference atoms
+may be checked strictly. Unsupported peak-to-shift assignment
+semantics do not receive a false pass. The source-vs-output
+stage requires real generated files and may bind them to retained
+attempt artifacts; original source files are rejected as
+purported outputs.
+
+See [STAGED_FILE_CONVERSION_QUALIFICATION.md](docs/STAGED_FILE_CONVERSION_QUALIFICATION.md)
+for the staged tests, CLI commands, baseline/addition comparisons
+and stopping criteria. The new modules and hermetic regression tests
+have been committed but **have not yet been qualified by the
+user's local Ruff/ty/pytest check or a Docker conversion**.
+No positive scientific deposition is claimed.
+
 ## Isolated PDBj NMR validation API failure (November 4, 2026)
 
 The existing negative session returns HTTP **500** from
