@@ -173,7 +173,10 @@ def apply_upload_evidence(rows: list[dict], evidence_path: Path, har_path: Path)
     har_sha256 = hashlib.sha256(har_path.read_bytes()).hexdigest()
     inventory = _preprocess_inventory(rows)
     uploads = data.get("uploads")
-    captured = _checked_captures(inventory, uploads) if isinstance(inventory, list) and isinstance(uploads, list) else None
+    if not isinstance(inventory, list) or not isinstance(uploads, list):
+        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
+        return
+    captured = _checked_captures(inventory, uploads)
     if data.get("status") != "complete" or data.get("issues") or data.get("har_sha256") != har_sha256 or captured is None:
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
