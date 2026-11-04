@@ -183,6 +183,7 @@ def test_nonupload_playwright_event_is_ignored():
     class Request:
         method = "GET"
         url = "https://example.org/api/session"
+
         def __init__(self) -> None:
             self.headers: dict[str, str] = {}
 
