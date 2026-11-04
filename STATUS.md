@@ -1,5 +1,20 @@
 # Evaluation status
 
+## Negative browser validation and UI qualification (November 4, 2026)
+
+The retry of `negative-peak-malformed-xml` completed both hosted
+conversion tasks with NMR validation `error` (three reported errors).
+The server persisted all four expected file types, including
+`nm-pea-any`. The log describes a malformed peak-list syntax
+error under TOPSPIN auto-detection and separate restraint errors.
+Yet `/api/progress` still returned `done=false`, the session
+reported `failed`, and the final browser screenshot remained in
+`Processing… / Working…`. Therefore browser **error-journey**
+qualification is still inconclusive. The runner and offline gate
+now require explicit server completion and a settled UI; these
+new changes await local verification. See
+[docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
+
 ## Hosted browser conversion regression (November 4, 2026)
 
 The first expected-success browser submission for `bmrbdep-nmrstar-shifts`
