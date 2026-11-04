@@ -13,6 +13,8 @@ from collections.abc import Callable
 from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
+from bmrb_extract_evaluation.protocol_effective import compare_effective
+
 VOLATILE = {"token", "session", "session_id", "conversion_id", "csrf", "csrf_token",
             "cookie", "authorization", "set-cookie", "timestamp", "created_at", "updated_at", "secret", "secret_key", "password", "api_key", "access_key", "refresh_token"}
 IGNORED_ENDPOINTS = {"/api/progress", "/api/download", "/api/versions"}
@@ -105,58 +107,115 @@ def httpx_hooks(output: Path) -> dict[str, list[Callable[..., None]]]:
     return {"request": [request_hook], "response": [response_hook]}
 
 
+def _attached_bytes(har_path: Path, reference: object) -> bytes | None:
+    """Read a Playwright HAR attachment without permitting path traversal."""
+    if not isinstance(reference, str) or not reference:
+        return None
+    root = har_path.resolve().parent
+    candidate = (root / reference).resolve()
+    if not candidate.is_relative_to(root) or not candidate.is_file():
+        return None
+    return candidate.read_bytes()
+
+
+def _safe_json(body: bytes | None) -> object:
+    if body is None:
+        return None
+    try:
+        return json.loads(body)
+    except (UnicodeDecodeError, ValueError):
+        return None
+
+
+def _har_body(path: Path, data: dict) -> bytes | None:
+    attachment = _attached_bytes(path, data.get("_file"))
+    if attachment is not None:
+        return attachment
+    text = data.get("text")
+    return text.encode("utf-8") if isinstance(text, str) and text else None
+
+
+def _inventory(raw: object) -> list[dict] | None:
+    if not isinstance(raw, dict) or not isinstance(raw.get("files"), list):
+        return None
+    entries = []
+    for item in raw["files"]:
+        if not isinstance(item, dict):
+            continue
+        entries.append({key: item[key] for key in (
+            "ordinal", "file_type", "name", "size", "sha256"
+        ) if key in item})
+    return entries
+
+
 def read_har(path: Path) -> list[dict]:
+    """Read HAR and content attachments; only project safe field subsets."""
     data = json.loads(path.read_text(encoding="utf-8"))
     rows = []
     for entry in data["log"]["entries"]:
         request = entry["request"]
         url = request["url"]
-        if not urlsplit(url).path.startswith("/api/"):
+        endpoint = urlsplit(url).path
+        if not endpoint.startswith("/api/"):
             continue
+        method = request["method"]
         post = request.get("postData") or {}
         mime = post.get("mimeType", "")
-        if "text" in post:
-            body = post["text"].encode("utf-8")
-            record = normalize(request["method"], url, mime, body)
-        elif "params" in post:
-            fields = {}
-            uploads = []
-            for p in post["params"]:
-                if "fileName" in p:
-                    uploads.append({"field": p["name"], "name": Path(p["fileName"]).name})
-                else:
-                    fields[p["name"]] = p.get("value", "")
-            if uploads:
-                fields["uploads"] = uploads
-            record = {"method": request["method"].upper(), "path": urlsplit(url).path,
-                      "query": clean(dict(parse_qsl(urlsplit(url).query))),
-                      "payload": clean(fields)}
+        body = _har_body(path, post)
+        if body is not None:
+            record = normalize(method, url, mime, body)
         else:
-            record = normalize(request["method"], url)
+            record = normalize(method, url)
+            # An absent POST/PATCH body cannot establish semantic equality.
+            if method in {"POST", "PATCH", "PUT"}:
+                record["body_unavailable"] = True
+        response = entry.get("response") or {}
+        record["status"] = response.get("status")
+        if method == "GET" and endpoint in {"/api/upload_files", "/api/session"}:
+            raw = _safe_json(_har_body(path, response.get("content") or {}))
+            if endpoint == "/api/upload_files":
+                inventory = _inventory(raw)
+                if inventory is not None:
+                    record["inventory"] = inventory
+            elif isinstance(raw, dict):
+                target = raw.get("target_depsys")
+                if isinstance(target, str):
+                    record["session_target"] = target
         rows.append(record)
     return rows
 
 
 def read_trace(path: Path) -> list[dict]:
-    return [row for line in path.read_text(encoding="utf-8").splitlines()
-            if (row := json.loads(line)).get("kind") == "request"]
-
-
-def significant(rows: list[dict]) -> list[dict]:
-    """Exclude repeated progress/download polling, retaining workflow requests."""
-    return [row for row in rows if row["path"] in PROCESS_ENDPOINTS]
+    """Join response statuses to requests without retaining arbitrary fields."""
+    rows: list[dict] = []
+    pending: list[dict] = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        raw = json.loads(line)
+        if raw.get("kind") == "request":
+            item = {
+                "method": raw["method"],
+                "path": raw["path"],
+                "query": clean(raw.get("query") or {}),
+                "payload": clean(raw.get("payload") or {}),
+            }
+            rows.append(item)
+            pending.append(item)
+        elif raw.get("kind") == "response":
+            match = next(
+                (item for item in pending
+                 if item["method"] == raw.get("method")
+                 and item["path"] == raw.get("path")),
+                None,
+            )
+            if match is not None:
+                match["status"] = raw.get("status")
+                pending.remove(match)
+    return rows
 
 
 def compare(browser: list[dict], cli: list[dict]) -> dict:
-    a, b = significant(browser), significant(cli)
-    differences = []
-    for i in range(max(len(a), len(b))):
-        left = a[i] if i < len(a) else None
-        right = b[i] if i < len(b) else None
-        if left != right:
-            differences.append({"index": i, "browser": left, "cli": right})
-    return {"equivalent": not differences, "browser_requests": len(a),
-            "cli_requests": len(b), "differences": differences}
+    """Compare effective upload state; mark missing evidence inconclusive."""
+    return compare_effective(browser, cli)
 
 
 def main() -> int:
@@ -165,13 +224,15 @@ def main() -> int:
     parser.add_argument("--trace", type=Path, required=True)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
+    if not args.har.is_file() or not args.trace.is_file():
+        parser.error("Both --har and --trace must refer to existing files")
     report = compare(read_har(args.har), read_trace(args.trace))
     rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(rendered, encoding="utf-8")
     print(rendered, end="")
-    return 0 if report["equivalent"] else 1
+    return {"equivalent": 0, "inconclusive": 2, "mismatch": 1}[report["status"]]
 
 
 if __name__ == "__main__":
