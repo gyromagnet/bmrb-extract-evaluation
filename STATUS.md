@@ -1,5 +1,18 @@
 # Evaluation status
 
+## Hosted browser conversion regression (November 4, 2026)
+
+The first expected-success browser submission for `bmrbdep-nmrstar-shifts`
+reached PDBj processing (HTTP 202) but failed in deployed
+`BmrbAnnTasks.perform` on the absent
+`Experimental_data_reported` column. The local fork previously repaired
+this exact failing code path; the deployed converter's source identity
+remains unverified. The intended success smoke therefore **failed**;
+the negative candidate has **not** been submitted. See
+[findings/PDBJ-0002-bmrb-ann-missing-column.md](docs/findings/PDBJ-0002-bmrb-ann-missing-column.md).
+Task JSONL framing and download router-link handling were also fixed in
+the browser runner and await local retesting.
+
 ## Current browser/CLI qualification (November 4, 2026)
 
 Upload-only browser A01 is verified for consent, `onedep` target, three
