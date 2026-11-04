@@ -210,12 +210,22 @@ dictionary-based scientific correctness. Missing evidence remains
 The gate reads retained local files only and never contacts the server.
 
 After local qualification, first assess the existing *upload-only*
-capture (no new submission):
+capture (no new submission). Generated `analysis/` data is often ignored
+by Git and is not copied into new worktrees. Locate the actual capture
+before passing its case folder:
 
 ```sh
 just browser-smoke-test
-just browser-smoke-check analysis/p0-upload-integrity-retry/A01 upload
+find ~/code/bmrb-extract -type f \
+  -path '*/p0-upload-integrity-retry/A01/result.json' -print
 ```
+
+Run `just browser-smoke-check` on the parent directory of a returned
+`result.json` path, or invoke
+`uv run python -m bmrb_extract_evaluation.browser_smoke` with that
+directory and `--expect upload`. Do not use the literal placeholder
+`/absolute/path/to/...`; an absent capture is an input error, not a
+browser test result.
 
 For a representative **new** success/failure smoke, use verified
 known-positive and known-negative packets. **A01 is not a known
