@@ -130,3 +130,11 @@ protocol-gate comparison tier="metadata":
 # Exercise protocol normalization, effective-state matching, and qualification gates.
 protocol-qualification-test:
     uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_protocol_parity.py tests/test_protocol_gate.py
+
+# Compare with independently observed browser multipart digests from run.py.
+# No HTTP calls; an absent/incomplete capture must not certify byte parity.
+protocol-compare-with-bytes har trace browser_evidence output="analysis/protocol-comparison-bytes.json":
+    uv run python -m bmrb_extract_evaluation.protocol_parity --har "{{har}}" --trace "{{trace}}" --browser-upload-evidence "{{browser_evidence}}" --output "{{output}}"
+
+browser-upload-test:
+    uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_browser_upload_evidence.py
