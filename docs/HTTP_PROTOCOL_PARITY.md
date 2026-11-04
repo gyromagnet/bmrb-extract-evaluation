@@ -1,12 +1,10 @@
 # Hosted HTTP protocol parity
 
-The hosted CLI adapter and the browser both use BMRB Extract HTTP endpoints.
-The extracted local backend runs Docker converters directly and **does not**
-produce equivalent HTTP traffic. Use a hosted CLI instance for protocol tests.
+Compare **effective backend submission state**, not positional HTTP requests.
+The hosted CLI adapter and browser both call BMRB Extract HTTP endpoints.
+Local Docker conversion does not send equivalent HTTP traffic.
 
-## Capture a CLI submission
-
-From the evaluation repository root, with an existing P0 packet:
+## Record hosted CLI traffic
 
 ```sh
 BMRB_EXTRACT_ALLOW_REMOTE=1 uv run bmrb-evaluate \
@@ -17,41 +15,54 @@ BMRB_EXTRACT_ALLOW_REMOTE=1 uv run bmrb-evaluate \
   --capture-http --out analysis/protocol-cli/A01 --progress-json
 ```
 
-Find the trace at `analysis/protocol-cli/A01/attempts/<attempt-id>/protocol/pdbj.jsonl`.
-Each run creates a new attempt; the HTTP recorder is opt-in and records
-only normalized request fields and response status codes.
+**Do not repeat this remote submission merely to compare the evidence.**
+The CLI already produced a trace for A01 at:
 
-Capture the browser using the existing Playwright P0 runner against the
-**same** site and the **same** packet bytes. Its HAR is typically
-`<browser-output>/A01/network.har`; inspect the actual output layout.
+`analysis/protocol-cli/A01/attempts/c1506d3f-e426-4fe6-a445-a96b51f4573b/protocol/hosted.jsonl`
 
-Compare:
+The filename is `hosted.jsonl`, **not** `pdbj.jsonl`, because the PDBj
+instance maps internally to the `hosted` runner.
+
+## Compare existing A01 evidence offline
 
 ```sh
-just protocol-compare /path/to/network.har \
-  /path/to/pdbj.jsonl analysis/protocol-comparison.json
+just protocol-compare \
+  analysis/p0-sidebar-test/A01/network.har \
+  analysis/protocol-cli/A01/attempts/c1506d3f-e426-4fe6-a445-a96b51f4573b/protocol/hosted.jsonl \
+  analysis/protocol-comparison-A01.json
 just protocol-test
 ```
 
-The comparison exits nonzero on differences and emits a JSON report.
+Run from the evaluation repository root. The comparison does not contact
+the backend or create a new session.
 
-## Interpretation and limitations
+Exit codes: **0** means proven equivalent across all tracked dimensions;
+**1** indicates a material mismatch; **2** indicates incomplete evidence
+without a demonstrated mismatch.
 
-- Session IDs, tokens, cookies, timestamps, multipart boundaries and repeated
-  progress/download polls are excluded. Request ordering, workflow settings,
-  upload types and upload digests remain material.
-- The HAR adapter reads inline `postData.text` or `postData.params`.
-  **Playwright HAR attachments stored separately are not yet decoded.**
-  Missing multipart content can therefore yield an inconclusive mismatch.
-  Do not classify such a mismatch as a verified protocol defect.
-- The comparison is deliberately strict for endpoint order and field values.
-  Browser-only consent or inventory requests may appear as differences and
-  require explicit classification before changing the baseline.
-- Only response status codes are captured by the CLI hook. Scientific output
-  comparison and offline replay of server responses are separate tasks.
-- HTTP traces omit common token/cookie fields, but **raw HAR files, existing
-  hosted session evidence, and filenames may still be sensitive**. Do not
-  publish these artifacts without review.
-- The recorder does not submit anything unless `--remote` and
-  `BMRB_EXTRACT_ALLOW_REMOTE=1` are both explicitly set.
-- The tests use `httpx.MockTransport` and require neither Docker nor network.
+## Evidence model
+
+- Browser HAR `postData._file` and response `content._file` are resolved
+  relative to the HAR directory. Paths escaping that directory are rejected.
+- The browser's latest **pre-processing** `GET /api/upload_files`
+  response supplies final ordinal/file-type assignments. Subsequent type
+  updates from `PATCH /api/upload` also apply. CLI upload types are read
+  directly from `POST /api/upload`.
+- Browser refresh/polling requests do not affect the effective-state
+  comparison. Conversion initiation counts and response statuses are checked.
+- File hashes and sizes are compared only where evidence exists.
+  Missing browser multipart request bodies are **unknown**, never assumed
+  empty or equal. The A01 browser HAR lacks the three original upload bodies.
+- Workflow target is compared when visible; if the browser's session target
+  cannot be recovered, the result remains inconclusive.
+- The A01 browser inventory establishes final types `co-cif`, `nm-shi`,
+  `nm-res-cya` for ordinals 1–3; this matches the CLI type sequence,
+  but does not prove byte-level equality.
+- Scientific conversion/validation equivalence remains a separate test.
+
+Both the HAR and private session evidence may contain credentials. Never
+publish raw HAR attachments. Reports deliberately project a restricted set
+of fields, excluding session tokens and cookies.
+
+The offline tests use `httpx.MockTransport`; they require neither Docker
+nor a hosted submission.
