@@ -164,6 +164,21 @@ def get_api(page,path):
    return {status:r.status,body};}''',path)
  except Exception as exc:return {'error':str(exc)}
 
+def server_conversion_done(body, tasks):
+ """Require both terminal tasks and the server's explicit done flag."""
+ return isinstance(body,dict) and body.get('done') is True and tasks_terminal(tasks)
+
+def wait_for_terminal_ui(page, seconds=15):
+ """Wait for the foreground working indicator to disappear."""
+ deadline=time.monotonic()+seconds
+ while time.monotonic()<deadline:
+  try:
+   if not page.get_by_text('Working…',exact=True).is_visible():return True
+  except Exception:
+   pass
+  page.wait_for_timeout(500)
+ return False
+
 def upload_navigation_candidates(page):
  """Return visible exact-text navigation controls and their geometry for diagnostics."""
  candidates=page.evaluate("""() => [...document.querySelectorAll('a, button, [role="menuitem"], [role="link"], li, span, div')]
@@ -358,6 +373,7 @@ def run_case(browser,args,case,packet):
   deadline=time.monotonic()+args.process_timeout
   previous=None
   progress_ui_captured=False
+  terminal_seen_at=None
   result['progress_poll_count']=0
   while time.monotonic()<deadline:
    progress=get_api(page,'/api/progress')
@@ -383,14 +399,31 @@ def run_case(browser,args,case,packet):
       progress_ui_captured=(folder/'05_processing_progress.png').is_file()
       result['progress_ui_checkpoint']=progress_ui_captured
     if tasks_terminal(tasks):
-     result['progress_terminal']=True
-     result['progress_done']=bool(body.get('done'))
+     result['terminal_tasks_observed']=True
+     result['progress_done']=body.get('done') is True
      result['terminal_state']=result['progress_task_summary']['execution_status']
-     break
+     if server_conversion_done(body,tasks):
+      result['progress_terminal']=True
+      break
+     if terminal_seen_at is None:
+      terminal_seen_at=time.monotonic()
+      step('terminal_tasks_waiting_for_server_done')
+     elif time.monotonic()-terminal_seen_at>=30:
+      result['terminal_tasks_without_server_done']=True
+      step('terminal_tasks_no_server_done_after_grace')
+      break
    elif progress.get('error') or progress.get('status') not in (200,None):
     step('progress_poll_unavailable',http_status=progress.get('status'))
    page.wait_for_timeout(1500)
   else:result['timed_out_waiting_for_terminal_state']=True
+  result['terminal_ui_settled']=(
+   wait_for_terminal_ui(page) if result.get('progress_terminal') else False
+  )
+  step('terminal_ui_settle',settled=result['terminal_ui_settled'],
+       server_done=result.get('progress_done'),
+       tasks_terminal=result.get('terminal_tasks_observed'))
+  if result.get('progress_terminal'):
+   snapshot(page,folder,'06_terminal_ui')
   result['last_session']=get_api(page,'/api/session')
   result['final_url']=page.url
   result['visible_text']=page.locator('body').inner_text()[:50000]
@@ -402,7 +435,7 @@ def run_case(browser,args,case,packet):
    try:
     with page.expect_download(timeout=10000):a.click(timeout=7000)
    except Exception as exc:errors.append('download link: '+str(exc))
-  result['status']='terminal_result_captured' if result.get('terminal_state') else 'submitted_pending_or_unknown'
+  result['status']='terminal_result_captured' if result.get('progress_terminal') and result.get('terminal_ui_settled') else 'submitted_pending_or_unknown'
  except Exception as exc:
   result['status']='automation_error';result['error']=str(exc);result['traceback']=traceback.format_exc()
   step('automation_error',error=str(exc))
