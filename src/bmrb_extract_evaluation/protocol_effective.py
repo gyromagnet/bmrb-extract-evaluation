@@ -5,7 +5,8 @@ never appear in output.
 """
 from __future__ import annotations
 
-from typing import Any
+_SUCCESS_MIN = 200
+_SUCCESS_MAX = 300
 
 _UPLOAD_FIELDS = ("name", "size", "sha256")
 
@@ -15,7 +16,7 @@ def _uploads(rows: list[dict], *, browser: bool) -> list[dict]:
     for row in rows:
         if row.get("path") != "/api/upload" or row.get("method") != "POST":
             continue
-        if row.get("status") is not None and not 200 <= row["status"] < 300:
+        if row.get("status") is not None and not _SUCCESS_MIN <= row["status"] < _SUCCESS_MAX:
             continue
         upload = (row.get("payload") or {}).get("uploads") or []
         info = upload[0] if upload else {}
@@ -82,7 +83,7 @@ def _process(rows: list[dict]) -> dict:
     return {"submitted": bool(attempts), "count": len(attempts), "http_status": status}
 
 
-def compare_effective(browser: list[dict], cli: list[dict]) -> dict[str, Any]:
+def compare_effective(browser: list[dict], cli: list[dict]) -> dict:
     """Return a three-state determination; never infer missing upload bytes."""
     a = _uploads(browser, browser=True)
     b = _uploads(cli, browser=False)
@@ -118,7 +119,7 @@ def compare_effective(browser: list[dict], cli: list[dict]) -> dict[str, Any]:
     for side, value in (("browser", ap), ("cli", bp)):
         if value["submitted"] and value["http_status"] is None:
             unknown.append(f"{side}.process_http_status")
-        elif value["submitted"] and not 200 <= value["http_status"] < 300:
+        elif value["submitted"] and not _SUCCESS_MIN <= value["http_status"] < _SUCCESS_MAX:
             differences.append({"field": f"{side}.process_http_status",
                                 "status": value["http_status"]})
     if not a and not b:
