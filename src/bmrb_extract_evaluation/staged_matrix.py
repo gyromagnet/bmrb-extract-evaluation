@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import shutil
 from pathlib import Path
 from typing import Any
 
@@ -124,6 +125,48 @@ def build_matrix(packet: Path) -> dict[str, Any]:
     }
 
 
+
+def materialize_case_packets(packet: Path, matrix: dict[str, Any], output: Path) -> None:
+    """Copy immutable input subsets for independent source/output auditing."""
+    source_manifest = json.loads((packet / "packet.json").read_text(encoding="utf-8"))
+    by_path = {
+        str((packet / item["path"]).resolve()): item
+        for item in source_manifest["files"]
+    }
+    for experiment in matrix["experiments"]:
+        case_root = output / "packets" / experiment["id"]
+        case_root.mkdir(parents=True, exist_ok=True)
+        selected = []
+        for declared in experiment["input_paths"]:
+            item = by_path.get(declared["path"])
+            if item is None or item["purpose"] != declared["purpose"]:
+                msg = "Experiment includes source outside its parent packet"
+                raise ValueError(msg)
+            source = (packet / item["path"]).resolve()
+            target = (case_root / item["path"]).resolve()
+            if not target.is_relative_to(case_root.resolve()):
+                msg = "Unsafe materialized case path"
+                raise ValueError(msg)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, target)
+            digest = hashlib.sha256(target.read_bytes()).hexdigest()
+            if digest != item["sha256"]:
+                msg = "Materialized source differs from original packet"
+                raise ValueError(msg)
+            selected.append(item)
+        subset = {
+            **source_manifest,
+            "packet_id": str(source_manifest.get("packet_id", packet.name)) + "-" + experiment["id"],
+            "target_depsys": experiment["target"],
+            "files": selected,
+            "parent_packet_manifest_sha256": matrix["manifest_sha256"],
+            "stage": experiment["phase"],
+        }
+        (case_root / "packet.json").write_text(
+            json.dumps(subset, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+        )
+
+
 def run_local_case(
     packet: Path, experiment: dict[str, Any], output: Path, *,
     instance: str,
@@ -180,6 +223,7 @@ def main() -> int:
     matrix = build_matrix(args.packet)
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "matrix.json").write_text(json.dumps(matrix, indent=2) + "\n", encoding="utf-8")
+    materialize_case_packets(args.packet, matrix, args.out)
     if args.execute:
         matching = [row for row in matrix["experiments"] if row["id"] == args.only]
         if len(matching) != 1:
