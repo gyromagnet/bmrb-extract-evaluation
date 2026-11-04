@@ -25,9 +25,9 @@ from bmrb_extract_evaluation.packet_semantics import (
 from bmrb_extract_evaluation.packet_source_audit import audit_packet
 
 
-def _coordinate_atoms(paths: list[Path]) -> tuple[dict[tuple[str, str, str, str], set[str]], int]:
+def _coordinate_atoms(paths: list[Path]) -> tuple[dict[tuple[str, str, str, str], list[str]], int]:
     """Require explicit CIF label identities; do not infer an auth-to-label map."""
-    by_identity: dict[tuple[str, str, str, str], set[str]] = defaultdict(set)
+    by_identity: dict[tuple[str, str, str, str], list[str]] = defaultdict(list)
     incomplete = 0
     for table in _tables(paths):
         if table.category != "atom_site":
@@ -41,7 +41,7 @@ def _coordinate_atoms(paths: list[Path]) -> tuple[dict[tuple[str, str, str, str]
             if None in (entity, seq, comp, atom, asym):
                 incomplete += 1
                 continue
-            by_identity[(str(entity), str(seq), str(comp).upper(), str(atom).upper())].add(str(asym))
+            by_identity[(str(entity), str(seq), str(comp).upper(), str(atom).upper())].append(str(asym))
     return dict(by_identity), incomplete
 
 
@@ -97,7 +97,7 @@ def correlate_shifts_to_coordinates(packet: Path, manifest: dict[str, Any]) -> d
     if unlabeled_coords or unlabeled_shifts:
         unverified.append("Some atom identities lack the required label/entity/sequence fields")
     if ambiguous:
-        unverified.append("Entity/sequence/atom keys span multiple coordinate chains")
+        unverified.append("Entity/sequence/atom keys have multiple coordinate occurrences or chains")
     if absent:
         issue = f"{absent} shift assignments lack a matching explicit coordinate atom identity"
         if strict:
