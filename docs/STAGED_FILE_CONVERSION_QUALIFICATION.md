@@ -159,7 +159,30 @@ will leave missing output categories unverified. Check its
 
 For additive experiments, compare each result with its
 matrix `parent` using atom/residue/shift/peak/restraint
-multisets, not only aggregate record totals. In particular:
+multisets, not only aggregate record totals. A first implemented
+delta oracle compares all source-declared `Atom_chem_shift`
+fields and duplicate multiplicities between **two actual
+generated NMR-STAR outputs**, retaining precision changes and
+renumbered/changed records explicitly:
+
+```bash
+just stage-audit \
+  --packet analysis/staged-peak-xeasy/packets/e05 \
+  --baseline /absolute/path/to/e03/generated_nmr.str \
+  --converted /absolute/path/to/e05/generated_nmr.str \
+  --evidence analysis/staged-peak-xeasy/e05
+```
+
+This produces `additive_shift_preservation` with both
+SHA-256 digests and the independent comparison status
+(`preserved`, `normalized`, `needs_review`,
+`unaccounted`, or `inconclusive`). A changed row identifier
+may require an explicit mapping rather than proving scientific
+corruption; do not suppress those differences. The two
+output paths are not provenance-qualified by the delta alone:
+verify each against its **own** retained attempt artifact ledger.
+
+In particular:
 
 - Adding restraints must not silently delete, alter or duplicate
   unrelated chemical-shift records.
