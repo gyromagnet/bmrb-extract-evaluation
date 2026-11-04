@@ -27,7 +27,7 @@ typecheck:
     uv run ty check src tests
 
 test *args:
-    uv run pytest {{args}}
+    uv run --group dev --with 'pytest>=9' python -m pytest {{args}}
 
 architecture:
     uv run python -m bmrb_extract_evaluation.architecture
@@ -120,4 +120,4 @@ protocol-compare har trace output="analysis/protocol-comparison.json":
     uv run python -m bmrb_extract_evaluation.protocol_parity --har "{{har}}" --trace "{{trace}}" --output "{{output}}"
 
 protocol-test:
-    uv run pytest -q tests/test_protocol_parity.py
+    uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_protocol_parity.py
