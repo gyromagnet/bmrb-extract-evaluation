@@ -232,6 +232,13 @@ uv run --with playwright python run.py \
   --submit --headless
 ```
 
+A deliberately invalid negative packet may be excluded by the
+runner's scientific-blocker preflight. Only for the explicit negative
+smoke experiment, `--allow-blocked` can bypass that *submission*
+guard; it must not be used to reclassify the fixture as a scientific
+positive. Each case still requires source-file hash verification and
+a valid upload workflow.
+
 Then inspect the retained `05_processing_progress.json` and
 `after_processing.html` in each case. Supply **actual, verified**
 UI phrases, not guessed labels:
