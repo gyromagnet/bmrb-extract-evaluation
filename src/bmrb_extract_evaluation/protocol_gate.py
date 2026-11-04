@@ -15,58 +15,104 @@ _PROCESS_ACCEPTED = 202
 _BYTE_GAP = re.compile(r"^upload_[1-9][0-9]*\.(?:sha256|size)$")
 
 
+def _report_fields(report: dict) -> tuple | None:
+    """Return required report components, or signal missing structure."""
+    fields = (
+        ("differences", list),
+        ("unverified", list),
+        ("uploads", dict),
+        ("process", dict),
+        ("target_depsys", dict),
+    )
+    if any(not isinstance(report.get(name), kind) for name, kind in fields):
+        return None
+    return tuple(report[name] for name, _kind in fields)
+
+
+def _upload_reason(uploads: dict) -> str | None:
+    browser = uploads.get("browser")
+    cli = uploads.get("cli")
+    if not isinstance(browser, list) or not isinstance(cli, list) or not browser or len(browser) != len(cli):
+        return "upload_inventory_missing_or_unbalanced"
+    for left, right in zip(browser, cli, strict=True):
+        if not isinstance(left, dict) or not isinstance(right, dict):
+            return "malformed_upload"
+        if (
+            left.get("ordinal") != right.get("ordinal")
+            or not left.get("file_type")
+            or left["file_type"] != right.get("file_type")
+        ):
+            return "file_assignment_unverified"
+    return None
+
+
+def _processing_confirmed(process: dict) -> bool:
+    """Require exactly one accepted processing request on both sides."""
+    return all(
+        isinstance(item := process.get(side), dict)
+        and item.get("submitted") is True
+        and item.get("count") == 1
+        and item.get("http_status") == _PROCESS_ACCEPTED
+        for side in ("browser", "cli")
+    )
+
+
+def _byte_reason(unknown: list, uploads: dict, tier: str) -> str | None:
+    if any(not isinstance(item, str) or _BYTE_GAP.fullmatch(item) is None for item in unknown):
+        return "unresolved_nonbyte_evidence"
+    if tier != "bytes":
+        return None
+    if unknown:
+        return "upload_bytes_unverified"
+    for left, right in zip(uploads["browser"], uploads["cli"], strict=True):
+        for key in ("sha256", "size"):
+            if left.get(key) is None or left[key] != right.get(key):
+                return "upload_bytes_unverified"
+    return None
+
+
+def _qualification_reason(report: dict, tier: str) -> tuple[str, str] | None:
+    fields = _report_fields(report)
+    if fields is None:
+        return "inconclusive", "incomplete_report"
+    differences, unknown, uploads, process, target = fields
+    if differences:
+        return "failed", "semantic_differences"
+    upload_reason = _upload_reason(uploads)
+    if upload_reason is not None:
+        return "inconclusive", upload_reason
+    if (
+        target.get("browser") is None
+        or target.get("cli") is None
+        or target["browser"] != target["cli"]
+    ):
+        return "inconclusive", "target_unverified"
+    if not _processing_confirmed(process):
+        return "inconclusive", "processing_not_confirmed"
+    byte_reason = _byte_reason(unknown, uploads, tier)
+    if byte_reason is not None:
+        return "inconclusive", byte_reason
+    return None
+
+
 def assess(report: dict, *, tier: str = "metadata") -> dict:
     """Assess an existing protocol comparison report for one explicit tier."""
     if tier not in {"metadata", "bytes"}:
         msg = "tier must be metadata or bytes"
         raise ValueError(msg)
-    differences = report.get("differences")
-    unknown = report.get("unverified")
-    uploads = report.get("uploads")
-    process = report.get("process")
-    target = report.get("target_depsys")
-    if (
-        not isinstance(differences, list)
-        or not isinstance(unknown, list)
-        or not isinstance(uploads, dict)
-        or not isinstance(process, dict)
-        or not isinstance(target, dict)
-    ):
-        return {"tier": tier, "status": "inconclusive", "reason": "incomplete_report"}
-
-    browser = uploads.get("browser")
-    cli = uploads.get("cli")
-    if not isinstance(browser, list) or not isinstance(cli, list) or not browser or len(browser) != len(cli):
-        return {"tier": tier, "status": "inconclusive", "reason": "upload_inventory_missing_or_unbalanced"}
-    if differences:
-        return {"tier": tier, "status": "failed", "reason": "semantic_differences", "count": len(differences)}
-    if target.get("browser") is None or target.get("cli") is None or target["browser"] != target["cli"]:
-        return {"tier": tier, "status": "inconclusive", "reason": "target_unverified"}
-
-    for side in ("browser", "cli"):
-        p = process.get(side)
-        if not isinstance(p, dict) or p.get("count") != 1 or p.get("http_status") != _PROCESS_ACCEPTED:
-            return {"tier": tier, "status": "inconclusive", "reason": "processing_not_confirmed"}
-
-    for left, right in zip(browser, cli, strict=True):
-        if not isinstance(left, dict) or not isinstance(right, dict):
-            return {"tier": tier, "status": "inconclusive", "reason": "malformed_upload"}
-        if left.get("ordinal") != right.get("ordinal") or not left.get("file_type") or left["file_type"] != right.get("file_type"):
-            return {"tier": tier, "status": "inconclusive", "reason": "file_assignment_unverified"}
-
-    unexpected = [item for item in unknown if not isinstance(item, str) or _BYTE_GAP.fullmatch(item) is None]
-    if unexpected:
-        return {"tier": tier, "status": "inconclusive", "reason": "unresolved_nonbyte_evidence"}
-    if tier == "bytes" and unknown:
-        return {"tier": tier, "status": "inconclusive", "reason": "upload_bytes_unverified"}
-    if tier == "bytes":
-        for left, right in zip(browser, cli, strict=True):
-            for key in ("sha256", "size"):
-                if left.get(key) is None or left.get(key) != right.get(key):
-                    return {"tier": tier, "status": "inconclusive", "reason": "upload_bytes_unverified"}
-    return {"tier": tier, "status": "passed",
-            "scope": "effective_metadata" if tier == "metadata" else "effective_submission",
-            "uploads_checked": len(browser)}
+    issue = _qualification_reason(report, tier)
+    if issue is not None:
+        status, reason = issue
+        result = {"tier": tier, "status": status, "reason": reason}
+        if status == "failed":
+            result["count"] = len(report["differences"])
+        return result
+    return {
+        "tier": tier,
+        "status": "passed",
+        "scope": "effective_metadata" if tier == "metadata" else "effective_submission",
+        "uploads_checked": len(report["uploads"]["browser"]),
+    }
 
 
 def main() -> int:
