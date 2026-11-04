@@ -188,3 +188,13 @@ def test_mismatched_visible_progress_fails(upload_case: tuple[dict, Path]) -> No
                     progress_phrase="Nonexistent task display", visible_phrase="Conversion finished")
     assert report["status"] == "failed"
     assert "expected_progress_text_not_visible" in report["contradictions"]
+
+
+def test_cached_summary_cannot_override_failed_tasks(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="failed")
+    result["progress_task_summary"]["execution_status"] = "completed"
+    report = assess(result, folder, expect="failure",
+                    progress_phrase="Processing files", visible_phrase="Conversion finished")
+    assert report["status"] == "inconclusive"
+    assert "terminal_task_evidence_missing" in report["unverified"]
