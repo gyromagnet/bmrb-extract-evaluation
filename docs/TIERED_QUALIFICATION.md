@@ -79,9 +79,11 @@ or hosted-vs-extracted-backend certificate.
 - [x] Compare final upload inventory instead of positional requests.
 - [x] Match A01 target, file types, and processing initiation.
 - [x] Distinguish metadata qualification from upload-byte qualification.
-- [ ] Capture browser-selected file bytes/digests at the browser upload
-  boundary, with a trustworthy mapping to upload ordinal; validate against
-  independently recorded CLI hashes.
+- [x] Implement opt-in browser HTTP-boundary multipart digest capture,
+  source-byte checks, and final ordinal mapping in the Playwright runner.
+- [ ] Qualify the new browser evidence recorder locally and capture one
+  complete browser upload trace. The old A01 HAR cannot retroactively supply
+  missing request-body hashes.
 - [ ] Verify representative successful and failing browser journeys,
   including visible progress, error handling, and downloadable artifacts.
 - [ ] Verify representative hosted-vs-extracted backend conversion outputs
@@ -106,3 +108,38 @@ repeat the complete scientific matrix.
 
 Raw HARs may contain session credentials. Reports and tests should retain
 only allowlisted metadata and cryptographic hashes.
+
+## Browser upload-byte capture (bounded live operation)
+
+The root-level `run.py` Playwright runner now writes
+`<output>/<case>/browser_upload_evidence.json`. Its request callback
+hashes file parts from **observed outgoing `POST /api/upload` multipart
+bytes** (when available). It never writes those request bodies or token
+fields. The derived evidence is marked `complete` only when each observed
+request maps unambiguously to a final server ordinal/type and matches
+independently hashed selected source bytes. Source hashes alone are
+insufficient. If Playwright does not expose the body, the recorder fails
+closed as `inconclusive`.
+
+The browser run still creates a live session and uploads files even
+**without** `--submit`; `--submit` additionally triggers conversion.
+Use a small, explicitly chosen packet and confirm the remote destination
+before running. No browser invocation is part of `just check`.
+
+After a fresh browser capture, compare against an independently recorded
+CLI trace for the *same input packet*:
+
+```sh
+just protocol-compare-with-bytes \
+  <browser-output>/A01/network.har \
+  <cli-attempt>/protocol/hosted.jsonl \
+  <browser-output>/A01/browser_upload_evidence.json \
+  analysis/protocol-comparison-with-bytes.json
+just protocol-gate analysis/protocol-comparison-with-bytes.json bytes
+```
+
+Do not apply the new evidence file to an unrelated or older HAR. The
+byte-aware comparator checks the evidence's ordinal/type inventory against
+the HAR; deliberately mismatched or incomplete evidence remains
+inconclusive. Full provenance requires retaining the paired trace, HAR,
+packet identity, and per-case evidence together.
