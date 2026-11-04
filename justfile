@@ -138,3 +138,12 @@ protocol-compare-with-bytes har trace browser_evidence output="analysis/protocol
 
 browser-upload-test:
     uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_browser_upload_evidence.py
+
+# Offline qualification of retained browser evidence; no hosted calls.
+# Submitted journeys require explicit progress and final UI text expectations.
+browser-smoke-check folder expectation="upload" *args:
+    uv run python -m bmrb_extract_evaluation.browser_smoke "{{folder}}" --expect "{{expectation}}" {{args}}
+
+browser-smoke-test:
+    uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_browser_smoke.py tests/test_browser_packet_selection.py
+    uv run python -m unittest -v test_run.py
