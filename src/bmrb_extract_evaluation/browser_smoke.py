@@ -43,7 +43,7 @@ def _inventory_verified(result: dict) -> bool:
         name = entry.get("original_name")
         if not isinstance(ordinal, int) or isinstance(ordinal, bool) or ordinal in observed:
             return False
-        observed[ordinal] = (name, entry.get("file_type"), entry.get("size"))
+        observed[ordinal] = (name, entry.get("file_type"), entry.get("file_size"))
     if set(observed) != set(range(1, len(selected) + 1)):
         return False
     for name, code, size in observed.values():
