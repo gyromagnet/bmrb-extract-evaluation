@@ -132,15 +132,9 @@ def _progress_text_matches(folder: Path, phrase: str | None) -> bool | None:
     return phrase.casefold() in text.casefold() if isinstance(text, str) else None
 
 
-def _submitted_issues(
-    result: dict, folder: Path, expect: str, visible_phrase: str | None, progress_phrase: str | None,
-) -> tuple[list[str], list[str]]:
+def _outcome_issues(result: dict, expect: str) -> tuple[list[str], list[str]]:
     missing = []
     contradictions = []
-    if result.get("status") != "terminal_result_captured":
-        missing.append("terminal_ui_capture_missing")
-    if result.get("process_response_count") != 1 or result.get("process_http_status") != _ACCEPTED_PROCESS:
-        missing.append("process_acceptance_unverified")
     outcome = _progress_summary(result)
     if outcome is None:
         missing.append("terminal_task_evidence_missing")
@@ -149,10 +143,16 @@ def _submitted_issues(
             contradictions.append("expected_success_not_observed")
     elif outcome[0] != "failed" and outcome[1] != "error":
         contradictions.append("expected_failure_not_observed")
+    return missing, contradictions
+
+
+def _ui_issues(
+    result: dict, folder: Path, visible_phrase: str | None, progress_phrase: str | None,
+) -> tuple[list[str], list[str]]:
+    missing = []
+    contradictions = []
     if not (folder / "after_processing.png").is_file() or not (folder / "05_processing_progress.png").is_file():
         missing.append("processing_ui_capture_missing")
-    if expect == "success" and not _downloads_verified(result, folder):
-        missing.append("ui_download_not_verified")
     progress_visible = _progress_text_matches(folder, progress_phrase)
     if progress_visible is None:
         missing.append("progress_ui_text_unverified")
@@ -165,6 +165,23 @@ def _submitted_issues(
     elif visible_phrase.casefold() not in result["visible_text"].casefold():
         contradictions.append("expected_ui_text_not_visible")
     return missing, contradictions
+
+
+def _submitted_issues(
+    result: dict, folder: Path, expect: str, visible_phrase: str | None, progress_phrase: str | None,
+) -> tuple[list[str], list[str]]:
+    missing = []
+    if result.get("status") != "terminal_result_captured":
+        missing.append("terminal_ui_capture_missing")
+    if result.get("process_response_count") != 1 or result.get("process_http_status") != _ACCEPTED_PROCESS:
+        missing.append("process_acceptance_unverified")
+    if expect == "success" and not _downloads_verified(result, folder):
+        missing.append("ui_download_not_verified")
+    outcome_missing, outcome_contradictions = _outcome_issues(result, expect)
+    ui_missing, ui_contradictions = _ui_issues(result, folder, visible_phrase, progress_phrase)
+    missing.extend(outcome_missing)
+    missing.extend(ui_missing)
+    return missing, [*outcome_contradictions, *ui_contradictions]
 
 
 def assess(
