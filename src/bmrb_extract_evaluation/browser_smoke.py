@@ -178,6 +178,10 @@ def _submitted_issues(
     missing = []
     if result.get("status") != "terminal_result_captured":
         missing.append("terminal_ui_capture_missing")
+    if result.get("progress_done") is not True:
+        missing.append("server_done_not_confirmed")
+    if result.get("terminal_ui_settled") is not True:
+        missing.append("terminal_ui_not_settled")
     if result.get("process_response_count") != 1 or result.get("process_http_status") != _ACCEPTED_PROCESS:
         missing.append("process_acceptance_unverified")
     if expect == "success" and not _downloads_verified(result, folder):
