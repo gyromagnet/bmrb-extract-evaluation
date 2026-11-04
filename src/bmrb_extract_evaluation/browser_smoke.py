@@ -115,8 +115,20 @@ def _base_missing(result: dict, folder: Path) -> list[str]:
     return missing
 
 
+def _progress_text_matches(folder: Path, phrase: str | None) -> bool | None:
+    """Return None for uninspectable evidence, False for absent UI text."""
+    if not phrase:
+        return None
+    try:
+        snapshot = json.loads((folder / "05_processing_progress.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    text = snapshot.get("body_text") if isinstance(snapshot, dict) else None
+    return phrase.casefold() in text.casefold() if isinstance(text, str) else None
+
+
 def _submitted_issues(
-    result: dict, folder: Path, expect: str, visible_phrase: str | None,
+    result: dict, folder: Path, expect: str, visible_phrase: str | None, progress_phrase: str | None,
 ) -> tuple[list[str], list[str]]:
     missing = []
     contradictions = []
@@ -136,6 +148,11 @@ def _submitted_issues(
         missing.append("processing_ui_capture_missing")
     if expect == "success" and not _downloads_verified(result, folder):
         missing.append("ui_download_not_verified")
+    progress_visible = _progress_text_matches(folder, progress_phrase)
+    if progress_visible is None:
+        missing.append("progress_ui_text_unverified")
+    elif not progress_visible:
+        contradictions.append("expected_progress_text_not_visible")
     if not visible_phrase:
         missing.append("visible_phrase_not_specified")
     elif not isinstance(result.get("visible_text"), str):
@@ -145,7 +162,10 @@ def _submitted_issues(
     return missing, contradictions
 
 
-def assess(result: dict, folder: Path, *, expect: str, visible_phrase: str | None = None) -> dict:
+def assess(
+    result: dict, folder: Path, *, expect: str,
+    visible_phrase: str | None = None, progress_phrase: str | None = None,
+) -> dict:
     """Return passed/failed/inconclusive, preserving unmet evidence reasons."""
     if expect not in {"upload", "success", "failure"}:
         msg = "expect must be upload, success or failure"
@@ -158,7 +178,9 @@ def assess(result: dict, folder: Path, *, expect: str, visible_phrase: str | Non
         if result.get("process_response_count", 0):
             contradictions.append("unexpected_processing")
     else:
-        submitted_missing, submitted_contradictions = _submitted_issues(result, folder, expect, visible_phrase)
+        submitted_missing, submitted_contradictions = _submitted_issues(
+            result, folder, expect, visible_phrase, progress_phrase,
+        )
         missing.extend(submitted_missing)
         contradictions.extend(submitted_contradictions)
     status = "failed" if contradictions else "inconclusive" if missing else "passed"
@@ -178,7 +200,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case_folder", type=Path)
     parser.add_argument("--expect", choices=("upload", "success", "failure"), required=True)
-    parser.add_argument("--visible-phrase", help="Exact expected case-insensitive UI text for submitted journeys")
+    parser.add_argument("--visible-phrase", help="Expected case-insensitive final UI text for submitted journeys")
+    parser.add_argument("--progress-phrase", help="Expected case-insensitive progress UI text for submitted journeys")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     report = assess(
@@ -186,6 +209,7 @@ def main() -> int:
         args.case_folder,
         expect=args.expect,
         visible_phrase=args.visible_phrase,
+        progress_phrase=args.progress_phrase,
     )
     rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
     if args.output is not None:
