@@ -8,11 +8,16 @@ The server persisted all four expected file types, including
 `nm-pea-any`. The log describes a malformed peak-list syntax
 error under TOPSPIN auto-detection and separate restraint errors.
 Yet `/api/progress` still returned `done=false`, the session
-reported `failed`, and the final browser screenshot remained in
-`Processing… / Working…`. Therefore browser **error-journey**
-qualification is still inconclusive. The runner and offline gate
-now require explicit server completion and a settled UI; these
-new changes await local verification. See
+reported `failed`, and the original browser screenshot remained in
+`Processing… / Working…`. A later read-only *reopened page*
+observed `done=true`, the same failed session with validation
+`Error`, and no visible working indicator. The earlier
+`done=false` was transient, but this does not prove the original
+page dismissed the modal automatically. The browser **error-journey**
+gate remains inconclusive; it correctly reports missing captured
+server completion and terminal UI evidence. The stronger gate
+passed local qualification (352 passed, one skipped; 13 runner
+unit tests). See
 [docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
 
 ## Hosted browser conversion regression (November 4, 2026)
