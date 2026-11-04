@@ -73,7 +73,12 @@ def input_bundle(case: Case) -> dict:
 
 
 def download_artifacts(client: httpx.Client, token: str, folder: Path) -> dict:
-    """Download the documented results ZIP and extract files safely."""
+    """Download the official ZIP, marking an eligible session downloaded on the server.
+
+    GET /api/download is NOT read-only on success: it locks the session.
+    Failed sessions return 409 without the ZIP; use /api/nmr_validation
+    to inspect their diagnostic rows instead.
+    """
     folder.mkdir(parents=True, exist_ok=True)
     try:
         response = client.get("/api/download", params={"token": token}, timeout=120)
@@ -169,7 +174,9 @@ def terminal_result(
     failed = outcome["execution_status"] == "failed"
     extra: dict = {}
     stage_timings: dict = {}
-    for endpoint in ("output_statistics", "nmr_preview", "output_files"):
+    # Include the token-scoped, read-only diagnostic table even when
+    # a failed session is not eligible for the mutating /api/download route.
+    for endpoint in ("nmr_validation", "output_statistics", "nmr_preview", "output_files"):
         stage = f"results.{endpoint}"
         report(stage, "started")
         started = time.monotonic()
