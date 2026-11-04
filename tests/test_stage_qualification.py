@@ -109,6 +109,31 @@ def test_output_not_provided_is_an_explicit_unrun_stage(reference_packet: Path) 
     assert len(report["source"]["per_file"]) == 2
 
 
+def test_missing_peak_and_restraint_inputs_are_not_applicable(reference_packet: Path) -> None:
+    report = assess_stages(reference_packet)
+    assert report["correlations"]["peak_to_shift"]["status"] == "not_applicable"
+    assert report["correlations"]["restraint_to_coordinate"]["status"] == "not_applicable"
+    assert report["correlations"]["shift_to_coordinate"]["status"] == "bounded_pass"
+
+
+def test_source_coordinates_cannot_be_used_as_generated_coordinates(
+    reference_packet: Path,
+    tmp_path: Path,
+) -> None:
+    output = tmp_path / "actual_generated.str"
+    output.write_text(
+        (reference_packet / "01_reference_shifts.str").read_text(encoding="utf-8"),
+        encoding="utf-8",
+    )
+    report = assess_stages(
+        reference_packet,
+        converted=[output],
+        coordinates=[reference_packet / "00_reference_model.cif"],
+    )
+    assert report["synthesis"]["status"] == "failed"
+    assert "Source packet files" in report["synthesis"]["errors"][0]
+
+
 def test_source_masquerading_as_generated_output_rejected(reference_packet: Path) -> None:
     report = assess_stages(
         reference_packet,
