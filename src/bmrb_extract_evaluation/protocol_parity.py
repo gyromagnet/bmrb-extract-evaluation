@@ -14,7 +14,9 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 from urllib.parse import parse_qsl, urlsplit
 
+from bmrb_extract_evaluation.browser_upload_evidence import apply_upload_evidence
 from bmrb_extract_evaluation.protocol_effective import compare_effective
+from bmrb_extract_evaluation.protocol_multipart import _multipart_values
 
 if TYPE_CHECKING:
     from collections.abc import Callable
@@ -59,40 +61,6 @@ def clean(value: object) -> object:
             return value.lower()
         return value
     return value
-
-
-def _multipart_values(body: bytes, content_type: str) -> dict:
-    # Do not retain raw multipart bytes or filenames containing private paths.
-    boundary = re.search(r"boundary=(?:\"([^\"]+)\"|([^; ]+))", content_type)
-    if not boundary:
-        return {"multipart_sha256": hashlib.sha256(body).hexdigest()}
-    marker = ("--" + (boundary.group(1) or boundary.group(2))).encode()
-    fields: dict[str, object] = {}
-    uploads = []
-    for raw_chunk in body.split(marker)[1:]:
-        chunk = raw_chunk.lstrip(b"\r\n")
-        if chunk.startswith(b"--") or b"\r\n\r\n" not in chunk:
-            continue
-        headers, payload = chunk.split(b"\r\n\r\n", 1)
-        payload = payload.removesuffix(b"\r\n")
-        h = headers.decode("latin-1")
-        name = re.search(r'name="([^"]+)"', h)
-        if not name:
-            continue
-        key = name.group(1)
-        filename = re.search(r'filename="([^"]*)"', h)
-        if filename:
-            uploads.append({
-                "field": key,
-                "name": Path(filename.group(1).replace("\\", "/")).name,
-                "size": len(payload),
-                "sha256": hashlib.sha256(payload).hexdigest(),
-            })
-        else:
-            fields[key] = payload.decode("utf-8", errors="replace")
-    if uploads:
-        fields["uploads"] = uploads
-    return fields
 
 
 def _form_values(body: bytes, content_type: str) -> dict:
@@ -264,8 +232,6 @@ def main() -> int:
         parser.error("Both --har and --trace must refer to existing files")
     browser = read_har(args.har)
     if args.browser_upload_evidence is not None:
-        from bmrb_extract_evaluation.browser_upload_evidence import apply_upload_evidence
-
         apply_upload_evidence(browser, args.browser_upload_evidence, args.har)
     report = compare(browser, read_trace(args.trace))
     rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
