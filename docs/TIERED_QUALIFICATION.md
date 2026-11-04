@@ -616,4 +616,55 @@ exit code. Only a separate explicit
 
 No BMRB development submission was made, and the cross-instance
 comparison remains blocked rather than disproven. The runner
-patch and its hermetic navigation tests await local qualification.
+patch and its hermetic navigation tests were subsequently qualified locally;
+see the version comparison and test results below.
+
+### Three-instance health/version comparison and qualified runner (November 4, 2026)
+
+The operator ran public, read-only `GET /api/health` and
+`GET /api/versions` against all three hosts. Each health request
+returned HTTP 200 with `{"status":"ok"}`; all version requests
+returned HTTP 200.
+
+| Advertised field | PDBj | BMRB development | BMRB production |
+| --- | --- | --- | --- |
+| `utils_nmr` | `5.4.5` | `5.4.5` | `5.4.4` |
+| `maxit` | `11.400` | `11.400` | `11.400` |
+| `ccd_co` | `2026-10-31` | `2026-10-31` | `2026-10-24` |
+| `ccd_nmr` | `2026-10-31` | `2026-10-31` | `2026-10-24` |
+| `cs_stat` | `2026-10-28` | `2026-10-28` | `2026-10-28` |
+| `pdbx_dict` | `5.418` | `5.418` | `5.418` |
+
+These are server-advertised identities, **not immutable container
+digests or proof of identical deployed sources**. PDBj and BMRB
+development are matched on the exposed converter/reference fields
+but development is currently unsuitable for submissions because
+of its maintenance notice and incomplete consent/session request.
+BMRB production differs on both the converter and CCD snapshots;
+a different result there would not isolate one causal variable.
+Health 200 does not validate interactive session creation or
+processing.
+
+After merging the consent-navigation and maintenance-safety changes,
+the local verification worktree reported:
+
+- `just browser-smoke-test`: 27 tests passed, plus 17 root-runner
+  `unittest` tests passed;
+- `just check`: 353 tests passed, one skipped, with 75% reported
+  total coverage;
+- Ruff formatting/lint, `ty`, architecture boundary check and the
+  137-obligation scope contract passed.
+
+This qualifies the **offline code and regression tests**, not the
+unavailable development service or an in-flight browser journey.
+The worktree had local formatting changes after `ruff format` and
+the operator's Git HEAD was `ef044785` at the time of qualification.
+
+The next bounded experiment should be read-only PDBj endpoint
+isolation on the already failed negative session:
+`/api/nmr_validation` returned HTTP 500, while `/api/progress`,
+`/summary` and `/download` pages exposed completion/statistics.
+Compare `/api/nmr_preview`, `/api/output_statistics`,
+`/api/output_files` and `/api/log?task=convert_nmr_data`
+for that same token. Do not submit production or development
+conversions simply because their health routes pass.
