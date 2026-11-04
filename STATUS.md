@@ -1,5 +1,19 @@
 # Evaluation status
 
+## Failed-session report retrieval boundary (November 4, 2026)
+
+The completed negative session's `GET /api/download` returned HTTP
+409: the upstream server expressly forbids ZIP downloads from failed
+sessions. The same endpoint is state-changing when successful, marking
+the session downloaded and locked; it is not suitable for read-only
+diagnostic probes. Instead, the upstream `GET /api/nmr_validation`
+is read-only and returns grouped NMR report errors and warnings.
+The hosted collector now includes these validation tables and adds
+a regression test for failed-result retrieval without an official ZIP.
+The updated collector awaits local tests. Raw report ZIP preservation
+on a failed session remains unavailable through the documented
+download endpoint.
+
 ## Completed negative session: review-page access (November 4, 2026)
 
 A separate read-only revisit of the prior negative session successfully
