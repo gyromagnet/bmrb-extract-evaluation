@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from run import normalize, inventory_files, inventory_item, redact_url, group_for, get_api, select_format, append_jsonl, upload_navigation_candidates, server_conversion_done, wait_for_terminal_ui, LABELS, TARGETS
+from run import normalize, inventory_files, inventory_item, redact_url, group_for, get_api, select_format, append_jsonl, upload_navigation_candidates, server_conversion_done, wait_for_terminal_ui, click_upload_navigation, maintenance_notice_present, LABELS, TARGETS
 
 class RunnerTests(unittest.TestCase):
  def test_inventory(self):
@@ -146,6 +146,61 @@ class RunnerTests(unittest.TestCase):
    def wait_for_timeout(self,ms):
     if ms!=500:raise AssertionError('Wrong UI wait')
   self.assertTrue(wait_for_terminal_ui(Page(),seconds=1))
+
+ def test_older_frontend_proceeds_via_consent_button(self):
+  class FileInput:
+   def count(self):return 0
+   def wait_for(self,**kwargs):
+    if kwargs.get('state')!='attached':
+     raise AssertionError('Upload input wait must require attachment')
+  class Proceed:
+   def count(self):return 1
+   def is_visible(self):return True
+   def click(self,**kwargs):calls.append('proceed_clicked')
+  class Page:
+   url='https://dev.extract.bmrb.io/info'
+   def locator(self,selector):
+    if selector!='input[type="file"]':raise AssertionError('unexpected selector')
+    return FileInput()
+   def get_by_role(self,role,name,exact=False):
+    if (role,name,exact)!=('button','Proceed to file upload',True):
+     raise AssertionError('unexpected control')
+    return Proceed()
+   def wait_for_function(self,script,timeout):
+    if 'token' not in script:raise AssertionError('Must wait for token')
+    calls.append('token_waited')
+  calls=[]
+  events=[]
+  with TemporaryDirectory() as directory:
+   click_upload_navigation(Page(),lambda name,**kwargs:events.append(name),
+                           Path(directory),1000)
+  self.assertEqual(calls,['token_waited','proceed_clicked'])
+  self.assertIn('upload_proceeded_via_consent_button',events)
+  self.assertNotIn('upload_sidebar_clicked',events)
+
+ def test_missing_session_refuses_to_click_proceed(self):
+  class FileInput:
+   def count(self):return 0
+  class Proceed:
+   def count(self):return 1
+   def is_visible(self):return True
+   def click(self,**kwargs):raise AssertionError('Do not click without token')
+  class Page:
+   url='https://dev.extract.bmrb.io/info'
+   def locator(self,selector):return FileInput()
+   def get_by_role(self,role,name,exact=False):return Proceed()
+   def wait_for_function(self,script,timeout):
+    raise TimeoutError('session token not issued')
+  with TemporaryDirectory() as directory,patch('run.snapshot') as snapshot:
+   with self.assertRaisesRegex(RuntimeError,'no token-bound session'):
+    click_upload_navigation(Page(),lambda *args,**kwargs:None,
+                            Path(directory),1000)
+   snapshot.assert_called_once()
+
+ def test_maintenance_notice_is_a_submission_guard(self):
+  notice='This service is under maintenance. Please refrain from doing so at this time.'
+  self.assertTrue(maintenance_notice_present(notice))
+  self.assertFalse(maintenance_notice_present('Welcome to the production service.'))
 
  def test_workflows(self):
   self.assertEqual(set(TARGETS),{'onedep','replace','bmrbdep'})
