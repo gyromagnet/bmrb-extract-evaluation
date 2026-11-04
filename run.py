@@ -69,11 +69,16 @@ def wait_file_code(page, filename, code, seconds=8):
 
 def select_format(page, row, code, filename, step):
  """Select by visible label, verify code through the authoritative upload inventory."""
- label=LABELS[code]
  current=get_api(page,'/api/upload_files')
  if inventory_item(current,filename).get('file_type')==code:
   step('format_already_persisted',filename=filename,code=code)
   return
+ if code not in LABELS:
+  raise RuntimeError(
+   f'{filename}: upload code {code!r} is not in the runner UI label map '
+   'and the server did not select it. No substitute format was inferred.'
+  )
+ label=LABELS[code]
  select=row.locator('p-select')
  for attempt in range(3):
   step('format_selection_attempt',filename=filename,code=code,attempt=attempt+1)
@@ -361,7 +366,7 @@ def run_case(browser,args,case,packet):
     if fingerprint!=previous:
      step('task_transition',tasks=projected)
      with (folder/'task_states.jsonl').open('a') as f:
-      f.write(json.dumps({'at':now(),'tasks':projected})+'\\n')
+      f.write(json.dumps({'at':now(),'tasks':projected})+chr(10))
      previous=fingerprint
      if not progress_ui_captured:
       snapshot(page,folder,'05_processing_progress')
@@ -381,8 +386,9 @@ def run_case(browser,args,case,packet):
   result['visible_text']=page.locator('body').inner_text()[:50000]
   page.screenshot(path=str(folder/'after_processing.png'),full_page=True)
   (folder/'after_processing.html').write_text(page.content())
-  # Only click links clearly advertised as downloadable outputs.
-  for a in page.locator('a[download], a[href*="download"]').all()[:30]:
+  # Router links like /download?token=... navigate to the Download page,
+  # not to a file. Only target actual downloadable links.
+  for a in page.locator('a[download], a[href*="/api/download"]').all()[:30]:
    try:
     with page.expect_download(timeout=10000):a.click(timeout=7000)
    except Exception as exc:errors.append('download link: '+str(exc))
