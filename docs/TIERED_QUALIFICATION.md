@@ -690,3 +690,16 @@ for an upstream patch, tests, and confirmation boundaries.
 The failure should be investigated on the existing PDBj
 session; no additional conversion or full-corpus run is
 required.
+
+## Move scientific qualification off the broken validation presentation route
+
+The next tranche intentionally uses local conversion experiments and
+independent input/output comparisons rather than the hosted
+`GET /api/nmr_validation` presentation endpoint. See
+[Staged File Conversion Qualification](STAGED_FILE_CONVERSION_QUALIFICATION.md)
+for the executable matrix, coordinate-to-shift join checks,
+single-file additions, NMR-STAR synthesis and additive output-delta
+tests. This is **not** a waiver of the hosted diagnostic bug;
+PDBJ-0003 remains open as a depositor-facing API error.
+
+No new hosted submissions are required for this tranche.
