@@ -133,9 +133,13 @@ def compile_upload_evidence(
     return result
 
 
-def apply_upload_evidence(rows: list[dict], evidence_path: Path) -> None:
+def apply_upload_evidence(rows: list[dict], evidence_path: Path, har_path: Path) -> None:
     """Enrich HAR's last pre-process inventory using independently captured bytes."""
     data = json.loads(evidence_path.read_text(encoding="utf-8"))
+    actual_har_sha = hashlib.sha256(har_path.read_bytes()).hexdigest()
+    if data.get("har_sha256") != actual_har_sha:
+        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
+        return
     if data.get("status") != "complete" or data.get("issues"):
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
