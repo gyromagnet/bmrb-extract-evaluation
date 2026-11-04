@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import hashlib
+import sys
 from typing import TYPE_CHECKING
 
 import pytest
 
-from bmrb_extract_evaluation.browser_smoke import assess
+from bmrb_extract_evaluation.browser_smoke import assess, main
 
 if TYPE_CHECKING:
     from pathlib import Path
@@ -198,3 +199,17 @@ def test_cached_summary_cannot_override_failed_tasks(upload_case: tuple[dict, Pa
                     progress_phrase="Processing files", visible_phrase="Conversion finished")
     assert report["status"] == "inconclusive"
     assert "terminal_task_evidence_missing" in report["unverified"]
+
+
+def test_cli_missing_case_folder_reports_actionable_error(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str],
+) -> None:
+    missing = tmp_path / "nonexistent" / "A01"
+    monkeypatch.setattr(sys, "argv", ["bmrb-browser-smoke", str(missing), "--expect", "upload"])
+    with pytest.raises(SystemExit) as exc:
+        main()
+    assert exc.value.code == 2
+    stderr = capsys.readouterr().err
+    assert "Missing browser case evidence" in stderr
+    assert str(missing / "result.json") in stderr
+    assert "Traceback" not in stderr
