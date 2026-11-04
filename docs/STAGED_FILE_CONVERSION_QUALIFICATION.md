@@ -1,0 +1,202 @@
+# Staged qualification: file conversion → cross-file correlation → synthesis
+
+## Scope and workaround
+
+The PDBj `GET /api/nmr_validation` HTTP 500 (PDBJ-0003) is **not**
+a dependency for scientific source-to-output testing. It is a failure
+in the hosted validation-table presentation layer. Do not bypass it
+by calling `/api/download` on a failed session: upstream disallows
+failed-session ZIPs (409), and an approved successful download
+changes server state and locks the session.
+
+Perform the primary science work **locally** using the extracted
+`bmrb_extract_backend`, immutable packet inputs and the independent
+evidence/semantic checkers. Browser `/api/progress`,
+`/api/nmr_preview`, `/api/output_statistics`, and task logs remain
+supplementary observations, not independent correctness oracles.
+Avoid hosted submissions during the BMRB development maintenance
+notice. No GitHub Actions are part of the procedure.
+
+## Three distinct scientific questions
+
+| Stage | Test | Evidence and stopping condition |
+| --- | --- | --- |
+| **1. Per-file ingestion and conversion** | Format recognition, syntax, records and units for each input independently, with the minimum required support files for each deposition pathway | Source byte hash, declared reader code, source review, native stage log, generated artifact identity; unknown producer grammar stays unverified |
+| **2. Cross-file correlation** | Match residue/atom identities across model and shifts; compare supported distance-restraint atom selections to model; establish whether peak assignments map to shifts when sufficiently explicit | Explicit entity/sequence/atom labels; no silent auth/label renumbering; every unresolved or ambiguous mapping retained as unverified |
+| **3. Synthesis and preservation** | Convert the combined packet to structured NMR-STAR/NEF and coordinate outputs; compare input records with generated outputs and quantify changes when one source file is added | Independent source/output comparisons, exact output hashes, missing/extra/duplicate records, ambiguity and restraint/peak representation checks, native warnings retained; no claim if output is absent |
+
+The existing `packet_source_audit` supplies the per-file contracts
+and selected coordinate/restraint geometry checks. The existing
+`packet_semantics` verifies supported shift/peak/restraint
+source-to-output subsets, coordinate atom inventories, and
+hash-bound artifact provenance. The new `stage_qualification`
+organizes them by stage and independently matches explicitly
+identifiable shift atoms against coordinate atom labels.
+
+This additional correspondence test uses only
+`(entity_id, seq_id, comp_id, atom_id)` for shifts and the
+corresponding `_atom_site.label_*` coordinate identities.
+It refuses implicit assembly-to-chain and author-to-label mappings.
+When a protein model does not contain hydrogens, unmatched shifts
+are *unverified*, not automatically scientifically wrong.
+Only a declared synthetic atom-inventory reference treats such
+missing atoms as an error.
+
+No new code has proved peak assignment relations, full
+alternative-atom semantics, isotope accuracy, complete dictionary
+compliance or physical structure validity.
+
+## Generate a bounded experiment matrix
+
+```bash
+cd ~/code/bmrb-extract/bmrb-smoke-verify
+PACKETS="$HOME/code/bmrb-extract/bmrb-extract-evaluation/analysis/qualification-20261030-v9-full"
+
+just stage-matrix \
+  --packet "$PACKETS/peak-xeasy" \
+  --out analysis/staged-peak-xeasy
+
+jq '.experiments[] |
+  {id, phase, focus, parent, target,
+   files: [.files[].name]}' analysis/staged-peak-xeasy/matrix.json
+```
+
+Planning makes **no hosted requests and runs no Docker**. It checks
+original input hashes, creates `matrix.json`, and materializes
+copy-on-plan, checksum-verified case packets in
+`analysis/staged-peak-xeasy/packets/eNN/`. Each packet is tied
+to the parent manifest SHA-256 and includes *only* the files
+selected for that experiment. The emitted input paths are local,
+private evidence; they are not suitable for publication unchanged.
+
+The matrix is linear rather than an exhaustive Cartesian product:
+
+1. Individual compatible inputs: coordinates alone in OneDep;
+   shifts or unified NMR-STAR/NEF alone in BMRBdep.
+2. Correlation baselines: coordinates + shifts, or coordinates
+   + one unified NMR input, in OneDep.
+3. Single additions: baseline + one restraint file;
+   baseline + one spectral peak list; baseline + one topology file.
+4. Synthesis: baseline + all declared restraint/peak/topology
+   inputs, when multiple additions exist and the declared
+   upload combination is valid.
+
+A peak list cannot be submitted without chemical shifts, and
+OneDep normally needs a coordinate model. Thus **not every
+physical file can be submitted in isolation**. A minimal-support
+case isolates its *incremental contribution*; it is not a
+single-file API capability claim. The expected reader and target
+are never silently inferred from a filename. Cases with
+unsupported file/target combinations are not executed.
+
+## Execute a selected experiment locally
+
+```bash
+just stage-matrix \
+  --packet "$PACKETS/peak-xeasy" \
+  --out analysis/staged-peak-xeasy \
+  --execute --allow-local-execution --only e03 \
+  --instance pdbj_local
+```
+
+This is an **explicit local Docker conversion**, not a
+hosted submission. It runs exactly the selected case and
+retains `runs.jsonl`, `status.jsonl`, native logs, and local
+output artifacts under `analysis/staged-peak-xeasy/e03/`.
+Use `--instance bmrb_local` for the alternative extracted
+local converter profile, with an independent output directory.
+Review which eNN corresponds to which addition using the
+actual generated matrix; never assume the numbering.
+
+Do not label a case scientifically successful merely because
+the converter returned `completed` or an NMR report status
+of `OK`. The original negative-XML case is a useful parser
+failure control, **not** a positive scientific packet.
+
+## Audit each stage independently
+
+Source checks and source-to-source correlation, before conversion:
+
+```bash
+just stage-audit \
+  --packet analysis/staged-peak-xeasy/packets/e03 \
+  --report analysis/staged-peak-xeasy/e03-source-review.json
+```
+
+The checker exits **2** for unverified/missing generated
+output, **1** for a demonstrated failure and **0** only when
+its defined stage checks support an outcome; it never sets
+`scientifically_qualified=true`.
+
+After local execution, identify the actual generated output
+files using the *retained* artifact index. Do not pass the source
+`.str` as the converted output:
+
+```bash
+jq -r '.observations.pdbj_local.artifacts.files[]?.path' \
+  analysis/staged-peak-xeasy/e03/runs.jsonl
+```
+
+Then use the actual generated NMR-STAR/NEF and, if present,
+converted mmCIF paths (substitute the genuine artifact paths
+shown by the local ledger):
+
+```bash
+just stage-audit \
+  --packet analysis/staged-peak-xeasy/packets/e03 \
+  --converted /absolute/path/to/generated_nmr.str \
+  --coordinates /absolute/path/to/generated_model.cif \
+  --evidence analysis/staged-peak-xeasy/e03 \
+  --report analysis/staged-peak-xeasy/e03-scientific-review.json
+```
+
+Only specify `--coordinates` if a *generated* coordinate
+artifact exists; input coordinates cannot substitute for
+generated coordinate output. The existing preservation checker
+will leave missing output categories unverified. Check its
+`unverified_data_categories`, `unchecked_properties` and
+`evidence` fields before drawing any conclusion.
+
+For additive experiments, compare each result with its
+matrix `parent` using atom/residue/shift/peak/restraint
+multisets, not only aggregate record totals. In particular:
+
+- Adding restraints must not silently delete, alter or duplicate
+  unrelated chemical-shift records.
+- Adding peaks must preserve source ppm/volume and not invent or
+  lose peak identities in the supported XEASY 3D subset.
+- Full synthesis must preserve each supported input's records
+  and retain explicit diagnostics for unsupported or unmatched
+  alternatives.
+- Re-run each input with a localized corruption control
+  (wrong residue, changed shift, removed peak, changed
+  distance bound) and require the corresponding independent
+  oracle to detect it. A negative must not be counted as a
+  positive because another validation category already fails.
+
+`stage_qualification` assesses only the explicitly implemented
+subsets. It does not fabricate cross-file peak assignments or
+declare full chemistry valid.
+
+## Required next tranche
+
+1. Qualify the local stage checker and matrix:
+   `just stage-test`, `just check` (no hosted runs).
+2. Select one clean shift-only input, one independently
+   reviewed XEASY peak case and one CNS/CYANA restraint case.
+   Confirm input-source validity before execution.
+3. Run their minimal local controls and additive cases;
+   retain every artifact, scientific discrepancy, and
+   original native diagnostic.
+4. Extend join oracles only where source dictionaries supply
+   sufficient explicit identifiers. In particular, establish
+   chain/assembly IDs and peak-to-shift assignment semantics
+   before treating unmatched observations as errors.
+5. Use hosted PDBj selectively only after local source
+   and output evidence is retained, with exact packet
+   hashes, version identity and a separate hosted-science
+   comparison. The `/api/nmr_validation` defect remains
+   tracked as PDBJ-0003 but is not a blocker to local work.
+
+This is a **progressive qualification procedure**, not proof
+that any historical or new full deposition has passed.
