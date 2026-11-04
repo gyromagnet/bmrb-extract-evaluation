@@ -37,10 +37,11 @@ def _apply_browser_inventory(rows: list[dict], items: list[dict]) -> None:
          if row.get("method") == "POST" and row.get("path") == "/api/process"),
         len(rows),
     )
-    inventories = [
-        row.get("inventory") for row in rows[:process_idx]
+    inventories: list[list[dict]] = [
+        inventory
+        for row in rows[:process_idx]
         if row.get("method") == "GET" and row.get("path") == "/api/upload_files"
-        and isinstance(row.get("inventory"), list)
+        if isinstance(inventory := row.get("inventory"), list)
     ]
     if inventories:
         by_ordinal = {item["ordinal"]: item for item in items}
