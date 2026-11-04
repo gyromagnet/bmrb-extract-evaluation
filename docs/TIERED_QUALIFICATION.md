@@ -466,3 +466,41 @@ in-flight UI transition.
 
 Further scientific diagnosis should also isolate malformed peak
 input from the two unrelated CNS-restraint errors.
+
+### Post-session review routes: read-only browser probe, November 4, 2026
+
+The follow-up Chromium probe opened the *existing* private token
+at both `/summary` and `/download`, with no new conversion.
+Both returned server `/api/progress` `done=true` and neither
+showed the `Working…` indicator. The `/summary` page yielded
+**zero lines matching the probe's case-insensitive**
+`error|warning|validation|syntax|working|processing` filter.
+This is a filter result, **not** proof that the page has no content.
+
+The `/download` page visibly reports processing-tool identities,
+including `wwpdb.utils.nmr.NmrDpUtility 5.4.5` and
+`wwpdb.utils.nmr.NmrVrptUtility v1.3.3`, and shows validation
+statistics:
+- chemical shifts with mapping errors: **5**;
+- chemical shifts with mapping warnings: **0**;
+- unparsed shifts with errors: **0**;
+- parsed shifts with warnings: **0**;
+- distance restraints with mapping errors: **0**;
+- unparsed distance restraints with errors: **1**;
+- parsed distance restraints with warnings: **0**.
+
+These report-statistic category counts do not have the same known
+grain as the earlier task-summary total of **three** errors.
+Do not merge, sum, or reconcile them without reading the corresponding
+machine-readable `C_<id>_report.json` and identifying its source of
+record. The page advertises a JSON Schema for this report, but the
+probe has **not** demonstrated that the report file can be downloaded,
+that validation rows are individually inspectable, or that the
+user receives sufficiently clear diagnostic attribution.
+
+The existing hosted CLI includes a read-only `GET /api/download`
+artifact retrieval function. For the retained session, verify that
+API's availability, record each file hash and evaluate the
+machine-readable report against the original malformed-XML input.
+This may be done without creating another conversion. All session
+credentials and raw report artifacts must remain private.
