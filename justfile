@@ -145,5 +145,6 @@ browser-smoke-check folder expectation="upload" *args:
     uv run python -m bmrb_extract_evaluation.browser_smoke "{{folder}}" --expect "{{expectation}}" {{args}}
 
 browser-smoke-test:
+    uv run python -m py_compile run.py test_run.py
     uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_browser_smoke.py tests/test_browser_packet_selection.py
     uv run python -m unittest -v test_run.py
