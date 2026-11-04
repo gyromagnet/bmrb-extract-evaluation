@@ -134,14 +134,14 @@ def apply_upload_evidence(rows: list[dict], evidence_path: Path) -> None:
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
     final = snapshots[-1]["inventory"]
-    types = {item.get("ordinal"): item.get("file_type") for item in final}
+    types = {item.get("ordinal"): (item.get("file_type"), item.get("original_name")) for item in final}
     captured = {item.get("ordinal"): item for item in uploads if isinstance(item, dict)}
     if len(types) != len(final) or len(captured) != len(uploads) or set(types) != set(captured):
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
     for ordinal, item in captured.items():
         if (
-            types[ordinal] != item.get("file_type")
+            types[ordinal] != (item.get("file_type"), item.get("name"))
             or not isinstance(item.get("size"), int)
             or item["size"] < 0
             or not isinstance(item.get("sha256"), str)
