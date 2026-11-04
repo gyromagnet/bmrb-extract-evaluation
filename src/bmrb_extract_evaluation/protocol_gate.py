@@ -11,6 +11,7 @@ import json
 import re
 from pathlib import Path
 
+_PROCESS_ACCEPTED = 202
 _BYTE_GAP = re.compile(r"^upload_[1-9][0-9]*\.(?:sha256|size)$")
 
 
@@ -44,7 +45,7 @@ def assess(report: dict, *, tier: str = "metadata") -> dict:
 
     for side in ("browser", "cli"):
         p = process.get(side)
-        if not isinstance(p, dict) or p.get("count") != 1 or p.get("http_status") != 202:
+        if not isinstance(p, dict) or p.get("count") != 1 or p.get("http_status") != _PROCESS_ACCEPTED:
             return {"tier": tier, "status": "inconclusive", "reason": "processing_not_confirmed"}
 
     for left, right in zip(browser, cli, strict=True):
