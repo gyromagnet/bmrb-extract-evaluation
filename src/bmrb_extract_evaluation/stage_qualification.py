@@ -174,6 +174,7 @@ def _correlation_report(packet: Path, manifest: dict[str, Any], source: dict[str
         "peak_to_shift": peak_correlation,
     }
 
+
 def assess_stages(
     packet: Path,
     *,
