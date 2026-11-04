@@ -5,8 +5,6 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
-from typing import TYPE_CHECKING
-
 import pytest
 
 from bmrb_extract_evaluation.build_nmr_submission_suite import (
@@ -17,9 +15,6 @@ from bmrb_extract_evaluation.stage_qualification import (
     assess_stages,
     correlate_shifts_to_coordinates,
 )
-
-if TYPE_CHECKING:
-    from collections.abc import Callable
 
 pytestmark = pytest.mark.medium
 
