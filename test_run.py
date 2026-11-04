@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from run import normalize, inventory_files, inventory_item, redact_url, group_for, get_api, select_format, append_jsonl, LABELS, TARGETS
+from run import normalize, inventory_files, inventory_item, redact_url, group_for, get_api, select_format, append_jsonl, upload_navigation_candidates, LABELS, TARGETS
 
 class RunnerTests(unittest.TestCase):
  def test_inventory(self):
@@ -64,11 +64,64 @@ class RunnerTests(unittest.TestCase):
  def test_unknown_upload_code_is_not_guessed(self):
   with patch('run.get_api',return_value={
    'status':200,'body':{'files':[{
-    'ordinal':1,'original_name':'bad.xml','file_type':'nm-pea-unk',
+    'ordinal':1,'original_name':'bad.xml','file_type':None,
    }]}
   }):
    with self.assertRaisesRegex(RuntimeError,'No substitute format'):
-    select_format(object(),object(),'nm-pea-any','bad.xml',lambda *args,**kwargs:None)
+    select_format(object(),object(),'nm-pea-unk','bad.xml',lambda *args,**kwargs:None)
+
+ def test_generic_peak_auto_detect_label_is_scoped_and_verified(self):
+  self.assertEqual(group_for('nm-pea-any'),'Spectral peak lists')
+  label='any plain text format, auto format detection'
+  self.assertEqual(normalize(LABELS['nm-pea-any']),label)
+  events=[]
+  class Option:
+   def get_attribute(self,attribute):
+    return None
+   def inner_text(self,timeout=None):
+    return '  • '+label
+   def click(self,timeout=None):
+    events.append('selected')
+  class Options:
+   def count(self):return 1
+   def nth(self,index):return Option()
+  class Overlay:
+   first=None
+   def wait_for(self,**kwargs):pass
+   def locator(self,selector):
+    return Options()
+   def is_visible(self):return True
+  overlay=Overlay()
+  overlay.first=overlay
+  class Select:
+   def click(self,**kwargs):events.append('opened')
+  class Row:
+   def locator(self,selector):return Select()
+  class Page:
+   def locator(self,selector):return overlay
+  with patch('run.get_api',return_value={
+   'status':200,'body':{'files':[{
+    'ordinal':1,'original_name':'bad.xml','file_type':None,
+   }]}
+  }),patch('run.wait_file_code',return_value=[
+    {'file_type':'nm-pea-any','http_status':200}
+  ]) as verified:
+   select_format(Page(),Row(),'nm-pea-any','bad.xml',lambda action,**kwargs:events.append(action))
+  self.assertIn('selected',events)
+  self.assertIn('format_persisted',events)
+  verified.assert_called_once()
+
+ def test_navigation_diagnostics_redact_session_token(self):
+  class Page:
+   def evaluate(self,script):
+    return [{'tag':'A','outer':'<a href="/upload?token=private">Upload files</a>',
+             'href':'/upload?token=private&keep=yes','x':49,'y':164,
+             'visible':True}]
+  items=upload_navigation_candidates(Page())
+  self.assertEqual(len(items),1)
+  self.assertNotIn('private',json.dumps(items))
+  self.assertNotIn('outer',items[0])
+  self.assertEqual(items[0]['href'],'/upload?token=%5Bredacted%5D&keep=yes')
 
  def test_workflows(self):
   self.assertEqual(set(TARGETS),{'onedep','replace','bmrbdep'})
