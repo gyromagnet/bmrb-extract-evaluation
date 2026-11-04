@@ -11,6 +11,8 @@ import hashlib
 import json
 from pathlib import Path
 
+from bmrb_extract_evaluation.corpus_hosted import summarize_progress
+
 _ACCEPTED_PROCESS = 202
 _HTTP_OK = 200
 _POSITIVE_VALIDATION = frozenset({"ok", "warning"})
@@ -69,8 +71,11 @@ def _progress_summary(result: dict) -> tuple[str, str] | None:
         return None
     if result.get("progress_terminal") is not True:
         return None
+    derived = summarize_progress(tasks)
     execution = summary.get("execution_status")
     validation = summary.get("validation_status")
+    if execution != derived["execution_status"] or validation != derived["validation_status"]:
+        return None
     if execution not in {"completed", "failed"} or validation not in {"ok", "warning", "error", "unknown"}:
         return None
     return execution, validation
