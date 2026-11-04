@@ -338,3 +338,87 @@ The default image name can be overridden by
 tag may be in use and must be recorded explicitly.
 The original failed e03 attempt is retained and is not
 replaced by any new experiment.
+
+## OrbStack running; missing pinned PDBj NMR image (November 4, 2026)
+
+The next local `just fix` completed Ruff, `ty`, and the full
+test suite successfully (**373 passed, one skipped; 75% overall
+coverage**). The full `just check` architecture/scope checks
+were not included in this invocation.
+
+The OrbStack Docker engine is now reachable: both client and
+server report `29.8.2`, Docker context `orbstack`, and the
+server OS/architecture is `linux/arm64`. An explicit
+read-only inspect of the configured PDBj NMR image returned:
+
+```text
+Error response from daemon: No such image: bmrb-extract/utils-nmr:pdbj-2026-10-14
+```
+
+This is an **environment/image provenance blocker**, not a
+converter or scientific test failure. The missing tag is a
+local profile alias defined in `corpus_profiles.DEFAULTS`;
+it is not evidence of a published registry tag and must
+not be silently replaced by some mutable `:main` image.
+For `e03`, `co-cif` coordinates are passed through
+without MAXIT, so the only required runtime image is the
+NMR converter. `e01` model-only is a different case and
+may require the MAXIT image.
+
+### Inspect installed images without mutation
+
+```bash
+docker context show
+docker image ls --all --digests \
+  --format '{{.Repository}}:{{.Tag}} | {{.ID}} | {{.Digest}} | {{.Size}}' \
+  | grep -Ei '(wwpdb|utils.nmr|utils-nmr|maxit|ccd|bmrb)' || true
+
+uv run python - <<'PY'
+from bmrb_extract.runtime import check_docker_runtime
+from bmrb_extract_evaluation.corpus_profiles import resolve_images
+
+for profile in ('pdbj', 'bmrb'):
+    maxit, nmr = resolve_images(profile)
+    state = check_docker_runtime([maxit, nmr])
+    print(profile, {'daemon_reachable': state.daemon_reachable,
+                    'images': state.images})
+PY
+```
+
+The second probe respects the environment override variables
+`BMRB_EXTRACT_PDBJ_UTILS_NMR_IMAGE`,
+`BMRB_EXTRACT_PDBJ_MAXIT_IMAGE` and their BMRB equivalents.
+It uses `docker info` and `docker image inspect`, but
+neither pulls images nor runs a container. To inspect a
+candidate image's immutable identity, platform, and
+digests, run:
+
+```bash
+docker image inspect 'CANDIDATE_IMAGE:TAG' \
+  --format '{{.Id}} {{.Os}}/{{.Architecture}} {{json .RepoDigests}}'
+```
+
+A `linux/amd64` candidate running on the
+`linux/arm64` OrbStack engine may need explicit emulation
+or `DOCKER_DEFAULT_PLATFORM=linux/amd64`. Check the
+image's architecture and compatibility before running;
+the extracted backend does not add `--platform` itself.
+
+If a documented, inspectable alternative local image is
+available, test with a **new evidence directory** and an
+explicit image override, for example:
+
+```bash
+BMRB_EXTRACT_PDBJ_UTILS_NMR_IMAGE='VERIFIED_IMAGE:TAG' \
+  just stage-matrix --packet "$PACKETS/peak-xeasy" \
+    --out analysis/staged-peak-xeasy-alternative-image \
+    --execute --allow-local-execution --only e03 \
+    --instance pdbj_local
+```
+
+This changes the local converter under test and **cannot
+claim parity with the original dated PDBj profile** unless
+its image identity and relevant dependency revisions are
+independently established. An image named `local-fork`
+is suitable for the local-fork baseline only, not as
+evidence that the hosted PDBj deployment runs that code.
