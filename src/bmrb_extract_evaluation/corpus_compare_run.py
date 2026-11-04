@@ -166,8 +166,11 @@ def run_hosted(
 def backfill_hosted(
     folder: Path, *, runner: str, tokens: dict[str, str], only_path: str | None = None
 ) -> dict[str, int]:
-    """Fetch artifacts for existing conversions without submitting any new jobs.
+    """Fetch artifacts for existing conversions without submitting new jobs.
 
+    This is NOT server-read-only: GET /api/download marks successful approved
+    sessions downloaded and locks them against subsequent re-upload.
+    Failed sessions are refused with HTTP 409.
     The caller supplies tokens in memory. Never serialize credentials to
     checkpoints, reports, exceptions, or logs.
     """
@@ -238,7 +241,7 @@ def _arguments() -> argparse.Namespace:
     parser.add_argument("--workdir", type=Path, default=Path("/tmp/bmrb-corpus-work"))
     parser.add_argument("--offline", action="store_true", help="Compare existing evidence without execution")
     parser.add_argument(
-        "--backfill", action="store_true", help="Download prior results only; never create conversion jobs"
+        "--backfill", action="store_true", help="Officially download existing results only (may lock approved sessions); never submit jobs"
     )
     parser.add_argument(
         "--token-map", type=Path, help="Private 0600 JSON mapping host and fixture path to prior session token"
