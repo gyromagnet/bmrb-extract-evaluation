@@ -3,6 +3,7 @@
 Never persist authorization headers, cookies, session tokens or raw request bodies.
 HAR files are sensitive and should be kept private.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -18,8 +19,26 @@ from bmrb_extract_evaluation.protocol_effective import compare_effective
 if TYPE_CHECKING:
     from collections.abc import Callable
 
-VOLATILE = {"token", "session", "session_id", "conversion_id", "csrf", "csrf_token",
-            "cookie", "authorization", "set-cookie", "timestamp", "created_at", "updated_at", "secret", "secret_key", "password", "api_key", "access_key", "refresh_token"}
+VOLATILE = {
+    "token",
+    "session",
+    "session_id",
+    "conversion_id",
+    "csrf",
+    "csrf_token",
+    "cookie",
+    "authorization",
+    "set-cookie",
+    "timestamp",
+    "created_at",
+    "updated_at",
+    "secret",
+    "secret_key",
+    "password",
+    "api_key",
+    "access_key",
+    "refresh_token",
+}
 IGNORED_ENDPOINTS = {"/api/progress", "/api/download", "/api/versions"}
 PROCESS_ENDPOINTS = {"/api/new_consent", "/api/session", "/api/upload", "/api/upload_files", "/api/process"}
 HEX = re.compile(r"^[a-fA-F0-9]{64}$")
@@ -28,8 +47,11 @@ HEX = re.compile(r"^[a-fA-F0-9]{64}$")
 def clean(value: object) -> object:
     """Keep semantic fields only, recursively stripping secrets and volatile IDs."""
     if isinstance(value, dict):
-        return {str(k): clean(v) for k, v in sorted(value.items())
-                if str(k).lower() not in VOLATILE and not str(k).lower().endswith(("_token", "_secret", "_password"))}
+        return {
+            str(k): clean(v)
+            for k, v in sorted(value.items())
+            if str(k).lower() not in VOLATILE and not str(k).lower().endswith(("_token", "_secret", "_password"))
+        }
     if isinstance(value, list):
         return [clean(v) for v in value]
     if isinstance(value, str):
@@ -60,8 +82,12 @@ def _multipart_values(body: bytes, content_type: str) -> dict:
         key = name.group(1)
         filename = re.search(r'filename="([^"]*)"', h)
         if filename:
-            uploads.append({"field": key, "name": Path(filename.group(1).replace("\\", "/")).name,
-                            "size": len(payload), "sha256": hashlib.sha256(payload).hexdigest()})
+            uploads.append({
+                "field": key,
+                "name": Path(filename.group(1).replace("\\", "/")).name,
+                "size": len(payload),
+                "sha256": hashlib.sha256(payload).hexdigest(),
+            })
         else:
             fields[key] = payload.decode("utf-8", errors="replace")
     if uploads:
@@ -88,25 +114,35 @@ def normalize(method: str, url: str, content_type: str = "", body: bytes = b"") 
     path = parsed.path.rstrip("/")
     query = dict(parse_qsl(parsed.query, keep_blank_values=True))
     fields = _form_values(body, content_type)
-    return {"method": method.upper(), "path": path,
-            "query": clean(query), "payload": clean(fields)}
+    return {"method": method.upper(), "path": path, "query": clean(query), "payload": clean(fields)}
 
 
 def httpx_hooks(output: Path) -> dict[str, list[Callable[..., None]]]:
     """Return HTTPX request/response hooks. No raw credentials are written."""
     output.parent.mkdir(parents=True, exist_ok=True)
+
     def request_hook(request):
         # read() buffers the body so HTTPX can still send it afterward.
         body = request.read()
-        record = normalize(request.method, str(request.url),
-                           request.headers.get("content-type", ""), body)
+        record = normalize(request.method, str(request.url), request.headers.get("content-type", ""), body)
         with output.open("a", encoding="utf-8") as stream:
             stream.write(json.dumps({"kind": "request", **record}, sort_keys=True) + "\n")
+
     def response_hook(response):
         with output.open("a", encoding="utf-8") as stream:
-            stream.write(json.dumps({"kind": "response", "method": response.request.method,
-                                     "path": response.request.url.path,
-                                     "status": response.status_code}, sort_keys=True) + "\n")
+            stream.write(
+                json.dumps(
+                    {
+                        "kind": "response",
+                        "method": response.request.method,
+                        "path": response.request.url.path,
+                        "status": response.status_code,
+                    },
+                    sort_keys=True,
+                )
+                + "\n"
+            )
+
     return {"request": [request_hook], "response": [response_hook]}
 
 
@@ -145,9 +181,7 @@ def _inventory(raw: object) -> list[dict] | None:
     for item in raw["files"]:
         if not isinstance(item, dict):
             continue
-        entries.append({key: item[key] for key in (
-            "ordinal", "file_type", "name", "size", "sha256"
-        ) if key in item})
+        entries.append({key: item[key] for key in ("ordinal", "file_type", "name", "size", "sha256") if key in item})
     return entries
 
 
@@ -205,9 +239,7 @@ def read_trace(path: Path) -> list[dict]:
             pending.append(item)
         elif raw.get("kind") == "response":
             match = next(
-                (item for item in pending
-                 if item["method"] == raw.get("method")
-                 and item["path"] == raw.get("path")),
+                (item for item in pending if item["method"] == raw.get("method") and item["path"] == raw.get("path")),
                 None,
             )
             if match is not None:

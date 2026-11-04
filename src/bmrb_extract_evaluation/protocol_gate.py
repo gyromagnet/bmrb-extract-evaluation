@@ -81,11 +81,7 @@ def _qualification_reason(report: dict, tier: str) -> tuple[str, str] | None:
     upload_reason = _upload_reason(uploads)
     if upload_reason is not None:
         return "inconclusive", upload_reason
-    if (
-        target.get("browser") is None
-        or target.get("cli") is None
-        or target["browser"] != target["cli"]
-    ):
+    if target.get("browser") is None or target.get("cli") is None or target["browser"] != target["cli"]:
         return "inconclusive", "target_unverified"
     if not _processing_confirmed(process):
         return "inconclusive", "processing_not_confirmed"

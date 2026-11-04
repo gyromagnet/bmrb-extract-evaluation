@@ -250,7 +250,9 @@ def _parse_cli() -> tuple[argparse.ArgumentParser, argparse.Namespace]:
     parser.add_argument(
         "--dry-run", action="store_true", help="Validate and display the exact input manifest without running"
     )
-    parser.add_argument("--capture-http", action="store_true", help="Record redacted hosted HTTP request/response trace")
+    parser.add_argument(
+        "--capture-http", action="store_true", help="Record redacted hosted HTTP request/response trace"
+    )
     parser.add_argument("--timeout", type=int, default=900, help="Maximum hosted polling seconds per site")
     return parser, parser.parse_args()
 

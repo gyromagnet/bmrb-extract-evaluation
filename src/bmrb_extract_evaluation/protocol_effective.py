@@ -3,6 +3,7 @@
 All reports are projections of known-safe fields; tokens and raw HAR bodies
 never appear in output.
 """
+
 from __future__ import annotations
 
 _SUCCESS_MIN = 200
@@ -33,8 +34,7 @@ def _uploads(rows: list[dict], *, browser: bool) -> list[dict]:
 def _apply_browser_inventory(rows: list[dict], items: list[dict]) -> None:
     """Use last pre-process inventory snapshot, then any later type patches."""
     process_idx = next(
-        (i for i, row in enumerate(rows)
-         if row.get("method") == "POST" and row.get("path") == "/api/process"),
+        (i for i, row in enumerate(rows) if row.get("method") == "POST" and row.get("path") == "/api/process"),
         len(rows),
     )
     inventories: list[list[dict]] = [
@@ -80,10 +80,7 @@ def _target(rows: list[dict]) -> str | None:
 
 
 def _process(rows: list[dict]) -> dict:
-    attempts = [
-        row for row in rows if row.get("method") == "POST"
-        and row.get("path") == "/api/process"
-    ]
+    attempts = [row for row in rows if row.get("method") == "POST" and row.get("path") == "/api/process"]
     status = attempts[-1].get("status") if attempts else None
     return {"submitted": bool(attempts), "count": len(attempts), "http_status": status}
 
@@ -93,16 +90,19 @@ def _compare_uploads(a: list[dict], b: list[dict], differences: list[dict], unkn
         left = a[i] if i < len(a) else None
         right = b[i] if i < len(b) else None
         if left is None or right is None:
-            differences.append({"ordinal": i + 1, "field": "upload_presence",
-                                "browser": left is not None, "cli": right is not None})
+            differences.append({
+                "ordinal": i + 1,
+                "field": "upload_presence",
+                "browser": left is not None,
+                "cli": right is not None,
+            })
             continue
         for field in ("file_type", "sha256", "size"):
             x, y = left.get(field), right.get(field)
             if x is None or y is None:
                 unknown.append(f"upload_{i + 1}.{field}")
             elif x != y:
-                differences.append({"ordinal": i + 1, "field": field,
-                                    "browser": x, "cli": y})
+                differences.append({"ordinal": i + 1, "field": field, "browser": x, "cli": y})
     if not a and not b:
         unknown.append("uploads_not_observed")
 
@@ -116,17 +116,14 @@ def _compare_target(at: str | None, bt: str | None, differences: list[dict], unk
 
 def _compare_process(ap: dict, bp: dict, differences: list[dict], unknown: list[str]) -> None:
     if ap["submitted"] != bp["submitted"]:
-        differences.append({"field": "process.submitted",
-                            "browser": ap["submitted"], "cli": bp["submitted"]})
+        differences.append({"field": "process.submitted", "browser": ap["submitted"], "cli": bp["submitted"]})
     if ap["count"] != bp["count"]:
-        differences.append({"field": "process.count",
-                            "browser": ap["count"], "cli": bp["count"]})
+        differences.append({"field": "process.count", "browser": ap["count"], "cli": bp["count"]})
     for side, value in (("browser", ap), ("cli", bp)):
         if value["submitted"] and value["http_status"] is None:
             unknown.append(f"{side}.process_http_status")
         elif value["submitted"] and not _SUCCESS_MIN <= value["http_status"] < _SUCCESS_MAX:
-            differences.append({"field": f"{side}.process_http_status",
-                                "status": value["http_status"]})
+            differences.append({"field": f"{side}.process_http_status", "status": value["http_status"]})
     if not ap["submitted"] and not bp["submitted"]:
         unknown.append("process_not_observed")
 

@@ -12,21 +12,14 @@ pytestmark = pytest.mark.small
 @pytest.fixture
 def matching_report():
     browser = [
-        {"ordinal": i, "file_type": file_type}
-        for i, file_type in enumerate(("co-cif", "nm-shi", "nm-res-cya"), 1)
+        {"ordinal": i, "file_type": file_type} for i, file_type in enumerate(("co-cif", "nm-shi", "nm-res-cya"), 1)
     ]
-    cli = [
-        {**item, "sha256": str(i) * 64, "size": i * 100}
-        for i, item in enumerate(browser, 1)
-    ]
+    cli = [{**item, "sha256": str(i) * 64, "size": i * 100} for i, item in enumerate(browser, 1)]
     return {
         "status": "inconclusive",
         "equivalent": False,
         "differences": [],
-        "unverified": [
-            f"upload_{i}.{field}" for i in range(1, 4)
-            for field in ("sha256", "size")
-        ],
+        "unverified": [f"upload_{i}.{field}" for i in range(1, 4) for field in ("sha256", "size")],
         "uploads": {"browser": browser, "cli": cli},
         "process": {
             "browser": {"submitted": True, "count": 1, "http_status": 202},
@@ -39,8 +32,10 @@ def matching_report():
 def test_existing_a01_shape_passes_metadata_only(matching_report):
     result = assess(matching_report)
     assert result == {
-        "tier": "metadata", "status": "passed",
-        "scope": "effective_metadata", "uploads_checked": 3,
+        "tier": "metadata",
+        "status": "passed",
+        "scope": "effective_metadata",
+        "uploads_checked": 3,
     }
     assert assess(matching_report, tier="bytes")["status"] == "inconclusive"
 
@@ -58,10 +53,14 @@ def test_proven_byte_equivalence(matching_report):
 
 
 def test_mismatch_fails_gate(matching_report):
-    matching_report["differences"] = [{
-        "ordinal": 2, "field": "file_type",
-        "browser": "nm-shi", "cli": "nm-res-cns",
-    }]
+    matching_report["differences"] = [
+        {
+            "ordinal": 2,
+            "field": "file_type",
+            "browser": "nm-shi",
+            "cli": "nm-res-cns",
+        }
+    ]
     assert assess(matching_report)["status"] == "failed"
 
 
