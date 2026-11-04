@@ -57,9 +57,13 @@ def _apply_browser_inventory(rows: list[dict], items: list[dict]) -> None:
             continue
         payload = row.get("payload") or {}
         ordinal = payload.get("ordinal")
-        if isinstance(ordinal, int) and not isinstance(ordinal, bool) and 1 <= ordinal <= len(items):
-            if payload.get("file_type") is not None:
-                items[ordinal - 1]["file_type"] = payload["file_type"]
+        if (
+            isinstance(ordinal, int)
+            and not isinstance(ordinal, bool)
+            and 1 <= ordinal <= len(items)
+            and payload.get("file_type") is not None
+        ):
+            items[ordinal - 1]["file_type"] = payload["file_type"]
 
 
 def _target(rows: list[dict]) -> str | None:
