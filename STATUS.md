@@ -1,5 +1,42 @@
 # Evaluation status
 
+## Local stage code qualified; pinned PDBj image absent (November 4, 2026)
+
+The latest `just fix` completed Ruff formatting and lint,
+`ty`, and the full test suite: **373 passed, one skipped**
+with 75% aggregate coverage. This includes both added
+correlation-applicability regressions. The `just check`
+architecture/scope gates were not shown in that run, so
+the latest changes have not yet passed the full gate.
+
+The runtime has recovered: `docker context show` selected
+`orbstack`; Docker client and Linux daemon both report
+version `29.8.2`. The server platform is `linux/arm64`.
+However, `docker image inspect
+bmrb-extract/utils-nmr:pdbj-2026-10-14` returned
+**No such image**. This pinned local PDBj converter image
+is **not installed in the selected OrbStack context**.
+It is not evidence that the actual PDBj hosted image
+or converter has this version.
+
+For `e03`, the local converter requests the NMR image
+but does not need a MAXIT image, since its coordinate
+input is already mmCIF. No local conversion or
+source-to-generated-output scientific validation has
+yet succeeded. The next operation is to inventory
+installed NMR images and their image IDs/digests, not
+blindly retag or pull a different image as
+`pdbj-2026-10-14`. If an authorized alternative
+image is available, use the explicit
+`BMRB_EXTRACT_PDBJ_UTILS_NMR_IMAGE` override and
+record its exact identity as a **different experimental
+profile**. `bmrb_local` can also be used for a
+separately identified local-fork comparison if its
+configured NMR image exists.
+
+See [STAGED_FILE_CONVERSION_QUALIFICATION.md](docs/STAGED_FILE_CONVERSION_QUALIFICATION.md)
+for the bounded image discovery and preflight checks.
+
 ## Staged qualification: source correspondence passes, synthesis still pending (November 4, 2026)
 
 The `peak-xeasy` staged local source audit (case `e03`, coordinates
