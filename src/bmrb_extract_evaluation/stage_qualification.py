@@ -41,9 +41,7 @@ def _coordinate_atoms(paths: list[Path]) -> tuple[dict[tuple[str, str, str, str]
             if None in (entity, seq, comp, atom, asym):
                 incomplete += 1
                 continue
-            assert entity is not None and seq is not None
-            assert comp is not None and atom is not None and asym is not None
-            by_identity[(entity, seq, comp.upper(), atom.upper())].add(asym)
+            by_identity[(str(entity), str(seq), str(comp).upper(), str(atom).upper())].add(str(asym))
     return dict(by_identity), incomplete
 
 
@@ -62,9 +60,7 @@ def _shift_atoms(paths: list[Path]) -> tuple[Counter[tuple[str, str, str, str]],
             if None in (entity, seq, comp, atom):
                 incomplete += 1
                 continue
-            assert entity is not None and seq is not None
-            assert comp is not None and atom is not None
-            rows[(entity, seq, comp.upper(), atom.upper())] += 1
+            rows[(str(entity), str(seq), str(comp).upper(), str(atom).upper())] += 1
     return rows, incomplete
 
 
@@ -204,7 +200,8 @@ def assess_stages(
         }
 
     phases = (result["source"]["status"], result["synthesis"]["status"])
-    result["status"] = "failed" if "failed" in phases or result["correlations"]["shift_to_coordinate"]["status"] == "failed" else "unverified"
+    correlation_failed = result["correlations"]["shift_to_coordinate"]["status"] == "failed"
+    result["status"] = "failed" if "failed" in phases or correlation_failed else "unverified"
     result["interpretation"] = "No full scientific qualification; only explicitly checked properties count."
     return result
 
