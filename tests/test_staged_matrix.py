@@ -6,9 +6,11 @@ import hashlib
 import json
 import sys
 from pathlib import Path
+from typing import Any
 
 import pytest
 
+from bmrb_extract_evaluation.corpus_submission import Submission
 from bmrb_extract_evaluation.staged_matrix import (
     build_matrix,
     main,
@@ -149,9 +151,9 @@ def test_local_runner_retains_manifest_exactly(
     from bmrb_extract_evaluation import corpus_explicit
 
     row = build_matrix(synthetic_packet)["experiments"][4]
-    observed: dict = {}
+    observed: dict[str, Any] = {}
 
-    def fake_collect(submission: object, **kwargs: object) -> dict:
+    def fake_collect(submission: Submission, **kwargs: object) -> dict:
         observed["submission"] = submission.record()
         observed.update(kwargs)
         return {"status": "completed", "attempt_id": "controlled-test"}
