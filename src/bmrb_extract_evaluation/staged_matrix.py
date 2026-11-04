@@ -180,7 +180,7 @@ def run_local_case(
         msg = "Source bytes changed after planning; refusing execution"
         raise ValueError(msg)
     # Lazy import: planning itself must not initialize a converter.
-    from bmrb_extract_evaluation.corpus_explicit import collect
+    from bmrb_extract_evaluation.corpus_explicit import collect  # noqa: PLC0415
 
     allowed = {
         (str((packet / item["path"]).resolve()), item["purpose"], item["upload_code"])
