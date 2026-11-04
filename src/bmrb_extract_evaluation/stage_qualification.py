@@ -15,6 +15,7 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
+from bmrb_extract_evaluation.corpus_shift_preservation import compare_shifts as compare_shift_records
 from bmrb_extract_evaluation.packet_semantics import (
     _get,
     _source_rows,
@@ -153,6 +154,7 @@ def assess_stages(
     converted: list[Path] | None = None,
     coordinates: list[Path] | None = None,
     evidence: Path | None = None,
+    baseline: Path | None = None,
 ) -> dict[str, Any]:
     """Keep parsing, source correlations, and output synthesis independent."""
     manifest_bytes = (packet / "packet.json").read_bytes()
@@ -199,6 +201,26 @@ def assess_stages(
             "reason": "Actual generated NMR-STAR/NEF outputs were not provided",
         }
 
+    if baseline is None:
+        result["additive_shift_preservation"] = {"status": "not_run"}
+    elif not converted or len(converted) != 1:
+        result["additive_shift_preservation"] = {
+            "status": "unverified",
+            "reason": "Specify exactly one actual generated NMR-STAR output for additive comparison",
+        }
+    else:
+        baseline_bytes = baseline.read_bytes()
+        augmented_bytes = converted[0].read_bytes()
+        result["additive_shift_preservation"] = {
+            "baseline_sha256": hashlib.sha256(baseline_bytes).hexdigest(),
+            "augmented_sha256": hashlib.sha256(augmented_bytes).hexdigest(),
+            "comparison": compare_shift_records(
+                baseline_bytes.decode("utf-8"),
+                augmented_bytes.decode("utf-8"),
+            ),
+            "provenance": "Paths only; verify both outputs independently against attempt artifact ledgers",
+        }
+
     phases = (result["source"]["status"], result["synthesis"]["status"])
     correlation_failed = result["correlations"]["shift_to_coordinate"]["status"] == "failed"
     result["status"] = "failed" if "failed" in phases or correlation_failed else "unverified"
@@ -212,6 +234,7 @@ def main() -> int:
     parser.add_argument("--converted", type=Path, action="append", default=[])
     parser.add_argument("--coordinates", type=Path, action="append", default=[])
     parser.add_argument("--evidence", type=Path)
+    parser.add_argument("--baseline", type=Path, help="Actual NMR-STAR output from the parent experiment")
     parser.add_argument("--report", type=Path)
     args = parser.parse_args()
     try:
@@ -220,6 +243,7 @@ def main() -> int:
             converted=args.converted,
             coordinates=args.coordinates,
             evidence=args.evidence,
+            baseline=args.baseline,
         )
     except (OSError, ValueError, KeyError) as exc:
         report = {"status": "failed", "errors": [f"{type(exc).__name__}: {exc}"]}
