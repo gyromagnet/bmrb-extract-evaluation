@@ -1,5 +1,28 @@
 # Evaluation status
 
+## Three-site version check and browser runner qualification (November 4, 2026)
+
+All three sites returned HTTP 200 for public `/api/health` and
+`/api/versions`. PDBj and BMRB development advertise
+`utils_nmr=5.4.5` and `ccd_co/ccd_nmr=2026-10-31`.
+BMRB production advertises `utils_nmr=5.4.4` and
+`ccd_co/ccd_nmr=2026-10-24`; maxit 11.400,
+cs_stat 2026-10-28 and PDBx dictionary 5.418 match
+everywhere. These labels do not pin runtime image digests
+or prove functional health. Development still asks users
+not to submit and had failed to issue a consent token
+during capture. No new scientifically comparable conversion
+has been performed.
+
+The consent-navigation/maintenance runner changes qualified
+locally: `just check` 353 passed, one skipped (75% coverage),
+27 browser smoke/packet tests passed and 17 runner unit
+tests passed; Ruff, `ty`, architecture and all 137 scope
+requirements passed. The next operation is a read-only
+PDBj diagnostic endpoint comparison for the existing
+`nmr_validation` HTTP 500, not another hosted submission.
+See [docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
+
 ## BMRB development cross-instance attempt blocked before upload (November 4, 2026)
 
 A first BMRB development browser attempt ended `automation_error`
@@ -16,7 +39,7 @@ from using it. The runner now handles the consent-button path,
 waits for token issuance and blocks maintenance-site submissions
 unless separately overridden. No further BMRB development
 conversion should be initiated while that notice persists.
-New code awaits local qualification. See
+The navigation and maintenance safeguards now pass local qualification. See
 [docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
 
 ## Failed-session report retrieval boundary (November 4, 2026)
