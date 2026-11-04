@@ -139,6 +139,8 @@ def compare_effective(browser: list[dict], cli: list[dict]) -> dict:
     _compare_target(at, bt, differences, unknown)
     ap, bp = _process(browser), _process(cli)
     _compare_process(ap, bp, differences, unknown)
+    if any(row.get("evidence_issue") for row in browser):
+        unknown.append("browser_upload_evidence")
     state = "mismatch" if differences else "inconclusive" if unknown else "equivalent"
     return {
         "status": state,
