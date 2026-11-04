@@ -266,7 +266,7 @@ def main() -> int:
     if args.browser_upload_evidence is not None:
         from bmrb_extract_evaluation.browser_upload_evidence import apply_upload_evidence
 
-        apply_upload_evidence(browser, args.browser_upload_evidence)
+        apply_upload_evidence(browser, args.browser_upload_evidence, args.har)
     report = compare(browser, read_trace(args.trace))
     rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
     if args.output:
