@@ -61,6 +61,49 @@ def project_playwright_request(request: _Request) -> dict | None:
         return {"status": "unavailable"}
 
 
+def _reconcile_item(
+    item: dict, requests: list[dict], selected: dict[str, dict],
+) -> tuple[dict | None, str | None]:
+    ordinal, name, code = item.get("ordinal"), item.get("original_name"), item.get("file_type")
+    if (
+        not isinstance(ordinal, int)
+        or isinstance(ordinal, bool)
+        or not isinstance(code, str)
+        or not isinstance(name, str)
+    ):
+        return None, "unverifiable_upload_mapping"
+    matches = [row for row in requests if row.get("status") == "captured" and row.get("name") == name]
+    source = selected.get(name)
+    if len(matches) != 1 or source is None:
+        return None, "unverifiable_upload_mapping"
+    observed = matches[0]
+    if (
+        observed.get("sha256") != source.get("sha256")
+        or observed.get("size") != source.get("bytes")
+        or source.get("upload_code") != code
+    ):
+        return None, "selected_vs_transmitted_mismatch"
+    return {
+        "ordinal": ordinal,
+        "file_type": code,
+        "name": name,
+        "size": observed["size"],
+        "sha256": observed["sha256"],
+    }, None
+
+
+def _coverage_issues(result: dict, inventory: list, selected: list, requests: list) -> None:
+    uploads = result["uploads"]
+    if len(uploads) != len(inventory) or len(inventory) != len(selected):
+        result["issues"].append("incomplete_upload_coverage")
+    if len({item["ordinal"] for item in uploads}) != len(uploads):
+        result["issues"].append("duplicate_ordinal")
+    if len({item["name"] for item in uploads}) != len(uploads):
+        result["issues"].append("duplicate_filename")
+    if any(row.get("status") == "unavailable" for row in requests):
+        result["issues"].append("unobserved_upload_request")
+
+
 def compile_upload_evidence(
     requests: list[dict],
     inventory_response: dict,
@@ -79,42 +122,12 @@ def compile_upload_evidence(
         if not isinstance(item, dict):
             result["issues"].append("invalid_inventory_item")
             continue
-        ordinal, name, code = item.get("ordinal"), item.get("original_name"), item.get("file_type")
-        matches = [row for row in requests if row.get("status") == "captured" and row.get("name") == name]
-        source = selected.get(name) if isinstance(name, str) else None
-        if (
-            not isinstance(ordinal, int)
-            or isinstance(ordinal, bool)
-            or not isinstance(code, str)
-            or not isinstance(name, str)
-            or len(matches) != 1
-            or source is None
-        ):
-            result["issues"].append("unverifiable_upload_mapping")
-            continue
-        observed = matches[0]
-        if (
-            observed.get("sha256") != source.get("sha256")
-            or observed.get("size") != source.get("bytes")
-            or source.get("upload_code") != code
-        ):
-            result["issues"].append("selected_vs_transmitted_mismatch")
-            continue
-        result["uploads"].append({
-            "ordinal": ordinal,
-            "file_type": code,
-            "name": name,
-            "size": observed["size"],
-            "sha256": observed["sha256"],
-        })
-    if len(result["uploads"]) != len(inventory) or len(inventory) != len(selected_files):
-        result["issues"].append("incomplete_upload_coverage")
-    if len({item["ordinal"] for item in result["uploads"]}) != len(result["uploads"]):
-        result["issues"].append("duplicate_ordinal")
-    if len({item["name"] for item in result["uploads"]}) != len(result["uploads"]):
-        result["issues"].append("duplicate_filename")
-    if any(row.get("status") == "unavailable" for row in requests):
-        result["issues"].append("unobserved_upload_request")
+        upload, issue = _reconcile_item(item, requests, selected)
+        if issue is not None:
+            result["issues"].append(issue)
+        elif upload is not None:
+            result["uploads"].append(upload)
+    _coverage_issues(result, inventory, selected_files, requests)
     if not result["issues"]:
         result["status"] = "complete"
     return result
