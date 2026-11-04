@@ -81,9 +81,13 @@ or hosted-vs-extracted-backend certificate.
 - [x] Distinguish metadata qualification from upload-byte qualification.
 - [x] Implement opt-in browser HTTP-boundary multipart digest capture,
   source-byte checks, and final ordinal mapping in the Playwright runner.
-- [ ] Qualify the new browser evidence recorder locally and capture one
-  complete browser upload trace. The old A01 HAR cannot retroactively supply
-  missing request-body hashes.
+- [x] Qualify the offline recorder (325 tests passed, 1 skipped,
+  with Ruff, ty, architecture and scope gates passing in the verification worktree).
+- [x] Run a bounded A01 upload-only browser session and preserve HAR,
+  server inventory, and explicit missing-body diagnostics.
+- [ ] Obtain actual upload-body digests from an independent server-side hash
+  or an authorized TLS-intercepting transport capture; Chromium/Playwright
+  request inspection did not expose the three uploaded file payloads.
 - [ ] Verify representative successful and failing browser journeys,
   including visible progress, error handling, and downloadable artifacts.
 - [ ] Verify representative hosted-vs-extracted backend conversion outputs
@@ -143,3 +147,34 @@ byte-aware comparator checks the evidence's ordinal/type/name inventory and
 final HAR SHA-256 against the selected HAR; deliberately mismatched or incomplete evidence remains
 inconclusive. Full provenance requires retaining the paired trace, HAR,
 packet identity, and per-case evidence together.
+
+## A01 upload-only qualification: November 4, 2026
+
+The `p0-upload-integrity-retry/A01` capture is a **successful upload
+configuration test**. It established consent, `onedep` session target,
+three HTTP 201 upload responses, three final server ordinals/types
+(`co-cif`, `nm-shi`, `nm-res-cya`), and an enabled processing button.
+It deliberately did **not** press Process or perform scientific conversion.
+
+The HAR contains 57 HTTP entries; for all three POST upload requests,
+the available request-body representation lacks the file payloads.
+`browser_upload_evidence.json` is appropriately `inconclusive`
+(`unobserved_upload_request`, `unverifiable_upload_mapping`,
+`incomplete_upload_coverage`). Its HAR SHA-256 binding is correct.
+This is **missing instrumentation evidence, not a demonstrated corruption
+or upload failure**.
+
+Chromium's Network.getRequestPostData protocol documents that multipart
+file contents can be omitted. Repeating the same Playwright/HAR upload
+without altering the observation mechanism is therefore not a justified
+next experiment. For strict byte parity, prefer an authorized server-side
+hash of the uploaded file or a controlled TLS-inspecting transport recorder.
+A browser JavaScript `File.arrayBuffer()` digest recorded before `fetch`
+or `XMLHttpRequest.send` can establish *client-side submission intent*
+but **must not** be labeled observed on-wire byte identity.
+
+The upload-only capture is insufficient for the full-submission byte
+gate: no process initiation occurred. Continue to retain metadata,
+upload-byte integrity, and scientific-output qualifications as distinct
+claims. Keep the raw HAR, trace and response archive private; they may
+contain reusable session credentials.
