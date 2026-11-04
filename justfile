@@ -121,3 +121,12 @@ protocol-compare har trace output="analysis/protocol-comparison.json":
 
 protocol-test:
     uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_protocol_parity.py
+
+# Read-only qualification of an existing semantic browser/CLI comparison.
+# Metadata tier may pass with explicitly unverified upload bytes; bytes tier may not.
+protocol-gate comparison tier="metadata":
+    uv run python -m bmrb_extract_evaluation.protocol_gate "{{comparison}}" --tier "{{tier}}"
+
+# Exercise protocol normalization, effective-state matching, and qualification gates.
+protocol-qualification-test:
+    uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_protocol_parity.py tests/test_protocol_gate.py
