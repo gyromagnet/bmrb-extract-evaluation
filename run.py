@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
+from bmrb_extract_evaluation.browser_packet_selection import select_packet_paths
 from bmrb_extract_evaluation.browser_upload_evidence import (
     compile_upload_evidence,
     project_playwright_request,
@@ -393,7 +394,7 @@ def main():
  from playwright.sync_api import sync_playwright
  p=argparse.ArgumentParser()
  p.add_argument('--packets',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
- p.add_argument('--site',choices=SITES,default='bmrb-dev');p.add_argument('--cases',nargs='*')
+ p.add_argument('--site',choices=SITES,default='bmrb-dev');p.add_argument('--cases',nargs='+')
  p.add_argument('--submit',action='store_true');p.add_argument('--allow-blocked',action='store_true');p.add_argument('--allow-unverified-replacement',action='store_true')
  mode=p.add_mutually_exclusive_group()
  mode.add_argument('--headless',action='store_true',help='Run browser without a visible window')
@@ -401,14 +402,17 @@ def main():
  p.add_argument('--consent-timeout',type=int,default=30)
  p.add_argument('--upload-timeout',type=int,default=120);p.add_argument('--process-timeout',type=int,default=240)
  args=p.parse_args();args.packets=args.packets.resolve();args.output=args.output.resolve()
+ try:
+  packet_paths=select_packet_paths(args.packets,args.cases)
+ except ValueError as exc:
+  p.error(str(exc))
  args.output.mkdir(parents=True,exist_ok=True)
  results=[]
  with sync_playwright() as pw:
   browser=pw.chromium.launch(headless=args.headless)
   try:
-   for packet_path in sorted(args.packets.glob('*/packet.json')):
+   for packet_path in packet_paths:
     case=packet_path.parent.name
-    if args.cases and case not in args.cases:continue
     result=run_case(browser,args,case,json.loads(packet_path.read_text()))
     results.append(result);print(case,result['status'],flush=True)
   finally:browser.close()
