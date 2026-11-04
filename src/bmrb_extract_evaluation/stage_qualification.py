@@ -148,6 +148,32 @@ def _source_report(packet: Path) -> dict[str, Any]:
     }
 
 
+def _correlation_report(packet: Path, manifest: dict[str, Any], source: dict[str, Any]) -> dict[str, Any]:
+    """Only report joins for source categories actually present in the packet."""
+        purposes = {entry.get("purpose") for entry in manifest["files"] if entry.get("path")}
+        has_model = "coordinates" in purposes
+        if "restraints" not in purposes:
+            restraint_correlation = {"status": "not_applicable", "reason": "No restraint input in packet"}
+        elif not has_model:
+            restraint_correlation = {"status": "not_applicable", "reason": "No coordinate input in packet"}
+        else:
+            findings = source["coordinate_restraint_consistency"]
+            restraint_correlation = {
+                **findings,
+                "status": "failed" if findings["errors"] else "unverified" if findings["unverified"] else "bounded_pass",
+                "limitations": "Packet-level geometry and scientific caveats are not complete restraint semantics",
+            }
+        peak_correlation = (
+            {"status": "unverified", "reason": "Peak-to-shift assignment oracle is not implemented"}
+            if "peaks" in purposes
+            else {"status": "not_applicable", "reason": "No spectral peak input in packet"}
+        )
+        return {
+            "shift_to_coordinate": correlate_shifts_to_coordinates(packet, manifest),
+            "restraint_to_coordinate": restraint_correlation,
+            "peak_to_shift": peak_correlation,
+        }
+
 def assess_stages(
     packet: Path,
     *,
@@ -173,34 +199,14 @@ def assess_stages(
         return result
 
     result["source"] = _source_report(packet)
-    purposes = {entry.get("purpose") for entry in manifest["files"] if entry.get("path")}
-    has_model = "coordinates" in purposes
-    if "restraints" not in purposes:
-        restraint_correlation = {"status": "not_applicable", "reason": "No restraint input in packet"}
-    elif not has_model:
-        restraint_correlation = {"status": "not_applicable", "reason": "No coordinate input in packet"}
-    else:
-        findings = result["source"]["coordinate_restraint_consistency"]
-        restraint_correlation = {
-            **findings,
-            "status": "failed" if findings["errors"] else "unverified" if findings["unverified"] else "bounded_pass",
-            "limitations": "Packet-level geometry and scientific caveats are not complete restraint semantics",
-        }
-    peak_correlation = (
-        {"status": "unverified", "reason": "Peak-to-shift assignment oracle is not implemented"}
-        if "peaks" in purposes
-        else {"status": "not_applicable", "reason": "No spectral peak input in packet"}
-    )
-    result["correlations"] = {
-        "shift_to_coordinate": correlate_shifts_to_coordinates(packet, manifest),
-        "restraint_to_coordinate": restraint_correlation,
-        "peak_to_shift": peak_correlation,
-    }
+    result["correlations"] = _correlation_report(packet, manifest, result["source"])
     if converted:
         # Provenance is mandatory for a scientific claim. The underlying
         # verifier can check semantic subsets, not the entire deposition.
-        submitted_outputs = [*converted, *(coordinates or [])]
-        if any(path.resolve().is_relative_to(packet.resolve()) for path in submitted_outputs):
+        if any(
+            path.resolve().is_relative_to(packet.resolve())
+            for path in [*converted, *(coordinates or [])]
+        ):
             result["synthesis"] = {
                 "status": "failed",
                 "errors": ["Source packet files must not be supplied as generated NMR or coordinate outputs"],
