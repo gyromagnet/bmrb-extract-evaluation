@@ -46,7 +46,7 @@ def _apply_browser_inventory(rows: list[dict], items: list[dict]) -> None:
         by_ordinal = {item["ordinal"]: item for item in items}
         for entry in inventories[-1]:
             ordinal = entry.get("ordinal")
-            if type(ordinal) is int and ordinal in by_ordinal:
+            if isinstance(ordinal, int) and not isinstance(ordinal, bool) and ordinal in by_ordinal:
                 for key in ("file_type", *_UPLOAD_FIELDS):
                     if entry.get(key) is not None:
                         by_ordinal[ordinal][key] = entry[key]
@@ -57,7 +57,7 @@ def _apply_browser_inventory(rows: list[dict], items: list[dict]) -> None:
             continue
         payload = row.get("payload") or {}
         ordinal = payload.get("ordinal")
-        if type(ordinal) is int and 1 <= ordinal <= len(items):
+        if isinstance(ordinal, int) and not isinstance(ordinal, bool) and 1 <= ordinal <= len(items):
             if payload.get("file_type") is not None:
                 items[ordinal - 1]["file_type"] = payload["file_type"]
 
