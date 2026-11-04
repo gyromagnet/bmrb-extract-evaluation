@@ -223,3 +223,66 @@ declare full chemistry valid.
 
 This is a **progressive qualification procedure**, not proof
 that any historical or new full deposition has passed.
+
+## First local qualification and environmental blocker (November 4, 2026)
+
+The initial local verification worktree produced the expected six
+`peak-xeasy` experiments:
+
+| Case | Exact input roles | Intended stage |
+| --- | --- | --- |
+| `e01` | model | model-only |
+| `e02` | shifts | shift-only |
+| `e03` | model + shifts | correlation baseline |
+| `e04` | model + shifts + CNS restraints | restraint addition |
+| `e05` | model + shifts + XEASY peaks | peak addition |
+| `e06` | model + shifts + CNS restraints + XEASY peaks | combined synthesis |
+
+The local `just stage-test` produced **18 passed**.
+`just check` did not pass: Ruff initially reported
+`build_matrix` cyclomatic complexity 15 (maximum 10)
+and 16 locals (maximum 15), with formatting changed by
+Ruff's automatic fixes. The planner was subsequently
+refactored into an `_ExperimentPlan` with separate
+`populate`, `add_shift_extensions`, and `add`
+methods to address both structural diagnostics **without
+waiving lint policy**. The refactor still awaits local
+Ruff, type-check and test confirmation.
+
+The first explicit `e03 --instance pdbj_local` invocation
+created a retained attempt with `collection_status=error`,
+`execution_status=unknown`, `validation_status=unknown`,
+and `reason=RuntimeError: Docker daemon is not reachable`.
+It failed during `environment.images` **before any
+conversion was executed**. This is an environmental
+blocker, **not** an NMR parser, scientific-join or
+synthesis failure. No generated output was produced,
+so there is nothing to compare semantically from this
+attempt. Do not count it as a scientific negative.
+
+Check the host's Docker CLI, selected context and daemon
+without modifying files:
+
+```bash
+command -v docker
+docker context show
+docker context ls
+docker version
+docker info
+printenv DOCKER_HOST DOCKER_CONTEXT || true
+```
+
+Use the configured Docker Desktop, Colima or OrbStack
+runtime as appropriate. Do not switch contexts or start
+an alternative engine merely to make this test pass:
+the configured local image tags must also be present.
+Once the daemon is reachable and the expected images
+are inspectable, use a fresh output directory for the
+next `e03` attempt, so the earlier environment failure
+and new conversion evidence cannot be conflated.
+
+For source-only testing, use
+`just stage-audit --packet analysis/staged-peak-xeasy/packets/e03`
+while Docker is unavailable. This **cannot** qualify
+generated output synthesis; a missing output is an
+expected `unverified` stage.
