@@ -56,6 +56,8 @@ def _terminal_case(result: dict, folder: Path, *, validation: str, execution: st
         "process_response_count": 1,
         "process_http_status": 202,
         "progress_terminal": True,
+        "progress_done": True,
+        "terminal_ui_settled": True,
         "progress_tasks": [{
             "task": "convert_nmr_data",
             "status": "completed" if execution == "completed" else "failed",
@@ -213,3 +215,24 @@ def test_cli_missing_case_folder_reports_actionable_error(
     assert "Missing browser case evidence" in stderr
     assert str(missing / "result.json") in stderr
     assert "Traceback" not in stderr
+
+
+def test_terminal_tasks_without_server_done_do_not_qualify(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    result["progress_done"] = False
+    report = assess(result, folder, expect="failure",
+                    progress_phrase="Processing files", visible_phrase="Conversion finished")
+    assert report["status"] == "inconclusive"
+    assert "server_done_not_confirmed" in report["unverified"]
+
+
+def test_terminal_tasks_while_ui_is_still_working_do_not_qualify(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    result["terminal_ui_settled"] = False
+    result["visible_text"] = "Processing… Working… Error: malformed peak list"
+    report = assess(result, folder, expect="failure",
+                    progress_phrase="Processing files", visible_phrase="Error: malformed peak list")
+    assert report["status"] == "inconclusive"
+    assert "terminal_ui_not_settled" in report["unverified"]
