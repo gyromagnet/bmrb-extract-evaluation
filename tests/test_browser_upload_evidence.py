@@ -93,7 +93,7 @@ def test_attached_digest_evidence_enriches_inventory(tmp_path):
     path.write_text(json.dumps(report))
     browser = [
         {"method": "GET", "path": "/api/upload_files", "inventory": [
-            {"ordinal": 1, "file_type": "co-cif"},
+            {"ordinal": 1, "file_type": "co-cif", "original_name": "model.cif"},
         ]},
         {"method": "POST", "path": "/api/upload", "payload": {}, "status": 201},
         normalize("PATCH", "https://example.org/api/session", "application/json",
@@ -119,7 +119,7 @@ def test_inconsistent_inventory_blocks_byte_qualification(tmp_path):
     path = tmp_path / "browser-upload.json"
     path.write_text(json.dumps(report))
     rows = [{"method": "GET", "path": "/api/upload_files", "inventory": [
-        {"ordinal": 1, "file_type": "nm-shi"},
+        {"ordinal": 1, "file_type": "nm-shi", "original_name": "model.cif"},
     ]}]
     apply_upload_evidence(rows, path)
     assert any(row.get("evidence_issue") for row in rows)
