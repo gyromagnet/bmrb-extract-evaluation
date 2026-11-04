@@ -13,8 +13,9 @@ from pathlib import Path
 from typing import Protocol
 from urllib.parse import urlsplit
 
-from bmrb_extract_evaluation.protocol_parity import _multipart_values
+from bmrb_extract_evaluation.protocol_multipart import _multipart_values
 
+_HTTP_OK = 200
 _HEX_SHA256 = re.compile(r"^[a-f0-9]{64}$")
 
 
@@ -111,7 +112,7 @@ def compile_upload_evidence(
 ) -> dict:
     """Correlate network bytes to final server ordinals and selected source bytes."""
     result: dict = {"schema_version": 1, "status": "inconclusive", "uploads": [], "issues": []}
-    body = inventory_response.get("body") if inventory_response.get("status") == 200 else None
+    body = inventory_response.get("body") if inventory_response.get("status") == _HTTP_OK else None
     inventory = body.get("files") if isinstance(body, dict) else None
     if not isinstance(inventory, list) or not inventory:
         result["issues"].append("missing_final_inventory")
@@ -155,14 +156,12 @@ def _checked_captures(inventory: list[dict], uploads: list) -> dict | None:
     if len(expected) != len(inventory) or len(captured) != len(uploads) or set(expected) != set(captured):
         return None
     for ordinal, item in captured.items():
-        if (
-            expected[ordinal] != (item.get("file_type"), item.get("name"))
-            or not isinstance(item.get("size"), int)
-            or isinstance(item["size"], bool)
-            or item["size"] < 0
-            or not isinstance(item.get("sha256"), str)
-            or _HEX_SHA256.fullmatch(item["sha256"]) is None
-        ):
+        identity_matches = expected[ordinal] == (item.get("file_type"), item.get("name"))
+        size = item.get("size")
+        size_valid = isinstance(size, int) and not isinstance(size, bool) and size >= 0
+        sha256 = item.get("sha256")
+        digest_valid = isinstance(sha256, str) and _HEX_SHA256.fullmatch(sha256) is not None
+        if not (identity_matches and size_valid and digest_valid):
             return None
     return captured
 
