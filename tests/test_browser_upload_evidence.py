@@ -89,6 +89,9 @@ def test_duplicate_filename_is_not_assumed_unique():
 
 def test_attached_digest_evidence_enriches_inventory(tmp_path):
     report = compile_upload_evidence([_observed()], _inventory(), _selected())
+    har = tmp_path / "network.har"
+    har.write_text('{"log":{"entries":[]}}')
+    report["har_sha256"] = hashlib.sha256(har.read_bytes()).hexdigest()
     path = tmp_path / "browser-upload.json"
     path.write_text(json.dumps(report))
     browser = [
@@ -110,7 +113,7 @@ def test_attached_digest_evidence_enriches_inventory(tmp_path):
         }},
         {"method": "POST", "path": "/api/process", "status": 202},
     ]
-    apply_upload_evidence(browser, path)
+    apply_upload_evidence(browser, path, har)
     assert compare(browser, cli)["status"] == "equivalent"
 
 
@@ -121,10 +124,24 @@ def test_inconsistent_inventory_blocks_byte_qualification(tmp_path):
     rows = [{"method": "GET", "path": "/api/upload_files", "inventory": [
         {"ordinal": 1, "file_type": "nm-shi", "original_name": "model.cif"},
     ]}]
-    apply_upload_evidence(rows, path)
+    apply_upload_evidence(rows, path, har)
     assert any(row.get("evidence_issue") for row in rows)
 
 
 def test_missing_inventory_never_qualifies():
     report = compile_upload_evidence([_observed()], {}, _selected())
     assert report["status"] == "inconclusive"
+
+
+def test_evidence_from_another_har_is_rejected(tmp_path):
+    report = compile_upload_evidence([_observed()], _inventory(), _selected())
+    har = tmp_path / "network.har"
+    har.write_text('{"log":{"entries":[]}}')
+    report["har_sha256"] = "0" * 64
+    path = tmp_path / "browser-upload.json"
+    path.write_text(json.dumps(report))
+    rows = [{"method": "GET", "path": "/api/upload_files", "inventory": [
+        {"ordinal": 1, "file_type": "co-cif", "original_name": "model.cif"},
+    ]}]
+    apply_upload_evidence(rows, path, har)
+    assert any(row.get("evidence_issue") for row in rows)
