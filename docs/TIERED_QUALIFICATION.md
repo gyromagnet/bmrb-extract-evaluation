@@ -430,8 +430,39 @@ observations must remain `inconclusive` under the strengthened
 browser-journey gate. Raw session URLs, HARs, screenshots and logs
 are private; do not commit or publish them.
 
-The patched completion gate and related regression tests are pending
-local qualification. Recheck the original session read-only when
-feasible rather than immediately resubmitting the same negative
-packet. Further scientific diagnosis should also isolate the
-malformed peak from the unrelated CNS-restraint errors.
+The stricter completion gate is locally qualified (352 passed,
+one skipped; 13 runner unit tests; Ruff, ty, architecture and
+the 137-requirement scope audit all passed). Recheck the original
+session read-only rather than immediately resubmitting the same
+negative packet. Further scientific diagnosis should isolate the
+malformed peak from unrelated CNS-restraint errors.
+
+### Read-only late-session result (November 4, 2026)
+
+A subsequent fresh Chromium page navigated to the retained private
+`/upload?token=...` session URL. `GET /api/progress` returned HTTP
+200, `done=true`, with `convert_model=completed` and
+`convert_nmr_data=completed`, `report_status=Error`. The
+corresponding `GET /api/session` still reported `status=failed`,
+and `Working…` was not visible on the *reopened* page.
+
+This establishes that `done=false` was **transient**; it does not
+establish a persistent server state defect. However, a fresh page
+does not prove that the original in-flight browser page dismissed
+its overlay automatically. Do not retroactively mark the original
+UI journey passed: applying the strengthened offline smoke gate
+returned `inconclusive` with only
+`server_done_not_confirmed` and `terminal_ui_not_settled`.
+
+For further read-only evidence use the existing session's
+`/summary` and `/download` SPA routes, discovered in the
+retained page HTML. Confirm the visible validation messages
+and inspect whether they are accessible/reviewable, without
+pressing any conversion, submission or acknowledgment buttons.
+The raw session token must remain private; use the local
+`result.json` to construct the URL and do not print it.
+This is a post-session *revisit*, not proof of automatic
+in-flight UI transition.
+
+Further scientific diagnosis should also isolate malformed peak
+input from the two unrelated CNS-restraint errors.
