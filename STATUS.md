@@ -1,5 +1,24 @@
 # Evaluation status
 
+## BMRB development cross-instance attempt blocked before upload (November 4, 2026)
+
+A first BMRB development browser attempt ended `automation_error`
+before uploading or initiating processing. The development frontend
+`0.8.9` provides a consent-page `Proceed to file upload`
+button rather than the observed PDBj `0.8.10` sidebar flow.
+The runner's sidebar click opened a `Consent Required` modal.
+More importantly, the HAR recorded `POST /api/new_consent`
+without an HTTP response before capture ended; no session token
+was observed. This is not a converter result or scientific
+cross-instance comparison. The development site explicitly warns
+that the service is under maintenance and asks visitors to refrain
+from using it. The runner now handles the consent-button path,
+waits for token issuance and blocks maintenance-site submissions
+unless separately overridden. No further BMRB development
+conversion should be initiated while that notice persists.
+New code awaits local qualification. See
+[docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
+
 ## Failed-session report retrieval boundary (November 4, 2026)
 
 The completed negative session's `GET /api/download` returned HTTP
