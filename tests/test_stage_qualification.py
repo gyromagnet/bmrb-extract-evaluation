@@ -119,6 +119,41 @@ def test_source_masquerading_as_generated_output_rejected(reference_packet: Path
     assert report["scientifically_qualified"] is False
 
 
+
+def test_additive_outputs_account_for_unchanged_shift_records(
+    reference_packet: Path,
+    tmp_path: Path,
+) -> None:
+    source = (reference_packet / "01_reference_shifts.str").read_text(encoding="utf-8")
+    baseline = tmp_path / "baseline.str"
+    augmented = tmp_path / "augmented.str"
+    baseline.write_text(source, encoding="utf-8")
+    augmented.write_text(source, encoding="utf-8")
+    report = assess_stages(reference_packet, converted=[augmented], baseline=baseline)
+    delta = report["additive_shift_preservation"]
+    assert delta["comparison"]["status"] in {"preserved", "normalized"}
+    assert delta["baseline_sha256"] == delta["augmented_sha256"]
+    assert report["scientifically_qualified"] is False
+
+
+def test_additive_outputs_detect_omitted_shift_records(
+    reference_packet: Path,
+    tmp_path: Path,
+) -> None:
+    source = (reference_packet / "01_reference_shifts.str").read_text(encoding="utf-8")
+    lines = source.splitlines()
+    index = next(i for i, line in enumerate(lines) if line and line[0].isdigit())
+    augmented_text = "\n".join([*lines[:index], *lines[index + 1:]]) + "\n"
+    baseline = tmp_path / "baseline.str"
+    augmented = tmp_path / "augmented.str"
+    baseline.write_text(source, encoding="utf-8")
+    augmented.write_text(augmented_text, encoding="utf-8")
+    report = assess_stages(reference_packet, converted=[augmented], baseline=baseline)
+    delta = report["additive_shift_preservation"]["comparison"]
+    assert delta["status"] == "unaccounted"
+    assert len(delta["omitted"]) == 1
+
+
 def test_hash_failure_blocks_all_other_stage_claims(reference_packet: Path) -> None:
     path = reference_packet / "01_reference_shifts.str"
     path.write_bytes(path.read_bytes() + b"\n# after manifest hashing\n")
