@@ -150,29 +150,29 @@ def _source_report(packet: Path) -> dict[str, Any]:
 
 def _correlation_report(packet: Path, manifest: dict[str, Any], source: dict[str, Any]) -> dict[str, Any]:
     """Only report joins for source categories actually present in the packet."""
-        purposes = {entry.get("purpose") for entry in manifest["files"] if entry.get("path")}
-        has_model = "coordinates" in purposes
-        if "restraints" not in purposes:
-            restraint_correlation = {"status": "not_applicable", "reason": "No restraint input in packet"}
-        elif not has_model:
-            restraint_correlation = {"status": "not_applicable", "reason": "No coordinate input in packet"}
-        else:
-            findings = source["coordinate_restraint_consistency"]
-            restraint_correlation = {
-                **findings,
-                "status": "failed" if findings["errors"] else "unverified" if findings["unverified"] else "bounded_pass",
-                "limitations": "Packet-level geometry and scientific caveats are not complete restraint semantics",
-            }
-        peak_correlation = (
-            {"status": "unverified", "reason": "Peak-to-shift assignment oracle is not implemented"}
-            if "peaks" in purposes
-            else {"status": "not_applicable", "reason": "No spectral peak input in packet"}
-        )
-        return {
-            "shift_to_coordinate": correlate_shifts_to_coordinates(packet, manifest),
-            "restraint_to_coordinate": restraint_correlation,
-            "peak_to_shift": peak_correlation,
+    purposes = {entry.get("purpose") for entry in manifest["files"] if entry.get("path")}
+    has_model = "coordinates" in purposes
+    if "restraints" not in purposes:
+        restraint_correlation = {"status": "not_applicable", "reason": "No restraint input in packet"}
+    elif not has_model:
+        restraint_correlation = {"status": "not_applicable", "reason": "No coordinate input in packet"}
+    else:
+        findings = source["coordinate_restraint_consistency"]
+        restraint_correlation = {
+            **findings,
+            "status": "failed" if findings["errors"] else "unverified" if findings["unverified"] else "bounded_pass",
+            "limitations": "Packet-level geometry and scientific caveats are not complete restraint semantics",
         }
+    peak_correlation = (
+        {"status": "unverified", "reason": "Peak-to-shift assignment oracle is not implemented"}
+        if "peaks" in purposes
+        else {"status": "not_applicable", "reason": "No spectral peak input in packet"}
+    )
+    return {
+        "shift_to_coordinate": correlate_shifts_to_coordinates(packet, manifest),
+        "restraint_to_coordinate": restraint_correlation,
+        "peak_to_shift": peak_correlation,
+    }
 
 def assess_stages(
     packet: Path,
