@@ -17,11 +17,6 @@ from bmrb_extract_evaluation.corpus_submission import InputFile, Submission
 from bmrb_extract_evaluation.packet_semantics import verify_integrity
 
 LOCAL_INSTANCES = frozenset({"pdbj_local", "bmrb_local"})
-PURPOSE_ORDER = (
-    "coordinates", "chemical_shifts", "nmr_star", "nef", "restraints", "peaks", "topology",
-)
-
-
 def _input_file(packet: Path, item: dict[str, Any]) -> InputFile:
     path = (packet / item["path"]).resolve()
     if not path.is_relative_to(packet.resolve()) or not path.is_file():
@@ -42,6 +37,10 @@ def _case_record(
         "parent": parent,
         "target": target,
         "files": [item.record() for item in files],
+        "input_paths": [
+            {"purpose": item.purpose, "path": str(item.path), "file_type": item.file_type}
+            for item in files
+        ],
         "argv": [
             "uv", "run", "bmrb-evaluate",
             *(arg for item in files for arg in ("--file", f"{item.purpose}:{item.file_type}={item.path}")),
@@ -140,17 +139,18 @@ def run_local_case(
     # Lazy import: planning itself must not initialize a converter.
     from bmrb_extract_evaluation.corpus_explicit import collect
 
+    allowed = {
+        (str((packet / item["path"]).resolve()), item["purpose"], item["upload_code"])
+        for item in manifest["files"]
+    }
+    for item in experiment["input_paths"]:
+        identity = (item["path"], item["purpose"], item["file_type"])
+        if identity not in allowed:
+            msg = "Experiment refers to an input not in the verified packet manifest"
+            raise ValueError(msg)
     inputs = tuple(
         InputFile(item["purpose"], Path(item["path"]), item["file_type"])
-        for item in experiment["submission"]["files"]
-    ) if False else tuple(
-        _input_file(packet, item)
-        for item in manifest["files"]
-        if any(
-            str((packet / item["path"]).resolve()) == str(declared["path"])
-            and item["purpose"] == declared["purpose"]
-            for declared in experiment["input_paths"]
-        )
+        for item in experiment["input_paths"]
     )
     submission = Submission(experiment["target"], inputs)
     if submission.record() != experiment["submission"]:
