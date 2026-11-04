@@ -42,8 +42,8 @@ def _multipart_values(body: bytes, content_type: str) -> dict:
     marker = ("--" + (boundary.group(1) or boundary.group(2))).encode()
     fields: dict[str, object] = {}
     uploads = []
-    for chunk in body.split(marker)[1:]:
-        chunk = chunk.lstrip(b"\r\n")
+    for raw_chunk in body.split(marker)[1:]:
+        chunk = raw_chunk.lstrip(b"\r\n")
         if chunk.startswith(b"--") or b"\r\n\r\n" not in chunk:
             continue
         headers, payload = chunk.split(b"\r\n\r\n", 1)
