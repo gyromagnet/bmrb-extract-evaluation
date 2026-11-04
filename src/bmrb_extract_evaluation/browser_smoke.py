@@ -76,25 +76,30 @@ def _progress_summary(result: dict) -> tuple[str, str] | None:
     return execution, validation
 
 
+def _download_verified(item: dict, folder: Path) -> bool:
+    name = item.get("name")
+    if not isinstance(name, str) or Path(name).name != name:
+        return False
+    path = folder / "downloads" / name
+    if not path.is_file() or not isinstance(item.get("sha256"), str):
+        return False
+    return (
+        path.stat().st_size == item.get("bytes")
+        and hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"]
+    )
+
+
 def _downloads_verified(result: dict, folder: Path) -> bool:
     downloads = result.get("downloads")
     if not isinstance(downloads, list) or not downloads:
         return False
     names: set[str] = set()
     for item in downloads:
-        if not isinstance(item, dict) or not isinstance(item.get("name"), str):
+        if not isinstance(item, dict) or not _download_verified(item, folder):
             return False
-        name = item["name"]
-        if Path(name).name != name or name in names:
+        if item["name"] in names:
             return False
-        names.add(name)
-        path = folder / "downloads" / name
-        if not path.is_file() or not isinstance(item.get("sha256"), str):
-            return False
-        if path.stat().st_size != item.get("bytes"):
-            return False
-        if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
-            return False
+        names.add(item["name"])
     return True
 
 
