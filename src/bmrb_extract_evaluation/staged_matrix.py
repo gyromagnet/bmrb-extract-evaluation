@@ -1,0 +1,205 @@
+"""Plan or explicitly execute bounded local NMR file-composition experiments.
+
+Planning never runs Docker or submits to any hosted service. Execution requires
+--execute --allow-local-execution --only CASE_ID. One original typed input
+is added at a time, preserving the baseline and immutable source digests.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+from typing import Any
+
+from bmrb_extract_evaluation.corpus_submission import InputFile, Submission
+from bmrb_extract_evaluation.packet_semantics import verify_integrity
+
+LOCAL_INSTANCES = frozenset({"pdbj_local", "bmrb_local"})
+PURPOSE_ORDER = (
+    "coordinates", "chemical_shifts", "nmr_star", "nef", "restraints", "peaks", "topology",
+)
+
+
+def _input_file(packet: Path, item: dict[str, Any]) -> InputFile:
+    path = (packet / item["path"]).resolve()
+    if not path.is_relative_to(packet.resolve()) or not path.is_file():
+        msg = "Unsafe or absent source input"
+        raise ValueError(msg)
+    return InputFile(item["purpose"], path, item["upload_code"])
+
+
+def _case_record(
+    case_id: str, phase: str, focus: str, parent: str | None,
+    target: str, files: tuple[InputFile, ...],
+) -> dict[str, Any]:
+    submission = Submission(target, files)
+    return {
+        "id": case_id,
+        "phase": phase,
+        "focus": focus,
+        "parent": parent,
+        "target": target,
+        "files": [item.record() for item in files],
+        "argv": [
+            "uv", "run", "bmrb-evaluate",
+            *(arg for item in files for arg in ("--file", f"{item.purpose}:{item.file_type}={item.path}")),
+            "--target", target, "--instances", "pdbj_local",
+        ],
+        "scientific_verdict": "not_assessed",
+        "submission": submission.record(),
+    }
+
+
+def build_matrix(packet: Path) -> dict[str, Any]:
+    """Build a linear, valid-submission matrix; no Cartesian file explosion."""
+    manifest_path = packet / "packet.json"
+    raw = manifest_path.read_bytes()
+    manifest = json.loads(raw)
+    errors = verify_integrity(packet, manifest)
+    if errors:
+        msg = "Packet source integrity failed: " + "; ".join(errors)
+        raise ValueError(msg)
+    files = [_input_file(packet, item) for item in manifest["files"]]
+    by_purpose: dict[str, list[InputFile]] = {}
+    for item in files:
+        by_purpose.setdefault(item.purpose, []).append(item)
+
+    records: list[dict[str, Any]] = []
+    seen: set[tuple[str, tuple[tuple[str, str], ...]]] = set()
+
+    def add(phase: str, focus: str, parent: str | None, target: str, items: list[InputFile]) -> str | None:
+        fingerprint = (target, tuple((str(item.path), item.file_type) for item in items))
+        if fingerprint in seen:
+            return None
+        try:
+            submission = Submission(target, tuple(items))
+        except ValueError:
+            # Rejected upload combinations remain outside the executable matrix.
+            return None
+        seen.add(fingerprint)
+        case_id = f"e{len(records) + 1:02d}"
+        records.append(_case_record(case_id, phase, focus, parent, target, submission.files))
+        return case_id
+
+    coordinates = by_purpose.get("coordinates", [])
+    model = coordinates[0] if len(coordinates) == 1 else None
+    shifts = by_purpose.get("chemical_shifts", [])
+    unified = [*by_purpose.get("nmr_star", []), *by_purpose.get("nef", [])]
+
+    if model is not None:
+        add("individual", "coordinate-only conversion", None, "onedep", [model])
+    for item in [*shifts, *unified]:
+        add("individual", f"{item.purpose} standalone", None, "bmrbdep", [item])
+
+    if model is not None:
+        for item in unified:
+            add("correlation", f"coordinates + {item.purpose}", None, "onedep", [model, item])
+        for shift in shifts:
+            base = add("correlation", "coordinates + shifts", None, "onedep", [model, shift])
+            for purpose in ("restraints", "peaks", "topology"):
+                for extra in by_purpose.get(purpose, []):
+                    add("addition", f"add one {purpose} input", base, "onedep", [model, shift, extra])
+            extras = [
+                item for purpose in ("restraints", "peaks", "topology")
+                for item in by_purpose.get(purpose, [])
+            ]
+            if len(extras) > 1:
+                add("synthesis", "assemble shifts, peaks and restraints", base, "onedep",
+                    [model, shift, *extras])
+
+    return {
+        "schema_version": 1,
+        "packet": manifest.get("packet_id", packet.name),
+        "manifest_sha256": hashlib.sha256(raw).hexdigest(),
+        "source_errors": [],
+        "experiments": records,
+        "unverified": [
+            "Individual-input outcomes need a retained actual output, not HTTP acceptance",
+            "Additional-file cases are not directly comparable without the same target and baseline",
+            "Scientific source-to-output invariants require independent stage_qualification",
+            "No cross-file joins or output merging are certified by plan generation",
+        ],
+        "remote_submissions_permitted": False,
+    }
+
+
+def run_local_case(
+    packet: Path, experiment: dict[str, Any], output: Path, *,
+    instance: str,
+) -> dict[str, Any]:
+    """Execute only a named local profile; no access to the remote runner."""
+    if instance not in LOCAL_INSTANCES:
+        msg = f"Unknown local instance: {instance}"
+        raise ValueError(msg)
+    manifest = json.loads((packet / "packet.json").read_text(encoding="utf-8"))
+    if verify_integrity(packet, manifest):
+        msg = "Source bytes changed after planning; refusing execution"
+        raise ValueError(msg)
+    # Lazy import: planning itself must not initialize a converter.
+    from bmrb_extract_evaluation.corpus_explicit import collect
+
+    inputs = tuple(
+        InputFile(item["purpose"], Path(item["path"]), item["file_type"])
+        for item in experiment["submission"]["files"]
+    ) if False else tuple(
+        _input_file(packet, item)
+        for item in manifest["files"]
+        if any(
+            str((packet / item["path"]).resolve()) == str(declared["path"])
+            and item["purpose"] == declared["purpose"]
+            for declared in experiment["input_paths"]
+        )
+    )
+    submission = Submission(experiment["target"], inputs)
+    if submission.record() != experiment["submission"]:
+        msg = "Submission input bytes/roles changed since matrix planning"
+        raise ValueError(msg)
+    return collect(
+        submission,
+        out=output,
+        remote=False,
+        skip_local=False,
+        timeout=900,
+        instances=(instance,),
+    )
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--packet", type=Path, required=True)
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--instance", choices=sorted(LOCAL_INSTANCES), default="pdbj_local")
+    parser.add_argument("--execute", action="store_true")
+    parser.add_argument("--allow-local-execution", action="store_true")
+    parser.add_argument("--only", help="Exact experiment ID, required for local execution")
+    args = parser.parse_args()
+    if args.execute and (not args.allow_local_execution or not args.only):
+        parser.error("Execution requires --allow-local-execution and --only CASE_ID")
+    matrix = build_matrix(args.packet)
+    args.out.mkdir(parents=True, exist_ok=True)
+    (args.out / "matrix.json").write_text(json.dumps(matrix, indent=2) + "\n", encoding="utf-8")
+    if args.execute:
+        matching = [row for row in matrix["experiments"] if row["id"] == args.only]
+        if len(matching) != 1:
+            parser.error("Unknown --only experiment ID")
+        result = run_local_case(args.packet, matching[0], args.out / args.only, instance=args.instance)
+        (args.out / f"{args.only}-result.json").write_text(
+            json.dumps(result, indent=2) + "\n", encoding="utf-8"
+        )
+        print(json.dumps(result, indent=2))
+        return 0 if result.get("status") == "completed" else 1
+    print(json.dumps({
+        "packet": matrix["packet"],
+        "experiments": [
+            {"id": row["id"], "phase": row["phase"], "focus": row["focus"],
+             "parent": row["parent"], "files": [f["name"] for f in row["files"]]}
+            for row in matrix["experiments"]
+        ],
+    }, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
