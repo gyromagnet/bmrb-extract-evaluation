@@ -22,14 +22,14 @@ def test_missing_root_is_rejected(tmp_path: Path) -> None:
 
 
 def test_existing_empty_root_is_rejected(tmp_path: Path) -> None:
-    with pytest.raises(ValueError, match="No case packet.json manifests"):
+    with pytest.raises(ValueError, match=r"No case packet\.json manifests"):
         select_packet_paths(tmp_path)
 
 
 def test_nonmanifest_files_are_not_selected(tmp_path: Path) -> None:
     (tmp_path / "A01").mkdir()
     (tmp_path / "A01" / "readme.txt").write_text("not a packet")
-    with pytest.raises(ValueError, match="No case packet.json manifests"):
+    with pytest.raises(ValueError, match=r"No case packet\.json manifests"):
         select_packet_paths(tmp_path, ["A01"])
 
 
