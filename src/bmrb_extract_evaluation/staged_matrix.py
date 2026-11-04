@@ -52,6 +52,77 @@ def _case_record(
     }
 
 
+class _ExperimentPlan:
+    """Maintain a deterministic, deduplicated list of valid local experiments."""
+
+    def __init__(self) -> None:
+        self.records: list[dict[str, Any]] = []
+        self.skipped: list[dict[str, Any]] = []
+        self.seen: set[tuple[str, tuple[tuple[str, str], ...]]] = set()
+
+    def add(
+        self, phase: str, focus: str, parent: str | None, target: str, items: list[InputFile]
+    ) -> str | None:
+        """Record only valid submission combinations, including their rejected alternatives."""
+        fingerprint = (target, tuple((str(item.path), item.file_type) for item in items))
+        if fingerprint in self.seen:
+            return None
+        try:
+            submission = Submission(target, tuple(items))
+        except ValueError as exc:
+            self.skipped.append({
+                "phase": phase,
+                "focus": focus,
+                "parent": parent,
+                "reason": str(exc),
+                "files": [item.path.name for item in items],
+            })
+            return None
+        self.seen.add(fingerprint)
+        case_id = f"e{len(self.records) + 1:02d}"
+        self.records.append(_case_record(case_id, phase, focus, parent, target, submission.files))
+        return case_id
+
+    def add_shift_extensions(self, model: InputFile, shift: InputFile, by_purpose: dict[str, list[InputFile]]) -> None:
+        """Compare a model+shifts baseline against one addition and their synthesis."""
+        base = self.add("correlation", "coordinates + shifts", None, "onedep", [model, shift])
+        for purpose in ("restraints", "peaks", "topology"):
+            for extra in by_purpose.get(purpose, []):
+                self.add("addition", f"add one {purpose} input", base, "onedep", [model, shift, extra])
+        extras = [
+            item
+            for purpose in ("restraints", "peaks", "topology")
+            for item in by_purpose.get(purpose, [])
+        ]
+        if len(extras) > 1:
+            self.add("synthesis", "assemble shifts, peaks and restraints", base, "onedep", [model, shift, *extras])
+
+    def populate(self, by_purpose: dict[str, list[InputFile]]) -> None:
+        """Plan individually legal inputs before adding correlated file combinations."""
+        coordinates = by_purpose.get("coordinates", [])
+        model = coordinates[0] if len(coordinates) == 1 else None
+        if len(coordinates) > 1:
+            self.skipped.append({
+                "phase": "individual",
+                "focus": "coordinate-only conversion",
+                "reason": "Multiple coordinate inputs; no unambiguous model baseline",
+            })
+        shifts = by_purpose.get("chemical_shifts", [])
+        unified = [*by_purpose.get("nmr_star", []), *by_purpose.get("nef", [])]
+
+        if model is not None:
+            self.add("individual", "coordinate-only conversion", None, "onedep", [model])
+        for item in [*shifts, *unified]:
+            self.add("individual", f"{item.purpose} standalone", None, "bmrbdep", [item])
+
+        if model is None:
+            return
+        for item in unified:
+            self.add("correlation", f"coordinates + {item.purpose}", None, "onedep", [model, item])
+        for shift in shifts:
+            self.add_shift_extensions(model, shift, by_purpose)
+
+
 def build_matrix(packet: Path) -> dict[str, Any]:
     """Build a linear, valid-submission matrix; no Cartesian file explosion."""
     manifest_path = packet / "packet.json"
@@ -61,71 +132,20 @@ def build_matrix(packet: Path) -> dict[str, Any]:
     if errors:
         msg = "Packet source integrity failed: " + "; ".join(errors)
         raise ValueError(msg)
-    files = [_input_file(packet, item) for item in manifest["files"]]
     by_purpose: dict[str, list[InputFile]] = {}
-    for item in files:
-        by_purpose.setdefault(item.purpose, []).append(item)
+    for item in manifest["files"]:
+        source = _input_file(packet, item)
+        by_purpose.setdefault(source.purpose, []).append(source)
 
-    records: list[dict[str, Any]] = []
-    skipped: list[dict[str, Any]] = []
-    seen: set[tuple[str, tuple[tuple[str, str], ...]]] = set()
-
-    def add(phase: str, focus: str, parent: str | None, target: str, items: list[InputFile]) -> str | None:
-        fingerprint = (target, tuple((str(item.path), item.file_type) for item in items))
-        if fingerprint in seen:
-            return None
-        try:
-            submission = Submission(target, tuple(items))
-        except ValueError as exc:
-            skipped.append({
-                "phase": phase,
-                "focus": focus,
-                "parent": parent,
-                "reason": str(exc),
-                "files": [item.path.name for item in items],
-            })
-            return None
-        seen.add(fingerprint)
-        case_id = f"e{len(records) + 1:02d}"
-        records.append(_case_record(case_id, phase, focus, parent, target, submission.files))
-        return case_id
-
-    coordinates = by_purpose.get("coordinates", [])
-    model = coordinates[0] if len(coordinates) == 1 else None
-    if len(coordinates) > 1:
-        skipped.append({"phase": "individual", "focus": "coordinate-only conversion",
-                        "reason": "Multiple coordinate inputs; no unambiguous model baseline"})
-    shifts = by_purpose.get("chemical_shifts", [])
-    unified = [*by_purpose.get("nmr_star", []), *by_purpose.get("nef", [])]
-
-    if model is not None:
-        add("individual", "coordinate-only conversion", None, "onedep", [model])
-    for item in [*shifts, *unified]:
-        add("individual", f"{item.purpose} standalone", None, "bmrbdep", [item])
-
-    if model is not None:
-        for item in unified:
-            add("correlation", f"coordinates + {item.purpose}", None, "onedep", [model, item])
-        for shift in shifts:
-            base = add("correlation", "coordinates + shifts", None, "onedep", [model, shift])
-            for purpose in ("restraints", "peaks", "topology"):
-                for extra in by_purpose.get(purpose, []):
-                    add("addition", f"add one {purpose} input", base, "onedep", [model, shift, extra])
-            extras = [
-                item for purpose in ("restraints", "peaks", "topology")
-                for item in by_purpose.get(purpose, [])
-            ]
-            if len(extras) > 1:
-                add("synthesis", "assemble shifts, peaks and restraints", base, "onedep",
-                    [model, shift, *extras])
-
+    plan = _ExperimentPlan()
+    plan.populate(by_purpose)
     return {
         "schema_version": 1,
         "packet": manifest.get("packet_id", packet.name),
         "manifest_sha256": hashlib.sha256(raw).hexdigest(),
         "source_errors": [],
-        "experiments": records,
-        "skipped": skipped,
+        "experiments": plan.records,
+        "skipped": plan.skipped,
         "unverified": [
             "Individual-input outcomes need a retained actual output, not HTTP acceptance",
             "Additional-file cases are not directly comparable without the same target and baseline",
