@@ -237,11 +237,13 @@ Then inspect the retained `05_processing_progress.json` and
 UI phrases, not guessed labels:
 
 ```sh
-just browser-smoke-check analysis/browser-smoke-live/KNOWN_POSITIVE success \
+uv run python -m bmrb_extract_evaluation.browser_smoke \
+  analysis/browser-smoke-live/KNOWN_POSITIVE --expect success \
   --progress-phrase "OBSERVED_PROGRESS_TEXT" \
   --visible-phrase "OBSERVED_SUCCESS_TEXT"
 
-just browser-smoke-check analysis/browser-smoke-live/KNOWN_NEGATIVE failure \
+uv run python -m bmrb_extract_evaluation.browser_smoke \
+  analysis/browser-smoke-live/KNOWN_NEGATIVE --expect failure \
   --progress-phrase "OBSERVED_PROGRESS_TEXT" \
   --visible-phrase "OBSERVED_ERROR_TEXT"
 ```
