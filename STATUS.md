@@ -1,5 +1,22 @@
 # Evaluation status
 
+## Isolated PDBj NMR validation API failure (November 4, 2026)
+
+The existing negative session returns HTTP **500** from
+`GET /api/nmr_validation` but HTTP **200** from
+`/api/progress`, `/api/nmr_preview` (available),
+`/api/output_statistics` (available), `/api/output_files`
+and `/api/log`. This isolates the server issue to validation
+diagnostic presentation rather than a missing complete report.
+Upstream `_nmr_describe` tests for `'Syntax error'` but calls
+`desc.index('[Syntax error]')`: unbracketed syntax-error text
+causes a deterministic `ValueError`. This matches a phrase
+observed in the case's NMR log, but the deployed exception
+and exact serialized report row remain unconfirmed.
+See [PDBJ-0003](docs/findings/PDBJ-0003-nmr-validation-500.md)
+for the minimal upstream correction and regression cases.
+Do not resubmit the packet to investigate this read-only failure.
+
 ## Three-site version check and browser runner qualification (November 4, 2026)
 
 All three sites returned HTTP 200 for public `/api/health` and
