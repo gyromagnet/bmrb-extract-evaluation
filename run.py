@@ -29,6 +29,7 @@ LABELS = {
  'nm-aux-amb':'AMBER format','nm-aux-xea':'XEASY format, aka. prot',
  'nm-pea-xea':'XEASY format','nm-pea-vie':'NMRView format',
  'nm-pea-ari':'ARIA format','nm-pea-spa':'SPARKY format',
+ 'nm-pea-any':'any plain text format, auto format detection',
 }
 GROUPS={'co-':'Coordinates','nm-shi':'Assigned chemical shifts','nm-uni':'NMR unified data','nm-res':'NMR restraints','nm-aux':'Topology','nm-pea':'Spectral peak lists'}
 
@@ -165,13 +166,20 @@ def get_api(page,path):
 
 def upload_navigation_candidates(page):
  """Return visible exact-text navigation controls and their geometry for diagnostics."""
- return page.evaluate("""() => [...document.querySelectorAll('a, button, [role="menuitem"], [role="link"], li, span, div')]
+ candidates=page.evaluate("""() => [...document.querySelectorAll('a, button, [role="menuitem"], [role="link"], li, span, div')]
    .filter(e => (e.innerText || '').trim() === 'Upload files')
    .map(e => {const r=e.getBoundingClientRect();const st=getComputedStyle(e);
-      return {tag:e.tagName,outer:e.outerHTML.slice(0,650),x:Math.round(r.x),y:Math.round(r.y),
+      return {tag:e.tagName,x:Math.round(r.x),y:Math.round(r.y),
        visible:r.width>0&&r.height>0&&st.visibility!=='hidden',disabled:e.disabled||e.getAttribute('aria-disabled'),
        href:e.getAttribute('href'),classes:e.className?.toString().slice(0,200)};})
    .slice(0,35)""")
+ # The live URL contains the active session token; never persist raw href
+ # or outerHTML in the action log.
+ return [
+  {k:(redact_url(value) if k=='href' and isinstance(value,str) else value)
+   for k,value in item.items() if k!='outer'}
+  for item in candidates
+ ]
 
 def click_upload_navigation(page, step, folder, timeout_ms):
  """On the instructions page consent unlocks the *sidebar* Upload files link.
