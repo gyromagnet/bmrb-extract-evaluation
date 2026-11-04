@@ -202,7 +202,7 @@ def assess(
     if expect == "upload":
         if result.get("status") != "configured_not_submitted":
             contradictions.append("upload_only_status_mismatch")
-        if result.get("process_response_count", 0):
+        if result.get("process_response_count"):
             contradictions.append("unexpected_processing")
     else:
         submitted_missing, submitted_contradictions = _submitted_issues(
@@ -231,8 +231,20 @@ def main() -> int:
     parser.add_argument("--progress-phrase", help="Expected case-insensitive progress UI text for submitted journeys")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
+    input_path = args.case_folder / "result.json"
+    if not input_path.is_file():
+        parser.error(
+            f"Missing browser case evidence: {input_path}. "
+            "Supply an actual capture case directory containing result.json."
+        )
+    try:
+        raw_result = json.loads(input_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        parser.error(f"Unreadable browser case evidence ({type(exc).__name__}): {input_path}")
+    if not isinstance(raw_result, dict):
+        parser.error(f"Browser case evidence must be a JSON object: {input_path}")
     report = assess(
-        json.loads((args.case_folder / "result.json").read_text(encoding="utf-8")),
+        raw_result,
         args.case_folder,
         expect=args.expect,
         visible_phrase=args.visible_phrase,
