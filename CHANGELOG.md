@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Staged correlation reports now mark missing peak/restraint inputs
+  `not_applicable` instead of inventing an unverified relation.
+  Source coordinate files are also rejected as purported generated
+  coordinate outputs. Regression tests guard both cases.
+- Stage matrix planning was refactored under the repository's
+  complexity and local-variable limits; local Ruff, type checking
+  and 371 tests (one skipped) subsequently passed. The latest
+  applicability changes are pending an additional local run.
+
 ### Added
 
 - Stage-wise, **local-only** conversion experiment matrix with immutable
