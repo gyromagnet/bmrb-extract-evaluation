@@ -4,6 +4,15 @@
 
 ### Added
 
+- Added a bounded, offline browser smoke gate for upload-only,
+  successful conversion and failed/validation-error journeys. It requires
+  observed task status, explicit visible UI evidence, and SHA-256-verified
+  downloaded artifacts for successful journeys, without inferring scientific
+  correctness.
+- The Playwright evidence runner now captures the accepted processing
+  response and redacted `/api/progress` task transitions with a bounded
+  progress UI snapshot; live submissions remain explicitly opt-in.
+
 - Reproducible matched 2L9R/BMRB 17484 CNS hydrogen-bond subset, immutable public
   originals, fact-checked RDC exclusions, all-model geometry and independent
   shift/restraint/coordinate preservation checks. Retain every raw violation and
