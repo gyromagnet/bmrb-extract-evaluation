@@ -8,8 +8,8 @@ import pytest
 from bmrb_extract_evaluation.browser_upload_evidence import (
     apply_upload_evidence,
     compile_upload_evidence,
-    project_upload_request,
     project_playwright_request,
+    project_upload_request,
 )
 from bmrb_extract_evaluation.protocol_parity import compare, normalize
 
@@ -120,6 +120,9 @@ def test_attached_digest_evidence_enriches_inventory(tmp_path):
 
 def test_inconsistent_inventory_blocks_byte_qualification(tmp_path):
     report = compile_upload_evidence([_observed()], _inventory(), _selected())
+    har = tmp_path / "network.har"
+    har.write_text('{"log":{"entries":[]}}')
+    report["har_sha256"] = hashlib.sha256(har.read_bytes()).hexdigest()
     path = tmp_path / "browser-upload.json"
     path.write_text(json.dumps(report))
     rows = [{"method": "GET", "path": "/api/upload_files", "inventory": [
@@ -155,6 +158,7 @@ def test_nonupload_playwright_event_is_ignored():
 
         @property
         def post_data_buffer(self):
-            raise AssertionError("Must not inspect non-upload request bodies")
+            msg = "Must not inspect non-upload request bodies"
+            raise AssertionError(msg)
 
     assert project_playwright_request(Request()) is None
