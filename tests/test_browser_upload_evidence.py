@@ -21,7 +21,7 @@ _BOUNDARY = "evidence-test"
 def _request_bytes(name="model.cif", body=b"TEST", code="co-cif"):
     return (
         b"--evidence-test\r\nContent-Disposition: form-data; name=\"token\"\r\n\r\nprivate-token\r\n"
-        + b"--evidence-test\r\nContent-Disposition: form-data; name=\"file_type\"\r\n\r\n"
+        b"--evidence-test\r\nContent-Disposition: form-data; name=\"file_type\"\r\n\r\n"
         + code.encode()
         + b"\r\n--evidence-test\r\nContent-Disposition: form-data; name=\"file\"; filename=\""
         + name.encode()
