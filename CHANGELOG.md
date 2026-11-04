@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- The browser evidence runner now recognizes the observed spectral-peak
+  auto-detection option for `nm-pea-any`, but still requires the exact
+  server-persisted code before processing malformed-input controls.
+- Navigation diagnostics no longer persist raw session-bearing anchor
+  HTML or unredacted upload links; existing private HARs remain sensitive.
+
 ### Added
 
 - Added a bounded, offline browser smoke gate for upload-only,
