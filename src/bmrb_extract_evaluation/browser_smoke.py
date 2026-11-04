@@ -12,44 +12,52 @@ import json
 from pathlib import Path
 
 _ACCEPTED_PROCESS = 202
+_HTTP_OK = 200
 _POSITIVE_VALIDATION = frozenset({"ok", "warning"})
 _TERMINAL_STATUSES = frozenset({"completed", "success", "failed", "error", "aborted", "cancelled"})
 
 
+def _selected_uploads(files: object) -> dict[str, tuple] | None:
+    if not isinstance(files, list) or not files:
+        return None
+    selected = {}
+    for item in files:
+        if not isinstance(item, dict) or not isinstance(item.get("path"), str):
+            return None
+        name = Path(item["path"]).name
+        if name in selected:
+            return None
+        selected[name] = (item.get("upload_code"), item.get("bytes"))
+    return selected
+
+
+def _server_uploads(items: object) -> dict[str, tuple] | None:
+    if not isinstance(items, list) or not items:
+        return None
+    observed = {}
+    ordinals = set()
+    for item in items:
+        if not isinstance(item, dict):
+            return None
+        ordinal = item.get("ordinal")
+        name = item.get("original_name")
+        if (
+            not isinstance(ordinal, int) or isinstance(ordinal, bool)
+            or not isinstance(name, str) or name in observed or ordinal in ordinals
+        ):
+            return None
+        ordinals.add(ordinal)
+        observed[name] = (item.get("file_type"), item.get("file_size"))
+    return observed if ordinals == set(range(1, len(items) + 1)) else None
+
+
 def _inventory_verified(result: dict) -> bool:
     response = result.get("server_upload_inventory_after_config")
-    if not isinstance(response, dict) or response.get("status") != 200:
-        return False
-    body = response.get("body")
+    body = response.get("body") if isinstance(response, dict) and response.get("status") == _HTTP_OK else None
     inventory = body.get("files") if isinstance(body, dict) else None
-    selected = result.get("files")
-    if not isinstance(inventory, list) or not isinstance(selected, list) or not selected:
-        return False
-    if len(selected) != len(inventory):
-        return False
-    expected = {}
-    for file in selected:
-        if not isinstance(file, dict) or not isinstance(file.get("path"), str):
-            return False
-        name = Path(file["path"]).name
-        if name in expected:
-            return False
-        expected[name] = (file.get("upload_code"), file.get("bytes"))
-    observed = {}
-    for entry in inventory:
-        if not isinstance(entry, dict):
-            return False
-        ordinal = entry.get("ordinal")
-        name = entry.get("original_name")
-        if not isinstance(ordinal, int) or isinstance(ordinal, bool) or ordinal in observed:
-            return False
-        observed[ordinal] = (name, entry.get("file_type"), entry.get("file_size"))
-    if set(observed) != set(range(1, len(selected) + 1)):
-        return False
-    for name, code, size in observed.values():
-        if name not in expected or code != expected[name][0] or size != expected[name][1]:
-            return False
-    return True
+    selected = _selected_uploads(result.get("files"))
+    observed = _server_uploads(inventory)
+    return selected is not None and observed is not None and selected == observed
 
 
 def _progress_summary(result: dict) -> tuple[str, str] | None:
@@ -90,13 +98,8 @@ def _downloads_verified(result: dict, folder: Path) -> bool:
     return True
 
 
-def assess(result: dict, folder: Path, *, expect: str, visible_phrase: str | None = None) -> dict:
-    """Return passed/failed/inconclusive, preserving unmet evidence reasons."""
-    if expect not in {"upload", "success", "failure"}:
-        msg = "expect must be upload, success or failure"
-        raise ValueError(msg)
-    missing: list[str] = []
-    contradictory: list[str] = []
+def _base_missing(result: dict, folder: Path) -> list[str]:
+    missing = []
     if result.get("consent_accepted") is not True:
         missing.append("consent_not_confirmed")
     session = result.get("session_before_upload")
@@ -109,44 +112,63 @@ def assess(result: dict, folder: Path, *, expect: str, visible_phrase: str | Non
         missing.append("process_control_not_enabled")
     if not (folder / "network.har").is_file() or not (folder / "04_configured.png").is_file():
         missing.append("upload_ui_capture_missing")
+    return missing
 
+
+def _submitted_issues(
+    result: dict, folder: Path, expect: str, visible_phrase: str | None,
+) -> tuple[list[str], list[str]]:
+    missing = []
+    contradictions = []
+    if result.get("status") != "terminal_result_captured":
+        missing.append("terminal_ui_capture_missing")
+    if result.get("process_response_count") != 1 or result.get("process_http_status") != _ACCEPTED_PROCESS:
+        missing.append("process_acceptance_unverified")
+    outcome = _progress_summary(result)
+    if outcome is None:
+        missing.append("terminal_task_evidence_missing")
+    elif expect == "success":
+        if outcome[0] != "completed" or outcome[1] not in _POSITIVE_VALIDATION:
+            contradictions.append("expected_success_not_observed")
+    elif outcome[0] != "failed" and outcome[1] != "error":
+        contradictions.append("expected_failure_not_observed")
+    if not (folder / "after_processing.png").is_file() or not (folder / "05_processing_progress.png").is_file():
+        missing.append("processing_ui_capture_missing")
+    if expect == "success" and not _downloads_verified(result, folder):
+        missing.append("ui_download_not_verified")
+    if not visible_phrase:
+        missing.append("visible_phrase_not_specified")
+    elif not isinstance(result.get("visible_text"), str):
+        missing.append("visible_text_missing")
+    elif visible_phrase.casefold() not in result["visible_text"].casefold():
+        contradictions.append("expected_ui_text_not_visible")
+    return missing, contradictions
+
+
+def assess(result: dict, folder: Path, *, expect: str, visible_phrase: str | None = None) -> dict:
+    """Return passed/failed/inconclusive, preserving unmet evidence reasons."""
+    if expect not in {"upload", "success", "failure"}:
+        msg = "expect must be upload, success or failure"
+        raise ValueError(msg)
+    missing = _base_missing(result, folder)
+    contradictions = []
     if expect == "upload":
         if result.get("status") != "configured_not_submitted":
-            contradictory.append("upload_only_status_mismatch")
+            contradictions.append("upload_only_status_mismatch")
         if result.get("process_response_count", 0):
-            contradictory.append("unexpected_processing")
+            contradictions.append("unexpected_processing")
     else:
-        if result.get("status") != "terminal_result_captured":
-            missing.append("terminal_ui_capture_missing")
-        if result.get("process_response_count") != 1 or result.get("process_http_status") != _ACCEPTED_PROCESS:
-            missing.append("process_acceptance_unverified")
-        outcome = _progress_summary(result)
-        if outcome is None:
-            missing.append("terminal_task_evidence_missing")
-        elif expect == "success":
-            if outcome[0] != "completed" or outcome[1] not in _POSITIVE_VALIDATION:
-                contradictory.append("expected_success_not_observed")
-        elif outcome[0] != "failed" and outcome[1] != "error":
-            contradictory.append("expected_failure_not_observed")
-        if not (folder / "after_processing.png").is_file() or not (folder / "05_processing_progress.png").is_file():
-            missing.append("processing_ui_capture_missing")
-        if expect == "success" and not _downloads_verified(result, folder):
-            missing.append("ui_download_not_verified")
-        if not visible_phrase:
-            missing.append("visible_phrase_not_specified")
-        elif not isinstance(result.get("visible_text"), str):
-            missing.append("visible_text_missing")
-        elif visible_phrase.casefold() not in result["visible_text"].casefold():
-            contradictory.append("expected_ui_text_not_visible")
-
-    status = "failed" if contradictory else "inconclusive" if missing else "passed"
+        submitted_missing, submitted_contradictions = _submitted_issues(result, folder, expect, visible_phrase)
+        missing.extend(submitted_missing)
+        contradictions.extend(submitted_contradictions)
+    status = "failed" if contradictions else "inconclusive" if missing else "passed"
     return {
         "schema_version": 1,
         "case": result.get("case"),
         "expect": expect,
         "status": status,
         "unverified": missing,
-        "contradictions": contradictory,
+        "contradictions": contradictions,
         "scope": "browser_upload_configuration" if expect == "upload" else "browser_journey",
         "scientific_verdict": "not_assessed",
     }
