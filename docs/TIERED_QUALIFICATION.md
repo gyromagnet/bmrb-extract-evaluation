@@ -504,3 +504,43 @@ API's availability, record each file hash and evaluate the
 machine-readable report against the original malformed-XML input.
 This may be done without creating another conversion. All session
 credentials and raw report artifacts must remain private.
+
+### Failed-session ZIP conflict explained by upstream server code
+
+A read-only post-session API probe attempted
+`GET /api/download` for the original failed negative conversion.
+It returned HTTP **409** and no ZIP was retrieved.
+
+The upstream server's `backend/app/app.py` implements
+`GET /api/download` as an **official download with side effects**,
+not a read-only report fetch. It returns 409 if
+`session.status != completed`, independently of the task-level
+completion flag; it additionally requires `session.approved`.
+On an eligible successful session, fetching the ZIP marks the
+session and output files downloaded, sets download timestamps,
+and locks the session against further re-upload. Consequently,
+the 409 is expected for this session with `status=failed`;
+do not attempt to work around it through the approval endpoint.
+The exact deployed source revision is not pinned, but the
+observable status agrees with the upstream implementation.
+
+The server also exposes `GET /api/nmr_validation`: a token-scoped,
+read-only endpoint that reads the latest NmrDpUtility JSON task
+report and returns `available`, `status`, `errors` and
+`warnings`. The error groups have `type`, `title`, `real`,
+`count` and `rows` (with location/description/active fields).
+This is the **appropriate** way to inspect failed-session
+diagnostics without requesting a state-changing download. The
+hosted result collector now includes this read-only endpoint
+alongside statistics, preview and output-file metadata; associated
+unit tests require that a failed-validation result retains its
+error rows with no download request.
+
+The `/api/output_files` endpoint only lists downloadable-output
+metadata, even if partial files are on disk; it does not provide
+the raw validation JSON bytes. The raw report may remain
+inaccessible through the public interface on a failed session.
+Do not mistake a rendered validation row for an independently
+retrieved and hash-verified raw report.
+
+The updated collector and tests are pending local qualification.
