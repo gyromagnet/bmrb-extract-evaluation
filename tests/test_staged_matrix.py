@@ -78,6 +78,28 @@ def test_matrix_does_not_infer_unknown_science_from_negative_source(synthetic_pa
     assert all("--remote" not in row["argv"] for row in rows["experiments"])
 
 
+
+def test_ambiguous_coordinate_baseline_is_recorded_as_skipped(
+    synthetic_packet: Path,
+) -> None:
+    path = synthetic_packet / "second.cif"
+    payload = b"second-coordinate-model\n"
+    path.write_bytes(payload)
+    manifest_path = synthetic_packet / "packet.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest["files"].append({
+        "path": path.name,
+        "purpose": "coordinates",
+        "upload_code": "co-cif",
+        "sha256": hashlib.sha256(payload).hexdigest(),
+        "size": len(payload),
+    })
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+    matrix = build_matrix(synthetic_packet)
+    assert any("Multiple coordinate inputs" in row["reason"] for row in matrix["skipped"])
+    assert all(row["target"] == "bmrbdep" for row in matrix["experiments"])
+
+
 def test_input_hash_mismatch_refuses_planning(synthetic_packet: Path) -> None:
     (synthetic_packet / "distance.tbl").write_text("tampered", encoding="utf-8")
     with pytest.raises(ValueError, match="source integrity failed"):
