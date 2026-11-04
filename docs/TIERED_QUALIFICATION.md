@@ -573,3 +573,47 @@ hosts. Do not call the state-changing `/api/download` or
 `/api/approve` as diagnostic fallbacks, and do not rerun the
 full corpus. Record each site's exact app/dependency versions
 and observed task/validation state separately.
+
+### BMRB development cross-instance attempt blocked during consent (November 4, 2026)
+
+The private `browser-smoke-negative-bmrbdev-20261104.zip`
+capture never reached file upload or `POST /api/process`:
+`negative-peak-malformed-xml` ended as `automation_error`
+while navigating away from `/info`. It is **not a negative
+converter result**, and cannot be compared scientifically with
+the completed PDBj negative conversion.
+
+The development site displayed frontend `0.8.9`,
+`wwpdb.utils.nmr 5.4.5` and an explicit yellow-banner warning
+that the service is under construction/maintenance and asks users
+to refrain from using it. The site offered a visible
+`Proceed to file upload` control after ticking consent,
+unlike the earlier observed PDBj `0.8.10` flow.
+The runner prematurely clicked the sidebar `Upload files`
+link. This triggered the site's `Consent Required` modal,
+which blocked subsequent click attempts.
+
+**The token/session request was also incomplete.** The captured HAR
+contains `POST /api/new_consent` with response status `-1`
+(no HTTP response recorded), and there was no browser session
+token or matching API response within the capture. This is
+consistent with a pending/unresponsive request but does not
+establish its cause or prove that the server never processed it.
+The modal alone does not explain the missing server token.
+
+The updated runner detects the **consent Proceed button**,
+waits for a token-bound session to appear, then clicks the
+button and verifies a file-input view. If there is no token,
+it fails closed with an explicit diagnostic; it does not
+bypass the consent guard by force-clicking the sidebar.
+The PDBj sidebar fallback remains for frontends without the
+Proceed button. A default maintenance safeguard refuses
+`--submit` when the site explicitly asks users to refrain,
+recording `skipped_service_maintenance` with a nonzero CLI
+exit code. Only a separate explicit
+`--allow-maintenance` switch can override that safeguard;
+**it is not recommended while the current warning persists**.
+
+No BMRB development submission was made, and the cross-instance
+comparison remains blocked rather than disproven. The runner
+patch and its hermetic navigation tests await local qualification.
