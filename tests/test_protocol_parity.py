@@ -48,24 +48,117 @@ def test_httpx_hooks_preserve_request(tmp_path):
     assert read_trace(path)[0]["payload"] == {"target_depsys": "onedep"}
 
 
-def test_har_compare_and_mismatch(tmp_path):
+def test_har_attachment_and_effective_upload_state(tmp_path):
+    """Browser post-upload PATCH and inventory are semantically equivalent."""
     har = tmp_path / "network.har"
-    har.write_text(json.dumps({"log": {"entries": [{"request": {
-        "method": "POST", "url": "https://example.org/api/session?token=browser",
-        "postData": {"mimeType": "application/json",
-                     "text": '{"target_depsys":"onedep","token":"browser"}'}}}]}}))
+    (tmp_path / "patch.json").write_text(
+        '{"ordinal":2,"file_type":"nm-shi","token":"secret"}'
+    )
+    (tmp_path / "inventory.json").write_text(json.dumps({"files": [
+        {"ordinal": 1, "file_type": "co-cif", "token": "secret"},
+        {"ordinal": 2, "file_type": "nm-shi"},
+        {"ordinal": 3, "file_type": "nm-res-cya"},
+    ]}))
+    def entry(method, endpoint, post=None, response=None, status=200):
+        return {"request": {"method": method,
+                             "url": "https://example.org/api/" + endpoint,
+                             **({"postData": post} if post is not None else {})},
+                "response": {"status": status,
+                             **({"content": response} if response is not None else {})}}
+    entries = [
+        entry("POST", "new_consent", status=200),
+        *[entry("POST", "upload", status=201) for _ in range(3)],
+        entry("PATCH", "upload", {"_file": "patch.json", "mimeType": "application/json"}),
+        entry("GET", "upload_files", response={"_file": "inventory.json"}),
+        entry("POST", "process", status=202),
+        *[entry("GET", "session") for _ in range(20)],
+    ]
+    har.write_text(json.dumps({"log": {"entries": entries}}))
     browser = read_har(har)
-    cli = [normalize("POST", "https://example.org/api/session?token=cli",
-                     "application/json", b'{"target_depsys":"onedep","token":"cli"}')]
-    assert compare(browser, cli)["equivalent"]
-    cli[0]["payload"]["target_depsys"] = "bmrbdep"
-    result = compare(browser, cli)
-    assert not result["equivalent"]
-    assert result["differences"][0]["index"] == 0
+    cli = [
+        {"method": "PATCH", "path": "/api/session",
+         "payload": {"target_depsys": "onedep"}},
+        *[
+            {"method": "POST", "path": "/api/upload",
+             "payload": {"file_type": code, "uploads": [{
+                 "name": name, "size": 10, "sha256": "a" * 64
+             }]}, "status": 201}
+            for code, name in [
+                ("co-cif", "model.cif"),
+                ("nm-shi", "shifts.str"),
+                ("nm-res-cya", "upper.upl"),
+            ]
+        ],
+        {"method": "POST", "path": "/api/process", "status": 202},
+    ]
+    report = compare(browser, cli)
+    assert report["status"] == "inconclusive"
+    assert report["differences"] == []
+    assert [v["file_type"] for v in report["uploads"]["browser"]] == [
+        "co-cif", "nm-shi", "nm-res-cya"
+    ]
+    assert "upload_1.sha256" in report["unverified"]
+    assert "target_depsys" in report["unverified"]
+    assert "secret" not in json.dumps(report)
+    assert report["browser_requests"] > report["cli_requests"]
+
+    cli[2]["payload"]["file_type"] = "nm-res-cns"
+    mismatch = compare(browser, cli)
+    assert mismatch["status"] == "mismatch"
+    assert any(v["field"] == "file_type" for v in mismatch["differences"])
 
 
-def test_polling_is_not_semantic():
-    session = normalize("POST", "https://example.org/api/session", "application/json",
-                        b'{"target_depsys":"onedep"}')
-    poll = normalize("GET", "https://example.org/api/progress?token=secret")
-    assert compare([session, poll, poll], [session])["equivalent"]
+def test_known_bytes_and_target_are_equivalent():
+    browser = [
+        {"method": "PATCH", "path": "/api/session",
+         "payload": {"target_depsys": "onedep"}},
+        {"method": "POST", "path": "/api/upload", "status": 201,
+         "payload": {"file_type": "nm-shi", "uploads": [{
+             "sha256": "a" * 64, "size": 10
+         }]}},
+        {"method": "POST", "path": "/api/process", "status": 202},
+    ]
+    cli = [dict(item) for item in browser]
+    assert compare(browser, cli)["status"] == "equivalent"
+
+
+def test_missing_har_attachment_not_empty_body(tmp_path):
+    path = tmp_path / "network.har"
+    path.write_text(json.dumps({"log": {"entries": [
+        {"request": {"method": "PATCH", "url": "https://example.org/api/upload",
+                     "postData": {"_file": "absent.json",
+                                  "mimeType": "application/json", "text": ""}},
+         "response": {"status": 200}},
+    ]}}))
+    record = read_har(path)[0]
+    assert record["body_unavailable"] is True
+    assert record["payload"] == {}
+
+
+def test_har_attachment_rejects_path_traversal(tmp_path):
+    path = tmp_path / "network.har"
+    path.write_text(json.dumps({"log": {"entries": [
+        {"request": {"method": "PATCH", "url": "https://example.org/api/upload",
+                     "postData": {"_file": "../outside.json"}},
+         "response": {"status": 200}},
+    ]}}))
+    record = read_har(path)[0]
+    assert record["body_unavailable"] is True
+
+
+def test_trace_joins_status_without_kind_metadata(tmp_path):
+    path = tmp_path / "trace.jsonl"
+    path.write_text("\\n".join(json.dumps(row) for row in [
+        {"kind": "request", "method": "POST", "path": "/api/process",
+         "payload": {}, "query": {}},
+        {"kind": "response", "method": "POST", "path": "/api/process", "status": 202},
+    ]) + "\\n")
+    assert read_trace(path) == [{
+        "method": "POST", "path": "/api/process", "query": {},
+        "payload": {}, "status": 202
+    }]
+
+
+def test_no_submissions_is_inconclusive():
+    session = normalize("POST", "https://example.org/api/new_consent")
+    assert compare([session], [session])["status"] == "inconclusive"
