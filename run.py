@@ -427,8 +427,7 @@ def run_case(browser,args,case,packet):
   result['last_session']=get_api(page,'/api/session')
   result['final_url']=page.url
   result['visible_text']=page.locator('body').inner_text()[:50000]
-  page.screenshot(path=str(folder/'after_processing.png'),full_page=True)
-  (folder/'after_processing.html').write_text(page.content())
+  snapshot(page,folder,'after_processing')
   # Router links like /download?token=... navigate to the Download page,
   # not to a file. Only target actual downloadable links.
   for a in page.locator('a[download], a[href*="/api/download"]').all()[:30]:
