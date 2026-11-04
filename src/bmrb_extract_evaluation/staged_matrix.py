@@ -67,6 +67,7 @@ def build_matrix(packet: Path) -> dict[str, Any]:
         by_purpose.setdefault(item.purpose, []).append(item)
 
     records: list[dict[str, Any]] = []
+    skipped: list[dict[str, Any]] = []
     seen: set[tuple[str, tuple[tuple[str, str], ...]]] = set()
 
     def add(phase: str, focus: str, parent: str | None, target: str, items: list[InputFile]) -> str | None:
@@ -75,8 +76,14 @@ def build_matrix(packet: Path) -> dict[str, Any]:
             return None
         try:
             submission = Submission(target, tuple(items))
-        except ValueError:
-            # Rejected upload combinations remain outside the executable matrix.
+        except ValueError as exc:
+            skipped.append({
+                "phase": phase,
+                "focus": focus,
+                "parent": parent,
+                "reason": str(exc),
+                "files": [item.path.name for item in items],
+            })
             return None
         seen.add(fingerprint)
         case_id = f"e{len(records) + 1:02d}"
@@ -85,6 +92,9 @@ def build_matrix(packet: Path) -> dict[str, Any]:
 
     coordinates = by_purpose.get("coordinates", [])
     model = coordinates[0] if len(coordinates) == 1 else None
+    if len(coordinates) > 1:
+        skipped.append({"phase": "individual", "focus": "coordinate-only conversion",
+                        "reason": "Multiple coordinate inputs; no unambiguous model baseline"})
     shifts = by_purpose.get("chemical_shifts", [])
     unified = [*by_purpose.get("nmr_star", []), *by_purpose.get("nef", [])]
 
@@ -115,6 +125,7 @@ def build_matrix(packet: Path) -> dict[str, Any]:
         "manifest_sha256": hashlib.sha256(raw).hexdigest(),
         "source_errors": [],
         "experiments": records,
+        "skipped": skipped,
         "unverified": [
             "Individual-input outcomes need a retained actual output, not HTTP acceptance",
             "Additional-file cases are not directly comparable without the same target and baseline",
