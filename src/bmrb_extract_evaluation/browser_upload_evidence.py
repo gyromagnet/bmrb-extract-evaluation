@@ -118,8 +118,13 @@ def apply_upload_evidence(rows: list[dict], evidence_path: Path) -> None:
     if not isinstance(uploads, list) or not uploads:
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
+    process_index = next(
+        (i for i, row in enumerate(rows)
+         if row.get("method") == "POST" and row.get("path") == "/api/process"),
+        len(rows),
+    )
     snapshots = [
-        row for row in rows if row.get("method") == "GET"
+        row for row in rows[:process_index] if row.get("method") == "GET"
         and row.get("path") == "/api/upload_files"
         and isinstance(row.get("inventory"), list)
     ]
