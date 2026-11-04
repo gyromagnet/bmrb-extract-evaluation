@@ -33,15 +33,16 @@ def _coordinate_atoms(paths: list[Path]) -> tuple[dict[tuple[str, str, str, str]
         if table.category != "atom_site":
             continue
         for row in table.rows:
-            identity = tuple(
-                _get(row, field)
-                for field in ("label_entity_id", "label_seq_id", "label_comp_id", "label_atom_id")
-            )
+            entity = _get(row, "label_entity_id")
+            seq = _get(row, "label_seq_id")
+            comp = _get(row, "label_comp_id")
+            atom = _get(row, "label_atom_id")
             asym = _get(row, "label_asym_id")
-            if any(value is None for value in identity) or asym is None:
+            if None in (entity, seq, comp, atom, asym):
                 incomplete += 1
                 continue
-            entity, seq, comp, atom = identity
+            assert entity is not None and seq is not None
+            assert comp is not None and atom is not None and asym is not None
             by_identity[(entity, seq, comp.upper(), atom.upper())].add(asym)
     return dict(by_identity), incomplete
 
@@ -54,11 +55,15 @@ def _shift_atoms(paths: list[Path]) -> tuple[Counter[tuple[str, str, str, str]],
         if table.category != "atom_chem_shift":
             continue
         for row in table.rows:
-            identity = tuple(_get(row, field) for field in ("entity_id", "seq_id", "comp_id", "atom_id"))
-            if any(value is None for value in identity):
+            entity = _get(row, "entity_id")
+            seq = _get(row, "seq_id")
+            comp = _get(row, "comp_id")
+            atom = _get(row, "atom_id")
+            if None in (entity, seq, comp, atom):
                 incomplete += 1
                 continue
-            entity, seq, comp, atom = identity
+            assert entity is not None and seq is not None
+            assert comp is not None and atom is not None
             rows[(entity, seq, comp.upper(), atom.upper())] += 1
     return rows, incomplete
 
