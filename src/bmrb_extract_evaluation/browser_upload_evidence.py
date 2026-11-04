@@ -133,52 +133,51 @@ def compile_upload_evidence(
     return result
 
 
-def apply_upload_evidence(rows: list[dict], evidence_path: Path, har_path: Path) -> None:
-    """Enrich HAR's last pre-process inventory using independently captured bytes."""
-    data = json.loads(evidence_path.read_text(encoding="utf-8"))
-    actual_har_sha = hashlib.sha256(har_path.read_bytes()).hexdigest()
-    if data.get("har_sha256") != actual_har_sha:
-        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
-        return
-    if data.get("status") != "complete" or data.get("issues"):
-        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
-        return
-    uploads = data.get("uploads")
-    if not isinstance(uploads, list) or not uploads:
-        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
-        return
+def _preprocess_inventory(rows: list[dict]) -> list[dict] | None:
     process_index = next(
         (i for i, row in enumerate(rows)
          if row.get("method") == "POST" and row.get("path") == "/api/process"),
         len(rows),
     )
     snapshots = [
-        row for row in rows[:process_index] if row.get("method") == "GET"
-        and row.get("path") == "/api/upload_files"
+        row["inventory"] for row in rows[:process_index]
+        if row.get("method") == "GET" and row.get("path") == "/api/upload_files"
         and isinstance(row.get("inventory"), list)
     ]
-    if not snapshots:
-        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
-        return
-    final = snapshots[-1]["inventory"]
-    types = {item.get("ordinal"): (item.get("file_type"), item.get("original_name")) for item in final}
-    captured = {item.get("ordinal"): item for item in uploads if isinstance(item, dict)}
-    if len(types) != len(final) or len(captured) != len(uploads) or set(types) != set(captured):
-        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
-        return
+    return snapshots[-1] if snapshots else None
+
+
+def _checked_captures(inventory: list[dict], uploads: list) -> dict | None:
+    if not inventory or not uploads or any(not isinstance(item, dict) for item in uploads):
+        return None
+    expected = {item.get("ordinal"): (item.get("file_type"), item.get("original_name")) for item in inventory}
+    captured = {item.get("ordinal"): item for item in uploads}
+    if len(expected) != len(inventory) or len(captured) != len(uploads) or set(expected) != set(captured):
+        return None
     for ordinal, item in captured.items():
         if (
-            types[ordinal] != (item.get("file_type"), item.get("name"))
+            expected[ordinal] != (item.get("file_type"), item.get("name"))
             or not isinstance(item.get("size"), int)
+            or isinstance(item["size"], bool)
             or item["size"] < 0
             or not isinstance(item.get("sha256"), str)
             or _HEX_SHA256.fullmatch(item["sha256"]) is None
         ):
-            rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
-            return
-    # Apply to the same inventory used by effective comparison. Never replace
-    # the actual network capture with a selected-file-only claim.
-    for item in final:
+            return None
+    return captured
+
+
+def apply_upload_evidence(rows: list[dict], evidence_path: Path, har_path: Path) -> None:
+    """Enrich the pre-processing inventory using HAR-bound request digests."""
+    data = json.loads(evidence_path.read_text(encoding="utf-8"))
+    har_sha256 = hashlib.sha256(har_path.read_bytes()).hexdigest()
+    inventory = _preprocess_inventory(rows)
+    uploads = data.get("uploads")
+    captured = _checked_captures(inventory, uploads) if isinstance(inventory, list) and isinstance(uploads, list) else None
+    if data.get("status") != "complete" or data.get("issues") or data.get("har_sha256") != har_sha256 or captured is None:
+        rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
+        return
+    for item in inventory:
         evidence = captured[item["ordinal"]]
         item["sha256"] = evidence["sha256"]
         item["size"] = evidence["size"]
