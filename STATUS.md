@@ -1,5 +1,19 @@
 # Evaluation status
 
+## Completed negative session: review-page access (November 4, 2026)
+
+A separate read-only revisit of the prior negative session successfully
+opened both `/summary` and `/download`; each reported
+`/api/progress done=true` without a visible `Working…` overlay.
+The `/download` page displayed validation counts including
+**five shift mapping errors** and **one unparsed distance-restraint
+error**, plus the deployed NMR utility versions. These page counts
+are not directly interchangeable with the three errors summarized
+by the task reporter. Readable per-error attribution and downloadable
+machine-report integrity remain unqualified. The original browser's
+automatic modal transition is still unverified. See
+[docs/TIERED_QUALIFICATION.md](docs/TIERED_QUALIFICATION.md).
+
 ## Negative browser validation and UI qualification (November 4, 2026)
 
 The retry of `negative-peak-malformed-xml` completed both hosted
