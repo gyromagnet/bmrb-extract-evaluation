@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 from bmrb_extract_evaluation.browser_packet_selection import select_packet_paths
+from bmrb_extract_evaluation.corpus_hosted import summarize_progress, tasks_terminal
 from bmrb_extract_evaluation.browser_upload_evidence import (
     compile_upload_evidence,
     project_playwright_request,
@@ -144,7 +145,7 @@ def get_api(page,path):
  # token from the active browser URL; never use another case's token.
  parts=urlsplit(page.url)
  token=dict(parse_qsl(parts.query)).get('token')
- if path.startswith(('/api/session','/api/upload_files')):
+ if path.startswith(('/api/session','/api/upload_files','/api/progress')):
   if not token:
    return {'error':'No token in current browser URL; refusing unauthenticated request'}
   path=path+('\u0026' if '?' in path else '?')+urlencode({'token':token})
@@ -245,12 +246,16 @@ def run_case(browser,args,case,packet):
  page.on('pageerror',lambda exc:step('pageerror',message=str(exc)[:5000]))
  page.on('requestfailed',lambda req:step('request_failed',method=req.method,url=redact_url(req.url),failure=req.failure))
  page.on('dialog',lambda dialog:(step('dialog',type=dialog.type,message=dialog.message),dialog.dismiss()))
- errors=[];seq=[0];downloads=[];observed_upload_requests=[]
+ errors=[];seq=[0];downloads=[];observed_upload_requests=[];process_responses=[]
  def capture_upload_boundary(request):
   evidence=project_playwright_request(request)
   if evidence is not None:observed_upload_requests.append(evidence)
  page.on('request',capture_upload_boundary)
- page.on('response',lambda r:capture_api(r,api_dir,seq,errors))
+ def record_response(response):
+  if urlsplit(response.url).path == '/api/process' and response.request.method == 'POST':
+   process_responses.append(response.status)
+  capture_api(response,api_dir,seq,errors)
+ page.on('response',record_response)
  def on_download(d):
   target=folder/'downloads';target.mkdir(exist_ok=True)
   name=re.sub('[^A-Za-z0-9._-]','_',d.suggested_filename)
@@ -336,19 +341,42 @@ def run_case(browser,args,case,packet):
   result['status']='process_clicked'
   deadline=time.monotonic()+args.process_timeout
   previous=None
+  progress_ui_captured=False
+  result['progress_poll_count']=0
   while time.monotonic()<deadline:
-   session=get_api(page,'/api/session');result['last_session']=session
-   body=session.get('body',{})
-   state=body.get('status') if isinstance(body,dict) else None
-   if state!=previous:
-    with (folder/'session_states.jsonl').open('a') as f:f.write(json.dumps({'at':now(),'state':state,'session':session})+'\n')
-    previous=state
-    step('session_transition',state=state)
-   # Capture UI downloads triggered by clicking output links once conversion is terminal.
-   if state in ('completed','complete','failed','error','finished','converted'):
-    result['terminal_state']=state;break
+   progress=get_api(page,'/api/progress')
+   result['progress_poll_count']+=1
+   result['progress_http_status']=progress.get('status')
+   body=progress.get('body')
+   tasks=body.get('tasks') if isinstance(body,dict) else None
+   if isinstance(tasks,list) and tasks and all(isinstance(item,dict) for item in tasks):
+    projected=[
+     {'task':str(item.get('task') or ''),'status':str(item.get('status') or ''),
+      'report_status':str(item.get('report_status') or '')}
+     for item in tasks
+    ]
+    result['progress_tasks']=projected
+    result['progress_task_summary']=summarize_progress(tasks)
+    fingerprint=json.dumps(projected,sort_keys=True)
+    if fingerprint!=previous:
+     step('task_transition',tasks=projected)
+     with (folder/'task_states.jsonl').open('a') as f:
+      f.write(json.dumps({'at':now(),'tasks':projected})+'\\n')
+     previous=fingerprint
+     if not progress_ui_captured:
+      snapshot(page,folder,'05_processing_progress')
+      progress_ui_captured=(folder/'05_processing_progress.png').is_file()
+      result['progress_ui_checkpoint']=progress_ui_captured
+    if tasks_terminal(tasks):
+     result['progress_terminal']=True
+     result['progress_done']=bool(body.get('done'))
+     result['terminal_state']=result['progress_task_summary']['execution_status']
+     break
+   elif progress.get('error') or progress.get('status') not in (200,None):
+    step('progress_poll_unavailable',http_status=progress.get('status'))
    page.wait_for_timeout(1500)
   else:result['timed_out_waiting_for_terminal_state']=True
+  result['last_session']=get_api(page,'/api/session')
   result['final_url']=page.url
   result['visible_text']=page.locator('body').inner_text()[:50000]
   page.screenshot(path=str(folder/'after_processing.png'),full_page=True)
@@ -371,6 +399,8 @@ def run_case(browser,args,case,packet):
    result.get('server_upload_inventory_after_config') or {},
    result['files'],
   )
+  result['process_response_count']=len(process_responses)
+  result['process_http_status']=process_responses[-1] if len(process_responses)==1 else None
   result['finished_at']=now();result['capture_errors']=errors
   try:result['last_url']=page.url
   except Exception:pass
