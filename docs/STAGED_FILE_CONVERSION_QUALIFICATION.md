@@ -286,3 +286,55 @@ For source-only testing, use
 while Docker is unavailable. This **cannot** qualify
 generated output synthesis; a missing output is an
 expected `unverified` stage.
+
+## Source-only e03 qualification and refined applicability (November 4, 2026)
+
+The first `e03` source audit completed without a converter or
+Docker. Verified parent input hashes and independently read:
+- 340 distinct, labeled coordinate atom identities;
+- 191 separate NMR-STAR chemical-shift observations;
+- 191 unambiguously matched coordinate/shift identities;
+- zero ambiguous, unmatched or incomplete coordinate/shift records.
+
+This is a **bounded_pass for coordinate–shift atom identity only**.
+The source-level packet remains `unverified` because complete
+scientific/dictionary semantics are not implemented, and
+synthesis is `not_run` without actual generated files. Exit
+code **2** denotes that state and should not be reported as
+a failed scientific comparison.
+
+The auditor now records `peak_to_shift` as
+`not_applicable` when no peak file is present, and
+`restraint_to_coordinate` as `not_applicable` when the
+packet contains no restraint file or no coordinate file.
+Where both are present, it retains bounded source audit
+findings and unresolved scientific semantics. The latest
+regression tests also reject a source coordinate CIF
+masquerading as a converted coordinate output, in addition
+to the earlier NMR-STAR source-as-output guard.
+
+After the planner refactor, the local operator ran
+`just fix`: Ruff, `ty`, and all test cases completed
+successfully (371 passed, one skipped; 75% aggregate
+coverage). The justfile's architecture/scope gates were
+not rerun in that command. The newest applicability
+patch and tests still await local execution.
+
+Docker troubleshooting output was **not captured** by
+the local history tool. Before another conversion, run
+an explicit, small Docker probe; verify the configured
+daemon is accessible and the required local image is
+actually installed:
+
+```bash
+docker context show
+docker version --format '{{.Server.Version}}'
+docker image inspect bmrb-extract/utils-nmr:pdbj-2026-10-14 \
+    --format '{{.Id}}'
+```
+
+The default image name can be overridden by
+`BMRB_EXTRACT_PDBJ_UTILS_NMR_IMAGE`. An alternate
+tag may be in use and must be recorded explicitly.
+The original failed e03 attempt is retained and is not
+replaced by any new experiment.
