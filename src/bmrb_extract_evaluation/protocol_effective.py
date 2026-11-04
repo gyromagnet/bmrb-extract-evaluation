@@ -83,12 +83,7 @@ def _process(rows: list[dict]) -> dict:
     return {"submitted": bool(attempts), "count": len(attempts), "http_status": status}
 
 
-def compare_effective(browser: list[dict], cli: list[dict]) -> dict:
-    """Return a three-state determination; never infer missing upload bytes."""
-    a = _uploads(browser, browser=True)
-    b = _uploads(cli, browser=False)
-    differences: list[dict] = []
-    unknown: list[str] = []
+def _compare_uploads(a: list[dict], b: list[dict], differences: list[dict], unknown: list[str]) -> None:
     for i in range(max(len(a), len(b))):
         left = a[i] if i < len(a) else None
         right = b[i] if i < len(b) else None
@@ -103,13 +98,18 @@ def compare_effective(browser: list[dict], cli: list[dict]) -> dict:
             elif x != y:
                 differences.append({"ordinal": i + 1, "field": field,
                                     "browser": x, "cli": y})
-    at, bt = _target(browser), _target(cli)
+    if not a and not b:
+        unknown.append("uploads_not_observed")
+
+
+def _compare_target(at: str | None, bt: str | None, differences: list[dict], unknown: list[str]) -> None:
     if at is None or bt is None:
         unknown.append("target_depsys")
     elif at != bt:
         differences.append({"field": "target_depsys", "browser": at, "cli": bt})
 
-    ap, bp = _process(browser), _process(cli)
+
+def _compare_process(ap: dict, bp: dict, differences: list[dict], unknown: list[str]) -> None:
     if ap["submitted"] != bp["submitted"]:
         differences.append({"field": "process.submitted",
                             "browser": ap["submitted"], "cli": bp["submitted"]})
@@ -122,11 +122,21 @@ def compare_effective(browser: list[dict], cli: list[dict]) -> dict:
         elif value["submitted"] and not _SUCCESS_MIN <= value["http_status"] < _SUCCESS_MAX:
             differences.append({"field": f"{side}.process_http_status",
                                 "status": value["http_status"]})
-    if not a and not b:
-        unknown.append("uploads_not_observed")
     if not ap["submitted"] and not bp["submitted"]:
         unknown.append("process_not_observed")
 
+
+def compare_effective(browser: list[dict], cli: list[dict]) -> dict:
+    """Return a three-state determination; never infer missing upload bytes."""
+    a = _uploads(browser, browser=True)
+    b = _uploads(cli, browser=False)
+    differences: list[dict] = []
+    unknown: list[str] = []
+    _compare_uploads(a, b, differences, unknown)
+    at, bt = _target(browser), _target(cli)
+    _compare_target(at, bt, differences, unknown)
+    ap, bp = _process(browser), _process(cli)
+    _compare_process(ap, bp, differences, unknown)
     state = "mismatch" if differences else "inconclusive" if unknown else "equivalent"
     return {
         "status": state,
