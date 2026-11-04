@@ -3,8 +3,11 @@ import hashlib
 import json
 
 import httpx
+import pytest
 
 from bmrb_extract_evaluation.protocol_parity import compare, httpx_hooks, normalize, read_har, read_trace
+
+pytestmark = pytest.mark.small
 
 
 def test_redaction_and_query():
