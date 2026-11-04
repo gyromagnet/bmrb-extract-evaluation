@@ -89,3 +89,24 @@ missing upload request bodies retrospectively.
 
 For instructions on comparing a fresh browser capture against a CLI
 trace, see [Tiered qualification](docs/TIERED_QUALIFICATION.md).
+
+## Packet path preflight
+
+The browser runner requires a packet suite whose layout is
+`<packets-root>/<case>/packet.json`. An isolated Git worktree may not
+contain locally generated or ignored packet suites from another checkout.
+The runner now exits with an argument error before launching a browser
+if the suite is missing, empty, or any requested case is absent.
+`--cases` must have at least one case name when supplied.
+
+Check before starting a remote upload:
+
+```sh
+test -f analysis/p0-packets-v7/A01/packet.json
+find ~/code/bmrb-extract -path '*/A01/packet.json' -print
+```
+
+If the manifest is in another checkout, pass the absolute path to the
+**suite root** (the directory containing `A01`) through `--packets`.
+Do not interpret `summary.json` containing `[]` as a successful
+browser or upload-integrity test.
