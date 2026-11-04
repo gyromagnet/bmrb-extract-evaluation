@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import json
 import re
+from collections.abc import Callable
 from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
@@ -33,6 +34,36 @@ def clean(value: object) -> object:
     return value
 
 
+def _multipart_values(body: bytes, content_type: str) -> dict:
+    # Do not retain raw multipart bytes or filenames containing private paths.
+    boundary = re.search(r"boundary=(?:\"([^\"]+)\"|([^; ]+))", content_type)
+    if not boundary:
+        return {"multipart_sha256": hashlib.sha256(body).hexdigest()}
+    marker = ("--" + (boundary.group(1) or boundary.group(2))).encode()
+    fields: dict[str, object] = {}
+    uploads = []
+    for chunk in body.split(marker)[1:]:
+        chunk = chunk.lstrip(b"\r\n")
+        if chunk.startswith(b"--") or b"\r\n\r\n" not in chunk:
+            continue
+        headers, payload = chunk.split(b"\r\n\r\n", 1)
+        payload = payload.removesuffix(b"\r\n")
+        h = headers.decode("latin-1")
+        name = re.search(r'name="([^"]+)"', h)
+        if not name:
+            continue
+        key = name.group(1)
+        filename = re.search(r'filename="([^"]*)"', h)
+        if filename:
+            uploads.append({"field": key, "name": Path(filename.group(1).replace("\\", "/")).name,
+                            "size": len(payload), "sha256": hashlib.sha256(payload).hexdigest()})
+        else:
+            fields[key] = payload.decode("utf-8", errors="replace")
+    if uploads:
+        fields["uploads"] = uploads
+    return fields
+
+
 def _form_values(body: bytes, content_type: str) -> dict:
     if "application/x-www-form-urlencoded" in content_type:
         return dict(parse_qsl(body.decode("utf-8", errors="replace"), keep_blank_values=True))
@@ -43,33 +74,7 @@ def _form_values(body: bytes, content_type: str) -> dict:
         except ValueError:
             return {"body_sha256": hashlib.sha256(body).hexdigest()}
     if "multipart/form-data" in content_type:
-        # Do not retain raw multipart bytes or filenames containing private paths.
-        boundary = re.search(r"boundary=(?:\"([^\"]+)\"|([^; ]+))", content_type)
-        if not boundary:
-            return {"multipart_sha256": hashlib.sha256(body).hexdigest()}
-        marker = ("--" + (boundary.group(1) or boundary.group(2))).encode()
-        fields: dict[str, object] = {}
-        uploads = []
-        for part in body.split(marker)[1:]:
-            part = part.lstrip(b"\r\n")
-            if part.startswith(b"--") or b"\r\n\r\n" not in part:
-                continue
-            headers, payload = part.split(b"\r\n\r\n", 1)
-            payload = payload.removesuffix(b"\r\n")
-            h = headers.decode("latin-1")
-            name = re.search(r'name="([^"]+)"', h)
-            if not name:
-                continue
-            key = name.group(1)
-            filename = re.search(r'filename="([^"]*)"', h)
-            if filename:
-                uploads.append({"field": key, "name": Path(filename.group(1).replace("\\", "/")).name,
-                                "size": len(payload), "sha256": hashlib.sha256(payload).hexdigest()})
-            else:
-                fields[key] = payload.decode("utf-8", errors="replace")
-        if uploads:
-            fields["uploads"] = uploads
-        return fields
+        return _multipart_values(body, content_type)
     return {"body_sha256": hashlib.sha256(body).hexdigest()} if body else {}
 
 
@@ -82,7 +87,7 @@ def normalize(method: str, url: str, content_type: str = "", body: bytes = b"") 
             "query": clean(query), "payload": clean(fields)}
 
 
-def httpx_hooks(output: Path):
+def httpx_hooks(output: Path) -> dict[str, list[Callable[..., None]]]:
     """Return HTTPX request/response hooks. No raw credentials are written."""
     output.parent.mkdir(parents=True, exist_ok=True)
     def request_hook(request):
