@@ -1,5 +1,28 @@
 # Evaluation status
 
+## Stage matrix first run: offline tests pass; native conversion blocked (November 4, 2026)
+
+The generated `peak-xeasy` plan contains six expected cases:
+model-only, shifts-only, model+shifts (`e03`),
+add CNS restraints (`e04`), add XEASY peaks (`e05`),
+and combined synthesis (`e06`).
+The new stage tests passed 18/18. Full `just check`
+was blocked by two Ruff structural limits on `build_matrix`
+(complexity 15 vs 10; 16 locals vs 15); formatting was
+also dirty after autofix. The planner has now been split
+into smaller methods rather than suppressing those rules.
+This new refactor is **not yet locally qualified**.
+
+The first `pdbj_local` execution of `e03` stopped at
+`environment.images` because the local Docker daemon
+was unreachable. `execution_status` and
+`validation_status` are both unknown; **no actual NMR
+conversion or output-preservation experiment ran**.
+The attempt must not be counted as converter failure.
+Next check Docker context/daemon and configured image
+availability before rerunning in a fresh evidence directory.
+See [STAGED_FILE_CONVERSION_QUALIFICATION.md](docs/STAGED_FILE_CONVERSION_QUALIFICATION.md).
+
 ## Local staged file/conversion qualification (November 4, 2026)
 
 A new **local-only** workflow targets the next scientific questions
