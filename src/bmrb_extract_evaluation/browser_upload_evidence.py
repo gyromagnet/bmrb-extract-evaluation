@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from typing import Protocol
 from urllib.parse import urlsplit
 
 from bmrb_extract_evaluation.protocol_parity import _multipart_values
@@ -36,7 +37,16 @@ def project_upload_request(method: str, url: str, content_type: str, body: bytes
     }
 
 
-def project_playwright_request(request: object) -> dict | None:
+class _Request(Protocol):
+    method: str
+    url: str
+    headers: dict[str, str]
+
+    @property
+    def post_data_buffer(self) -> bytes | None: ...
+
+
+def project_playwright_request(request: _Request) -> dict | None:
     """Extract network-boundary evidence; never retain the raw request body."""
     if request.method != "POST" or urlsplit(request.url).path != "/api/upload":
         return None
