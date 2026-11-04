@@ -62,3 +62,30 @@ actions. If the sidebar remains blocked, it saves
 
 Headed Chromium remains the default; `--headless` is optional. Avoid replacing
 `run.py` with an older version when testing this patch.
+
+## Browser upload-byte evidence
+
+For focused protocol checks, the Playwright runner records
+`<output>/<case>/browser_upload_evidence.json`. It observes
+outgoing multipart upload requests, records only file names, byte counts,
+SHA-256 hashes, and verifies them against both the selected source files
+and the final server upload inventory. The finalized HAR digest binds
+this evidence to the exact browser capture. Missing request-body access,
+ambiguous filenames, or inventory disagreements are **inconclusive**.
+
+Example (uploads to the selected hosted environment; **does not start
+conversion** because `--submit` is absent):
+
+```sh
+uv run --with playwright python run.py \
+  --packets analysis/p0-packets-v7 \
+  --output analysis/p0-upload-integrity \
+  --site pdbj --cases A01 --headless
+```
+
+This still creates a remote session and uploads files. Run only when
+that external operation is intended. The prior A01 HAR cannot recover
+missing upload request bodies retrospectively.
+
+For instructions on comparing a fresh browser capture against a CLI
+trace, see [Tiered qualification](docs/TIERED_QUALIFICATION.md).
