@@ -11,6 +11,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
+from bmrb_extract_evaluation.browser_upload_evidence import (
+    compile_upload_evidence,
+    project_playwright_request,
+)
+
 SITES = {'bmrb-dev':'https://dev.extract.bmrb.io','bmrb':'https://extract.bmrb.io','pdbj':'https://bmrb-extract.pdbj.org'}
 TARGETS = {'onedep':'dep-0','replace':'dep-1','bmrbdep':'dep-2'}
 LABELS = {
@@ -239,7 +244,11 @@ def run_case(browser,args,case,packet):
  page.on('pageerror',lambda exc:step('pageerror',message=str(exc)[:5000]))
  page.on('requestfailed',lambda req:step('request_failed',method=req.method,url=redact_url(req.url),failure=req.failure))
  page.on('dialog',lambda dialog:(step('dialog',type=dialog.type,message=dialog.message),dialog.dismiss()))
- errors=[];seq=[0];downloads=[]
+ errors=[];seq=[0];downloads=[];observed_upload_requests=[]
+ def capture_upload_boundary(request):
+  evidence=project_playwright_request(request)
+  if evidence is not None:observed_upload_requests.append(evidence)
+ page.on('request',capture_upload_boundary)
  page.on('response',lambda r:capture_api(r,api_dir,seq,errors))
  def on_download(d):
   target=folder/'downloads';target.mkdir(exist_ok=True)
@@ -356,6 +365,14 @@ def run_case(browser,args,case,packet):
   try:page.screenshot(path=str(folder/'error.png'),full_page=True)
   except Exception:pass
  finally:
+  evidence=compile_upload_evidence(
+   observed_upload_requests,
+   result.get('server_upload_inventory_after_config') or {},
+   result['files'],
+  )
+  dump(folder/'browser_upload_evidence.json',evidence)
+  result['browser_upload_evidence_status']=evidence['status']
+  result['browser_upload_evidence_issues']=evidence['issues']
   result['finished_at']=now();result['capture_errors']=errors
   try:result['last_url']=page.url
   except Exception:pass
