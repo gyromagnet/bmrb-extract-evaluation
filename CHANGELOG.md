@@ -4,6 +4,16 @@
 
 ### Fixed
 
+- Browser runner recognizes the consent-page `Proceed to file upload`
+  control on older BMRB development frontends, waits for normal
+  token-bound session creation, and refuses to bypass consent when
+  session initialization fails; PDBj's sidebar route remains supported.
+- Explicit maintenance warnings prevent automatic hosted submissions
+  unless a separate `--allow-maintenance` override is provided.
+  Such an override is not recommended during active maintenance.
+
+### Fixed
+
 - Distinguish terminal task statuses from `/api/progress done=true`
   and a settled browser UI. Do not qualify successful or failing
   journeys while the application still displays its working indicator.
