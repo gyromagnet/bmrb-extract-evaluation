@@ -125,11 +125,50 @@ def test_terminal_result_preserves_phase_timing(monkeypatch: pytest.MonkeyPatch)
     assert result["timing"]["poll_count"] == 2
     assert result["timing"]["retrieval_seconds"]["artifact_download"] is None
     assert set(result["timing"]["retrieval_seconds"]) == {
+        "nmr_validation",
         "output_statistics",
         "nmr_preview",
         "output_files",
         "artifact_download",
     }
+
+
+@pytest.mark.small
+def test_terminal_result_reads_validation_rows_on_failed_session(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Retain the read-only NMR diagnostics when the ZIP is forbidden."""
+    from bmrb_extract_evaluation import corpus_hosted
+
+    called: list[tuple[str, str]] = []
+
+    def fake_api(_client: object, method: str, endpoint: str, **_kwargs: object) -> dict:
+        called.append((method, endpoint))
+        if endpoint == "nmr_validation":
+            return {
+                "available": True,
+                "status": "Error",
+                "errors": [
+                    {"type": "format_issue", "count": 1, "rows": [
+                        {"description": "Malformed peak list at line 3", "active": True}
+                    ]},
+                ],
+                "warnings": [],
+            }
+        return {"available": False}
+
+    monkeypatch.setattr(corpus_hosted, "api", fake_api)
+    result = corpus_hosted.terminal_result(
+        cast("httpx.Client", object()),
+        "private-token",
+        [{"task": "convert_nmr_data", "status": "completed", "report_status": "Error"}],
+        42,
+        done=True,
+    )
+    assert result["validation_status"] == "error"
+    assert result["nmr_validation"]["errors"][0]["rows"][0]["description"] == "Malformed peak list at line 3"
+    assert ("GET", "nmr_validation") in called
+    assert all(method == "GET" for method, _ in called)
+    assert ("GET", "download") not in called
+    assert result["artifacts"] is None
 
 
 @pytest.mark.small
