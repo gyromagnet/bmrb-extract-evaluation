@@ -4,6 +4,15 @@
 
 ### Fixed
 
+- Distinguish terminal task statuses from `/api/progress done=true`
+  and a settled browser UI. Do not qualify successful or failing
+  journeys while the application still displays its working indicator.
+- The final browser snapshot now uses the same HTML redaction path
+  as other snapshots, instead of writing an additional unredacted
+  page copy. HAR and tracing artifacts remain private evidence.
+
+### Fixed
+
 - The browser evidence runner now recognizes the observed spectral-peak
   auto-detection option for `nm-pea-any`, but still requires the exact
   server-persisted code before processing malformed-input controls.
