@@ -88,8 +88,11 @@ or hosted-vs-extracted-backend certificate.
 - [ ] Obtain actual upload-body digests from an independent server-side hash
   or an authorized TLS-intercepting transport capture; Chromium/Playwright
   request inspection did not expose the three uploaded file payloads.
-- [ ] Verify representative successful and failing browser journeys,
-  including visible progress, error handling, and downloadable artifacts.
+- [x] Implement a fail-closed offline browser journey gate and progress/task
+  capture in the Playwright runner, separating execution from validation.
+- [ ] Qualify the new smoke gate locally, then obtain one known-positive
+  and one known-negative browser journey with task progress, expected
+  visible UI text, and successfully retrieved positive output.
 - [ ] Verify representative hosted-vs-extracted backend conversion outputs
   under pinned converter and dictionary identities.
 - [ ] Expand protocol fixtures to NEF, NMR-STAR, restraints, and alternate
@@ -178,3 +181,83 @@ gate: no process initiation occurred. Continue to retain metadata,
 upload-byte integrity, and scientific-output qualifications as distinct
 claims. Keep the raw HAR, trace and response archive private; they may
 contain reusable session credentials.
+
+## Browser success/failure smoke qualification (offline gate, opt-in live capture)
+
+The root-level `run.py` now polls `GET /api/progress` using the active
+browser token (matching the hosted CLI's server task model). Submitted
+runs record redacted task/status/report-status transitions, a bounded
+progress screenshot and text snapshot, a terminal task summary, the
+actual `POST /api/process` HTTP response status, the final browser
+view, and downloaded outputs. Neither HTTP 202 nor completed tasks
+alone assert scientific validity.
+
+The offline smoke gate has three explicit expectations:
+
+- `upload`: the case was configured, not submitted; consent, target,
+  persisted file inventory and configured UI were observed.
+- `success`: one accepted process request, terminal completed tasks,
+  `ok` or `warning` validation (not `error`), a retained UI download
+  with verified SHA-256, and explicitly selected visible progress/final
+  text in the captured browser.
+- `failure`: one accepted process request, terminal failed execution
+  **or** completed execution with validation `error`, and explicitly
+  selected visible progress/final text.
+
+A smoke pass proves the corresponding browser journey, not native or
+dictionary-based scientific correctness. Missing evidence remains
+`inconclusive`; an observed contradictory outcome is `failed`.
+The gate reads retained local files only and never contacts the server.
+
+After local qualification, first assess the existing *upload-only*
+capture (no new submission):
+
+```sh
+just browser-smoke-test
+just browser-smoke-check analysis/p0-upload-integrity-retry/A01 upload
+```
+
+For a representative **new** success/failure smoke, use verified
+known-positive and known-negative packets. **A01 is not a known
+scientific positive.** Do not presume the official corpus has an
+already qualified positive without examining its source audit.
+The next command is a **live server submission and conversion** and
+must be run explicitly, not from `just check`:
+
+```sh
+uv run --with playwright python run.py \
+  --packets "/absolute/path/to/the/packet-suite" \
+  --output analysis/browser-smoke-live \
+  --site pdbj --cases KNOWN_POSITIVE KNOWN_NEGATIVE \
+  --submit --headless
+```
+
+Then inspect the retained `05_processing_progress.json` and
+`after_processing.html` in each case. Supply **actual, verified**
+UI phrases, not guessed labels:
+
+```sh
+just browser-smoke-check analysis/browser-smoke-live/KNOWN_POSITIVE success \
+  --progress-phrase "OBSERVED_PROGRESS_TEXT" \
+  --visible-phrase "OBSERVED_SUCCESS_TEXT"
+
+just browser-smoke-check analysis/browser-smoke-live/KNOWN_NEGATIVE failure \
+  --progress-phrase "OBSERVED_PROGRESS_TEXT" \
+  --visible-phrase "OBSERVED_ERROR_TEXT"
+```
+
+The runner's `summary.json` and all raw HAR/HTML/API artifacts may
+contain session tokens and personal data. Do not publish them. The
+smoke gate emits an allowlisted verdict without the raw text.
+
+### Hosted-versus-extracted scientific comparison
+
+This is an independent gate. Use the existing `corpus_differential`
+and `corpus_compare_run` evidence rather than interpreting the
+browser's terminal state as a scientific verdict. Pair exactly the
+same input SHA-256 and submission target, pin the deployed converter
+image/version, dictionary/reference-data identity and options, and
+compare the saved reports, scientific invariants and resulting artifact
+hashes/semantics. Incomplete identity or scientific evidence remains
+unverified. No complete hosted-versus-extracted certificate is claimed
+by this browser-smoke implementation.
