@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from run import normalize, inventory_files, inventory_item, redact_url, group_for, get_api, select_format, append_jsonl, upload_navigation_candidates, LABELS, TARGETS
+from run import normalize, inventory_files, inventory_item, redact_url, group_for, get_api, select_format, append_jsonl, upload_navigation_candidates, server_conversion_done, wait_for_terminal_ui, LABELS, TARGETS
 
 class RunnerTests(unittest.TestCase):
  def test_inventory(self):
@@ -122,6 +122,30 @@ class RunnerTests(unittest.TestCase):
   self.assertNotIn('private',json.dumps(items))
   self.assertNotIn('outer',items[0])
   self.assertEqual(items[0]['href'],'/upload?token=%5Bredacted%5D&keep=yes')
+
+ def test_server_done_requires_both_terminal_tasks_and_explicit_done(self):
+  terminal=[{'task':'convert_nmr_data','status':'completed','report_status':'Error'}]
+  pending=[{'task':'convert_nmr_data','status':'processing'}]
+  self.assertFalse(server_conversion_done({'done':False},terminal))
+  self.assertFalse(server_conversion_done({},terminal))
+  self.assertFalse(server_conversion_done({'done':True},pending))
+  self.assertTrue(server_conversion_done({'done':True},terminal))
+
+ def test_terminal_ui_waits_until_working_disappears(self):
+  class Indicator:
+   def __init__(self):self.calls=0
+   def is_visible(self):
+    self.calls+=1
+    return self.calls<2
+  indicator=Indicator()
+  class Page:
+   def get_by_text(self,text,exact=False):
+    self.assert_text=text
+    if text!='Working…' or not exact:raise AssertionError('Wrong UI indicator')
+    return indicator
+   def wait_for_timeout(self,ms):
+    if ms!=500:raise AssertionError('Wrong UI wait')
+  self.assertTrue(wait_for_terminal_ui(Page(),seconds=1))
 
  def test_workflows(self):
   self.assertEqual(set(TARGETS),{'onedep','replace','bmrbdep'})
