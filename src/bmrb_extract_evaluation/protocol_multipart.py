@@ -39,5 +39,3 @@ def _multipart_values(body: bytes, content_type: str) -> dict:
     if uploads:
         fields["uploads"] = uploads
     return fields
-
-

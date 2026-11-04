@@ -20,12 +20,12 @@ _BOUNDARY = "evidence-test"
 
 def _request_bytes(name="model.cif", body=b"TEST", code="co-cif"):
     return (
-        b"--evidence-test\r\nContent-Disposition: form-data; name=\"token\"\r\n\r\nprivate-token\r\n"
-        b"--evidence-test\r\nContent-Disposition: form-data; name=\"file_type\"\r\n\r\n"
+        b'--evidence-test\r\nContent-Disposition: form-data; name="token"\r\n\r\nprivate-token\r\n'
+        b'--evidence-test\r\nContent-Disposition: form-data; name="file_type"\r\n\r\n'
         + code.encode()
-        + b"\r\n--evidence-test\r\nContent-Disposition: form-data; name=\"file\"; filename=\""
+        + b'\r\n--evidence-test\r\nContent-Disposition: form-data; name="file"; filename="'
         + name.encode()
-        + b"\"\r\nContent-Type: application/octet-stream\r\n\r\n"
+        + b'"\r\nContent-Type: application/octet-stream\r\n\r\n'
         + body
         + b"\r\n--evidence-test--\r\n"
     )
@@ -33,35 +33,40 @@ def _request_bytes(name="model.cif", body=b"TEST", code="co-cif"):
 
 def _observed(body=b"TEST"):
     return project_upload_request(
-        "POST", "https://example.org/api/upload",
-        f"multipart/form-data; boundary={_BOUNDARY}", _request_bytes(body=body),
+        "POST",
+        "https://example.org/api/upload",
+        f"multipart/form-data; boundary={_BOUNDARY}",
+        _request_bytes(body=body),
     )
 
 
 def _inventory():
-    return {"status": 200, "body": {"files": [
-        {"ordinal": 1, "original_name": "model.cif", "file_type": "co-cif"}
-    ]}}
+    return {"status": 200, "body": {"files": [{"ordinal": 1, "original_name": "model.cif", "file_type": "co-cif"}]}}
 
 
 def _selected(body=b"TEST"):
-    return [{"path": "files/model.cif", "upload_code": "co-cif",
-             "sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body)}]
+    return [
+        {
+            "path": "files/model.cif",
+            "upload_code": "co-cif",
+            "sha256": hashlib.sha256(body).hexdigest(),
+            "bytes": len(body),
+        }
+    ]
 
 
 def test_network_body_digest_excludes_token_and_raw_bytes():
     row = _observed()
-    assert row == {"status": "captured", "name": "model.cif",
-                   "sha256": hashlib.sha256(b"TEST").hexdigest(), "size": 4}
+    assert row == {"status": "captured", "name": "model.cif", "sha256": hashlib.sha256(b"TEST").hexdigest(), "size": 4}
     assert "private-token" not in json.dumps(row)
     assert "TEST" not in json.dumps(row)
 
 
 def test_nonupload_and_missing_body():
     assert project_upload_request("GET", "https://example.org/api/session", "", None) is None
-    assert project_upload_request(
-        "POST", "https://example.org/api/upload", "multipart/form-data", None
-    ) == {"status": "unavailable"}
+    assert project_upload_request("POST", "https://example.org/api/upload", "multipart/form-data", None) == {
+        "status": "unavailable"
+    }
 
 
 def test_browser_upload_evidence_complete():
@@ -96,22 +101,33 @@ def test_attached_digest_evidence_enriches_inventory(tmp_path):
     path = tmp_path / "browser-upload.json"
     path.write_text(json.dumps(report))
     browser = [
-        {"method": "GET", "path": "/api/upload_files", "inventory": [
-            {"ordinal": 1, "file_type": "co-cif", "original_name": "model.cif"},
-        ]},
+        {
+            "method": "GET",
+            "path": "/api/upload_files",
+            "inventory": [
+                {"ordinal": 1, "file_type": "co-cif", "original_name": "model.cif"},
+            ],
+        },
         {"method": "POST", "path": "/api/upload", "payload": {}, "status": 201},
-        normalize("PATCH", "https://example.org/api/session", "application/json",
-                  b'{"target_depsys":"onedep"}'),
+        normalize("PATCH", "https://example.org/api/session", "application/json", b'{"target_depsys":"onedep"}'),
         {"method": "POST", "path": "/api/process", "status": 202},
     ]
     cli = [
-        normalize("PATCH", "https://example.org/api/session", "application/json",
-                  b'{"target_depsys":"onedep"}'),
-        {"method": "POST", "path": "/api/upload", "status": 201, "payload": {
-            "file_type": "co-cif", "uploads": [{
-                "sha256": hashlib.sha256(b"TEST").hexdigest(), "size": 4,
-            }],
-        }},
+        normalize("PATCH", "https://example.org/api/session", "application/json", b'{"target_depsys":"onedep"}'),
+        {
+            "method": "POST",
+            "path": "/api/upload",
+            "status": 201,
+            "payload": {
+                "file_type": "co-cif",
+                "uploads": [
+                    {
+                        "sha256": hashlib.sha256(b"TEST").hexdigest(),
+                        "size": 4,
+                    }
+                ],
+            },
+        },
         {"method": "POST", "path": "/api/process", "status": 202},
     ]
     apply_upload_evidence(browser, path, har)
@@ -125,9 +141,15 @@ def test_inconsistent_inventory_blocks_byte_qualification(tmp_path):
     report["har_sha256"] = hashlib.sha256(har.read_bytes()).hexdigest()
     path = tmp_path / "browser-upload.json"
     path.write_text(json.dumps(report))
-    rows = [{"method": "GET", "path": "/api/upload_files", "inventory": [
-        {"ordinal": 1, "file_type": "nm-shi", "original_name": "model.cif"},
-    ]}]
+    rows = [
+        {
+            "method": "GET",
+            "path": "/api/upload_files",
+            "inventory": [
+                {"ordinal": 1, "file_type": "nm-shi", "original_name": "model.cif"},
+            ],
+        }
+    ]
     apply_upload_evidence(rows, path, har)
     assert any(row.get("evidence_issue") for row in rows)
 
@@ -144,9 +166,15 @@ def test_evidence_from_another_har_is_rejected(tmp_path):
     report["har_sha256"] = "0" * 64
     path = tmp_path / "browser-upload.json"
     path.write_text(json.dumps(report))
-    rows = [{"method": "GET", "path": "/api/upload_files", "inventory": [
-        {"ordinal": 1, "file_type": "co-cif", "original_name": "model.cif"},
-    ]}]
+    rows = [
+        {
+            "method": "GET",
+            "path": "/api/upload_files",
+            "inventory": [
+                {"ordinal": 1, "file_type": "co-cif", "original_name": "model.cif"},
+            ],
+        }
+    ]
     apply_upload_evidence(rows, path, har)
     assert any(row.get("evidence_issue") for row in rows)
 

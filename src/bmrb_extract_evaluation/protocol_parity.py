@@ -149,7 +149,9 @@ def _inventory(raw: object) -> list[dict] | None:
     for item in raw["files"]:
         if not isinstance(item, dict):
             continue
-        entries.append({key: item[key] for key in ("ordinal", "file_type", "name", "original_name", "size", "sha256") if key in item})
+        entries.append({
+            key: item[key] for key in ("ordinal", "file_type", "name", "original_name", "size", "sha256") if key in item
+        })
     return entries
 
 

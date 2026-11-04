@@ -63,7 +63,9 @@ def project_playwright_request(request: _Request) -> dict | None:
 
 
 def _reconcile_item(
-    item: dict, requests: list[dict], selected: dict[str, dict],
+    item: dict,
+    requests: list[dict],
+    selected: dict[str, dict],
 ) -> tuple[dict | None, str | None]:
     ordinal, name, code = item.get("ordinal"), item.get("original_name"), item.get("file_type")
     if (
@@ -136,13 +138,14 @@ def compile_upload_evidence(
 
 def _preprocess_inventory(rows: list[dict]) -> list[dict] | None:
     process_index = next(
-        (i for i, row in enumerate(rows)
-         if row.get("method") == "POST" and row.get("path") == "/api/process"),
+        (i for i, row in enumerate(rows) if row.get("method") == "POST" and row.get("path") == "/api/process"),
         len(rows),
     )
     snapshots = [
-        row["inventory"] for row in rows[:process_index]
-        if row.get("method") == "GET" and row.get("path") == "/api/upload_files"
+        row["inventory"]
+        for row in rows[:process_index]
+        if row.get("method") == "GET"
+        and row.get("path") == "/api/upload_files"
         and isinstance(row.get("inventory"), list)
     ]
     return snapshots[-1] if snapshots else None
@@ -176,7 +179,12 @@ def apply_upload_evidence(rows: list[dict], evidence_path: Path, har_path: Path)
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
     captured = _checked_captures(inventory, uploads)
-    if data.get("status") != "complete" or data.get("issues") or data.get("har_sha256") != har_sha256 or captured is None:
+    if (
+        data.get("status") != "complete"
+        or data.get("issues")
+        or data.get("har_sha256") != har_sha256
+        or captured is None
+    ):
         rows.append({"path": "/evidence/invalid", "evidence_issue": "browser_upload_evidence"})
         return
     for item in inventory:
