@@ -314,3 +314,42 @@ the negative fixture's expected error are suitable before starting
 a live conversion. Run separately if the negative case requires
 `--allow-blocked`, so the success case does not bypass its own guard.
 Neither live case has been run by this qualification.
+
+## First live browser conversion: hosted annotation crash (November 4, 2026)
+
+The first expected-success journey, `bmrbdep-nmrstar-shifts`, used the
+hash-verified 2026-10-30 v9 packet. Its target, upload and process
+acceptance were correct, but the deployed converter failed in
+`BmrbAnnTasks.perform`, indexing absent
+`Experimental_data_reported` in an `Entity_assembly` loop.
+The browser displayed the traceback; `convert_nmr_data=failed`,
+while `convert_model=completed`. HTTP 202 is not conversion success.
+See [PDBJ-0002](findings/PDBJ-0002-bmrb-ann-missing-column.md).
+
+The local fork already has a regression repair for this known defect.
+The exact deployed converter revision has not been proven, so the
+source-version hypothesis requires confirmation. No downloaded
+scientific artifacts exist for this attempt.
+
+The generated task log exposed a **runner-only** bug: literal
+`\\n` strings separated records. The recording helper now writes
+proper JSONL. Another runner error tried to click the SPA router
+`/download?token=...` as though it were a file download; the
+collector now ignores that navigation link. The changes require
+local qualification before new browser runs.
+
+The negative candidate manifest was checked: `onedep` target,
+four verified files including `nm-pea-any` for malformed XML,
+and no manifest blockers or build errors. No negative hosted
+submission was present in the 2026-11-04 log: the user inspected
+an absent output directory with an unset shell `CASE` variable.
+The runner now accepts an unmapped file code only when the server
+already persisted that exact code; it never guesses a replacement
+format. If the UI/server does not persist `nm-pea-any`, treat the
+negative browser experiment as blocked pending an explicit supported
+file-type decision.
+
+The positive case is **an observed failure** and must not be
+relabelled as a successful smoke merely because a failure-journey
+gate could accept its observed state. Retain the originally selected
+expected outcome.
