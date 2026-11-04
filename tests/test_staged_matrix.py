@@ -12,6 +12,7 @@ import pytest
 from bmrb_extract_evaluation.staged_matrix import (
     build_matrix,
     main,
+    materialize_case_packets,
     run_local_case,
 )
 
@@ -81,6 +82,23 @@ def test_input_hash_mismatch_refuses_planning(synthetic_packet: Path) -> None:
         build_matrix(synthetic_packet)
 
 
+
+def test_materialized_case_manifest_is_subset_and_hash_preserved(
+    synthetic_packet: Path,
+    tmp_path: Path,
+) -> None:
+    matrix = build_matrix(synthetic_packet)
+    materialize_case_packets(synthetic_packet, matrix, tmp_path)
+    case_root = tmp_path / "packets" / "e05"
+    manifest = json.loads((case_root / "packet.json").read_text(encoding="utf-8"))
+    assert [item["purpose"] for item in manifest["files"]] == [
+        "coordinates", "chemical_shifts", "peaks"
+    ]
+    assert manifest["parent_packet_manifest_sha256"] == matrix["manifest_sha256"]
+    for item in manifest["files"]:
+        assert hashlib.sha256((case_root / item["path"]).read_bytes()).hexdigest() == item["sha256"]
+
+
 def test_bare_planning_cli_never_executes(
     synthetic_packet: Path,
     tmp_path: Path,
@@ -97,6 +115,7 @@ def test_bare_planning_cli_never_executes(
     assert main() == 0
     matrix = json.loads((out / "matrix.json").read_text())
     assert len(matrix["experiments"]) == 6
+    assert (out / "packets" / "e06" / "packet.json").is_file()
 
 
 def test_execute_needs_explicit_case_and_permission(
