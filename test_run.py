@@ -197,6 +197,34 @@ class RunnerTests(unittest.TestCase):
                             Path(directory),1000)
    snapshot.assert_called_once()
 
+ def test_sidebar_fallback_when_no_proceed_control(self):
+  class FileInput:
+   attached=False
+   def count(self):return int(self.attached)
+   def wait_for(self,**kwargs):self.attached=True
+  file_input=FileInput()
+  class Proceed:
+   def count(self):return 0
+  class Link:
+   def bounding_box(self):
+    return {'x':49,'width':90,'height':26}
+   def click(self,**kwargs):file_input.attached=True
+  class Links:
+   def count(self):return 1
+   def nth(self,index):return Link()
+  class Page:
+   url='https://bmrb-extract.pdbj.org/info'
+   def locator(self,selector):return file_input
+   def get_by_role(self,role,name,exact=False):return Proceed()
+   def get_by_text(self,text,exact=False):return Links()
+  events=[]
+  with TemporaryDirectory() as directory,patch('run.upload_navigation_candidates',return_value=[]):
+   click_upload_navigation(Page(),lambda name,**kwargs:events.append(name),
+                           Path(directory),2000)
+  self.assertTrue(file_input.attached)
+  self.assertIn('upload_sidebar_clicked',events)
+  self.assertNotIn('upload_proceeded_via_consent_button',events)
+
  def test_maintenance_notice_is_a_submission_guard(self):
   notice='This service is under maintenance. Please refrain from doing so at this time.'
   self.assertTrue(maintenance_notice_present(notice))
