@@ -1,5 +1,42 @@
 # Evaluation status
 
+## Staged qualification: source correspondence passes, synthesis still pending (November 4, 2026)
+
+The `peak-xeasy` staged local source audit (case `e03`, coordinates
+plus chemical shifts) passed the **bounded, explicit-label**
+coordinate–shift join: 191/191 shift records uniquely matched
+340 coordinate atom identities, with zero incomplete,
+ambiguous or unmatched identities. Both CIF and NMR-STAR
+sources passed their supported lexical/loop checks and
+packet input hashes matched. This **does not** establish
+full producer syntax, experimental validity, deposition
+dictionary compliance, or successful output synthesis.
+The auditor returned `unverified` with exit 2 as designed,
+because no generated outputs had been supplied.
+
+Following the matrix planner refactor, `just stage-test`
+passed 18 tests. A subsequent `just fix` ran Ruff format
+and lint, `ty`, and the full test suite successfully:
+**371 passed, one skipped, 75% project coverage**.
+`just check` after that formatting fix (including
+architecture and scope gates) has **not yet been observed**.
+New regression tests now distinguish genuinely absent peak
+and restraint inputs (`not_applicable`) from unsupported
+correlation semantics and reject using the original model
+as purported converted-coordinate output. Those latest
+changes also await local qualification.
+
+The prior `e03` Docker attempt failed before conversion:
+`RuntimeError: Docker daemon is not reachable`. An
+attempted subsequent Docker diagnostic command had no
+captured output from the user's terminal history; whether
+Docker is currently running is therefore **unknown**.
+Do not classify this as an NMR converter failure.
+Review the selected Docker context, daemon and the pinned
+`pdbj` local image tag before running e03 into a fresh
+evidence directory. No successful generated NMR-STAR
+or mmCIF output has yet been examined.
+
 ## Stage matrix first run: offline tests pass; native conversion blocked (November 4, 2026)
 
 The generated `peak-xeasy` plan contains six expected cases:
