@@ -56,6 +56,7 @@ class _ExperimentPlan:
     """Maintain a deterministic, deduplicated list of valid local experiments."""
 
     def __init__(self) -> None:
+        """Start an ordered, empty experiment plan."""
         self.records: list[dict[str, Any]] = []
         self.skipped: list[dict[str, Any]] = []
         self.seen: set[tuple[str, tuple[tuple[str, str], ...]]] = set()
