@@ -8,7 +8,7 @@ reached PDBj processing (HTTP 202) but failed in deployed
 `Experimental_data_reported` column. The local fork previously repaired
 this exact failing code path; the deployed converter's source identity
 remains unverified. The intended success smoke therefore **failed**;
-the negative candidate has **not** been submitted. See
+the negative candidate's first browser attempt uploaded files but stopped before processing: the `nm-pea-any` dropdown mapping was missing. Its visible auto-detection label is now mapped provisionally and requires an exact server code check. Raw navigation diagnostic URLs are now token-redacted. See
 [findings/PDBJ-0002-bmrb-ann-missing-column.md](docs/findings/PDBJ-0002-bmrb-ann-missing-column.md).
 Task JSONL framing and download router-link handling were also fixed in
 the browser runner and await local retesting.
