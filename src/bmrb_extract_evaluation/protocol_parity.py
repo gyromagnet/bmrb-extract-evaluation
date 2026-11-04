@@ -9,11 +9,14 @@ import argparse
 import hashlib
 import json
 import re
-from collections.abc import Callable
 from pathlib import Path
+from typing import TYPE_CHECKING
 from urllib.parse import parse_qsl, urlsplit
 
 from bmrb_extract_evaluation.protocol_effective import compare_effective
+
+if TYPE_CHECKING:
+    from collections.abc import Callable
 
 VOLATILE = {"token", "session", "session_id", "conversion_id", "csrf", "csrf_token",
             "cookie", "authorization", "set-cookie", "timestamp", "created_at", "updated_at", "secret", "secret_key", "password", "api_key", "access_key", "refresh_token"}
