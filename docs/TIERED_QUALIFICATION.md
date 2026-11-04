@@ -544,3 +544,32 @@ Do not mistake a rendered validation row for an independently
 retrieved and hash-verified raw report.
 
 The updated collector and tests are pending local qualification.
+
+### Read-only NMR validation API returns HTTP 500 (November 4, 2026)
+
+The existing failed PDBj negative session returned **HTTP 500**
+from `GET /api/nmr_validation?token=...`; no error/warning
+table response was obtained. The browser's `/download` review
+page nonetheless displayed validation statistics. This is a
+distinct server/API diagnostic-retrieval defect or failure mode,
+not evidence that the conversion did not produce a report.
+
+Upstream `backend/app/app.py` implements `nmr_validation` by
+loading the latest `convert_nmr_data` task JSON report and
+parsing its error and warning groups. A 500 is not an advertised
+normal outcome; it could arise from unexpected report content,
+the presentation parser, or deployment-specific code/resources.
+No server traceback is available, so the precise failing
+function is not yet established.
+
+Check other **read-only** PDBj routes for the *same session*
+(`/api/output_statistics`, `/api/nmr_preview`,
+`/api/output_files`, and `/api/log` for
+`convert_nmr_data`) before creating new sessions.
+Only then, if useful, compare the **same byte-identical**
+negative packet in a separately consented BMRB development
+instance. Instance-specific tokens must not be reused across
+hosts. Do not call the state-changing `/api/download` or
+`/api/approve` as diagnostic fallbacks, and do not rerun the
+full corpus. Record each site's exact app/dependency versions
+and observed task/validation state separately.
