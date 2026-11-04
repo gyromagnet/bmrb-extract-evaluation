@@ -67,6 +67,7 @@ def _terminal_case(result: dict, folder: Path, *, validation: str, execution: st
         "visible_text": "Conversion finished. Review the results.",
     })
     (folder / "05_processing_progress.png").write_bytes(b"progress")
+    (folder / "05_processing_progress.json").write_text('{"body_text":"Processing files"}', encoding="utf-8")
     (folder / "after_processing.png").write_bytes(b"result")
 
 
@@ -113,7 +114,7 @@ def test_success_requires_download_and_visible_ui(upload_case: tuple[dict, Path]
         "sha256": hashlib.sha256(_DATA).hexdigest(),
         "bytes": len(_DATA),
     }]
-    report = assess(result, folder, expect="success", visible_phrase="Review the results")
+    report = assess(result, folder, expect="success", progress_phrase="Processing files", visible_phrase="Review the results")
     assert report["status"] == "passed"
     assert report["scientific_verdict"] == "not_assessed"
 
@@ -121,20 +122,20 @@ def test_success_requires_download_and_visible_ui(upload_case: tuple[dict, Path]
 def test_success_without_download_stays_inconclusive(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     _terminal_case(result, folder, validation="ok", execution="completed")
-    assert assess(result, folder, expect="success", visible_phrase="Conversion finished")["status"] == "inconclusive"
+    assert assess(result, folder, expect="success", progress_phrase="Processing files", visible_phrase="Conversion finished")["status"] == "inconclusive"
 
 
 def test_success_with_report_error_fails(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     _terminal_case(result, folder, validation="error", execution="completed")
-    report = assess(result, folder, expect="success", visible_phrase="Conversion finished")
+    report = assess(result, folder, expect="success", progress_phrase="Processing files", visible_phrase="Conversion finished")
     assert report["status"] == "failed"
 
 
 def test_completed_with_validation_error_is_failing_journey(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     _terminal_case(result, folder, validation="error", execution="completed")
-    report = assess(result, folder, expect="failure", visible_phrase="Review the results")
+    report = assess(result, folder, expect="failure", progress_phrase="Processing files", visible_phrase="Review the results")
     assert report["status"] == "passed"
     assert report["scientific_verdict"] == "not_assessed"
 
@@ -142,7 +143,7 @@ def test_completed_with_validation_error_is_failing_journey(upload_case: tuple[d
 def test_failing_task_is_failing_journey(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     _terminal_case(result, folder, validation="unknown", execution="failed")
-    assert assess(result, folder, expect="failure", visible_phrase="Conversion finished")["status"] == "passed"
+    assert assess(result, folder, expect="failure", progress_phrase="Processing files", visible_phrase="Conversion finished")["status"] == "passed"
 
 
 def test_missing_ui_phrase_never_passes(upload_case: tuple[dict, Path]) -> None:
@@ -154,17 +155,36 @@ def test_missing_ui_phrase_never_passes(upload_case: tuple[dict, Path]) -> None:
 def test_wrong_ui_phrase_fails(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     _terminal_case(result, folder, validation="error", execution="completed")
-    assert assess(result, folder, expect="failure", visible_phrase="not-present")["status"] == "failed"
+    assert assess(result, folder, expect="failure", progress_phrase="Processing files", visible_phrase="not-present")["status"] == "failed"
 
 
 def test_pending_tasks_are_not_terminal(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     _terminal_case(result, folder, validation="error", execution="completed")
     result["progress_tasks"][0]["status"] = "pending"
-    assert assess(result, folder, expect="failure", visible_phrase="Conversion finished")["status"] == "inconclusive"
+    assert assess(result, folder, expect="failure", progress_phrase="Processing files", visible_phrase="Conversion finished")["status"] == "inconclusive"
 
 
 def test_invalid_expectation_rejected(upload_case: tuple[dict, Path]) -> None:
     result, folder = upload_case
     with pytest.raises(ValueError, match="expect must be"):
         assess(result, folder, expect="scientifically_valid")
+
+
+def test_progress_screenshot_without_text_does_not_qualify(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    (folder / "05_processing_progress.json").unlink()
+    report = assess(result, folder, expect="failure",
+                    progress_phrase="Processing files", visible_phrase="Conversion finished")
+    assert report["status"] == "inconclusive"
+    assert "progress_ui_text_unverified" in report["unverified"]
+
+
+def test_mismatched_visible_progress_fails(upload_case: tuple[dict, Path]) -> None:
+    result, folder = upload_case
+    _terminal_case(result, folder, validation="error", execution="completed")
+    report = assess(result, folder, expect="failure",
+                    progress_phrase="Nonexistent task display", visible_phrase="Conversion finished")
+    assert report["status"] == "failed"
+    assert "expected_progress_text_not_visible" in report["contradictions"]
