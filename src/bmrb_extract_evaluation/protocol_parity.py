@@ -3,6 +3,7 @@
 Never persist authorization headers, cookies, session tokens or raw request bodies.
 HAR files are sensitive and should be kept private.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -28,8 +29,11 @@ HEX = re.compile(r"^[a-fA-F0-9]{64}$")
 def clean(value: object) -> object:
     """Keep semantic fields only, recursively stripping secrets and volatile IDs."""
     if isinstance(value, dict):
-        return {str(k): clean(v) for k, v in sorted(value.items())
-                if str(k).lower() not in VOLATILE and not str(k).lower().endswith(("_token", "_secret", "_password"))}
+        return {
+            str(k): clean(v)
+            for k, v in sorted(value.items())
+            if str(k).lower() not in VOLATILE and not str(k).lower().endswith(("_token", "_secret", "_password"))
+        }
     if isinstance(value, list):
         return [clean(v) for v in value]
     if isinstance(value, str):
@@ -60,8 +64,12 @@ def _multipart_values(body: bytes, content_type: str) -> dict:
         key = name.group(1)
         filename = re.search(r'filename="([^"]*)"', h)
         if filename:
-            uploads.append({"field": key, "name": Path(filename.group(1).replace("\\", "/")).name,
-                            "size": len(payload), "sha256": hashlib.sha256(payload).hexdigest()})
+            uploads.append({
+                "field": key,
+                "name": Path(filename.group(1).replace("\\", "/")).name,
+                "size": len(payload),
+                "sha256": hashlib.sha256(payload).hexdigest(),
+            })
         else:
             fields[key] = payload.decode("utf-8", errors="replace")
     if uploads:
@@ -88,25 +96,35 @@ def normalize(method: str, url: str, content_type: str = "", body: bytes = b"") 
     path = parsed.path.rstrip("/")
     query = dict(parse_qsl(parsed.query, keep_blank_values=True))
     fields = _form_values(body, content_type)
-    return {"method": method.upper(), "path": path,
-            "query": clean(query), "payload": clean(fields)}
+    return {"method": method.upper(), "path": path, "query": clean(query), "payload": clean(fields)}
 
 
 def httpx_hooks(output: Path) -> dict[str, list[Callable[..., None]]]:
     """Return HTTPX request/response hooks. No raw credentials are written."""
     output.parent.mkdir(parents=True, exist_ok=True)
+
     def request_hook(request):
         # read() buffers the body so HTTPX can still send it afterward.
         body = request.read()
-        record = normalize(request.method, str(request.url),
-                           request.headers.get("content-type", ""), body)
+        record = normalize(request.method, str(request.url), request.headers.get("content-type", ""), body)
         with output.open("a", encoding="utf-8") as stream:
             stream.write(json.dumps({"kind": "request", **record}, sort_keys=True) + "\n")
+
     def response_hook(response):
         with output.open("a", encoding="utf-8") as stream:
-            stream.write(json.dumps({"kind": "response", "method": response.request.method,
-                                     "path": response.request.url.path,
-                                     "status": response.status_code}, sort_keys=True) + "\n")
+            stream.write(
+                json.dumps(
+                    {
+                        "kind": "response",
+                        "method": response.request.method,
+                        "path": response.request.url.path,
+                        "status": response.status_code,
+                    },
+                    sort_keys=True,
+                )
+                + "\n"
+            )
+
     return {"request": [request_hook], "response": [response_hook]}
 
 
@@ -167,10 +185,30 @@ def read_har(path: Path) -> list[dict]:
         body = _har_body(path, post)
         if body is not None:
             record = normalize(method, url, mime, body)
+        elif isinstance(post.get("params"), list):
+            # HAR form metadata is partial evidence, not captured file bytes.
+            fields: dict[str, object] = {}
+            uploads: list[dict[str, object]] = []
+            for param in post["params"]:
+                if not isinstance(param, dict) or not isinstance(param.get("name"), str):
+                    continue
+                name = param["name"]
+                if "fileName" in param:
+                    filename = param["fileName"]
+                    if isinstance(filename, str):
+                        uploads.append({"field": name, "name": Path(filename.replace("\\", "/")).name})
+                elif isinstance(param.get("value"), str):
+                    fields[name] = param["value"]
+            if uploads:
+                fields["uploads"] = uploads
+            record = normalize(method, url)
+            record["payload"] = clean(fields)
+            if method.upper() in {"POST", "PATCH", "PUT"}:
+                record["body_unavailable"] = True
         else:
             record = normalize(method, url)
             # An absent POST/PATCH body cannot establish semantic equality.
-            if method in {"POST", "PATCH", "PUT"}:
+            if method.upper() in {"POST", "PATCH", "PUT"}:
                 record["body_unavailable"] = True
         response = entry.get("response") or {}
         record["status"] = response.get("status")
@@ -240,3 +278,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

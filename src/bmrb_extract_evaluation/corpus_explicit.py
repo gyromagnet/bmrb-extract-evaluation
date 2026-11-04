@@ -243,8 +243,9 @@ class _HostedExecution:
 
     def execute(self) -> dict:
         hooks = httpx_hooks(self.folder / "protocol" / f"{self.runner}.jsonl") if self.capture_http else None
-        with httpx.Client(base_url=HOSTS[self.runner], timeout=45.0, follow_redirects=False,
-                          event_hooks=hooks) as client:
+        with httpx.Client(
+            base_url=HOSTS[self.runner], timeout=45.0, follow_redirects=False, event_hooks=hooks
+        ) as client:
             token = self.create_session(client)
             self.stage = "submission.workflow"
             with redirect_stdout(sys.stderr):
@@ -266,8 +267,13 @@ class _HostedExecution:
 
 
 def hosted_run(
-    submission: Submission, runner: str, folder: Path, timeout: int, *,
-    on_stage: StageCallback | None = None, capture_http: bool = False
+    submission: Submission,
+    runner: str,
+    folder: Path,
+    timeout: int,
+    *,
+    on_stage: StageCallback | None = None,
+    capture_http: bool = False,
 ) -> dict:
     """Create a private hosted session and retain stage-specific failure context."""
     report = on_stage or (lambda _stage, _state, _detail="": None)
