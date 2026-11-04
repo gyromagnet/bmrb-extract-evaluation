@@ -196,17 +196,53 @@ def upload_navigation_candidates(page):
   for item in candidates
  ]
 
-def click_upload_navigation(page, step, folder, timeout_ms):
- """On the instructions page consent unlocks the *sidebar* Upload files link.
+def maintenance_notice_present(text):
+ """Detect an explicit site operator request not to submit conversions."""
+ return 'refrain from doing so at this time' in text.lower()
 
- There is no 'Proceed to file upload' button in the observed interface.
+def click_upload_navigation(page, step, folder, timeout_ms):
+ """Respect the active frontend's consent-to-upload route.
+
+ Some deployed frontends expose a 'Proceed to file upload' control that
+ must be used after consent to create a token-bound session. Others
+ expose only the sidebar link. Never bypass the consent guard or click
+ through a 'Consent Required' dialog.
  """
- if page.locator('input[type="file"]').count():
-  step('upload_view_already_present',url=redact_url(page.url));return
+ file_input=page.locator('input[type="file"]')
+ if file_input.count():
+  step('upload_view_already_present',url=redact_url(page.url))
+  return
+ proceed=page.get_by_role('button',name='Proceed to file upload',exact=True)
+ if proceed.count() and proceed.is_visible():
+  step('consent_proceed_control_detected')
+  try:
+   # A checked DOM checkbox is not proof the server issued a session token.
+   # Wait for the normal consent->new_consent flow before navigating.
+   page.wait_for_function(
+    "() => Boolean(new URL(location.href).searchParams.get('token'))",
+    timeout=timeout_ms,
+   )
+  except Exception as exc:
+   snapshot(page,folder,'consent_session_not_created')
+   raise RuntimeError(
+    'Consent was checked but no token-bound session appeared; '
+    'refusing to navigate or upload'
+   ) from exc
+  try:
+   proceed.click(timeout=min(timeout_ms,10000))
+   file_input.wait_for(state='attached',timeout=timeout_ms)
+  except Exception as exc:
+   snapshot(page,folder,'consent_proceed_stalled')
+   raise RuntimeError(
+    'Proceed to file upload did not reach the upload view; '
+    'refusing sidebar/consent bypass'
+   ) from exc
+  step('upload_proceeded_via_consent_button',url=redact_url(page.url))
+  return
  deadline=time.monotonic()+timeout_ms/1000
  last=[]
  while time.monotonic()<deadline:
-  if page.locator('input[type="file"]').count():return
+  if file_input.count():return
   last=upload_navigation_candidates(page)
   step('upload_navigation_candidates',candidates=last,url=redact_url(page.url))
   # Exact text avoids matching the explanatory sentence containing 'Upload files'.
@@ -222,11 +258,10 @@ def click_upload_navigation(page, step, folder, timeout_ms):
   for _,idx in sorted(choices):
    e=loc.nth(idx)
    try:
-    # Click the sidebar item itself; Playwright waits for it to become actionable.
     e.click(timeout=1500)
     step('upload_sidebar_clicked',index=idx,url=redact_url(page.url))
     try:
-     page.locator('input[type="file"]').wait_for(state='attached',timeout=4000)
+     file_input.wait_for(state='attached',timeout=4000)
      return
     except Exception:
      step('upload_sidebar_click_no_transition',url=redact_url(page.url))
@@ -237,7 +272,7 @@ def click_upload_navigation(page, step, folder, timeout_ms):
  raise RuntimeError('Consent checked but Upload files sidebar did not navigate; candidates='+repr(last))
 
 def enter_upload(page, target, timeout_ms, step, folder):
- """Accept terms, then navigate via sidebar to upload view and choose target."""
+ """Accept consent, follow the active frontend navigation, and choose target."""
  step('navigation_start',url=redact_url(page.url))
  file_input=page.locator('input[type="file"]')
  if not file_input.count():
@@ -311,6 +346,13 @@ def run_case(browser,args,case,packet):
   step('open_info')
   page.goto(SITES[args.site]+'/info',wait_until='domcontentloaded',timeout=60000)
   snapshot(page,folder,'00_initial')
+  if (args.submit and maintenance_notice_present(
+   page.locator('body').inner_text(timeout=10000)
+  ) and not args.allow_maintenance):
+   result['status']='skipped_service_maintenance'
+   result['maintenance_notice']=True
+   step('submission_skipped_maintenance_notice')
+   return result
   target=packet['target_depsys']
   enter_upload(page,target,args.consent_timeout*1000,step,folder)
   result['consent_accepted']=True
@@ -474,6 +516,7 @@ def main():
  p.add_argument('--packets',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
  p.add_argument('--site',choices=SITES,default='bmrb-dev');p.add_argument('--cases',nargs='+')
  p.add_argument('--submit',action='store_true');p.add_argument('--allow-blocked',action='store_true');p.add_argument('--allow-unverified-replacement',action='store_true')
+ p.add_argument('--allow-maintenance',action='store_true',help='Explicitly permit submission despite a site maintenance notice asking users to refrain')
  mode=p.add_mutually_exclusive_group()
  mode.add_argument('--headless',action='store_true',help='Run browser without a visible window')
  mode.add_argument('--headed',action='store_true',help='Show browser window (default)')
@@ -500,5 +543,5 @@ def main():
   for path in sorted(args.output.rglob('*')):
    if path.is_file():z.write(path,path.relative_to(args.output.parent))
  print('Review archive:',archive)
- return int(any(r['status'] in ('automation_error','ui_rejected') for r in results))
+ return int(any(r['status'] in ('automation_error','ui_rejected','skipped_service_maintenance') for r in results))
 if __name__=='__main__':raise SystemExit(main())
