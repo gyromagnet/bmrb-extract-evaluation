@@ -385,3 +385,53 @@ This patch is not yet locally qualified. An additional live negative
 run is required to establish the selected code, server processing,
 actual diagnostics and browser presentation; the previous attempt
 provided no conversion verdict.
+
+## Negative browser conversion: generic peak list reports validation errors (November 4, 2026)
+
+The second negative attempt, private archive
+`analysis/browser-smoke-negative-20261104-r2.zip`, uses the exact
+v9 `negative-peak-malformed-xml` packet. All four uploads and their
+codes were confirmed in the final server inventory: `co-cif`
+(27,046 bytes), `nm-shi` (8,325), `nm-res-cns` (285), and
+`nm-pea-any` (86). The previously provisional UI mapping for
+`nm-pea-any` was confirmed by the server inventory.
+
+The browser sent one `POST /api/process`, HTTP 202. The archive
+records server tasks `convert_model=completed` and
+`convert_nmr_data=completed`, with NMR `report_status=Error`,
+three reported validation errors, and no captured scientific output
+downloads. The NMR log includes two unrelated CNS-restraint hydrogen
+instantiation errors, a malformed-peak-list syntax error
+(`line 3:0 mismatched input '<EOF>' expecting '<'`), and a
+distance-restraint output-statistics diagnostic. Auto detection
+labelled the malformed XML file `TOPSPIN`; this **does not** prove
+that the intended XML-specific parser was exercised or that the
+format diagnosis is scientifically correct.
+
+**Important evidence boundary:** Every recorded
+`GET /api/progress` response reported `done=false`, including the
+last response with terminal tasks. The final `GET /api/session`
+reported `status=failed`. The final captured screenshot still
+displayed a `Processing…` modal with `Working…`. Thus the
+backend negative response is observed, but the browser's completed
+error/review journey **is not qualified**. It is not yet known
+whether the UI later transitioned or stayed stuck; this could be
+a capture timing race or a frontend/deployment problem.
+
+The earlier runner incorrectly stopped and labelled a journey
+terminal based solely on the task statuses. The runner now
+continues for a bounded grace period after terminal tasks when
+`done=false`, waits for the visible working indicator to disappear
+after an explicit `done=true`, and records the distinction
+between terminal task reports and a settled browser UI.
+The offline success/failure smoke gate now requires both server
+completion and settled UI. Historical captures without those
+observations must remain `inconclusive` under the strengthened
+browser-journey gate. Raw session URLs, HARs, screenshots and logs
+are private; do not commit or publish them.
+
+The patched completion gate and related regression tests are pending
+local qualification. Recheck the original session read-only when
+feasible rather than immediately resubmitting the same negative
+packet. Further scientific diagnosis should also isolate the
+malformed peak from the unrelated CNS-restraint errors.
