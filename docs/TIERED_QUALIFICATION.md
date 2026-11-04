@@ -345,11 +345,43 @@ submission was present in the 2026-11-04 log: the user inspected
 an absent output directory with an unset shell `CASE` variable.
 The runner now accepts an unmapped file code only when the server
 already persisted that exact code; it never guesses a replacement
-format. If the UI/server does not persist `nm-pea-any`, treat the
-negative browser experiment as blocked pending an explicit supported
-file-type decision.
+format. The observed auto-detection option is now mapped provisionally
+to `nm-pea-any`, still requiring a matching persisted server code
+before proceeding; see the diagnosis below.
 
 The positive case is **an observed failure** and must not be
 relabelled as a successful smoke merely because a failure-journey
 gate could accept its observed state. Retain the originally selected
 expected outcome.
+
+## Negative browser format-selection diagnosis (November 4, 2026)
+
+The first `negative-peak-malformed-xml` browser attempt reached
+`onedep` and uploaded all four files. The first three classifications
+were persisted (`co-cif`, `nm-shi`, `nm-res-cns`).
+The fourth, `03_malformed_xml.xml`, was uploaded with an unset
+server file type. The runner stopped before `POST /api/process`
+because `nm-pea-any` was absent from its `LABELS` mapping.
+This was an instrumentation/selection failure, not an observed
+converter or XML-validation result.
+
+The exact live dropdown offered the distinctive option
+`Spectral peak lists → any plain text format, auto format detection`.
+The runner now maps the packet's `nm-pea-any` to that visible
+option **provisionally**, and still requires a subsequent server
+inventory observation of precisely `nm-pea-any` before processing.
+No assumption is made that choosing auto-detection guarantees XML
+parsing or well-formedness diagnostics. If it persists another code,
+the runner fails closed and the case is not submitted.
+
+The diagnostic's `upload_navigation_candidates` inadvertently wrote
+raw session-token-bearing `href` and `outerHTML` values to
+`actions.jsonl`. The runner now strips raw `outerHTML` and redacts
+session tokens in diagnostic links before persisting future logs.
+Previously saved raw traces, HARs and API bodies may contain active
+credentials and should not be published or checked into Git.
+
+This patch is not yet locally qualified. An additional live negative
+run is required to establish the selected code, server processing,
+actual diagnostics and browser presentation; the previous attempt
+provided no conversion verdict.
