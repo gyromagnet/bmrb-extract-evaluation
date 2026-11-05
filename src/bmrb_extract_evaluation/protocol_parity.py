@@ -185,60 +185,78 @@ def _inventory(raw: object) -> list[dict] | None:
     return entries
 
 
+def _har_request(path: Path, request: dict) -> dict:
+    """Normalize a HAR request without treating missing bodies as empty."""
+    method = request["method"]
+    url = request["url"]
+    post = request.get("postData") or {}
+    body = _har_body(path, post)
+
+    if body is not None:
+        return normalize(method, url, post.get("mimeType", ""), body)
+
+    record = normalize(method, url)
+
+    if isinstance(post.get("params"), list):
+        fields = {}
+        uploads = []
+
+        for param in post["params"]:
+            if "fileName" in param:
+                uploads.append({
+                    "field": param["name"],
+                    "name": Path(param["fileName"].replace("\\", "/")).name,
+                })
+            else:
+                fields[param["name"]] = param.get("value", "")
+
+        if uploads:
+            fields["uploads"] = uploads
+
+        record["payload"] = clean(fields)
+
+    if method.upper() in {"POST", "PATCH", "PUT"}:
+        record["body_unavailable"] = True
+
+    return record
+
+
 def read_har(path: Path) -> list[dict]:
-    """Read HAR and content attachments; only project safe field subsets."""
+    """Read HAR requests and project safe request/response evidence."""
     data = json.loads(path.read_text(encoding="utf-8"))
     rows = []
+
     for entry in data["log"]["entries"]:
         request = entry["request"]
-        url = request["url"]
-        endpoint = urlsplit(url).path
+        method = request["method"]
+        endpoint = urlsplit(request["url"]).path
+
         if not endpoint.startswith("/api/"):
             continue
-        method = request["method"]
-        post = request.get("postData") or {}
-        mime = post.get("mimeType", "")
-        body = _har_body(path, post)
-        if body is not None:
-            record = normalize(method, url, mime, body)
-        elif isinstance(post.get("params"), list):
-            # HAR form metadata is partial evidence, not captured file bytes.
-            fields: dict[str, object] = {}
-            uploads: list[dict[str, object]] = []
-            for param in post["params"]:
-                if not isinstance(param, dict) or not isinstance(param.get("name"), str):
-                    continue
-                name = param["name"]
-                if "fileName" in param:
-                    filename = param["fileName"]
-                    if isinstance(filename, str):
-                        uploads.append({"field": name, "name": Path(filename.replace("\\", "/")).name})
-                elif isinstance(param.get("value"), str):
-                    fields[name] = param["value"]
-            if uploads:
-                fields["uploads"] = uploads
-            record = normalize(method, url)
-            record["payload"] = clean(fields)
-            if method.upper() in {"POST", "PATCH", "PUT"}:
-                record["body_unavailable"] = True
-        else:
-            record = normalize(method, url)
-            # An absent POST/PATCH body cannot establish semantic equality.
-            if method.upper() in {"POST", "PATCH", "PUT"}:
-                record["body_unavailable"] = True
+
+        record = _har_request(path, request)
+
         response = entry.get("response") or {}
         record["status"] = response.get("status")
-        if method == "GET" and endpoint in {"/api/upload_files", "/api/session"}:
+
+        if method == "GET" and endpoint in {
+            "/api/upload_files",
+            "/api/session",
+        }:
             raw = _safe_json(_har_body(path, response.get("content") or {}))
+
             if endpoint == "/api/upload_files":
                 inventory = _inventory(raw)
                 if inventory is not None:
                     record["inventory"] = inventory
+
             elif isinstance(raw, dict):
                 target = raw.get("target_depsys")
                 if isinstance(target, str):
                     record["session_target"] = target
+
         rows.append(record)
+
     return rows
 
 
