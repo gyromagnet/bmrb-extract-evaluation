@@ -1,0 +1,294 @@
+{
+  "case": "nm-shi-vie",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "conversion_id": 8000237,
+  "recorded_at": "2026-11-05T18:53:11.409894+00:00",
+  "submission": {
+    "files": [
+      {
+        "file_type": "nm-shi-vie",
+        "name": "ppm.out",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "04f468ba32727243c70d6246a0977a567c2f84a4967340487a98531e6ea3df5f",
+        "size": 29631
+      },
+      {
+        "file_type": "nm-aux-pdb",
+        "name": "cns_1.pdb",
+        "purpose": "topology",
+        "role": "topology",
+        "sha256": "4fcaaab6451ea6b19676eabfb2aa05f424bad948559f5d9fe7b447ddb19d47f5",
+        "size": 132066
+      }
+    ],
+    "target_depsys": "bmrbdep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T18:52:31.921308+00:00",
+    "status": "reported"
+  },
+  "execution_status": "failed",
+  "validation_status": "unknown",
+  "validation_errors": null,
+  "validation_warnings": null,
+  "collection_status": "observed",
+  "scientific_verdict": "not_reviewed",
+  "retrieval": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "stage_events": [
+    {
+      "at": "2026-11-05T18:52:31.952811+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:32.804055+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:32.805969+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:32.806820+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:32.807205+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:33.161747+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:33.162665+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:33.163084+00:00",
+      "detail": "bmrbdep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:33.472807+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:33.473439+00:00",
+      "detail": "ppm.out (nm-shi-vie)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:34.006070+00:00",
+      "detail": "ppm.out",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:34.007627+00:00",
+      "detail": "cns_1.pdb (nm-aux-pdb)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:34.901920+00:00",
+      "detail": "cns_1.pdb",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:34.902415+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:35.473464+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:35.474392+00:00",
+      "detail": "conversion_id=8000237",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:35.474917+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:52:35.791204+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T18:52:35.792759+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T18:52:53.319850+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:52:53.321135+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T18:53:10.417768+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:53:10.419075+00:00",
+      "detail": "server=failed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-05T18:53:10.420185+00:00",
+      "detail": "7 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:53:10.420802+00:00",
+      "detail": "failed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-05T18:53:10.421434+00:00",
+      "detail": "unknown; errors=None, warnings=None",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T18:53:10.421945+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:53:10.670130+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:53:10.670798+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:53:10.915460+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:53:10.916976+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:53:11.170902+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T18:53:11.172007+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T18:53:11.405354+00:00",
+      "detail": "ConversionNotCompleted",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ]
+}

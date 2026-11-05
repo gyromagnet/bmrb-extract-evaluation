@@ -1,0 +1,34 @@
+{
+  "case": "6nom-nmrview-shifts",
+  "target_depsys": "onedep",
+  "state": "prepared",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6NOM.cif",
+      "file_type": "co-cif",
+      "purpose": "coordinates",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
+      "size": 1293747,
+      "source": "analysis/remaining-routes-20261105/sources/6NOM.cif"
+    },
+    {
+      "name": "6nom-ppm.out",
+      "file_type": "nm-shi-vie",
+      "purpose": "chemical_shifts",
+      "sha256": "36db824d56559ff73fed59342a78439c23b7547c51c8c6d788b81a02f62c7730",
+      "size": 2260,
+      "source": "analysis/remaining-routes-20261105/sources/6nom-ppm.out"
+    },
+    {
+      "name": "6nom-unambig.tbl",
+      "file_type": "nm-res-xpl",
+      "purpose": "restraints",
+      "sha256": "a5f6fa2ce170a2be13fb99d6f37956ead2e7e150a50aec9bb2309ee5329eff7e",
+      "size": 135787,
+      "source": "analysis/remaining-routes-20261105/sources/6nom-unambig.tbl"
+    }
+  ],
+  "scope": "Study-backed 158-row assigned-shift derivative from BMRB 30561 with same-study coordinates and restraints in OneDep. Only unique N, H/HN, CA and C rows with exact deposited atom names are selected. The source ambiguity code is unspecified. NMRView ppm.out syntax with CCPN writer default flag 0. Residue and atom context comes from the deposited coordinates. This is a format probe because the hosted route remains unverified."
+}

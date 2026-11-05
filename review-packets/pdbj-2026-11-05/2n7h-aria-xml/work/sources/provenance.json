@@ -1,0 +1,35 @@
+{
+  "pdb": "2N7H",
+  "files": [
+    {
+      "name": "2N7H.cif",
+      "url": "https://files.rcsb.org/download/2N7H.cif",
+      "size": 11886530,
+      "sha256": "2b2f35dbe4d08d56926b84e445368942a67199052c531c7dace36b17216cc9f8",
+      "retrieved_at": "2026-11-05T17:29:44.419147+00:00"
+    },
+    {
+      "name": "2n7h.mr.gz",
+      "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/n7/2n7h.mr.gz",
+      "size": 1266650,
+      "sha256": "960eb9de77a1b15ede02077a6ed137339f1276f2f1fb3460184ef58fdad98e57",
+      "retrieved_at": "2026-11-05T17:29:45.302239+00:00"
+    },
+    {
+      "name": "2n7h.mr",
+      "derived_from": "2n7h.mr.gz",
+      "transformation": "gzip decompression only",
+      "size": 5150502,
+      "sha256": "a377eb8b3cc235864561bb6c3d6128b30f0b56e9519b177279558aacd9e7ab65"
+    },
+    {
+      "name": "bmr25334_3.str",
+      "url": "https://bmrb.io/rest/bmrb/25334/nmr-star3",
+      "size": 152776,
+      "sha256": "7998e5b0342de30371e753b76f66d8d57248ee3c0f4616ba2b38266b5ce5a6ed",
+      "retrieved_at": "2026-11-05T17:29:45.433742+00:00"
+    }
+  ],
+  "errors": [],
+  "scientific_verdict": "not_reviewed"
+}

@@ -1,0 +1,26 @@
+{
+  "case": "6vlj-rosetta-control",
+  "target_depsys": "onedep",
+  "state": "developer_control",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6VLJ.pdb",
+      "purpose": "coordinates",
+      "file_type": "co-pdb",
+      "source_path": "analysis/review-coverage-20261105/6VLJ.pdb",
+      "sha256": "84f4d19f706b924befe8da67f47a6dd107444ee38bd165667fc64587ac14f482",
+      "size": 44064
+    },
+    {
+      "name": "6VLJ.cst",
+      "purpose": "restraints",
+      "file_type": "nm-res-ros",
+      "source_path": "source-packets/2026-11-05/additional-specimens/restraints/rosetta/6VLJ.cst",
+      "sha256": "30c9da59c5d57d7bd13c13a7af98096060ba1abf03cbc47e24e7b739ed3f61bb",
+      "size": 232
+    }
+  ],
+  "scope": "Rosetta integration control using a structure from the 6VLJ study and the four constraints shipped with the same test. The source of those constraints and a shift companion are unverified."
+}

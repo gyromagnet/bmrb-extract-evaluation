@@ -1,0 +1,330 @@
+{
+  "case": "gromacs-expanded-topology",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "conversion_id": 8000255,
+  "recorded_at": "2026-11-05T19:30:47.187436+00:00",
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-pdb",
+        "name": "conf.pdb",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "86528cf828ac248ae97fb33b50f0b7a93385735792f836049173c8b547654749",
+        "size": 13787
+      },
+      {
+        "file_type": "nm-res-gro",
+        "name": "distance-restraints.itp",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "23a0b6493f29403f44642e2dc4991817610604cd0f649b20ddb056b22b15d323",
+        "size": 393
+      },
+      {
+        "file_type": "nm-aux-gro",
+        "name": "topol-expanded.top",
+        "purpose": "topology",
+        "role": "topology",
+        "sha256": "4acce3e467f8ac4df68ea7f64762caf63f6d7970bf253cae41f40ea90829b29b",
+        "size": 90874
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T19:30:00.145043+00:00",
+    "status": "reported"
+  },
+  "execution_status": "failed",
+  "validation_status": "unknown",
+  "validation_errors": null,
+  "validation_warnings": null,
+  "collection_status": "observed",
+  "scientific_verdict": "not_reviewed",
+  "retrieval": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "stage_events": [
+    {
+      "at": "2026-11-05T19:30:00.191134+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:01.109155+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:01.111525+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:01.111943+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:01.112312+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:01.477768+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:01.479048+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:01.479452+00:00",
+      "detail": "onedep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:01.810726+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:01.811651+00:00",
+      "detail": "conf.pdb (co-pdb)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:02.134313+00:00",
+      "detail": "conf.pdb",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:02.135693+00:00",
+      "detail": "distance-restraints.itp (nm-res-gro)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:02.446688+00:00",
+      "detail": "distance-restraints.itp",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:02.447853+00:00",
+      "detail": "topol-expanded.top (nm-aux-gro)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:03.188150+00:00",
+      "detail": "topol-expanded.top",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:03.188988+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:03.912576+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:03.912760+00:00",
+      "detail": "conversion_id=8000255",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:03.912908+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:04.212923+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:04.213139+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:15.752245+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:15.753277+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:21.605107+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:21.605384+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:45.210995+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:45.211761+00:00",
+      "detail": "server=failed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-05T19:30:45.212295+00:00",
+      "detail": "8 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:45.212444+00:00",
+      "detail": "failed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-05T19:30:45.212584+00:00",
+      "detail": "unknown; errors=None, warnings=None",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T19:30:45.212728+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:45.678022+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:45.678856+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:46.026698+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:46.027101+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:46.645557+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:46.647049+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:47.174185+00:00",
+      "detail": "ConversionNotCompleted",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ]
+}

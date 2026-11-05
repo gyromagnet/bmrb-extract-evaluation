@@ -1,0 +1,17 @@
+{
+  "8EP5.cif": {
+    "url": "https://files.rcsb.org/download/8EP5.cif",
+    "sha256": "f31bd91a1dbf3050f5587f9111e42af89fccbb0fac23eac5b7a3ff1049041ef5",
+    "size": 266938
+  },
+  "bmr31045_3.str": {
+    "url": "https://bmrb.io/rest/bmrb/31045/nmr-star3",
+    "sha256": "45541fec52bec932b384296988799f39603a11a753c335a41876c3ef0b095747",
+    "size": 94857
+  },
+  "8ep5.mr.gz": {
+    "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/ep/8ep5.mr.gz",
+    "sha256": "81fd2d87f13cfdc22d09c113cba6ab622fed394dedfc95508ed1571285101f38",
+    "size": 30951
+  }
+}

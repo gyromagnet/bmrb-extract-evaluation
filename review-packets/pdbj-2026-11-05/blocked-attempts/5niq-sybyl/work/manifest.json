@@ -1,0 +1,330 @@
+{
+  "case": "5niq-sybyl",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "conversion_id": 8000242,
+  "recorded_at": "2026-11-05T19:19:15.690236+00:00",
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "5NIQ.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "7e5d8b493c154e7e6323ef71ab2faf8383a092c0b14a59c827fce52b2587628b",
+        "size": 619747
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr34119_3.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "18cf8d5a61d67702d702ae4b49dda197991991e7fddad9c982c7791a8ca93c54",
+        "size": 112116
+      },
+      {
+        "file_type": "nm-res-syb",
+        "name": "1_Peptide14_restraints.txt",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "0a463b54da4c97046634f57fd78dcf9f7de06f0f355aa1d15d7fe97f6cc744b2",
+        "size": 13051
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T19:18:29.028029+00:00",
+    "status": "reported"
+  },
+  "execution_status": "completed",
+  "validation_status": "error",
+  "validation_errors": 2,
+  "validation_warnings": 6,
+  "collection_status": "observed",
+  "scientific_verdict": "not_reviewed",
+  "retrieval": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "stage_events": [
+    {
+      "at": "2026-11-05T19:18:29.063262+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:29.912190+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:29.915140+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:29.915658+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:29.916246+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:30.209644+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:30.210165+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:30.210472+00:00",
+      "detail": "onedep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:30.497739+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:30.498655+00:00",
+      "detail": "5NIQ.cif (co-cif)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:32.095107+00:00",
+      "detail": "5NIQ.cif",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:32.095512+00:00",
+      "detail": "bmr34119_3.str (nm-shi)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:32.449721+00:00",
+      "detail": "bmr34119_3.str",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:32.453449+00:00",
+      "detail": "1_Peptide14_restraints.txt (nm-res-syb)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:32.786234+00:00",
+      "detail": "1_Peptide14_restraints.txt",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:32.787183+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:33.457996+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:33.459356+00:00",
+      "detail": "conversion_id=8000242",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:33.459714+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:18:33.752635+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:18:33.753324+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:18:39.492436+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:18:39.494307+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:18:51.071223+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:18:51.071864+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:19:14.172715+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:14.174947+00:00",
+      "detail": "server=completed, validation=error; Found total 2 errors in NMR data Format issue: Could not interpret '1_Peptide14_restraints.txt (3_1_Peptide14_restraints.txt)' as a SYBYL restraint file: [Synta",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T19:19:14.176683+00:00",
+      "detail": "8 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:14.177312+00:00",
+      "detail": "completed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:14.177673+00:00",
+      "detail": "error; errors=2, warnings=6",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-05T19:19:14.178322+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:14.713736+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:14.714853+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:15.006822+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:15.007618+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:15.339807+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:15.341819+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:15.680381+00:00",
+      "detail": "ConversionNotCompleted",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ]
+}

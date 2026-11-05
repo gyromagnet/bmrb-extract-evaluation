@@ -1,0 +1,73 @@
+[
+  {
+    "name": "prmtop",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/prmtop",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "0f133675be4d388559115bc6dc55912a2ea98bbf",
+    "sha256": "abff53325cd59464905ddb4eea28a078d122f5eccfd12aa6728b54aee486157d",
+    "size": 256398
+  },
+  {
+    "name": "gcg.pdb",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/gcg.pdb",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "6c5044840f529e88f25a3cd21865f0dfc80c73c7",
+    "sha256": "eefb8a61c39254f5efad37fcf4add3ae8cacaf599b63d9827866df3bfb94cedd",
+    "size": 34850
+  },
+  {
+    "name": "gcg.x",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/gcg.x",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "fd1c1319a601d18fb71d60cdb181011382268ae0",
+    "sha256": "ea1d92d627be1b94e17109911c84708b9a45da56bdb44407e78d6567be66a7d9",
+    "size": 23079
+  },
+  {
+    "name": "RST.allang",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/RST.allang",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "c73d6f078f9e02b6f7045f7e9019b77f1ff1efb3",
+    "sha256": "dfa761c64e3f0bb3c58fe4318b5138138c3c55142eee70d59c72f8f3cbc68271",
+    "size": 87930
+  },
+  {
+    "name": "RST.dip",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/RST.dip",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "cdcf0e0e2af49bf38d7624dbedc4b6c1dc46fc88",
+    "sha256": "1e269227cc5fe88c8b59e4950ba9915c662bec3fb153ecdcd96a0246b03a4e9a",
+    "size": 4564
+  },
+  {
+    "name": "gcg10.obs",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/gcg10.obs",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "be26ac4fa60777971adf63c762f41f754de2cd25",
+    "sha256": "477c3185ba0f9e5ad671fb481d3a8cea2b48379adc499f12a629bebcea6bad88",
+    "size": 1296
+  },
+  {
+    "name": "Run.nmr",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/Run.nmr",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "99d0bfcd4917d2336cf24a27f2a8b18d98cbcd77",
+    "sha256": "29c8b130d78e5dfcd73b57c5381571808da2b8a2fe7ad7e828bc3f89cdd19c0f",
+    "size": 1042
+  },
+  {
+    "name": "Run.nef",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/Run.nef",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "git_blob": "b2463bc33256f6cc519c90889994588f2dc2c8f8",
+    "sha256": "3bea3ab5b166c345515e210319ab2db64abb625d9e7078fbeb0d7ab20a55cab8",
+    "size": 184
+  },
+  {
+    "name": "gcg.old.x",
+    "url": "https://raw.githubusercontent.com/Amber-MD/AmberClassic/76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002/test/rdc/gcg.old.x",
+    "commit": "76b00b2e9d7dc41ab1ce7c7aa2fe52b3608ec002",
+    "sha256": "7d4f4f6c65e4cf74813bb03568399955dc7537b84e6cea443ffc9baac25ea2f3",
+    "size": 23076
+  }
+]

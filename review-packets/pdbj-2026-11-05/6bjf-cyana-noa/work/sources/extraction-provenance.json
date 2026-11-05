@@ -1,0 +1,29 @@
+[
+  {
+    "name": "1_cycle7.noa",
+    "source_member_name": "cycle7.noa",
+    "parent": "6bjf.mr",
+    "parent_sha256": "292f0d898e42f73b3006ecc6f5df2b0970a399ca37b0177b3bac8c3bbb730142",
+    "byte_range_half_open": [
+      1426,
+      107292
+    ],
+    "source_lines": [
+      19,
+      1941
+    ],
+    "sha256": "ab2504b52f5342f6657d85cb625b0fa7abccb9a77dec908eebd1630a77f8bcab",
+    "size": 105866,
+    "transformation": "Exact contiguous archived subfile bytes; wrapper marker omitted",
+    "omitted_archival_hydrogen_mapping": true
+  },
+  {
+    "name": "nmrview-deposited-peaks.xpk",
+    "parent": "bmr30371_3.str",
+    "parent_sha256": "10dbcaf06bc8fbd018df21401ba4ab72957eb15399a9952ed3785b12c4ac011a",
+    "saveframe": "spectral_peak_list_1",
+    "transformation": "PyNMRSTAR decoded deposited Text_data and UTF-8 serialized; no numerical editing",
+    "sha256": "75af070c4a82afef897d98a1fe93f554686e8ca22787ef472c85761ec5d7b775",
+    "size": 33599
+  }
+]

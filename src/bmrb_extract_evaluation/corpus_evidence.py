@@ -162,7 +162,7 @@ def collect(
 
     snapshots = version_snapshot()
     observations: dict[str, dict] = {}
-    for instance in INSTANCES:
+    for instance in ("pdbj_hosted", "bmrb_hosted", "pdbj_local", "bmrb_local"):
         if instance in LOCAL_PROFILES:
             observations[instance] = (
                 {"collection_status": "not_run", "reason": "Local runs disabled"}

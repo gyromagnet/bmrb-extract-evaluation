@@ -1,0 +1,42 @@
+{
+  "case": "6nom-aria-spectrum-derivative",
+  "target_depsys": "onedep",
+  "state": "prepared",
+  "service_status": "downloaded",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6NOM.cif",
+      "file_type": "co-cif",
+      "purpose": "coordinates",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
+      "size": 1293747,
+      "source": "analysis/remaining-routes-20261105/sources/6NOM.cif"
+    },
+    {
+      "name": "bmr30561_3.str",
+      "file_type": "nm-shi",
+      "purpose": "chemical_shifts",
+      "sha256": "b8e9d8399b73141ae4fa80bf249c060d5f0afdf01cf50c3f406af501bd2ce2e0",
+      "size": 182092,
+      "source": "analysis/remaining-routes-20261105/sources/bmr30561_3.str"
+    },
+    {
+      "name": "6nom-unambig.tbl",
+      "file_type": "nm-res-xpl",
+      "purpose": "restraints",
+      "sha256": "a5f6fa2ce170a2be13fb99d6f37956ead2e7e150a50aec9bb2309ee5329eff7e",
+      "size": 135787,
+      "source": "analysis/remaining-routes-20261105/sources/6nom-unambig.tbl"
+    },
+    {
+      "name": "6nom-noesy-position-volume.xml",
+      "file_type": "nm-pea-ari",
+      "purpose": "peaks",
+      "sha256": "3cfb3749454db32446c3360a064037fe4eda7d60f0693c9506c28938d7ca6b97",
+      "size": 467103,
+      "source": "analysis/remaining-routes-20261105/sources/6nom-noesy-position-volume.xml"
+    }
+  ],
+  "scope": "Replacement for 5LG9 using experimental 6NOM peak positions and volumes and same-study restraints. The generated ARIA XML carries 1153 measured two-dimensional positions and volumes. Assignments and any unsupported metadata remain in the original CCPN table. The XML reliable flag is set to no and unprovided intensity and uncertainties are empty."
+}

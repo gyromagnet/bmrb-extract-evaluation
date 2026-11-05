@@ -1,0 +1,96 @@
+{
+  "captured_at": "2026-11-05T19:31:43.255983+00:00",
+  "conversion_id": 8000259,
+  "progress_summary": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Error",
+      "report_summary": "Found total 2 errors in NMR data<br /><ul><li>Missing mandatory content: The mandatory loop &#x27;_Atom_chem_shift&#x27; is missing. Deposition of assigned chemical shifts is mandatory. Please re-upload the NMR-STAR file.</li><li>Missing mandatory content: Deposition of restraints used for the structure determination is mandatory. Please verify uploaded restraint file, None, is consistent with the coordinates and re-upload valid restraint file(s).</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "session": {
+    "conversion_id": 8000259,
+    "status": "failed",
+    "approved": false,
+    "expired": false,
+    "downloaded": false
+  },
+  "nmr_validation": {
+    "available": true,
+    "errors": [
+      {
+        "count": 1,
+        "real": true,
+        "rows": [
+          {
+            "active": true,
+            "description": "The mandatory loop &#x27;_Atom_chem_shift&#x27; is missing. Deposition of assigned chemical shifts is mandatory. Please re-upload the NMR-STAR file.",
+            "location": "<b>NMR&nbsp;data&nbsp;file:</b>&nbsp;C_8000259_nmr-data.str"
+          }
+        ],
+        "title": "Missing mandatory content",
+        "type": "missing_mandatory_content"
+      }
+    ],
+    "status": "Error",
+    "warnings": []
+  },
+  "coordinate_validation": {
+    "available": false,
+    "metrics": []
+  },
+  "output_files": {
+    "files": [
+      {
+        "file_size": 1435,
+        "file_type": "nmr-star",
+        "name": "C_8000259_nmr-data.str"
+      },
+      {
+        "file_size": 2695,
+        "file_type": "json_report",
+        "name": "C_8000259_report.json"
+      }
+    ],
+    "nef_generating": false,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": false
+  },
+  "nmr_preview": {
+    "alignments": [],
+    "assembly": {
+      "cyclic_polymer": false,
+      "diamagnetic": true,
+      "disulfide_bond": false,
+      "disulfide_bonds": [],
+      "non_standard_residues": [],
+      "other_bond": false,
+      "other_bonds": []
+    },
+    "available": true,
+    "bookkeeping": {},
+    "chem_shift_saveframes": [],
+    "dihed_restraint_saveframes": [],
+    "dist_restraint_saveframes": [],
+    "ensemble_composition": null,
+    "inventory": [],
+    "rdc_restraint_saveframes": [],
+    "sources": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "name": "C_8000259_nmr-data.str",
+        "subtypes": []
+      }
+    ],
+    "spectral_peak_saveframes": []
+  }
+}

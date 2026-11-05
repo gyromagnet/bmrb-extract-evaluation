@@ -22,7 +22,7 @@ from bmrb_extract_evaluation.corpus_conversion import cases, fixture_path
 from bmrb_extract_evaluation.corpus_differential import compare, inventory, save
 from bmrb_extract_evaluation.corpus_hosted import SITE, api, input_bundle, run_case
 
-HOSTS = {"hosted": SITE, "dev": "https://dev.extract.bmrb.io"}
+HOSTS = {"hosted": SITE, "dev": "https://dev.extract.bmrb.io", "production": "https://extract.bmrb.io"}
 
 
 def run_local(folder: Path, *, workdir: Path, refresh: bool, only_path: str | None = None) -> None:
@@ -164,7 +164,7 @@ def run_hosted(
 
 
 def backfill_hosted(
-    folder: Path, *, runner: str, tokens: dict[str, str], only_path: str | None = None
+    folder: Path, *, runner: str, tokens: dict[str, str], only_path: str | None = None, approve_reviewed: bool = False
 ) -> dict[str, int]:
     """Fetch artifacts for existing conversions without submitting any new jobs.
 
@@ -201,7 +201,11 @@ def backfill_hosted(
                     result = {"status": "unavailable", "reason": "ConversionIdMismatch"}
                 else:
                     artifact_dir = folder / "artifacts" / runner / row["sha256"]
-                    result = download_artifacts(client, token, artifact_dir)
+                    result = (
+                        download_artifacts(client, token, artifact_dir, approve_reviewed=True)
+                        if approve_reviewed
+                        else download_artifacts(client, token, artifact_dir)
+                    )
             except (httpx.HTTPError, ValueError, KeyError):
                 result = {"status": "unavailable", "reason": "SessionRequestFailed"}
             row["artifacts"] = result
@@ -243,6 +247,11 @@ def _arguments() -> argparse.Namespace:
     parser.add_argument(
         "--token-map", type=Path, help="Private 0600 JSON mapping host and fixture path to prior session token"
     )
+    parser.add_argument(
+        "--approve-reviewed-results",
+        action="store_true",
+        help="Acknowledge reviewed validation issues before backfill; official download locks the session",
+    )
     parser.add_argument("--path", help="Exact corpus fixture path for backfill or refresh")
     parser.add_argument(
         "--refresh-hosted",
@@ -260,6 +269,8 @@ def _arguments() -> argparse.Namespace:
     parser.add_argument("--delay", type=int, default=10, help="Minimum pause between hosted cases in seconds")
     parser.add_argument("--timeout", type=int, default=900)
     args = parser.parse_args()
+    if args.approve_reviewed_results and (not args.backfill or not args.path):
+        parser.error("--approve-reviewed-results requires --backfill and one explicit --path")
     if args.offline and args.backfill:
         parser.error("--offline and --backfill are mutually exclusive")
     if args.backfill and args.token_map is None and args.path is None:
@@ -300,7 +311,13 @@ def _backfill(args: argparse.Namespace, out: Path, parser: argparse.ArgumentPars
                 tokens[args.path] = value
         if args.path and not tokens.get(args.path):
             parser.error(f"Missing {env_names[target]} for {target} fixture backfill")
-        summary = backfill_hosted(out, runner=target, tokens=tokens, only_path=args.path)
+        summary = backfill_hosted(
+            out,
+            runner=target,
+            tokens=tokens,
+            only_path=args.path,
+            approve_reviewed=getattr(args, "approve_reviewed_results", False),
+        )
         print(f"[backfill] {target}: {summary}", flush=True)
 
 

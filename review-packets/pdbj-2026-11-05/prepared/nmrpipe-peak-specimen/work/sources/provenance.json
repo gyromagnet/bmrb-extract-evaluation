@@ -1,0 +1,97 @@
+[
+  {
+    "path": "additional-specimens/peaks/nmrpipe/nmrglue_test.tab",
+    "original_provenance": {
+      "path": "peaks/nmrpipe/nmrglue_test.tab",
+      "group": "Spectral peak lists",
+      "format": "NMRPIPE",
+      "status": "vendored-byte-exact",
+      "source_class": "native-example",
+      "source_url": "https://github.com/jjhelmus/nmrglue/blob/5e2f095705bb90c6dc2f6a916abdfda82bac8e04/nmrglue/fileio/tests/data/test.tab",
+      "source_commit": "5e2f095705bb90c6dc2f6a916abdfda82bac8e04",
+      "source_sha": "b8d920fd3c137ca8fc0c0f7df22574d2969d3795",
+      "target_sha": "b8d920fd3c137ca8fc0c0f7df22574d2969d3795",
+      "upstream_id": "nmrglue NMRPipe table fixture",
+      "notes": "Independent NMRPipe peak-detection table with DATA/VARS/FORMAT headers and fitted peak fields."
+    },
+    "sha256": "8eb8be4288ee66020ebbc406663746d79bc1cf82ea6d0d79f1812dabfed890bc",
+    "size": 1931,
+    "qualification": "Native specimen; full matched experimental packet not established"
+  },
+  {
+    "path": "additional-specimens/restraints/talos/1d3z_pred.tab",
+    "original_provenance": {
+      "path": "restraints/talos/1d3z_pred.tab",
+      "group": "NMR restraints",
+      "format": "TALOS+",
+      "status": "vendored-byte-exact",
+      "source_class": "native-example",
+      "source_url": "https://github.com/RosettaCommons/demos/blob/bb0da80327481086b17b244e8bb0f70e7ca53d23/public/broker_ubq/frags/1d3z.fasta.talos/pred.tab",
+      "source_commit": "bb0da80327481086b17b244e8bb0f70e7ca53d23",
+      "source_sha": "a9fd9f616d95e5600ce452e654d53f0e4ee4c195",
+      "target_sha": "a9fd9f616d95e5600ce452e654d53f0e4ee4c195",
+      "upstream_id": "Rosetta ubiquitin/TALOS+ demo",
+      "notes": "Complete TALOS+ prediction output with sequence, VARS/FORMAT and Good/Warn/Dyn/None classifications."
+    },
+    "sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d",
+    "size": 6903,
+    "qualification": "Native specimen; full matched experimental packet not established"
+  },
+  {
+    "path": "additional-specimens/restraints/rosetta/6VLJ.cst",
+    "original_provenance": {
+      "path": "restraints/rosetta/6VLJ.cst",
+      "group": "NMR restraints",
+      "format": "ROSETTA",
+      "status": "vendored-byte-exact",
+      "source_class": "native-example",
+      "source_url": "https://github.com/RosettaCommons/rosetta/blob/369e400415dd5c585f80dcf7b647147ee520e8ba/tests/integration/tests/ambiguous_nmr_distance_constraint/inputs/6VLJ.cst",
+      "source_commit": "369e400415dd5c585f80dcf7b647147ee520e8ba",
+      "source_sha": "456bf0a47c999d1cfddac61e6aef3c44a2482f16",
+      "target_sha": "456bf0a47c999d1cfddac61e6aef3c44a2482f16",
+      "upstream_id": "Rosetta ambiguous NMR distance integration test",
+      "notes": "Native AmbiguousNMRDistance/BOUNDED syntax."
+    },
+    "sha256": "30c9da59c5d57d7bd13c13a7af98096060ba1abf03cbc47e24e7b739ed3f61bb",
+    "size": 232,
+    "qualification": "Native specimen; full matched experimental packet not established"
+  },
+  {
+    "path": "additional-specimens/restraints/pales/asyn_PALES.in",
+    "original_provenance": {
+      "path": "restraints/pales/asyn_PALES.in",
+      "group": "NMR restraints",
+      "format": "PALES RDC",
+      "status": "vendored-byte-exact",
+      "source_class": "real-research-input",
+      "source_url": "https://github.com/jferrie3/AbInitioVO-and-FastFloppyTail/blob/191e05ec225aa58edef404a47efee51b4c08928d/Analysis_Scripts/Data_Compiled/asyn_PALES.in",
+      "source_commit": "191e05ec225aa58edef404a47efee51b4c08928d",
+      "source_sha": "d9ff682e29f8813ed93feb89c34aa6c26581e14f",
+      "target_sha": "d9ff682e29f8813ed93feb89c34aa6c26581e14f",
+      "upstream_id": "alpha-synuclein PALES analysis input",
+      "notes": "Research-project PALES RDC input with sequence and N-H restraints."
+    },
+    "sha256": "12a0f75a956f8d6fce1989f7853c6852d890d3889a996295b205a88d3846bc11",
+    "size": 8837,
+    "qualification": "Native specimen; full matched experimental packet not established"
+  },
+  {
+    "path": "additional-specimens/restraints/pales/ubiquitin_rdc.tbl",
+    "original_provenance": {
+      "path": "restraints/pales/ubiquitin_rdc.tbl",
+      "group": "NMR restraints",
+      "format": "PALES RDC",
+      "status": "vendored-byte-exact",
+      "source_class": "real-research-input",
+      "source_url": "https://github.com/andersx/cs-proteins/blob/421978ae80ab67077dce5e87d7ced2ad211bf9d2/ubiquitin/ubiquitin_rdc.tbl",
+      "source_commit": "421978ae80ab67077dce5e87d7ced2ad211bf9d2",
+      "source_sha": "2342a441faa5bdd935c83963e1c9fa3b327aefb7",
+      "target_sha": "2342a441faa5bdd935c83963e1c9fa3b327aefb7",
+      "upstream_id": "ubiquitin RDC table",
+      "notes": "Independent ubiquitin PALES/RDC table with HN-N orientation data."
+    },
+    "sha256": "c6f2c342a574785e98b508645396978993ec93b8d3459a31db838526bc0dfc90",
+    "size": 3318,
+    "qualification": "Native specimen; full matched experimental packet not established"
+  }
+]

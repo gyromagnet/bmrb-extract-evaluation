@@ -107,6 +107,7 @@ dependencies = [
     { name = "defusedxml" },
     { name = "gemmi" },
     { name = "httpx" },
+    { name = "pytest" },
 ]
 
 [package.dev-dependencies]
@@ -126,6 +127,7 @@ requires-dist = [
     { name = "defusedxml", specifier = ">=0.7,<0.8" },
     { name = "gemmi", specifier = ">=0.7,<0.8" },
     { name = "httpx", specifier = ">=0.28,<1" },
+    { name = "pytest", specifier = ">=9.1.1" },
 ]
 
 [package.metadata.requires-dev]

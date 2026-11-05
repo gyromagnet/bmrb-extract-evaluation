@@ -1,0 +1,138 @@
+{
+  "case_id": "2l9r-hbond-subset",
+  "title": "2L9R / BMRB 17484 — real-data hydrogen-bond subset",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "target": "onedep",
+  "conversion_id": 8000225,
+  "attempt_id": "2a840651-8371-45d3-93b5-bf40d9f57868",
+  "observed_at": "2026-11-05T16:55:57.935888+00:00",
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T16:55:03.673815+00:00",
+    "status": "reported"
+  },
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "00_2l9r.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "4e13d378fe02448f751009b9e9ea1a4193c872e50169f7b2b3ac6e0597e43c02",
+        "size": 2138902
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "01_shift-view.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "e613b0b90b8408738eb2309c8f10f5af4dfb44d0abc283d63c52f4bf1c13012f",
+        "size": 131329
+      },
+      {
+        "file_type": "nm-res-cns",
+        "name": "02_hbonds.tbl",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "3b742481f2e4b0ce4269856c15632c5c81b60d29701f389eef435067f4674fd2",
+        "size": 3420
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "provenance": [
+    {
+      "name": "00_2l9r.cif",
+      "url": "https://files.rcsb.org/download/2L9R.cif",
+      "sha256": "4e13d378fe02448f751009b9e9ea1a4193c872e50169f7b2b3ac6e0597e43c02",
+      "size": 2138902
+    },
+    {
+      "name": "01_shift-view.str",
+      "url": null,
+      "sha256": "e613b0b90b8408738eb2309c8f10f5af4dfb44d0abc283d63c52f4bf1c13012f",
+      "size": 131329
+    },
+    {
+      "name": "02_hbonds.tbl",
+      "url": null,
+      "sha256": "3b742481f2e4b0ce4269856c15632c5c81b60d29701f389eef435067f4674fd2",
+      "size": 3420
+    }
+  ],
+  "source_notes": "Explicitly a subset, not the complete original deposition. The original coordinate CIF is unchanged. The shift view excludes two RDC frames (91 observations) and their declaration, retaining 806 shifts. The 38 hydrogen-bond records are exactly lines 1856–1893 of the complete original restraint archive. Full original coordinates, STAR and MR archive plus provenance are included under reference-only/complete-originals. No numerical shift values or restraint bounds were changed.",
+  "retrieval": {
+    "purpose": "manual scientific review; subset warnings acknowledged with explicit operator authorization",
+    "scientific_verdict": "not_reviewed",
+    "session_after": {
+      "conversion_id": 8000225,
+      "status": "completed",
+      "approved": true,
+      "downloaded": true
+    },
+    "artifacts": {
+      "status": "downloaded",
+      "files": [
+        {
+          "path": "C_8000225_model.cif",
+          "sha256": "43020e119650dccf21c4b8a964f4a7e9449eb52d9c68d4fc0d5d8318a6a8ff85",
+          "size": 2139191
+        },
+        {
+          "path": "C_8000225_nmr-data.str",
+          "sha256": "a7e61e2b9c2bc21a15faf6f148ee487ec7c55c5c4e1e7ee0135afd31f4ab2d57",
+          "size": 204239
+        },
+        {
+          "path": "C_8000225_nmr-data.nef",
+          "sha256": "78ee489f94589d8402cb0c4abf97ebf24194129e35407e4d32ff27409b17becd",
+          "size": 49876
+        },
+        {
+          "path": "C_8000225_report.pdf",
+          "sha256": "b4381f89fe5f2a9d156fd4c5f4856cffe41dcbb2c22db7fe0b1633bba7bc5bb7",
+          "size": 100194
+        },
+        {
+          "path": "C_8000225_report.json",
+          "sha256": "d5abb88eaaeab59897ba1eccc07ba0a79d28e3dc84a5eaac263e7ce0e6f25f9f",
+          "size": 93859
+        }
+      ],
+      "archive": {
+        "path": "download.zip",
+        "sha256": "474a2d3af961d9434c42af9072e526481f0548c0f607b0a0296800ddab1c1a00",
+        "size": 672521
+      }
+    }
+  },
+  "execution_status": "completed",
+  "validation_status": "warning",
+  "scientific_verdict": "not_reviewed",
+  "tasks": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Warning",
+      "report_summary": "Found total 3 warnings in NMR data<br /><ul><li>Total of 1 Missing content found.</li><li>Total of 2 Unusual chemical shift found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ]
+}

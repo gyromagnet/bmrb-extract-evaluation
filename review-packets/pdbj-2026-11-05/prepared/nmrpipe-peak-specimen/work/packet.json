@@ -1,0 +1,18 @@
+{
+  "case": "nmrpipe-peak-specimen",
+  "target_depsys": "onedep",
+  "state": "specimen_only",
+  "service_status": "not_run",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "nmrglue_test.tab",
+      "purpose": "peaks",
+      "file_type": "nm-pea-pip",
+      "source_path": "source-packets/2026-11-05/additional-specimens/peaks/nmrpipe/nmrglue_test.tab",
+      "sha256": "8eb8be4288ee66020ebbc406663746d79bc1cf82ea6d0d79f1812dabfed890bc",
+      "size": 1931
+    }
+  ],
+  "scope": "Native NMRPipe table from the nmrglue developer fixture. NMRPipe and PIPP peaks share this selector. Verified molecular companions and original PIPP peak bytes are still missing."
+}

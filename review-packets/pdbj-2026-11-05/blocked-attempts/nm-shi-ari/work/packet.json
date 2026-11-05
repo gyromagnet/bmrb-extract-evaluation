@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "packet_id": "nm-shi-ari",
+  "target_depsys": "bmrbdep",
+  "tested_upload_code": "nm-shi-ari",
+  "service_status": "not_run",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6svc-backbone-aria.xml",
+      "path": "files/6svc-backbone-aria.xml",
+      "purpose": "chemical_shifts",
+      "upload_code": "nm-shi-ari",
+      "sha256": "b5722325af8efb9a6aa83fede8fb6ae4ddea9287c989b809e593e744f9e1d949",
+      "size": 20799,
+      "source_repo_path": "documented derivative; see derivation.json"
+    },
+    {
+      "name": "manual_structure.pdb",
+      "path": "files/manual_structure.pdb",
+      "purpose": "topology",
+      "upload_code": "nm-aux-pdb",
+      "sha256": "096878dec965b8c40fed126160ca85c733fe489728a04e1097954aa09fd99671",
+      "size": 1516326,
+      "source_repo_path": "source-packets/2026-11-05/artina/6SVC/others/manual_structure.pdb"
+    }
+  ],
+  "notes": "Operator-authorized ARIA XML derivative of 90 uniquely assigned backbone shifts from original 6SVC/BMRB 34432 data. Values and supplied uncertainties are copied exactly. The 284 excluded rows remain in the full source STAR; this is explicitly a subset, not a complete ARIA export."
+}

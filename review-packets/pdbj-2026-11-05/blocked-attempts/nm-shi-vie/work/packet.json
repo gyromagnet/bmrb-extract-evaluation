@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "packet_id": "nm-shi-vie",
+  "target_depsys": "bmrbdep",
+  "tested_upload_code": "nm-shi-vie",
+  "service_status": "not_run",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "ppm.out",
+      "path": "files/ppm.out",
+      "purpose": "chemical_shifts",
+      "upload_code": "nm-shi-vie",
+      "sha256": "04f468ba32727243c70d6246a0977a567c2f84a4967340487a98531e6ea3df5f",
+      "size": 29631,
+      "source_repo_path": "analysis/seven-route-packets-20261105/nmrview/ppm.out"
+    },
+    {
+      "name": "cns_1.pdb",
+      "path": "files/cns_1.pdb",
+      "purpose": "topology",
+      "upload_code": "nm-aux-pdb",
+      "sha256": "4fcaaab6451ea6b19676eabfb2aa05f424bad948559f5d9fe7b447ddb19d47f5",
+      "size": 132066,
+      "source_repo_path": "analysis/seven-route-packets-20261105/nmrview/cns_1.pdb"
+    }
+  ],
+  "notes": "Unmodified native NMRView shift export from the official CCPN format-conversion example. The companion PDB has the exact same 135 residue names as nmrView.seq, numbered 1\u2013135; no unrelated structure was substituted."
+}

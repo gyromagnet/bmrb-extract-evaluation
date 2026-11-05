@@ -8,7 +8,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import html
-import io
 import json
 import os
 import re
@@ -21,12 +20,18 @@ from typing import TYPE_CHECKING, Any, cast
 import httpx
 
 from bmrb_extract_evaluation.corpus_conversion import BASE_SHIFTS, Case, cases, fixture_path
+from bmrb_extract_evaluation.corpus_download import retain_archive
 
 if TYPE_CHECKING:
     from bmrb_extract_evaluation.corpus_progress import StageCallback
     from bmrb_extract_evaluation.corpus_submission import Submission
 
-SITES = {"pdbj": "https://bmrb-extract.pdbj.org", "bmrb": "https://dev.extract.bmrb.io"}
+SITES = {
+    "pdbj": "https://bmrb-extract.pdbj.org",
+    "bmrb": "https://dev.extract.bmrb.io",  # Historical development alias.
+    "bmrb_development": "https://dev.extract.bmrb.io",
+    "bmrb_production": "https://extract.bmrb.io",
+}
 SITE = SITES["pdbj"]  # Compatibility with corpus_compare_run.
 
 
@@ -72,30 +77,51 @@ def input_bundle(case: Case) -> dict:
     }
 
 
-def download_artifacts(client: httpx.Client, token: str, folder: Path) -> dict:
-    """Download the documented results ZIP and extract files safely."""
-    folder.mkdir(parents=True, exist_ok=True)
+def download_artifacts(client: httpx.Client, token: str, folder: Path, *, approve_reviewed: bool = False) -> dict:  # ruff: ignore[too-many-return-statements]
+    """Download approved results, optionally acknowledging explicitly reviewed issues.
+
+    Official download locks the remote session against further uploads.
+    """
+    if folder.exists():
+        return {"status": "unavailable", "reason": "EvidenceAlreadyExists"}
     try:
+        session = api(client, "GET", "session", params={"token": token})
+        if session.get("expired") or not session.get("consented"):
+            return {"status": "unavailable", "reason": "ExpiredOrUnconsented"}
+        if session.get("status") != "completed":
+            return {"status": "unavailable", "reason": "ConversionNotCompleted"}
+        if not session.get("approved"):
+            if not approve_reviewed:
+                return {"status": "unavailable", "reason": "ApprovalRequired"}
+            approved = api(client, "POST", "approve", json={"token": token, "approved": True})
+            if approved.get("approved") is not True:
+                return {"status": "unavailable", "reason": "ApprovalRejected"}
+            session = api(client, "GET", "session", params={"token": token})
+            if session.get("expired") or session.get("status") != "completed" or session.get("approved") is not True:
+                return {"status": "unavailable", "reason": "ApprovalNotConfirmed"}
         response = client.get("/api/download", params={"token": token}, timeout=120)
         response.raise_for_status()
-        archive = zipfile.ZipFile(io.BytesIO(response.content))
-        files = []
-        for item in archive.infolist():
-            path = Path(item.filename)
-            if item.is_dir() or path.is_absolute() or ".." in path.parts:
-                continue
-            if item.file_size > 100_000_000:
-                continue
-            payload = archive.read(item)
-            destination = folder / path
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            destination.write_bytes(payload)
-            files.append({"path": str(path), "sha256": hashlib.sha256(payload).hexdigest(), "size": len(payload)})
-        return {"status": "downloaded", "files": files}
+        return retain_archive(response.content, folder)
     except httpx.HTTPStatusError as exc:
-        return {"status": "unavailable", "reason": f"HTTP {exc.response.status_code}"}
+        return {"status": "unavailable", "reason": download_error(exc.response)}
     except (httpx.HTTPError, zipfile.BadZipFile, OSError, RuntimeError, ValueError) as exc:
         return {"status": "unavailable", "reason": type(exc).__name__}
+
+
+def download_error(response: httpx.Response) -> str:
+    """Classify known rejections without retaining untrusted credential-bearing text."""
+    reasons = {
+        "results not approved for download": "ApprovalRequired",
+        "conversion did not complete successfully; results are not available for download": "ConversionNotCompleted",
+    }
+    if response.status_code == 409:
+        try:
+            body = response.json()
+            if isinstance(body, dict) and isinstance(body.get("error"), str):
+                return reasons.get(body["error"], "HTTP 409")
+        except ValueError:
+            pass
+    return f"HTTP {response.status_code}"
 
 
 def summarize_progress(tasks: list[dict]) -> dict:

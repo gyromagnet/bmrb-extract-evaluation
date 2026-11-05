@@ -1,0 +1,12 @@
+{
+  "input_peak_rows": 1411,
+  "star_peak_rows": 1411,
+  "exact_position_volume_tuples": 1411,
+  "input_hashes": {
+    "4_bundleShort.upl": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
+    "6SVC.cif": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+    "C13NOESY_with_ARTINA_volumes.list": "6439326e9c5738951984db19a2e36fb7124714c7c513062e0cc922f16f88180c",
+    "bmr34432_3.str": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791"
+  },
+  "star_sha256": "95d1552488b8a4b86f286b7e008ca0f5149d052fe08cfecfad0bb2272a0a0ea6"
+}

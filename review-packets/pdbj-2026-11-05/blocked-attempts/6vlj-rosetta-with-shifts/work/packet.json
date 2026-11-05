@@ -1,0 +1,38 @@
+{
+  "case": "6vlj-rosetta-with-shifts",
+  "parent_case": "6vlj-rosetta-control",
+  "target_depsys": "onedep",
+  "state": "diagnostic_variant",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6VLJ.pdb",
+      "purpose": "coordinates",
+      "file_type": "co-pdb",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/6vlj-rosetta-control/inputs/6VLJ.pdb",
+      "sha256": "84f4d19f706b924befe8da67f47a6dd107444ee38bd165667fc64587ac14f482",
+      "size": 44064
+    },
+    {
+      "name": "6VLJ.cst",
+      "purpose": "restraints",
+      "file_type": "nm-res-ros",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/6vlj-rosetta-control/inputs/6VLJ.cst",
+      "sha256": "30c9da59c5d57d7bd13c13a7af98096060ba1abf03cbc47e24e7b739ed3f61bb",
+      "size": 232
+    },
+    {
+      "name": "bmr30718_3.str",
+      "purpose": "chemical_shifts",
+      "file_type": "nm-shi",
+      "source_path": "analysis/pdbj-healing-20261105/sources/bmr30718_3.str",
+      "sha256": "17ebb9f0564e7ae6926d80a27b532aa3233fd11997de2f3cc1fdb0abd184b24e",
+      "size": 80351
+    }
+  ],
+  "scope": "Original Rosetta control plus the public BMRB 30718 shift file. All 159 assigned atom labels and the entire 19-residue sequence match the model. The four Rosetta restraints still have developer-test provenance. Prefix matches for ambiguous atom groups were verified.",
+  "public_sources": {
+    "bmr30718_3.str": "https://bmrb.io/rest/bmrb/30718/nmr-star3"
+  }
+}

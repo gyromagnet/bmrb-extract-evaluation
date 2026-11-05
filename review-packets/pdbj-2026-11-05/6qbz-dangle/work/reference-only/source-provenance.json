@@ -1,0 +1,20 @@
+[
+  {
+    "name": "6QBZ.cif",
+    "url": "https://files.rcsb.org/download/6QBZ.cif",
+    "sha256": "8fe2ef14759d02369ce814c94ce40eb3d7d19b3447d4c8f54e05954edb3d8ea2",
+    "size": 1690259
+  },
+  {
+    "name": "6qbz.mr.gz",
+    "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/qb/6qbz.mr.gz",
+    "sha256": "83a96a1281a5714dd40b4492039221c028d289002ed4ca070e6474f7f5580c65",
+    "size": 220300
+  },
+  {
+    "name": "bmr27085_3.str",
+    "url": "https://bmrb.io/rest/bmrb/27085/nmr-star3",
+    "sha256": "cd41b09318296a0022d593eead41d51f54d2fd046377901cea592c72d6ecf182",
+    "size": 1743836
+  }
+]

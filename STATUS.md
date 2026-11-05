@@ -1,5 +1,33 @@
 # Evaluation status
 
+Current priority is real-source PDBj input/output pairs for coworker manual
+scientific review.
+The new source retrieval inventory is `source-packets/2026-11-05/README.md`: 12
+original depositions plus ARTINA, CCPN, DYNAMO, PALES and developer examples.
+6SVC supplies new SPARKY/XEASY/CYANA submission candidates. Sources are not
+conversion results; PIPP original PCK acquisition and experimental topology
+correspondence remain open. Original XML truncations are explicitly recorded.
+ The expanded six-pair bundle is
+`analysis/pdbj-format-expansion-20261105/pdbj-real-file-pairs-v3.zip`.
+It preserves the three v2 cases and adds 1PQX NEF/PDB plus matched 7UV4 NMRVIEW
+and PONDEROSA peaks. The 1PQX output loses all supplied shift/restraint loops;
+this is a flagged failure example, not a qualified NEF conversion. Three blocked
+attempts are a separate appendix and are not counted as input/output pairs.
+All scientific verdicts remain not reviewed. Exact inputs/outputs, provenance,
+findings, reports, hashes and a worksheet are included; private sessions/traces
+are excluded. See [the acquisition plan](docs/REAL_PACKET_ACQUISITION.md).
+
+Matching CYANA producer files are acquired, but modern shift conversion remains
+blocked. AMBER lacks matching topology. SPARKY and NMRPIPE/PIPP need verified
+full companion sets. The campaign's format-acquisition-matrix.csv records all
+frontend upload routes without equating file specimens to scientific coverage.
+
+Instance parity scope is PDBj versus BMRB-Dev only. BMRB production is deferred
+because it has not been updated; prior production evidence remains historical.
+Hosted approval/retrieval is implemented with explicit reviewed-results opt-in.
+The earlier synthetic shift-only control showed Entity_ID loss; see
+[the November 5 findings](docs/HOSTED_DOWNLOAD_FINDINGS_20261105.md).
+
 The official scope still contains 137 requirements and 66 packet candidates;
 17 selected interactions remain required. Its candidates are **not scientifically
 qualified positive depositions**. The [fixture review](docs/FIXTURE_QUALIFICATION.md)
@@ -88,3 +116,10 @@ multiphase campaign; retained-report reanalysis is not fresh native acceptance.
 Packet checks now fail for incomplete, unchecked, non-submittable or empty
 selections. Both installed wheels pass the isolated official-build and selected
 client dry-run check with the correct evaluation repository root.
+
+Seven explicit upload-route packets are assembled in
+[source-packets/2026-11-05/packets](source-packets/2026-11-05/packets/README.md):
+header-table, PONDEROSA and save peaks; other-text restraints; ARIA, PIPP and
+NMRView shifts. ARIA XML and save peaks are authorized documented derivatives.
+Six routes await hosted execution; PONDEROSA retains its existing review pair.
+All remain scientifically not reviewed.

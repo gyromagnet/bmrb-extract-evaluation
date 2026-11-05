@@ -1,0 +1,48 @@
+{
+  "star_sha256": "f8241fa5aa9fa6ba5540f120a861a41d67eed80ae6e4e36cf1053833426f363b",
+  "peak_saveframes": [
+    {
+      "frame": "2D_spectral_peak_list_1",
+      "loops": [
+        {
+          "category": "_Peak_row_format",
+          "rows": 352
+        }
+      ]
+    },
+    {
+      "frame": "2D_spectral_peak_list_2",
+      "loops": [
+        {
+          "category": "_Peak_row_format",
+          "rows": 352
+        }
+      ]
+    }
+  ],
+  "shift_loop_counts": [
+    200
+  ],
+  "restraint_loop_counts": [
+    649
+  ],
+  "peak_tuple_comparison": {
+    "input_rows": 352,
+    "fields": [
+      "Position_1",
+      "Position_2",
+      "Height"
+    ],
+    "matching_saveframes": [
+      {
+        "saveframe": "2D_spectral_peak_list_1",
+        "matching_tuples": 352
+      },
+      {
+        "saveframe": "2D_spectral_peak_list_2",
+        "matching_tuples": 352
+      }
+    ]
+  },
+  "scope": "Downloaded STAR content inventory and the listed numerical comparisons."
+}

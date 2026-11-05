@@ -1,0 +1,15 @@
+{
+  "upstream_source": "https://github.com/gyromagnet/py-wwpdb_utils_nmr",
+  "revision": "57bbb4b99cbe0af706d1ce2ea82945675d188e82",
+  "runtime": "ANTLR 4.13.0",
+  "scope": "Generated parser syntax only",
+  "checks": [
+    {
+      "name": "6nom-shifts.pipp",
+      "grammar": "PippCS",
+      "rule": "pipp_cs",
+      "syntax_error_count": 0,
+      "first_errors": []
+    }
+  ]
+}

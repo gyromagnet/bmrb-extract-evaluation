@@ -1,0 +1,361 @@
+{
+  "case": "5niq-sybyl-exact-atom-subset",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "conversion_id": 8000257,
+  "recorded_at": "2026-11-05T19:31:23.927984+00:00",
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "5NIQ.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "7e5d8b493c154e7e6323ef71ab2faf8383a092c0b14a59c827fce52b2587628b",
+        "size": 619747
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr34119_3.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "18cf8d5a61d67702d702ae4b49dda197991991e7fddad9c982c7791a8ca93c54",
+        "size": 112116
+      },
+      {
+        "file_type": "nm-res-syb",
+        "name": "Peptide14_exact_atoms_subset.txt",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "c903dcaa075bafd23a775a0444fa113001da2c13a54ae7fe4d9c07b8133679b9",
+        "size": 8893
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T19:30:05.261586+00:00",
+    "status": "reported"
+  },
+  "execution_status": "completed",
+  "validation_status": "warning",
+  "validation_errors": null,
+  "validation_warnings": 6,
+  "collection_status": "observed",
+  "scientific_verdict": "not_reviewed",
+  "retrieval": {
+    "status": "downloaded",
+    "files": [
+      {
+        "path": "C_8000257_model.cif",
+        "sha256": "15a70958b6ffede337eb57c15bffbe75c9244297f212c6a7d3d16971a2032f2a",
+        "size": 620033
+      },
+      {
+        "path": "C_8000257_nmr-data.str",
+        "sha256": "df232bc0633417bdee20933a8aa51b8fc0c71101777799c71f8b5ea469d0154e",
+        "size": 186754
+      },
+      {
+        "path": "C_8000257_nmr-data.nef",
+        "sha256": "97d8f934ed6c0b409f7b906842d6480eaf968f618c47fa60e995971dcd40898f",
+        "size": 48144
+      },
+      {
+        "path": "C_8000257_report.pdf",
+        "sha256": "dd643d1f1c92ca5fed541464cee16d1fc24ed8a313802d5e131cc9fd5ea4c099",
+        "size": 257715
+      },
+      {
+        "path": "C_8000257_report.json",
+        "sha256": "0e5072c1b3ab1dcc1f01d1f04ed30f7622c46a8cbeece4ffd703bfddbe883dd2",
+        "size": 445952
+      }
+    ],
+    "archive": {
+      "path": "download.zip",
+      "sha256": "09efbc1b220440e92d30c9122a98e77866e7a838096ba94182d4ac30b6e5d8e9",
+      "size": 392955
+    }
+  },
+  "stage_events": [
+    {
+      "at": "2026-11-05T19:30:05.305319+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:06.349134+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:06.351325+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:06.351774+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:06.352178+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:06.642504+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:06.643700+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:06.644427+00:00",
+      "detail": "onedep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:06.966854+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:06.968580+00:00",
+      "detail": "5NIQ.cif (co-cif)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:08.826371+00:00",
+      "detail": "5NIQ.cif",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:08.826702+00:00",
+      "detail": "bmr34119_3.str (nm-shi)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:09.171792+00:00",
+      "detail": "bmr34119_3.str",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:09.172210+00:00",
+      "detail": "Peptide14_exact_atoms_subset.txt (nm-res-syb)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:09.954522+00:00",
+      "detail": "Peptide14_exact_atoms_subset.txt",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:09.955648+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:10.572586+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:10.574249+00:00",
+      "detail": "conversion_id=8000257",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:10.574816+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:30:10.916641+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:10.917812+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:34.073296+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:34.075997+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:30:52.193183+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:30:52.194567+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:31:21.621307+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:31:21.624012+00:00",
+      "detail": "server=completed, validation=warning; Found total 6 warnings in NMR data Total of 2 Anomalous chemical shift found. Total of 3 Unusual/rare data found. Total of 1 Exactly overlaid model found.",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T19:31:21.624463+00:00",
+      "detail": "13 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:31:21.624582+00:00",
+      "detail": "completed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:31:21.624692+00:00",
+      "detail": "warning; errors=None, warnings=6",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T19:31:21.624821+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:31:22.888827+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:31:22.889049+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:31:23.270034+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:31:23.270285+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:31:23.609374+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:31:23.609623+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:31:23.921402+00:00",
+      "detail": "ApprovalRequired",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ]
+}

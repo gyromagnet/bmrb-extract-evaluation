@@ -1,0 +1,16 @@
+{
+  "session": {
+    "conversion_id": 8000227,
+    "status": "failed",
+    "approved": false,
+    "expired": false,
+    "downloaded": false
+  },
+  "nmr_validation": {
+    "available": false
+  },
+  "coordinate_validation": {
+    "available": false,
+    "metrics": []
+  }
+}

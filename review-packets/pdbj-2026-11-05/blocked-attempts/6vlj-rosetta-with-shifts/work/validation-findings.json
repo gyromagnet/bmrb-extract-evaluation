@@ -1,0 +1,2015 @@
+{
+  "captured_at": "2026-11-05T19:30:45.479284+00:00",
+  "conversion_id": 8000254,
+  "progress_summary": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Error",
+      "report_summary": "Found total 2 errors in NMR data<br /><ul><li>Hydrogen not instantiated: [Hydrogen not instantiated] [Check the 1th row of distance restraints] A:9:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.\n[Hydrogen not instantiated] [Check the 1th row of distance restraints] A:13:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.</li><li>Hydrogen not instantiated: [Hydrogen not instantiated] [Check the 2th row of distance restraints] A:13:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.</li></ul>Found total 7 warnings in NMR data<br /><ul><li>Total of 4 Missing data found.</li><li>Total of 2 Conflicted data found.</li><li>Total of 1 Redundant data found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "session": {
+    "conversion_id": 8000254,
+    "status": "failed",
+    "approved": false,
+    "expired": false,
+    "downloaded": false
+  },
+  "nmr_validation": {
+    "available": true,
+    "errors": [
+      {
+        "count": 2,
+        "real": true,
+        "rows": [
+          {
+            "active": true,
+            "description": "<b>Subtotal:</b> 2<br />[Hydrogen not instantiated] [Check the 1th row of distance restraints] A:9:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.\n[Hydrogen not instantiated] [Check the 1th row of distance restraints] A:13:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Saveframe:</b>&nbsp;None, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;6VLJ.cst (2_6VLJ.cst)"
+          },
+          {
+            "active": true,
+            "description": "[Hydrogen not instantiated] [Check the 2th row of distance restraints] A:13:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;6VLJ.cst (2_6VLJ.cst)"
+          }
+        ],
+        "title": "Hydrogen not instantiated",
+        "type": "hydrogen_not_instantiated"
+      },
+      {
+        "count": 1,
+        "real": false,
+        "rows": [
+          {
+            "active": false,
+            "description": "Failed in data conversion of 1 distance restraints of &#x27;6VLJ.cst&#x27;.",
+            "location": "<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          }
+        ],
+        "title": "Unparsed data",
+        "type": "unparsed_data"
+      }
+    ],
+    "status": "Error",
+    "warnings": [
+      {
+        "color": "gold",
+        "corrected": false,
+        "count": 2,
+        "level": 3,
+        "rows": [
+          {
+            "active": false,
+            "description": "Chemical shift values in the same methyl group (_Atom_chem_shift.Val 2.909 vs 3.105) are inconsistent.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;9, <b>Comp_ID:</b>&nbsp;DAL, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": false,
+            "description": "Chemical shift values in the same methyl group (_Atom_chem_shift.Val 2.989 vs 3.072) are inconsistent.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;13, <b>Comp_ID:</b>&nbsp;DAL, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          }
+        ],
+        "title": "Conflicted data",
+        "type": "conflicted_data"
+      },
+      {
+        "color": "lightyellow",
+        "corrected": false,
+        "count": 8,
+        "level": 1,
+        "rows": [
+          {
+            "active": false,
+            "description": "<b>Subtotal:</b> 2<br />Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.\nAtom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;3, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;6, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;7, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;8, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;9, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;9, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          },
+          {
+            "active": false,
+            "description": "Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+            "location": "<b>Index_ID:</b>&nbsp;12, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ROSETTA_distance_restraints_1"
+          }
+        ],
+        "title": "Hydrogen not instantiated",
+        "type": "hydrogen_not_instantiated"
+      }
+    ]
+  },
+  "coordinate_validation": {
+    "available": true,
+    "metrics": [
+      {
+        "columns": [
+          "Model #",
+          "Auth_asym_ID",
+          "Residue",
+          "Phi (\u00b0)",
+          "Psi (\u00b0)"
+        ],
+        "count": 6,
+        "description": "The following backbone torsion (Ramachandran) outliers were identified.",
+        "key": "torsion",
+        "label": "Torsion (Ramachandran) outliers",
+        "rows": [
+          [
+            "1",
+            "A",
+            "HIS:4",
+            "74.98",
+            "-28.37"
+          ],
+          [
+            "1",
+            "A",
+            "HIS:6",
+            "70.94",
+            "-58.03"
+          ],
+          [
+            "1",
+            "A",
+            "ALA:7",
+            "179.77",
+            "161.56"
+          ],
+          [
+            "1",
+            "A",
+            "DAL:9",
+            "-96.30",
+            "161.49"
+          ],
+          [
+            "1",
+            "A",
+            "PRO:11",
+            "-59.63",
+            "108.09"
+          ],
+          [
+            "1",
+            "A",
+            "PRO:12",
+            "-62.10",
+            "88.52"
+          ]
+        ]
+      }
+    ]
+  },
+  "output_files": {
+    "files": [
+      {
+        "file_size": 43449,
+        "file_type": "pdbx",
+        "name": "C_8000254_model.cif"
+      },
+      {
+        "file_size": 95337,
+        "file_type": "nmr-star",
+        "name": "C_8000254_nmr-data.str"
+      },
+      {
+        "file_size": 66125,
+        "file_type": "json_report",
+        "name": "C_8000254_report.json"
+      }
+    ],
+    "nef_generating": false,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": true,
+    "report_timestamp": "2026-11-05 19:30:25",
+    "restraint_bookkeeping": {
+      "dihed_restraint": [],
+      "dist_restraint": [
+        {
+          "list_id": 1,
+          "number_of_mapped_to_model": 4,
+          "number_of_parsed": 4,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 1,
+          "original_file_name": "6VLJ.cst",
+          "sf_framecode": "ROSETTA_distance_restraints_1"
+        }
+      ],
+      "rdc_restraint": [],
+      "spectral_peak": []
+    },
+    "statistics": {
+      "assembly": {
+        "entity_assembly": [
+          {
+            "auth_chain_id": "A",
+            "chain_id": "A",
+            "entity_assembly_id": 1,
+            "entity_assembly_name": "entity_1",
+            "entity_id": 1,
+            "entity_label": "entity_1",
+            "experimental_data_reported": true
+          }
+        ],
+        "molecular_mass": 2057.289,
+        "name": "Prochlorosin 2.8",
+        "non_standard_bonds": true,
+        "number_of_components": 1,
+        "paramagnetic": false,
+        "thiol_state": "all other bound"
+      },
+      "chem_shift": [
+        {
+          "chemical_shift_unmapped": [
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 9,
+              "comp_id": "DAL",
+              "error": 0.005,
+              "ins_code": null,
+              "value": 2.909
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 13,
+              "comp_id": "DAL",
+              "error": 0.003,
+              "ins_code": null,
+              "value": 2.989
+            }
+          ],
+          "completeness_in_full_length_region": {
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "completeness": 0.585,
+                "number_of_assigned_shifts": 24,
+                "number_of_target_shifts": 41
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "completeness": 0.778,
+                "number_of_assigned_shifts": 14,
+                "number_of_target_shifts": 18
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "completeness": 0.45,
+                "number_of_assigned_shifts": 9,
+                "number_of_target_shifts": 20
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "completeness": 0.333,
+                "number_of_assigned_shifts": 1,
+                "number_of_target_shifts": 3
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "completeness": 0.181,
+                "number_of_assigned_shifts": 75,
+                "number_of_target_shifts": 414
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "completeness": 0.148,
+                "number_of_assigned_shifts": 50,
+                "number_of_target_shifts": 338
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "completeness": 0.193,
+                "number_of_assigned_shifts": 11,
+                "number_of_target_shifts": 57
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "completeness": 0.737,
+                "number_of_assigned_shifts": 14,
+                "number_of_target_shifts": 19
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "completeness": 0.317,
+                "number_of_assigned_shifts": 176,
+                "number_of_target_shifts": 556
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "completeness": 0.282,
+                "number_of_assigned_shifts": 120,
+                "number_of_target_shifts": 425
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "completeness": 0.38,
+                "number_of_assigned_shifts": 41,
+                "number_of_target_shifts": 108
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "completeness": 0.652,
+                "number_of_assigned_shifts": 15,
+                "number_of_target_shifts": 23
+              }
+            ],
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "completeness": 0.317,
+                "number_of_assigned_shifts": 176,
+                "number_of_target_shifts": 556
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "completeness": 0.282,
+                "number_of_assigned_shifts": 120,
+                "number_of_target_shifts": 425
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "completeness": 0.38,
+                "number_of_assigned_shifts": 41,
+                "number_of_target_shifts": 108
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "completeness": 0.652,
+                "number_of_assigned_shifts": 15,
+                "number_of_target_shifts": 23
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "completeness": 0.762,
+                "number_of_assigned_shifts": 77,
+                "number_of_target_shifts": 101
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "completeness": 0.812,
+                "number_of_assigned_shifts": 56,
+                "number_of_target_shifts": 69
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "completeness": 0.677,
+                "number_of_assigned_shifts": 21,
+                "number_of_target_shifts": 31
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 1
+              }
+            ]
+          },
+          "list_id": 1,
+          "number_of_mapped_to_model": 159,
+          "number_of_mapped_to_unmodel": 0,
+          "number_of_outliers": 0,
+          "number_of_parsed": 161,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 2,
+          "number_of_unparsed_with_error": 0,
+          "original_file_name": "bmr30718_3.str",
+          "rci": [
+            {
+              "bands": [],
+              "categories": [
+                "ALA 1",
+                "ALA 2",
+                "CYS 3",
+                "HIS 4",
+                "ASN 5",
+                "HIS 6",
+                "ALA 7",
+                "PRO 8",
+                "MET 10",
+                "PRO 11",
+                "PRO 12",
+                "TYR 14",
+                "TRP 15",
+                "GLU 16",
+                "GLY 17",
+                "GLU 18",
+                "CYS 19"
+              ],
+              "chain": "A",
+              "label": "RCI / S\u00b2",
+              "series": [
+                {
+                  "data": [
+                    0.102,
+                    0.083,
+                    0.05,
+                    0.04,
+                    0.042,
+                    0.051,
+                    0.06,
+                    0.055,
+                    0.044,
+                    0.059,
+                    0.109,
+                    0.146,
+                    0.133,
+                    0.136,
+                    0.157,
+                    0.162,
+                    0.169
+                  ],
+                  "name": "RCI"
+                },
+                {
+                  "data": [
+                    0.588,
+                    0.639,
+                    0.746,
+                    0.786,
+                    0.776,
+                    0.741,
+                    0.712,
+                    0.727,
+                    0.769,
+                    0.714,
+                    0.571,
+                    0.489,
+                    0.515,
+                    0.509,
+                    0.469,
+                    0.46,
+                    0.447
+                  ],
+                  "name": "S\u00b2"
+                }
+              ],
+              "sf": "assigned_chemical_shifts_1",
+              "threshold": null,
+              "ymax": 1,
+              "ymin": 0
+            },
+            {
+              "bands": [],
+              "categories": [
+                "ALA 1",
+                "ALA 2",
+                "CYS 3",
+                "HIS 4",
+                "ASN 5",
+                "HIS 6",
+                "ALA 7",
+                "PRO 8",
+                "MET 10",
+                "PRO 11",
+                "PRO 12",
+                "TYR 14",
+                "TRP 15",
+                "GLU 16",
+                "GLY 17",
+                "GLU 18",
+                "CYS 19"
+              ],
+              "chain": "A",
+              "label": "NMR RMSD (\u00c5)",
+              "series": [
+                {
+                  "data": [
+                    1.672,
+                    1.36,
+                    0.823,
+                    0.657,
+                    0.699,
+                    0.845,
+                    0.979,
+                    0.911,
+                    0.726,
+                    0.968,
+                    1.786,
+                    2.4,
+                    2.194,
+                    2.241,
+                    2.577,
+                    2.655,
+                    2.777
+                  ],
+                  "name": "NMR RMSD"
+                }
+              ],
+              "sf": "assigned_chemical_shifts_1",
+              "threshold": null,
+              "ymax": 3.0,
+              "ymin": 0
+            }
+          ],
+          "sf_framecode": "assigned_chemical_shifts_1"
+        }
+      ],
+      "chem_shift_summary": {
+        "completeness_in_full_length_region": 0.317,
+        "completeness_in_full_length_region_with_favorable_shift": 0.317,
+        "number_of_assigned_shifts_in_full_length_region": 176,
+        "number_of_favorable_assigned_shifts_in_full_length_region": 176,
+        "number_of_target_shifts_in_full_length_region": 556
+      },
+      "entity": [
+        {
+          "auth_chain_id": [
+            "A"
+          ],
+          "entity_id": 1,
+          "label": "entity_1",
+          "name": "PROCHLOROSIN 2.8",
+          "nstd_linkage": false,
+          "nstd_monomer": true,
+          "number_of_monomers": 19,
+          "paramagnetic": false,
+          "polymer_common_type": "protein",
+          "polymer_seq_one_letter_code": "AACHNHAP(DAL)MPP(DAL)YWEGEC",
+          "polymer_type": "polypeptide(L)",
+          "thiol_state": "all other bound",
+          "type": "polymer"
+        }
+      ],
+      "entry_authors": "S., 1., J., 2., W., 3., L., 4.",
+      "entry_id": "C_8000254",
+      "entry_title": "\n\nSolution NMR of Prochlorosin 2.8 produced by Prochlorococcus MIT 9313\n",
+      "file_name": "C_8000254_nmr-data.str",
+      "file_size": 95337,
+      "file_type": "nmr-star",
+      "md5_checksum": "c9860e6dae8947e30bb8f12ccb4a0b6a",
+      "model": {
+        "file_name": "C_8000254_model.cif",
+        "file_size": 43449,
+        "file_type": "pdbx",
+        "md5_checksum": "ee12bb5ee00701255f948760cbf552e1",
+        "struct_title": "SOLUTION NMR OF PROCHLOROSIN 2.8 PRODUCED BY PROCHLOROCOCCUS MIT 9313"
+      },
+      "processed_date": "2026-11-05",
+      "processed_site": "bmrb-extract.pdbj.org",
+      "restraint_summary": {
+        "all_dist_violations": [
+          {
+            "atom_key_1": "A:9:DAL:HB1",
+            "atom_key_2": "A:13:DAL:HB1",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB1",
+            "atom_key_2": "A:13:DAL:HB2",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB1",
+            "atom_key_2": "A:13:DAL:HB3",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB2",
+            "atom_key_2": "A:13:DAL:HB1",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB2",
+            "atom_key_2": "A:13:DAL:HB2",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB2",
+            "atom_key_2": "A:13:DAL:HB3",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB3",
+            "atom_key_2": "A:13:DAL:HB1",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB3",
+            "atom_key_2": "A:13:DAL:HB2",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:9:DAL:HB3",
+            "atom_key_2": "A:13:DAL:HB3",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,1)",
+            "violation": 2.74
+          },
+          {
+            "atom_key_1": "A:1:ALA:H1",
+            "atom_key_2": "A:4:HIS:HA",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "restraint_key": "(1,3)",
+            "violation": 0.45
+          }
+        ],
+        "average_number_of_dist_violations_per_model": [
+          {
+            "average_number_of_violations_per_model": null,
+            "bin_type": "0.1-0.2 (Small)",
+            "max_violation_in_bin": null
+          },
+          {
+            "average_number_of_violations_per_model": 1.0,
+            "bin_type": "0.2-0.5 (Medium)",
+            "max_violation_in_bin": 0.45
+          },
+          {
+            "average_number_of_violations_per_model": 1.0,
+            "bin_type": ">0.5 (Large)",
+            "max_violation_in_bin": 2.74
+          }
+        ],
+        "dist_violation_for_each_model": [
+          {
+            "ic_viol_count": 0,
+            "ir_viol_count": 0,
+            "lr_viol_count": 0,
+            "max_violation": 2.74,
+            "mean_violation": 1.6,
+            "median_violation": 1.6,
+            "min_violation": 0.45,
+            "model_id": 1,
+            "mr_viol_count": 2,
+            "sq_viol_count": 0,
+            "std_violation": 1.15,
+            "total_viol_count": 2
+          }
+        ],
+        "dist_violation_for_ensemble": [
+          {
+            "fraction_count": 1,
+            "fraction_percent": 100.0,
+            "ic_viol_count": 0,
+            "ir_viol_count": 0,
+            "lr_viol_count": 0,
+            "mr_viol_count": 2,
+            "sq_viol_count": 0,
+            "total_viol_count": 2
+          }
+        ],
+        "dist_violation_summary": [
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "intra-residue (|i - j| = 0)",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "ir; backbone-backbone",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "ir; backbone-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "ir; sidechain-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "sequential (|i - j| = 1)",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "sq; backbone-backbone",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "sq; backbone-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "sq; sidechain-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 50.0,
+            "consist_viol_count": 2,
+            "consist_viol_inline_percent": 66.7,
+            "restraint_count": 3,
+            "restraint_percent": 75.0,
+            "restraint_type": "medium_range (1 < |i - j| < 5)",
+            "viol_absol_percent": 50.0,
+            "viol_count": 2,
+            "viol_inline_percent": 66.7
+          },
+          {
+            "consist_viol_absol_percent": 25.0,
+            "consist_viol_count": 1,
+            "consist_viol_inline_percent": 100.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "mr; backbone-backbone",
+            "viol_absol_percent": 25.0,
+            "viol_count": 1,
+            "viol_inline_percent": 100.0
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "mr; backbone-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0
+          },
+          {
+            "consist_viol_absol_percent": 25.0,
+            "consist_viol_count": 1,
+            "consist_viol_inline_percent": 100.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "mr; sidechain-sidechain",
+            "viol_absol_percent": 25.0,
+            "viol_count": 1,
+            "viol_inline_percent": 100.0
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "long_range (|i - j| \u2265 5)",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "lr; backbone-backbone",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "lr; backbone-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "lr; sidechain-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "inter-chain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "ic; backbone-backbone",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "ic; backbone-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "ic; sidechain-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "hydrogen_bond",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "restraint_type": "disulfide_bond",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null
+          },
+          {
+            "consist_viol_absol_percent": 50.0,
+            "consist_viol_count": 2,
+            "consist_viol_inline_percent": 50.0,
+            "restraint_count": 4,
+            "restraint_percent": 100.0,
+            "restraint_type": "total",
+            "viol_absol_percent": 50.0,
+            "viol_count": 2,
+            "viol_inline_percent": 50.0
+          },
+          {
+            "consist_viol_absol_percent": 25.0,
+            "consist_viol_count": 1,
+            "consist_viol_inline_percent": 100.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "total; backbone-backbone",
+            "viol_absol_percent": 25.0,
+            "viol_count": 1,
+            "viol_inline_percent": 100.0
+          },
+          {
+            "consist_viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "restraint_count": 2,
+            "restraint_percent": 50.0,
+            "restraint_type": "total; backbone-sidechain",
+            "viol_absol_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0
+          },
+          {
+            "consist_viol_absol_percent": 25.0,
+            "consist_viol_count": 1,
+            "consist_viol_inline_percent": 100.0,
+            "restraint_count": 1,
+            "restraint_percent": 25.0,
+            "restraint_type": "total; sidechain-sidechain",
+            "viol_absol_percent": 25.0,
+            "viol_count": 1,
+            "viol_inline_percent": 100.0
+          }
+        ],
+        "disulfide_bond_restraints": 0,
+        "hydrogen_bond_restraints": 0,
+        "inter-chain": 0,
+        "intra-residue": 0,
+        "long_range": 1,
+        "medium_range": 3,
+        "number_of_long_range_restraints_per_residue": 0.1,
+        "number_of_restraints_per_residue": 0.2,
+        "number_of_unmapped_restraints": 0,
+        "sequential": 0,
+        "total_distance_restraints": 4
+      },
+      "software": [
+        {
+          "classification": "workflow that performs file conversion, integrity checks, and data validation",
+          "name": "wwpdb.utils.nmr.NmrDpUtility",
+          "version": "5.4.5"
+        },
+        {
+          "classification": "workflow that performs chemical shift and restraint validations",
+          "name": "wwpdb.utils.nmr.NmrVrptUtility",
+          "version": "v1.3.3"
+        },
+        {
+          "classification": "PDBx/mmCIF parser, domain recognition, and clustering analysis of the ensemble structure",
+          "name": "wwpdb.utils.io.CifReader",
+          "version": "1.2.1"
+        },
+        {
+          "classification": "random coil index (RCI) calculation",
+          "name": "wwpdb.utils.nmr.rci.RCI",
+          "version": "v_1n_10_6_12_A"
+        }
+      ],
+      "submission_date": "2020-01-24"
+    }
+  },
+  "nmr_preview": {
+    "alignments": [
+      {
+        "category": "Model sequence vs NMR sequence",
+        "rows": [
+          {
+            "chain": "Auth_asym_ID: A (model) \u2194 Entity_assembly_ID: 1 (NMR_DATA)",
+            "conflict": 0,
+            "coverage": 100.0,
+            "length": 19,
+            "matched": 19,
+            "mid": "|||||||||||||||||||",
+            "ref": "AACHNHAPXMPPXYWEGEC",
+            "ref_gauge": "--------10---------",
+            "test": "AACHNHAPXMPPXYWEGEC",
+            "test_gauge": "",
+            "unmapped": 0
+          }
+        ]
+      }
+    ],
+    "assembly": {
+      "cyclic_polymer": false,
+      "diamagnetic": true,
+      "disulfide_bond": false,
+      "disulfide_bonds": [],
+      "non_standard_residues": [
+        {
+          "chain": "A",
+          "comp_id": "DAL",
+          "exptl": "Coordinates",
+          "matched": true,
+          "name": "D-ALANINE",
+          "seq_id": 9
+        },
+        {
+          "chain": "A",
+          "comp_id": "DAL",
+          "exptl": "Coordinates",
+          "matched": true,
+          "name": "D-ALANINE",
+          "seq_id": 13
+        }
+      ],
+      "other_bond": true,
+      "other_bonds": [
+        {
+          "atom1": "1:3:CYS:SG",
+          "atom2": "1:9:DAL:CB",
+          "distance": 1.809,
+          "type": "covalent"
+        },
+        {
+          "atom1": "1:8:PRO:C",
+          "atom2": "1:9:DAL:N",
+          "distance": 1.332,
+          "type": "covalent"
+        },
+        {
+          "atom1": "1:9:DAL:C",
+          "atom2": "1:10:MET:N",
+          "distance": 1.328,
+          "type": "covalent"
+        },
+        {
+          "atom1": "1:12:PRO:C",
+          "atom2": "1:13:DAL:N",
+          "distance": 1.328,
+          "type": "covalent"
+        },
+        {
+          "atom1": "1:13:DAL:C",
+          "atom2": "1:14:TYR:N",
+          "distance": 1.325,
+          "type": "covalent"
+        },
+        {
+          "atom1": "1:13:DAL:CB",
+          "atom2": "1:19:CYS:SG",
+          "distance": 1.81,
+          "type": "covalent"
+        }
+      ]
+    },
+    "available": true,
+    "bookkeeping": {
+      "ROSETTA_distance_restraints_1": [
+        {
+          "label": "Number of parsed distance restraints",
+          "value": 4
+        },
+        {
+          "label": "Number of distance restraints mapped to model",
+          "value": 4
+        },
+        {
+          "label": "Number of distance restraints mapped with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of unparsed distance restraints with errors",
+          "value": 1
+        },
+        {
+          "label": "Number of parsed distance restraints with warnings",
+          "value": 0
+        }
+      ],
+      "assigned_chemical_shifts_1": [
+        {
+          "label": "Number of parsed shifts",
+          "value": 161
+        },
+        {
+          "label": "Number of shifts mapped to model",
+          "value": 159
+        },
+        {
+          "label": "Number of shifts mapped with errors",
+          "value": 2
+        },
+        {
+          "label": "Number of unparsed shifts with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of parsed shifts with warnings",
+          "value": 0
+        },
+        {
+          "label": "Number of shifts mapped with warnings",
+          "value": 0
+        },
+        {
+          "label": "Number of chemical shift outliers",
+          "value": 0
+        }
+      ]
+    },
+    "chem_shift_saveframes": [
+      {
+        "assignments": [
+          {
+            "count": 105,
+            "label": "\u00b9H"
+          },
+          {
+            "count": 41,
+            "label": "\u00b9\u00b3C"
+          },
+          {
+            "count": 15,
+            "label": "\u00b9\u2075N"
+          }
+        ],
+        "atom_name_mapping": [
+          {
+            "comp_id": "DAL",
+            "history": [
+              {
+                "atoms": "HB2, HB3",
+                "name": "HB2",
+                "unusual": false
+              }
+            ]
+          }
+        ],
+        "completeness": [
+          {
+            "categories": [
+              {
+                "groups": [
+                  {
+                    "assigned": 95,
+                    "group": "\u00b9H",
+                    "pct": 93.1,
+                    "target": 102
+                  },
+                  {
+                    "assigned": 41,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 51.9,
+                    "target": 79
+                  },
+                  {
+                    "assigned": 15,
+                    "group": "\u00b9\u2075N",
+                    "pct": 83.3,
+                    "target": 18
+                  }
+                ],
+                "label": "All atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 35,
+                    "group": "\u00b9H",
+                    "pct": 97.2,
+                    "target": 36
+                  },
+                  {
+                    "assigned": 11,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 28.9,
+                    "target": 38
+                  },
+                  {
+                    "assigned": 14,
+                    "group": "\u00b9\u2075N",
+                    "pct": 87.5,
+                    "target": 16
+                  }
+                ],
+                "label": "Backbone atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 60,
+                    "group": "\u00b9H",
+                    "pct": 90.9,
+                    "target": 66
+                  },
+                  {
+                    "assigned": 30,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 73.2,
+                    "target": 41
+                  },
+                  {
+                    "assigned": 1,
+                    "group": "\u00b9\u2075N",
+                    "pct": 50.0,
+                    "target": 2
+                  }
+                ],
+                "label": "Side chain atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 5,
+                    "group": "\u00b9H",
+                    "pct": 83.3,
+                    "target": 6
+                  },
+                  {
+                    "assigned": 3,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 50.0,
+                    "target": 6
+                  }
+                ],
+                "label": "Methyl group atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 14,
+                    "group": "\u00b9H",
+                    "pct": 100.0,
+                    "target": 14
+                  },
+                  {
+                    "assigned": 9,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 69.2,
+                    "target": 13
+                  },
+                  {
+                    "assigned": 1,
+                    "group": "\u00b9\u2075N",
+                    "pct": 100.0,
+                    "target": 1
+                  }
+                ],
+                "label": "Aromatic group atoms"
+              }
+            ],
+            "chain": "1",
+            "coverage_pct": 100.0,
+            "excluded_atom_id": [],
+            "excluded_comp_id": []
+          }
+        ],
+        "error_descriptions": [],
+        "histogram": [
+          {
+            "annotations": [],
+            "categories": [
+              "(-2.75, -3.0]",
+              "(-2.5, -2.75]",
+              "(-2.25, -2.5]",
+              "(-2.0, -2.25]",
+              "(-1.75, -2.0]",
+              "(-1.5, -1.75]",
+              "(-1.25, -1.5]",
+              "(-1.0, -1.25]",
+              "(-0.75, -1.0]",
+              "(-0.5, -0.75]",
+              "(-0.25, -0.5]",
+              "(0.0, -0.25]",
+              "(0.25, 0.0]",
+              "(0.5, 0.25]",
+              "(0.75, 0.5]",
+              "(1.0, 0.75]",
+              "(1.25, 1.0]",
+              "(1.5, 1.25]",
+              "(1.75, 1.5]",
+              "(2.0, 1.75]",
+              "(2.25, 2.0]",
+              "(2.5, 2.25]",
+              "(2.75, 2.5]",
+              "(3.0, 2.75]",
+              "(3.25, 3.0]"
+            ],
+            "label": "assigned_chemical_shifts_1",
+            "series": [
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  12,
+                  10,
+                  11,
+                  21,
+                  16,
+                  10,
+                  12,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  2
+                ],
+                "name": "\u00b9H"
+              },
+              {
+                "data": [
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  6,
+                  3,
+                  4,
+                  1,
+                  15,
+                  6,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "\u00b9\u00b3C"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3,
+                  1,
+                  4,
+                  3,
+                  1,
+                  0,
+                  1,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "\u00b9\u2075N"
+              }
+            ]
+          }
+        ],
+        "predictions": {
+          "cys_redox": [
+            {
+              "consistent": false,
+              "observed": "reduced",
+              "predicted": "oxidized",
+              "residue": "1:3:CYS",
+              "shifts": "CA 55.8, CB 35.95"
+            },
+            {
+              "consistent": false,
+              "observed": "reduced",
+              "predicted": "oxidized",
+              "residue": "1:19:CYS",
+              "shifts": "CB 37.36"
+            }
+          ],
+          "his_tautomer": [
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:4:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:6:HIS",
+              "shifts": ""
+            }
+          ],
+          "ilv_rotamer": [],
+          "pro_cis_trans": [
+            {
+              "consistent": false,
+              "observed": "trans",
+              "predicted": "cis 93.6%, trans 6.4%",
+              "residue": "1:8:PRO",
+              "shifts": "CG 24.79"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "cis 2.8%, trans 97.2%",
+              "residue": "1:11:PRO",
+              "shifts": "CB 31.07"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "trans",
+              "residue": "1:12:PRO",
+              "shifts": "CB 32.24, CG 27.93"
+            }
+          ]
+        },
+        "rci": [
+          {
+            "bands": [],
+            "categories": [
+              "ALA 1",
+              "ALA 2",
+              "CYS 3",
+              "HIS 4",
+              "ASN 5",
+              "HIS 6",
+              "ALA 7",
+              "PRO 8",
+              "MET 10",
+              "PRO 11",
+              "PRO 12",
+              "TYR 14",
+              "TRP 15",
+              "GLU 16",
+              "GLY 17",
+              "GLU 18",
+              "CYS 19"
+            ],
+            "chain": "1",
+            "label": "RCI / S\u00b2",
+            "series": [
+              {
+                "data": [
+                  0.102,
+                  0.083,
+                  0.05,
+                  0.04,
+                  0.042,
+                  0.051,
+                  0.06,
+                  0.055,
+                  0.044,
+                  0.059,
+                  0.109,
+                  0.146,
+                  0.133,
+                  0.136,
+                  0.157,
+                  0.162,
+                  0.169
+                ],
+                "name": "RCI"
+              },
+              {
+                "data": [
+                  0.588,
+                  0.639,
+                  0.746,
+                  0.786,
+                  0.776,
+                  0.741,
+                  0.712,
+                  0.727,
+                  0.769,
+                  0.714,
+                  0.571,
+                  0.489,
+                  0.515,
+                  0.509,
+                  0.469,
+                  0.46,
+                  0.447
+                ],
+                "name": "S\u00b2"
+              }
+            ],
+            "sf": "assigned_chemical_shifts_1",
+            "threshold": null,
+            "ymax": 1,
+            "ymin": 0
+          },
+          {
+            "bands": [],
+            "categories": [
+              "ALA 1",
+              "ALA 2",
+              "CYS 3",
+              "HIS 4",
+              "ASN 5",
+              "HIS 6",
+              "ALA 7",
+              "PRO 8",
+              "MET 10",
+              "PRO 11",
+              "PRO 12",
+              "TYR 14",
+              "TRP 15",
+              "GLU 16",
+              "GLY 17",
+              "GLU 18",
+              "CYS 19"
+            ],
+            "chain": "1",
+            "label": "NMR RMSD (\u00c5)",
+            "series": [
+              {
+                "data": [
+                  1.672,
+                  1.36,
+                  0.823,
+                  0.657,
+                  0.699,
+                  0.845,
+                  0.979,
+                  0.911,
+                  0.726,
+                  0.968,
+                  1.786,
+                  2.4,
+                  2.194,
+                  2.241,
+                  2.577,
+                  2.655,
+                  2.777
+                ],
+                "name": "NMR RMSD"
+              }
+            ],
+            "sf": "assigned_chemical_shifts_1",
+            "threshold": null,
+            "ymax": 3.0,
+            "ymin": 0
+          }
+        ],
+        "sequence_coverage": [
+          {
+            "chain": "1",
+            "coverage_pct": 100.0,
+            "length": 19,
+            "mid": "|||||||||||||||||||",
+            "ref": "AACHNHAPXMPPXYWEGEC",
+            "ref_gauge": "--------10---------",
+            "test": "AACHNHAPXMPPXYWEGEC"
+          }
+        ],
+        "sf_framecode": "assigned_chemical_shifts_1",
+        "status": "Warning",
+        "warning_descriptions": [
+          "conflicted_data: Chemical shift values in the same methyl group (_Atom_chem_shift.Val 2.909 vs 3.105) are inconsistent.",
+          "conflicted_data: Chemical shift values in the same methyl group (_Atom_chem_shift.Val 2.989 vs 3.072) are inconsistent.",
+          "hydrogen_not_instantiated: Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.\nAtom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file."
+        ]
+      }
+    ],
+    "dihed_restraint_saveframes": [],
+    "dist_restraint_saveframes": [
+      {
+        "asym_contact_maps": [],
+        "atom_name_mapping": [],
+        "constraint_lists": [
+          {
+            "html": "<ul><li>Total number of unique restraints: 4<ul><li>Medium range restraints (<em>1 &lt; | i - j | &lt; 5</em>) : 3<ul><li>Backbone-backbone: 1</li><li>Backbone-side chain: 1</li><li>Side chain-side chain: 1</li></ul></li><li>Long range restraints (<em>| i - j | \u2265 5)</em> : 1</li></ul></li></ul>",
+            "key": "number",
+            "title": "Number of unique restraints"
+          },
+          {
+            "html": "<ul><li>Weight of restraints: 1.0 (4)</li></ul>",
+            "key": "weight",
+            "title": "Weight of restraints"
+          },
+          {
+            "html": "<ul><li>Potential type of restraints: undefined (4)</li></ul>",
+            "key": "potential",
+            "title": "Potential type of restraints"
+          }
+        ],
+        "contact_maps": [
+          {
+            "bands": [],
+            "chain": "1",
+            "label": "ROSETTA_distance_restraints_1",
+            "max": 19,
+            "min": 1,
+            "series": [
+              {
+                "name": "Medium range (bb-bb)",
+                "points": [
+                  {
+                    "c1": "ALA",
+                    "c2": "HIS",
+                    "value": [
+                      1,
+                      4,
+                      1
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Medium range (bb-sc)",
+                "points": [
+                  {
+                    "c1": "TRP",
+                    "c2": "GLY",
+                    "value": [
+                      15,
+                      17,
+                      1
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Medium range (sc-sc)",
+                "points": [
+                  {
+                    "c1": "DAL",
+                    "c2": "DAL",
+                    "value": [
+                      9,
+                      13,
+                      1
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Long range",
+                "points": [
+                  {
+                    "c1": "CYS",
+                    "c2": "DAL",
+                    "value": [
+                      19,
+                      13,
+                      1
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "discrepancy": [],
+        "error_descriptions": [
+          "hydrogen_not_instantiated: [Hydrogen not instantiated] [Check the 2th row of distance restraints] A:13:DAL:HB3 is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "unparsed_data: Failed in data conversion of 1 distance restraints of '6VLJ.cst'."
+        ],
+        "exp_type": "NOE",
+        "histogram": [],
+        "per_residue": [
+          {
+            "bands": [],
+            "categories": [
+              "ALA 1",
+              "ALA 2",
+              "CYS 3",
+              "HIS 4",
+              "ASN 5",
+              "HIS 6",
+              "ALA 7",
+              "PRO 8",
+              "DAL 9",
+              "MET 10",
+              "PRO 11",
+              "PRO 12",
+              "DAL 13",
+              "TYR 14",
+              "TRP 15",
+              "GLU 16",
+              "GLY 17",
+              "GLU 18",
+              "CYS 19"
+            ],
+            "chain": "1",
+            "label": "ROSETTA_distance_restraints_1",
+            "series": [
+              {
+                "data": [
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "Medium range (bb-bb)"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "name": "Medium range (bb-sc)"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "Medium range (sc-sc)"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "name": "Long range"
+              }
+            ]
+          }
+        ],
+        "range": "2.0\u20132.0 \u00c5",
+        "sequence_coverage": [
+          {
+            "chain": "1",
+            "coverage_pct": 36.8,
+            "length": 19,
+            "mid": "|  |    |   | | | |",
+            "ref": "AACHNHAPXMPPXYWEGEC",
+            "ref_gauge": "--------10---------",
+            "test": "A..H....X...X.W.G.C"
+          }
+        ],
+        "sf_framecode": "ROSETTA_distance_restraints_1",
+        "status": "Error",
+        "warning_descriptions": [
+          "hydrogen_not_instantiated: Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "hydrogen_not_instantiated: Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "hydrogen_not_instantiated: Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "hydrogen_not_instantiated: Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "hydrogen_not_instantiated: Atom (1:9:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "hydrogen_not_instantiated: Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file.",
+          "hydrogen_not_instantiated: Atom (1:13:DAL:HB3) is not properly instantiated in the coordinates. Please re-upload the model file."
+        ]
+      }
+    ],
+    "ensemble_composition": null,
+    "inventory": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "file_name": "C_8000254_nmr-data.str",
+        "has_sets": true,
+        "rows": [
+          {
+            "coverage": "",
+            "coverage_low": false,
+            "coverage_missing": true,
+            "coverage_required": false,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": false,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "6",
+            "rows_zero": false,
+            "sf_framecode": "assembly",
+            "status": "OK",
+            "subtype": "Covalent bonds",
+            "subtype_unknown": false
+          },
+          {
+            "coverage": "100.0% (chain 1, length 19)",
+            "coverage_low": false,
+            "coverage_missing": false,
+            "coverage_required": true,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": true,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "161",
+            "rows_zero": false,
+            "sf_framecode": "assigned_chemical_shifts_1",
+            "status": "Warning",
+            "subtype": "Assigned chemical shifts",
+            "subtype_unknown": false
+          },
+          {
+            "coverage": "",
+            "coverage_low": false,
+            "coverage_missing": true,
+            "coverage_required": false,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": false,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "3",
+            "rows_zero": false,
+            "sf_framecode": "chem_shift_reference_1",
+            "status": "OK",
+            "subtype": "Chemical shift reference",
+            "subtype_unknown": false
+          },
+          {
+            "coverage": "36.8% (chain 1, length 19)",
+            "coverage_low": false,
+            "coverage_missing": false,
+            "coverage_required": true,
+            "exp_type": "NOE",
+            "exp_unknown": false,
+            "has_issue": true,
+            "is_error": true,
+            "list_id": 1,
+            "n_rows": "17 (4)",
+            "rows_zero": false,
+            "sf_framecode": "ROSETTA_distance_restraints_1",
+            "status": "Error",
+            "subtype": "Distance restraints",
+            "subtype_unknown": false
+          }
+        ]
+      }
+    ],
+    "rdc_restraint_saveframes": [],
+    "sources": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "name": "C_8000254_nmr-data.str",
+        "subtypes": [
+          "Covalent bonds",
+          "Molecular entities",
+          "Assigned chemical shifts",
+          "Chemical shift reference",
+          "Distance restraints"
+        ]
+      },
+      {
+        "content_name": "Coordinates",
+        "name": "C_8000254_model.cif",
+        "subtypes": [
+          "Covalent bonds",
+          "Coordinates"
+        ]
+      }
+    ],
+    "spectral_peak_saveframes": []
+  }
+}

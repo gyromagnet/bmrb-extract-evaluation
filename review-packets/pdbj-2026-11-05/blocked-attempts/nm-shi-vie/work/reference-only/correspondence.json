@@ -1,0 +1,8 @@
+{
+  "sequence_length": 135,
+  "pdb_candidates_checked": [
+    "cns_1.pdb",
+    "cns_2.pdb"
+  ],
+  "note": "Use only a candidate whose complete residue names and numbering agree"
+}

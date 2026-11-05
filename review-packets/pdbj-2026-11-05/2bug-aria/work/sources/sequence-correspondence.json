@@ -1,0 +1,14 @@
+{
+  "pdb": "2BUG",
+  "bmrb_file": "bmr6696_3.str",
+  "pdb_canonical_sequences": [
+    "MSGHHHHHHTDPPADGALKRAEELKTQANDYFKAKDYENAIKFYSQAIELNPSNAIYYGNRSLAYLRTECYGYALNDATR\nAIELDKKYIKGYYRRAASNMALGKFRAALRDYETVVKVKPHDKDAKMKYQECNKIVKQKA",
+    "XMEEVD"
+  ],
+  "bmrb_canonical_sequences": [
+    "MSGHHHHHHTDPPADGALKRAEELKTQANDYFKAKDYENAIKFYSQAIELNPSNAIYYGNRSLAYLRTECYGYALNDATRAIELDKKYIKGYYRRAASNMALGKFRAALRDYETVVKVKPHDKDAKMKYQECNKIVKQKA",
+    "XMEEVD"
+  ],
+  "exact_sequence_multiset_match": false,
+  "qualification": "Sequence agreement only; native numbering, topology and atom correspondence not independently qualified"
+}

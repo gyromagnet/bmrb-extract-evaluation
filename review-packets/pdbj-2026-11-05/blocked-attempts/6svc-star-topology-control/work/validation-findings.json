@@ -1,0 +1,5318 @@
+{
+  "captured_at": "2026-11-05T19:30:16.352815+00:00",
+  "conversion_id": 8000251,
+  "progress_summary": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Error",
+      "report_summary": "Found total 1 errors in NMR data<br /><ul><li>Missing mandatory content: Deposition of restraints used for the structure determination is mandatory. Please verify uploaded restraint file, &#x27;2_manual_structure.pdb&#x27;, is consistent with the coordinates and re-upload valid restraint file(s).</li></ul>Found total 14 warnings in NMR data<br /><ul><li>Total of 10 Anomalous chemical shift found.</li><li>Total of 4 Unusual/rare data found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "session": {
+    "conversion_id": 8000251,
+    "status": "failed",
+    "approved": false,
+    "expired": false,
+    "downloaded": false
+  },
+  "nmr_validation": {
+    "available": true,
+    "errors": [],
+    "status": "Warning",
+    "warnings": [
+      {
+        "color": "orange",
+        "corrected": false,
+        "count": 10,
+        "level": 4,
+        "rows": [
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:22:ASN:HB2 (-0.763 ppm, 11.69 sigma), which is outside of expected range (4.33 ~ 1.28 ppm, avg 2.802, std 0.305, min 0.18, max 4.47). Please check for folded/aliased signals.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;22, <b>Comp_ID:</b>&nbsp;ASN, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:22:ASN:HD21 (4.123 ppm, 6.76 sigma), which is outside of expected range (9.70 ~ 4.96 ppm, avg 7.328, std 0.474, min 2.06, max 9.767).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;22, <b>Comp_ID:</b>&nbsp;ASN, <b>Atom_ID:</b>&nbsp;HD21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:10:ARG:HB2 (0.084 ppm, 6.71 sigma), which is outside of expected range (3.07 ~ 0.52 ppm, avg 1.795, std 0.255, min -0.611, max 3.74).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;10, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:33:PRO:HG3 (-0.157 ppm, 6.61 sigma), which is outside of expected range (3.47 ~ 0.35 ppm, avg 1.906, std 0.312, min -0.88, max 4.418).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HG3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:33:PRO:HG2 (0.45 ppm, 4.91 sigma), which is outside of expected range (3.43 ~ 0.42 ppm, avg 1.927, std 0.301, min -0.78, max 4.418).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HG2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:33:PRO:HD2 (2.155 ppm, 4.35 sigma), which is outside of expected range (5.37 ~ 1.93 ppm, avg 3.651, std 0.344, min 0.306, max 5.357).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HD2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:28:SER:HA (6.063 ppm, 4.08 sigma), which is outside of expected range (6.42 ~ 2.51 ppm, avg 4.466, std 0.391, min 1.277, max 6.853).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;28, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:33:PRO:HB2 (0.778 ppm, 3.84 sigma), which is outside of expected range (3.77 ~ 0.38 ppm, avg 2.079, std 0.339, min -0.75, max 4.59).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:33:PRO:HB3 (0.724 ppm, 3.69 sigma), which is outside of expected range (3.74 ~ 0.27 ppm, avg 2.003, std 0.347, min -0.785, max 3.79).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HB3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": true,
+            "description": "Verify chemical shift value for 1:32:ARG:HA (2.707 ppm, 3.56 sigma), which is outside of expected range (6.50 ~ 2.07 ppm, avg 4.285, std 0.443, min 1.291, max 6.618).",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;32, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          }
+        ],
+        "title": "Anomalous chemical shift",
+        "type": "anomalous_chemical_shift"
+      },
+      {
+        "color": "lightyellow",
+        "corrected": false,
+        "count": 4,
+        "level": 1,
+        "rows": [
+          {
+            "active": false,
+            "description": "_Atom_chem_shift.Val 6.357 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": false,
+            "description": "_Atom_chem_shift.Val 6.133 is an unusual/rare assignment. Occurrence of HH22 in ARG is 0.8% in BMRB archive.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH22, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": false,
+            "description": "_Atom_chem_shift.Val 69.934 is an unusual/rare assignment. Occurrence of NH2 in ARG is 0.2% in BMRB archive.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NH2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          },
+          {
+            "active": false,
+            "description": "_Atom_chem_shift.Val 5.104 is an unusual/rare assignment. Occurrence of HG1 in THR is 1.8% in BMRB archive.",
+            "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;25, <b>Comp_ID:</b>&nbsp;THR, <b>Atom_ID:</b>&nbsp;HG1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+          }
+        ],
+        "title": "Unusual/rare data",
+        "type": "unusual/rare_data"
+      }
+    ]
+  },
+  "coordinate_validation": {
+    "available": false,
+    "metrics": []
+  },
+  "output_files": {
+    "files": [
+      {
+        "file_size": 89210,
+        "file_type": "nmr-star",
+        "name": "C_8000251_nmr-data.str"
+      },
+      {
+        "file_size": 147469,
+        "file_type": "json_report",
+        "name": "C_8000251_report.json"
+      }
+    ],
+    "nef_generating": false,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": true,
+    "report_timestamp": "2026-11-05 19:29:37",
+    "restraint_bookkeeping": {
+      "dihed_restraint": [],
+      "dist_restraint": [],
+      "rdc_restraint": [],
+      "spectral_peak": []
+    },
+    "statistics": {
+      "assembly": {
+        "entity_assembly": [
+          {
+            "auth_chain_id": "A",
+            "chain_id": "A",
+            "entity_assembly_id": 1,
+            "entity_assembly_name": "entity_1",
+            "entity_id": 1,
+            "entity_label": "entity_1",
+            "experimental_data_reported": true
+          }
+        ],
+        "name": "Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1 (E.C.5.2.1.8)",
+        "non_standard_bonds": false,
+        "number_of_components": 1,
+        "paramagnetic": false,
+        "thiol_state": "."
+      },
+      "chem_shift": [
+        {
+          "chemical_shift_outlier": [
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "details": null,
+              "expected_range": {
+                "max_value": 3.07,
+                "min_value": 0.52
+              },
+              "ins_code": null,
+              "value": 0.084,
+              "z_score": -6.71
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "details": null,
+              "expected_range": {
+                "max_value": 4.33,
+                "min_value": 1.28
+              },
+              "ins_code": null,
+              "value": -0.763,
+              "z_score": -11.69
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "details": null,
+              "expected_range": {
+                "max_value": 9.7,
+                "min_value": 4.96
+              },
+              "ins_code": null,
+              "value": 4.123,
+              "z_score": -6.76
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "details": null,
+              "expected_range": {
+                "max_value": 3.47,
+                "min_value": 0.35
+              },
+              "ins_code": null,
+              "value": -0.157,
+              "z_score": -6.61
+            }
+          ],
+          "chemical_shift_unmapped": [
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 1,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.098
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 1,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 57.441
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.355
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.825
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.759
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.684
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.996
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HE3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.996
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.454
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.454
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 33.51
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 29.416
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 42.187
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 2,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 24.657
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.696
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.466
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.791
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.386
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD11",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.74
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD12",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.74
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD13",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.74
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.043
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.043
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD23",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.043
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.866
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 53.207
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 41.996
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 26.598
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "CD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 24.031
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 27.428
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 3,
+              "comp_id": "LEU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 125.143
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.818
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.969
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.583
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.979
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.653
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.744
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.617
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 29.919
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 50.542
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 4,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 27.543
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.329
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.324
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.843
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.613
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.903
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.033
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.126
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 64.42
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 32.17
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 50.683
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 5,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 27.899
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 6,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.795
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 6,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.21
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 6,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.008
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 6,
+              "comp_id": "GLY",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 45.153
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 6,
+              "comp_id": "GLY",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 112.094
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.334
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 5.176
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.212
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.922
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.928
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 10.655
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.336
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HH2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.971
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HZ2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.411
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HZ3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.932
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 57.464
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 32.611
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 127.989
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 120.368
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CH2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 125.402
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 115.036
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 123.048
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.765
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "NE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 7,
+              "comp_id": "TRP",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 130.091
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 9.731
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.813
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.205
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.205
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.51
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.314
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 54.803
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 34.609
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 36.499
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 8,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 121.053
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 9.023
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.316
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.619
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.771
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.657
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.727
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.908
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HE3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.908
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.039
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.967
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 56.424
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 33.954
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 29.988
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 42.106
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 25.198
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 9,
+              "comp_id": "LYS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 126.271
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.937
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.431
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.084
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.307
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.885
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.62
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.972
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.37
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.216
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 54.684
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 34.791
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 43.808
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 28.074
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 10,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 128.367
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.228
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.96
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.821
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.821
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.379
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.278
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 34.645
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 31.838
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 11,
+              "comp_id": "MET",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.847
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.982
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.647
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.05
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.113
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 58.442
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 63.671
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 12,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 121.904
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 9.276
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.08
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.847
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.847
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.195
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HD3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.195
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.665
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.71
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 58.468
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 30.193
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 43.271
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 27.35
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 13,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 128.523
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.606
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.583
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.814
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.814
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.825
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.026
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 55.303
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 38.697
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 116.322
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "ND2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 14,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 114.156
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 15,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.509
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 15,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.829
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 15,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.966
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 15,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 58.357
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 15,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 65.094
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 16,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.019
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HA2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 16,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.029
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HA3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 16,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.93
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 16,
+              "comp_id": "GLY",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 46.198
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 16,
+              "comp_id": "GLY",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 111.905
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.652
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.557
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.944
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG11",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.752
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG12",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.752
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG13",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.752
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.03
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.03
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG23",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.03
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 62.703
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 32.954
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "CG1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 21.687
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "CG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 22.494
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 18,
+              "comp_id": "VAL",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 126.887
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.715
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.797
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.558
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.872
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.929
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.929
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.438
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.438
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 55.873
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 40.221
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 134.204
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.581
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 19,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 123.244
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 9.158
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 5.283
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.624
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.882
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.79
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.79
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.703
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.703
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 57.113
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 41.444
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 133.76
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.149
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 20,
+              "comp_id": "TYR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.336
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 9.357
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 5.648
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.918
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.531
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.918
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.918
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.997
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.997
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HZ",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.292
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 55.947
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 44.597
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 131.648
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 130.824
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 130.56
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 21,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 124.521
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.229
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.349
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": -0.763
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.953
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.123
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.6
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 50.69
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 38.016
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 129.608
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "ND2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 22,
+              "comp_id": "ASN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 110.126
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.156
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.114
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.115
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.367
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.13
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 57.447
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 29.082
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 120.564
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 23,
+              "comp_id": "HIS",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 120.552
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.368
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.804
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.959
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD11",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.692
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD12",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.692
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD13",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.692
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG12",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.912
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG13",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.208
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.734
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.734
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG23",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.734
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 63.543
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 37.323
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 12.28
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 28.031
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 17.111
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 24,
+              "comp_id": "ILE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 122.265
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.304
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.058
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.201
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 5.104
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.899
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.899
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG23",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.899
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 61.386
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 70.234
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 21.24
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 25,
+              "comp_id": "THR",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 108.15
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.12
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.392
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.221
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.221
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.221
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 52.342
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 20.99
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 27,
+              "comp_id": "ALA",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 122.285
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.395
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.063
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.87
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.777
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 57.193
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 66.775
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 28,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 112.605
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 9.381
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.849
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.527
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.173
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HE21",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.427
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HE22",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 6.754
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 54.987
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 31.949
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.286
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "NE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 29,
+              "comp_id": "GLN",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 113.492
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.993
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.787
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.928
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.399
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.612
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.612
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.232
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HE2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.232
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HZ",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.171
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 61.178
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 39.879
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CD1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 131.952
+            },
+            {
+              "ambig_code": 3,
+              "atom_id": "CE1",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 131.607
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 130.138
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 30,
+              "comp_id": "PHE",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 119.431
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.106
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.284
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.863
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.788
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.291
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.209
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 56.293
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 29.898
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 36.508
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 31,
+              "comp_id": "GLU",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 119.112
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.631
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.707
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.346
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.346
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 1.14
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.845
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 54.393
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 30.048
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 27.235
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 32,
+              "comp_id": "ARG",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 126.536
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.846
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.778
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.724
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.155
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HD3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 2.453
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 0.45
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HG3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.02,
+              "ins_code": null,
+              "value": -0.157
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 62.19
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 31.457
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 50.131
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "1",
+              "auth_seq_id": 33,
+              "comp_id": "PRO",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 25.752
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 8.243
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 4.254
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.754
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.674
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 57.99
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 64.589
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 34,
+              "comp_id": "SER",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 116.029
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "H",
+              "auth_chain_id": "1",
+              "auth_seq_id": 35,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 7.981
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HA2",
+              "auth_chain_id": "1",
+              "auth_seq_id": 35,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.734
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HA3",
+              "auth_chain_id": "1",
+              "auth_seq_id": 35,
+              "comp_id": "GLY",
+              "error": 0.02,
+              "ins_code": null,
+              "value": 3.707
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "1",
+              "auth_seq_id": 35,
+              "comp_id": "GLY",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 46.203
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "1",
+              "auth_seq_id": 35,
+              "comp_id": "GLY",
+              "error": 0.4,
+              "ins_code": null,
+              "value": 117.079
+            }
+          ],
+          "completeness_in_full_length_region": {
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 66
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 28
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 35
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 3
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "completeness": 0.013,
+                "number_of_assigned_shifts": 10,
+                "number_of_target_shifts": 770
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "completeness": 0.01,
+                "number_of_assigned_shifts": 6,
+                "number_of_target_shifts": 630
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "completeness": 0.019,
+                "number_of_assigned_shifts": 2,
+                "number_of_target_shifts": 105
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "completeness": 0.057,
+                "number_of_assigned_shifts": 2,
+                "number_of_target_shifts": 35
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "completeness": 0.023,
+                "number_of_assigned_shifts": 26,
+                "number_of_target_shifts": 1111
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "completeness": 0.02,
+                "number_of_assigned_shifts": 17,
+                "number_of_target_shifts": 839
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "completeness": 0.023,
+                "number_of_assigned_shifts": 5,
+                "number_of_target_shifts": 216
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "completeness": 0.071,
+                "number_of_assigned_shifts": 4,
+                "number_of_target_shifts": 56
+              }
+            ],
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "completeness": 0.023,
+                "number_of_assigned_shifts": 26,
+                "number_of_target_shifts": 1111
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "completeness": 0.02,
+                "number_of_assigned_shifts": 17,
+                "number_of_target_shifts": 839
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "completeness": 0.023,
+                "number_of_assigned_shifts": 5,
+                "number_of_target_shifts": 216
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "completeness": 0.071,
+                "number_of_assigned_shifts": 4,
+                "number_of_target_shifts": 56
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "completeness": 0.058,
+                "number_of_assigned_shifts": 16,
+                "number_of_target_shifts": 275
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "completeness": 0.061,
+                "number_of_assigned_shifts": 11,
+                "number_of_target_shifts": 181
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "completeness": 0.039,
+                "number_of_assigned_shifts": 3,
+                "number_of_target_shifts": 76
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "completeness": 0.111,
+                "number_of_assigned_shifts": 2,
+                "number_of_target_shifts": 18
+              }
+            ],
+            "completeness_of_stereomethyl_assignments": [
+              {
+                "atom_group": "stereomethyl_13c_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 2
+              }
+            ]
+          },
+          "histogram": [
+            {
+              "annotations": [
+                {
+                  "anomalous": true,
+                  "text": "1:28:SER:HA, 6.063 ppm, Z score 4.08",
+                  "x": 0.8350000000000009
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:32:ARG:HA, 2.707 ppm, Z score -3.56",
+                  "x": 16.5925
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:33:PRO:HB3, 0.724 ppm, Z score -3.69",
+                  "x": 16.860625
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:33:PRO:HB2, 0.778 ppm, Z score -3.84",
+                  "x": 17.169999999999998
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:33:PRO:HD2, 2.155 ppm, Z score -4.35",
+                  "x": 18.221874999999997
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:33:PRO:HG2, 0.45 ppm, Z score -4.91",
+                  "x": 19.376875
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:33:PRO:HG3, -0.157 ppm, Z score -6.61",
+                  "x": 22.883125
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:10:ARG:HB2, 0.084 ppm, Z score -6.71",
+                  "x": 23.089375
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:22:ASN:HD21, 4.123 ppm, Z score -6.76",
+                  "x": 23.1925
+                },
+                {
+                  "anomalous": true,
+                  "text": "1:22:ASN:HB2, -0.763 ppm, Z score -11.69",
+                  "x": 33.360625
+                }
+              ],
+              "categories": [
+                "(-11.5, -12.0]",
+                "(-11.0, -11.5]",
+                "(-10.5, -11.0]",
+                "(-10.0, -10.5]",
+                "(-9.5, -10.0]",
+                "(-9.0, -9.5]",
+                "(-8.5, -9.0]",
+                "(-8.0, -8.5]",
+                "(-7.5, -8.0]",
+                "(-7.0, -7.5]",
+                "(-6.5, -7.0]",
+                "(-6.0, -6.5]",
+                "(-5.5, -6.0]",
+                "(-5.0, -5.5]",
+                "(-4.5, -5.0]",
+                "(-4.0, -4.5]",
+                "(-3.5, -4.0]",
+                "(-3.0, -3.5]",
+                "(-2.5, -3.0]",
+                "(-2.0, -2.5]",
+                "(-1.5, -2.0]",
+                "(-1.0, -1.5]",
+                "(-0.5, -1.0]",
+                "(0.0, -0.5]",
+                "(0.5, 0.0]",
+                "(1.0, 0.5]",
+                "(1.5, 1.0]",
+                "(2.0, 1.5]",
+                "(2.5, 2.0]",
+                "(3.0, 2.5]",
+                "(3.5, 3.0]",
+                "(4.0, 3.5]",
+                "(4.5, 4.0]"
+              ],
+              "label": "assigned_chemical_shifts_1",
+              "series": [
+                {
+                  "data": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    3,
+                    0,
+                    0,
+                    0,
+                    1,
+                    1,
+                    3,
+                    1,
+                    1,
+                    2,
+                    11,
+                    16,
+                    33,
+                    41,
+                    62,
+                    26,
+                    19,
+                    6,
+                    2,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "name": "\u00b9H"
+                },
+                {
+                  "data": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    4,
+                    12,
+                    26,
+                    27,
+                    25,
+                    8,
+                    2,
+                    2,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "name": "\u00b9\u00b3C"
+                },
+                {
+                  "data": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    2,
+                    7,
+                    5,
+                    5,
+                    6,
+                    3,
+                    2,
+                    3,
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  "name": "\u00b9\u2075N"
+                }
+              ]
+            }
+          ],
+          "list_id": 1,
+          "number_of_mapped_to_model": 24,
+          "number_of_mapped_to_unmodel": 0,
+          "number_of_outliers": 4,
+          "number_of_parsed": 374,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 350,
+          "number_of_unparsed_with_error": 0,
+          "original_file_name": "bmr34432_3.str",
+          "rci": [
+            {
+              "bands": [],
+              "categories": [
+                "SER 1",
+                "SER 1",
+                "LYS 2",
+                "LYS 2",
+                "LEU 3",
+                "LEU 3",
+                "PRO 4",
+                "PRO 4",
+                "PRO 5",
+                "PRO 5",
+                "GLY 6",
+                "GLY 6",
+                "TRP 7",
+                "TRP 7",
+                "GLU 8",
+                "GLU 8",
+                "LYS 9",
+                "LYS 9",
+                "ARG 10",
+                "ARG 10",
+                "MET 11",
+                "MET 11",
+                "SER 12",
+                "SER 12",
+                "ARG 13",
+                "ARG 13",
+                "ASN 14",
+                "ASN 14",
+                "SER 15",
+                "SER 15",
+                "GLY 16",
+                "GLY 16",
+                "ARG 17",
+                "VAL 18",
+                "VAL 18",
+                "TYR 19",
+                "TYR 19",
+                "TYR 20",
+                "TYR 20",
+                "PHE 21",
+                "PHE 21",
+                "ASN 22",
+                "ASN 22",
+                "HIS 23",
+                "HIS 23",
+                "ILE 24",
+                "ILE 24",
+                "THR 25",
+                "THR 25",
+                "ASN 26",
+                "ALA 27",
+                "ALA 27",
+                "SER 28",
+                "SER 28",
+                "GLN 29",
+                "GLN 29",
+                "PHE 30",
+                "PHE 30",
+                "GLU 31",
+                "GLU 31",
+                "ARG 32",
+                "ARG 32",
+                "PRO 33",
+                "PRO 33",
+                "SER 34",
+                "SER 34",
+                "GLY 35",
+                "GLY 35"
+              ],
+              "chain": "1",
+              "label": "RCI / S\u00b2",
+              "series": [
+                {
+                  "data": [
+                    0.131,
+                    null,
+                    0.125,
+                    null,
+                    0.115,
+                    null,
+                    0.09,
+                    null,
+                    0.067,
+                    null,
+                    0.042,
+                    null,
+                    0.035,
+                    null,
+                    0.029,
+                    null,
+                    0.031,
+                    null,
+                    0.033,
+                    null,
+                    0.035,
+                    null,
+                    0.036,
+                    null,
+                    0.037,
+                    null,
+                    0.047,
+                    null,
+                    0.07,
+                    null,
+                    0.075,
+                    null,
+                    0.063,
+                    0.035,
+                    null,
+                    0.021,
+                    null,
+                    0.016,
+                    null,
+                    0.014,
+                    null,
+                    0.017,
+                    null,
+                    0.022,
+                    null,
+                    0.026,
+                    null,
+                    0.03,
+                    null,
+                    0.027,
+                    0.024,
+                    null,
+                    0.016,
+                    null,
+                    0.021,
+                    null,
+                    0.023,
+                    null,
+                    0.026,
+                    null,
+                    0.022,
+                    null,
+                    0.028,
+                    null,
+                    0.044,
+                    null,
+                    0.055,
+                    null
+                  ],
+                  "name": "RCI"
+                },
+                {
+                  "data": [
+                    0.52,
+                    null,
+                    0.533,
+                    null,
+                    0.555,
+                    null,
+                    0.62,
+                    null,
+                    0.686,
+                    null,
+                    0.777,
+                    null,
+                    0.808,
+                    null,
+                    0.836,
+                    null,
+                    0.826,
+                    null,
+                    0.817,
+                    null,
+                    0.806,
+                    null,
+                    0.801,
+                    null,
+                    0.797,
+                    null,
+                    0.758,
+                    null,
+                    0.679,
+                    null,
+                    0.662,
+                    null,
+                    0.7,
+                    0.808,
+                    null,
+                    0.874,
+                    null,
+                    0.903,
+                    null,
+                    0.912,
+                    null,
+                    0.894,
+                    null,
+                    0.869,
+                    null,
+                    0.851,
+                    null,
+                    0.83,
+                    null,
+                    0.846,
+                    0.86,
+                    null,
+                    0.898,
+                    null,
+                    0.871,
+                    null,
+                    0.863,
+                    null,
+                    0.85,
+                    null,
+                    0.869,
+                    null,
+                    0.841,
+                    null,
+                    0.771,
+                    null,
+                    0.728,
+                    null
+                  ],
+                  "name": "S\u00b2"
+                }
+              ],
+              "sf": "assigned_chemical_shifts_1",
+              "threshold": null,
+              "ymax": 1,
+              "ymin": 0
+            },
+            {
+              "bands": [],
+              "categories": [
+                "SER 1",
+                "SER 1",
+                "LYS 2",
+                "LYS 2",
+                "LEU 3",
+                "LEU 3",
+                "PRO 4",
+                "PRO 4",
+                "PRO 5",
+                "PRO 5",
+                "GLY 6",
+                "GLY 6",
+                "TRP 7",
+                "TRP 7",
+                "GLU 8",
+                "GLU 8",
+                "LYS 9",
+                "LYS 9",
+                "ARG 10",
+                "ARG 10",
+                "MET 11",
+                "MET 11",
+                "SER 12",
+                "SER 12",
+                "ARG 13",
+                "ARG 13",
+                "ASN 14",
+                "ASN 14",
+                "SER 15",
+                "SER 15",
+                "GLY 16",
+                "GLY 16",
+                "ARG 17",
+                "VAL 18",
+                "VAL 18",
+                "TYR 19",
+                "TYR 19",
+                "TYR 20",
+                "TYR 20",
+                "PHE 21",
+                "PHE 21",
+                "ASN 22",
+                "ASN 22",
+                "HIS 23",
+                "HIS 23",
+                "ILE 24",
+                "ILE 24",
+                "THR 25",
+                "THR 25",
+                "ASN 26",
+                "ALA 27",
+                "ALA 27",
+                "SER 28",
+                "SER 28",
+                "GLN 29",
+                "GLN 29",
+                "PHE 30",
+                "PHE 30",
+                "GLU 31",
+                "GLU 31",
+                "ARG 32",
+                "ARG 32",
+                "PRO 33",
+                "PRO 33",
+                "SER 34",
+                "SER 34",
+                "GLY 35",
+                "GLY 35"
+              ],
+              "chain": "1",
+              "label": "NMR RMSD (\u00c5)",
+              "series": [
+                {
+                  "data": [
+                    2.154,
+                    null,
+                    2.055,
+                    null,
+                    1.897,
+                    null,
+                    1.474,
+                    null,
+                    1.108,
+                    null,
+                    0.695,
+                    null,
+                    0.571,
+                    null,
+                    0.471,
+                    null,
+                    0.508,
+                    null,
+                    0.539,
+                    null,
+                    0.581,
+                    null,
+                    0.598,
+                    null,
+                    0.615,
+                    null,
+                    0.772,
+                    null,
+                    1.144,
+                    null,
+                    1.235,
+                    null,
+                    1.039,
+                    0.572,
+                    null,
+                    0.342,
+                    null,
+                    0.255,
+                    null,
+                    0.229,
+                    null,
+                    0.282,
+                    null,
+                    0.36,
+                    null,
+                    0.42,
+                    null,
+                    0.492,
+                    null,
+                    0.437,
+                    0.389,
+                    null,
+                    0.27,
+                    null,
+                    0.353,
+                    null,
+                    0.379,
+                    null,
+                    0.421,
+                    null,
+                    0.36,
+                    null,
+                    0.454,
+                    null,
+                    0.718,
+                    null,
+                    0.904,
+                    null
+                  ],
+                  "name": "NMR RMSD"
+                }
+              ],
+              "sf": "assigned_chemical_shifts_1",
+              "threshold": null,
+              "ymax": 3.0,
+              "ymin": 0
+            }
+          ],
+          "sf_framecode": "assigned_chemical_shifts_1"
+        }
+      ],
+      "chem_shift_summary": {
+        "completeness_in_full_length_region": 0.023,
+        "completeness_in_full_length_region_with_favorable_shift": 0.023,
+        "number_of_assigned_shifts_in_full_length_region": 26,
+        "number_of_favorable_assigned_shifts_in_full_length_region": 26,
+        "number_of_target_shifts_in_full_length_region": 1111
+      },
+      "entity": [
+        {
+          "auth_chain_id": [
+            "A"
+          ],
+          "entity_id": 1,
+          "label": "entity_1",
+          "mutation": "S18N, W34F",
+          "name": "entity_1",
+          "nstd_linkage": false,
+          "nstd_monomer": false,
+          "number_of_monomers": 35,
+          "paramagnetic": false,
+          "polymer_common_type": "protein",
+          "polymer_seq_one_letter_code": "SKLPPGWEKRMSRNSGRVYYFNHITNASQFERPSG",
+          "polymer_type": "polypeptide(L)",
+          "thiol_state": "not present",
+          "type": "polymer"
+        }
+      ],
+      "entry_authors": "D., 1., J., 2., M., 3., P., 4., B., 5., R., 6.",
+      "entry_id": "C_8000251",
+      "entry_title": "\n\nProtein allostery of the WW domain at atomic resolution: apo structure\n",
+      "file_name": "C_8000251_nmr-data.str",
+      "file_size": 89210,
+      "file_type": "nmr-star",
+      "md5_checksum": "9542c08bd78bb0495188476219d1a240",
+      "model": null,
+      "processed_date": "2026-11-05",
+      "processed_site": "bmrb-extract.pdbj.org",
+      "restraint_summary": null,
+      "software": [
+        {
+          "classification": "workflow that performs file conversion, integrity checks, and data validation",
+          "name": "wwpdb.utils.nmr.NmrDpUtility",
+          "version": "5.4.5"
+        },
+        {
+          "classification": "workflow that performs chemical shift and restraint validations",
+          "name": "wwpdb.utils.nmr.NmrVrptUtility",
+          "version": "v1.3.3"
+        },
+        {
+          "classification": "random coil index (RCI) calculation",
+          "name": "wwpdb.utils.nmr.rci.RCI",
+          "version": "v_1n_10_6_12_A"
+        }
+      ],
+      "submission_date": "2019-09-18"
+    }
+  },
+  "nmr_preview": {
+    "alignments": [],
+    "assembly": {
+      "cyclic_polymer": false,
+      "diamagnetic": true,
+      "disulfide_bond": false,
+      "disulfide_bonds": [],
+      "non_standard_residues": [],
+      "other_bond": false,
+      "other_bonds": []
+    },
+    "available": true,
+    "bookkeeping": {
+      "assigned_chemical_shifts_1": [
+        {
+          "label": "Number of parsed shifts",
+          "value": 374
+        },
+        {
+          "label": "Number of shifts mapped to assembly",
+          "value": 24
+        },
+        {
+          "label": "Number of shifts mapped with errors",
+          "value": 350
+        },
+        {
+          "label": "Number of unparsed shifts with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of parsed shifts with warnings",
+          "value": 0
+        },
+        {
+          "label": "Number of shifts mapped with warnings",
+          "value": 0
+        },
+        {
+          "label": "Number of chemical shift outliers",
+          "value": 4
+        }
+      ]
+    },
+    "chem_shift_saveframes": [
+      {
+        "assignments": [
+          {
+            "count": 230,
+            "label": "\u00b9H"
+          },
+          {
+            "count": 109,
+            "label": "\u00b9\u00b3C"
+          },
+          {
+            "count": 35,
+            "label": "\u00b9\u2075N"
+          }
+        ],
+        "atom_name_mapping": [],
+        "completeness": [
+          {
+            "categories": [
+              {
+                "groups": [
+                  {
+                    "assigned": 211,
+                    "group": "\u00b9H",
+                    "pct": 93.0,
+                    "target": 227
+                  },
+                  {
+                    "assigned": 109,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 67.7,
+                    "target": 161
+                  },
+                  {
+                    "assigned": 34,
+                    "group": "\u00b9\u2075N",
+                    "pct": 91.9,
+                    "target": 37
+                  }
+                ],
+                "label": "All atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 67,
+                    "group": "\u00b9H",
+                    "pct": 95.7,
+                    "target": 70
+                  },
+                  {
+                    "assigned": 32,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 45.7,
+                    "target": 70
+                  },
+                  {
+                    "assigned": 29,
+                    "group": "\u00b9\u2075N",
+                    "pct": 90.6,
+                    "target": 32
+                  }
+                ],
+                "label": "Backbone atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 144,
+                    "group": "\u00b9H",
+                    "pct": 91.7,
+                    "target": 157
+                  },
+                  {
+                    "assigned": 77,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 84.6,
+                    "target": 91
+                  },
+                  {
+                    "assigned": 5,
+                    "group": "\u00b9\u2075N",
+                    "pct": 100.0,
+                    "target": 5
+                  }
+                ],
+                "label": "Side chain atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 8,
+                    "group": "\u00b9H",
+                    "pct": 88.9,
+                    "target": 9
+                  },
+                  {
+                    "assigned": 8,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 88.9,
+                    "target": 9
+                  }
+                ],
+                "label": "Methyl group atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 25,
+                    "group": "\u00b9H",
+                    "pct": 96.2,
+                    "target": 26
+                  },
+                  {
+                    "assigned": 16,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 64.0,
+                    "target": 25
+                  },
+                  {
+                    "assigned": 1,
+                    "group": "\u00b9\u2075N",
+                    "pct": 100.0,
+                    "target": 1
+                  }
+                ],
+                "label": "Aromatic group atoms"
+              }
+            ],
+            "chain": "1",
+            "coverage_pct": 100.0,
+            "excluded_atom_id": [
+              {
+                "atom_id": "HH21",
+                "comp_id": "ARG",
+                "seq_id": 17,
+                "value": 6.357
+              },
+              {
+                "atom_id": "HH22",
+                "comp_id": "ARG",
+                "seq_id": 17,
+                "value": 6.133
+              },
+              {
+                "atom_id": "NH2",
+                "comp_id": "ARG",
+                "seq_id": 17,
+                "value": 69.934
+              },
+              {
+                "atom_id": "HG1",
+                "comp_id": "THR",
+                "seq_id": 25,
+                "value": 5.104
+              }
+            ],
+            "excluded_comp_id": []
+          }
+        ],
+        "error_descriptions": [],
+        "histogram": [
+          {
+            "annotations": [
+              {
+                "anomalous": true,
+                "text": "1:28:SER:HA, 6.063 ppm, Z score 4.08",
+                "x": 0.8350000000000009
+              },
+              {
+                "anomalous": true,
+                "text": "1:32:ARG:HA, 2.707 ppm, Z score -3.56",
+                "x": 16.5925
+              },
+              {
+                "anomalous": true,
+                "text": "1:33:PRO:HB3, 0.724 ppm, Z score -3.69",
+                "x": 16.860625
+              },
+              {
+                "anomalous": true,
+                "text": "1:33:PRO:HB2, 0.778 ppm, Z score -3.84",
+                "x": 17.169999999999998
+              },
+              {
+                "anomalous": true,
+                "text": "1:33:PRO:HD2, 2.155 ppm, Z score -4.35",
+                "x": 18.221874999999997
+              },
+              {
+                "anomalous": true,
+                "text": "1:33:PRO:HG2, 0.45 ppm, Z score -4.91",
+                "x": 19.376875
+              },
+              {
+                "anomalous": true,
+                "text": "1:33:PRO:HG3, -0.157 ppm, Z score -6.61",
+                "x": 22.883125
+              },
+              {
+                "anomalous": true,
+                "text": "1:10:ARG:HB2, 0.084 ppm, Z score -6.71",
+                "x": 23.089375
+              },
+              {
+                "anomalous": true,
+                "text": "1:22:ASN:HD21, 4.123 ppm, Z score -6.76",
+                "x": 23.1925
+              },
+              {
+                "anomalous": true,
+                "text": "1:22:ASN:HB2, -0.763 ppm, Z score -11.69",
+                "x": 33.360625
+              }
+            ],
+            "categories": [
+              "(-11.5, -12.0]",
+              "(-11.0, -11.5]",
+              "(-10.5, -11.0]",
+              "(-10.0, -10.5]",
+              "(-9.5, -10.0]",
+              "(-9.0, -9.5]",
+              "(-8.5, -9.0]",
+              "(-8.0, -8.5]",
+              "(-7.5, -8.0]",
+              "(-7.0, -7.5]",
+              "(-6.5, -7.0]",
+              "(-6.0, -6.5]",
+              "(-5.5, -6.0]",
+              "(-5.0, -5.5]",
+              "(-4.5, -5.0]",
+              "(-4.0, -4.5]",
+              "(-3.5, -4.0]",
+              "(-3.0, -3.5]",
+              "(-2.5, -3.0]",
+              "(-2.0, -2.5]",
+              "(-1.5, -2.0]",
+              "(-1.0, -1.5]",
+              "(-0.5, -1.0]",
+              "(0.0, -0.5]",
+              "(0.5, 0.0]",
+              "(1.0, 0.5]",
+              "(1.5, 1.0]",
+              "(2.0, 1.5]",
+              "(2.5, 2.0]",
+              "(3.0, 2.5]",
+              "(3.5, 3.0]",
+              "(4.0, 3.5]",
+              "(4.5, 4.0]"
+            ],
+            "label": "assigned_chemical_shifts_1",
+            "series": [
+              {
+                "data": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3,
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  3,
+                  1,
+                  1,
+                  2,
+                  11,
+                  16,
+                  33,
+                  41,
+                  62,
+                  26,
+                  19,
+                  6,
+                  2,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "name": "\u00b9H"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  4,
+                  12,
+                  26,
+                  27,
+                  25,
+                  8,
+                  2,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "\u00b9\u00b3C"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  7,
+                  5,
+                  5,
+                  6,
+                  3,
+                  2,
+                  3,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "\u00b9\u2075N"
+              }
+            ]
+          }
+        ],
+        "predictions": {
+          "cys_redox": [],
+          "his_tautomer": [
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "biprotonated 85.5%, tau-tautomer 11.6%, pi-tautomer 3.0%",
+              "residue": "1:23:HIS",
+              "shifts": "CD2 120.56"
+            }
+          ],
+          "ilv_rotamer": [
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "gauche+ 24.3%, trans 75.7%, gauche- 0.0%",
+              "residue": "1:3:LEU",
+              "shifts": "CD1 26.6, CD2 24.03"
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "gauche+ 32.6%, trans 51.4%, gauche- 16.0%",
+              "residue": "1:18:VAL",
+              "shifts": "CG1 21.69, CG2 22.49"
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "gauche+ 2.5%, trans 51.6%, gauche- 45.8%",
+              "residue": "1:24:ILE",
+              "shifts": "CD1 12.28"
+            }
+          ],
+          "pro_cis_trans": [
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "trans",
+              "residue": "1:4:PRO",
+              "shifts": "CB 29.92, CG 27.54"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "trans",
+              "residue": "1:5:PRO",
+              "shifts": "CB 32.17, CG 27.9"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "cis 0.1%, trans 99.9%",
+              "residue": "1:33:PRO",
+              "shifts": "CB 31.46, CG 25.75"
+            }
+          ]
+        },
+        "rci": [
+          {
+            "bands": [],
+            "categories": [
+              "SER 1",
+              "LYS 2",
+              "LEU 3",
+              "PRO 4",
+              "PRO 5",
+              "GLY 6",
+              "TRP 7",
+              "GLU 8",
+              "LYS 9",
+              "ARG 10",
+              "MET 11",
+              "SER 12",
+              "ARG 13",
+              "ASN 14",
+              "SER 15",
+              "GLY 16",
+              "ARG 17",
+              "VAL 18",
+              "TYR 19",
+              "TYR 20",
+              "PHE 21",
+              "ASN 22",
+              "HIS 23",
+              "ILE 24",
+              "THR 25",
+              "ASN 26",
+              "ALA 27",
+              "SER 28",
+              "GLN 29",
+              "PHE 30",
+              "GLU 31",
+              "ARG 32",
+              "PRO 33",
+              "SER 34",
+              "GLY 35"
+            ],
+            "chain": "1",
+            "label": "RCI / S\u00b2",
+            "series": [
+              {
+                "data": [
+                  0.127,
+                  0.12,
+                  0.106,
+                  0.086,
+                  0.067,
+                  0.043,
+                  0.035,
+                  0.029,
+                  0.031,
+                  0.033,
+                  0.035,
+                  0.036,
+                  0.038,
+                  0.047,
+                  0.074,
+                  0.084,
+                  0.075,
+                  0.042,
+                  0.024,
+                  0.016,
+                  0.014,
+                  0.017,
+                  0.022,
+                  0.025,
+                  0.027,
+                  0.023,
+                  0.021,
+                  0.016,
+                  0.021,
+                  0.023,
+                  0.026,
+                  0.022,
+                  0.028,
+                  0.038,
+                  0.047
+                ],
+                "name": "RCI"
+              },
+              {
+                "data": [
+                  0.528,
+                  0.545,
+                  0.578,
+                  0.63,
+                  0.687,
+                  0.773,
+                  0.806,
+                  0.835,
+                  0.825,
+                  0.817,
+                  0.806,
+                  0.801,
+                  0.796,
+                  0.758,
+                  0.665,
+                  0.636,
+                  0.661,
+                  0.776,
+                  0.857,
+                  0.903,
+                  0.912,
+                  0.894,
+                  0.869,
+                  0.855,
+                  0.846,
+                  0.862,
+                  0.872,
+                  0.898,
+                  0.871,
+                  0.863,
+                  0.85,
+                  0.868,
+                  0.84,
+                  0.794,
+                  0.76
+                ],
+                "name": "S\u00b2"
+              }
+            ],
+            "sf": "assigned_chemical_shifts_1",
+            "threshold": null,
+            "ymax": 1,
+            "ymin": 0
+          },
+          {
+            "bands": [],
+            "categories": [
+              "SER 1",
+              "LYS 2",
+              "LEU 3",
+              "PRO 4",
+              "PRO 5",
+              "GLY 6",
+              "TRP 7",
+              "GLU 8",
+              "LYS 9",
+              "ARG 10",
+              "MET 11",
+              "SER 12",
+              "ARG 13",
+              "ASN 14",
+              "SER 15",
+              "GLY 16",
+              "ARG 17",
+              "VAL 18",
+              "TYR 19",
+              "TYR 20",
+              "PHE 21",
+              "ASN 22",
+              "HIS 23",
+              "ILE 24",
+              "THR 25",
+              "ASN 26",
+              "ALA 27",
+              "SER 28",
+              "GLN 29",
+              "PHE 30",
+              "GLU 31",
+              "ARG 32",
+              "PRO 33",
+              "SER 34",
+              "GLY 35"
+            ],
+            "chain": "1",
+            "label": "NMR RMSD (\u00c5)",
+            "series": [
+              {
+                "data": [
+                  2.092,
+                  1.967,
+                  1.738,
+                  1.415,
+                  1.101,
+                  0.708,
+                  0.579,
+                  0.475,
+                  0.508,
+                  0.54,
+                  0.581,
+                  0.597,
+                  0.619,
+                  0.774,
+                  1.22,
+                  1.377,
+                  1.239,
+                  0.697,
+                  0.398,
+                  0.255,
+                  0.229,
+                  0.282,
+                  0.36,
+                  0.405,
+                  0.437,
+                  0.383,
+                  0.351,
+                  0.271,
+                  0.353,
+                  0.379,
+                  0.422,
+                  0.362,
+                  0.458,
+                  0.626,
+                  0.765
+                ],
+                "name": "NMR RMSD"
+              }
+            ],
+            "sf": "assigned_chemical_shifts_1",
+            "threshold": null,
+            "ymax": 3.0,
+            "ymin": 0
+          }
+        ],
+        "sequence_coverage": [
+          {
+            "chain": "1",
+            "coverage_pct": 100.0,
+            "length": 35,
+            "mid": "|||||||||||||||||||||||||||||||||||",
+            "ref": "SKLPPGWEKRMSRNSGRVYYFNHITNASQFERPSG",
+            "ref_gauge": "--------10--------20--------30-----",
+            "test": "SKLPPGWEKRMSRNSGRVYYFNHITNASQFERPSG"
+          }
+        ],
+        "sf_framecode": "assigned_chemical_shifts_1",
+        "status": "Warning",
+        "warning_descriptions": [
+          "anomalous_data: _Atom_chem_shift.Val 0.084 (1:10:ARG:HB2) must be verified (avg 1.795, std 0.255, min -0.611, max 3.74, Z_score -6.71).",
+          "anomalous_data: _Atom_chem_shift.Val -0.763 (1:22:ASN:HB2) is not within expected range (avg 2.802, std 0.305, min 0.18, max 4.47, Z_score -11.69). Please check for folded/aliased signals.",
+          "anomalous_data: _Atom_chem_shift.Val 4.123 (1:22:ASN:HD21) must be verified (avg 7.328, std 0.474, min 2.06, max 9.767, Z_score -6.76).",
+          "anomalous_data: _Atom_chem_shift.Val 6.063 (1:28:SER:HA) must be verified (avg 4.466, std 0.391, min 1.277, max 6.853, Z_score 4.08).",
+          "anomalous_data: _Atom_chem_shift.Val 2.707 (1:32:ARG:HA) must be verified (avg 4.285, std 0.443, min 1.291, max 6.618, Z_score -3.56).",
+          "anomalous_data: _Atom_chem_shift.Val 0.778 (1:33:PRO:HB2) must be verified (avg 2.079, std 0.339, min -0.75, max 4.59, Z_score -3.84).",
+          "anomalous_data: _Atom_chem_shift.Val 0.724 (1:33:PRO:HB3) must be verified (avg 2.003, std 0.347, min -0.785, max 3.79, Z_score -3.69).",
+          "anomalous_data: _Atom_chem_shift.Val 2.155 (1:33:PRO:HD2) must be verified (avg 3.651, std 0.344, min 0.306, max 5.357, Z_score -4.35).",
+          "anomalous_data: _Atom_chem_shift.Val 0.45 (1:33:PRO:HG2) must be verified (avg 1.927, std 0.301, min -0.78, max 4.418, Z_score -4.91).",
+          "anomalous_data: _Atom_chem_shift.Val -0.157 (1:33:PRO:HG3) must be verified (avg 1.906, std 0.312, min -0.88, max 4.418, Z_score -6.61).",
+          "unusual/rare_data: _Atom_chem_shift.Val 6.357 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+          "unusual/rare_data: _Atom_chem_shift.Val 6.133 is an unusual/rare assignment. Occurrence of HH22 in ARG is 0.8% in BMRB archive.",
+          "unusual/rare_data: _Atom_chem_shift.Val 69.934 is an unusual/rare assignment. Occurrence of NH2 in ARG is 0.2% in BMRB archive.",
+          "unusual/rare_data: _Atom_chem_shift.Val 5.104 is an unusual/rare assignment. Occurrence of HG1 in THR is 1.8% in BMRB archive."
+        ]
+      }
+    ],
+    "dihed_restraint_saveframes": [],
+    "dist_restraint_saveframes": [],
+    "ensemble_composition": null,
+    "inventory": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "file_name": "C_8000251_nmr-data.str",
+        "has_sets": false,
+        "rows": [
+          {
+            "coverage": "100.0% (chain 1, length 35)",
+            "coverage_low": false,
+            "coverage_missing": false,
+            "coverage_required": true,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": true,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "374",
+            "rows_zero": false,
+            "sf_framecode": "assigned_chemical_shifts_1",
+            "status": "Warning",
+            "subtype": "Assigned chemical shifts",
+            "subtype_unknown": false
+          },
+          {
+            "coverage": "",
+            "coverage_low": false,
+            "coverage_missing": true,
+            "coverage_required": false,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": false,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "3",
+            "rows_zero": false,
+            "sf_framecode": "chem_shift_reference_1",
+            "status": "OK",
+            "subtype": "Chemical shift reference",
+            "subtype_unknown": false
+          }
+        ]
+      }
+    ],
+    "rdc_restraint_saveframes": [],
+    "sources": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "name": "C_8000251_nmr-data.str",
+        "subtypes": [
+          "Molecular entities",
+          "Assigned chemical shifts",
+          "Chemical shift reference"
+        ]
+      }
+    ],
+    "spectral_peak_saveframes": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case": "ubiquitin-dynamo-with-star",
+  "parent_case": "ubiquitin-dynamo",
+  "target_depsys": "onedep",
+  "state": "diagnostic_variant",
+  "service_status": "downloaded",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "1D3Z.cif",
+      "purpose": "coordinates",
+      "file_type": "co-cif",
+      "source_path": "analysis/pdbj-healing-20261105/sources/1D3Z.cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+      "size": 1116383
+    },
+    {
+      "name": "bmr5387_3.str",
+      "purpose": "chemical_shifts",
+      "file_type": "nm-shi",
+      "source_path": "analysis/pdbj-healing-20261105/sources/bmr5387_3.str",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+      "size": 194606
+    },
+    {
+      "name": "noes.tab",
+      "purpose": "restraints",
+      "file_type": "nm-res-dyn",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/ubiquitin-dynamo/inputs/noes.tab",
+      "sha256": "991225abe66f29f991997714f31baab21f71df32ed87e85cf8f5e0f96b484458",
+      "size": 886999
+    }
+  ],
+  "scope": "Isolates native experimental DYNAMO NOEs using deposited 1D3Z coordinates and BMRB 5387 shifts. All 998 shift atoms and the 76-residue sequence match exactly. Restraint residue identities match, and 5180 of 23034 restraint atom references need nomenclature reconciliation. The restraint bytes are unchanged.",
+  "public_sources": {
+    "1D3Z.cif": "https://files.rcsb.org/download/1D3Z.cif",
+    "bmr5387_3.str": "https://bmrb.io/rest/bmrb/5387/nmr-star3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "case": "gromacs-expanded-topology",
+  "parent_case": "gromacs-distance-control",
+  "target_depsys": "onedep",
+  "state": "diagnostic_variant",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "conf.pdb",
+      "purpose": "coordinates",
+      "file_type": "co-pdb",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/gromacs-distance-control/inputs/conf.pdb",
+      "sha256": "86528cf828ac248ae97fb33b50f0b7a93385735792f836049173c8b547654749",
+      "size": 13787
+    },
+    {
+      "name": "distance-restraints.itp",
+      "purpose": "restraints",
+      "file_type": "nm-res-gro",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/gromacs-distance-control/inputs/distance-restraints.itp",
+      "sha256": "23a0b6493f29403f44642e2dc4991817610604cd0f649b20ddb056b22b15d323",
+      "size": 393
+    },
+    {
+      "name": "topol-expanded.top",
+      "purpose": "topology",
+      "file_type": "nm-aux-gro",
+      "source_path": "analysis/pdbj-healing-20261105/sources/topol-expanded.top",
+      "sha256": "4acce3e467f8ac4df68ea7f64762caf63f6d7970bf253cae41f40ea90829b29b",
+      "size": 90874
+    }
+  ],
+  "scope": "Same developer control with an expanded topology using ParmEd preprocessor and no user defines, consistent with the producer MDP. Reloaded original and expanded versions have identical ordered residue and atom names, atom types, charges, and masses for 168 atoms. The restraints are random.",
+  "public_sources": {}
+}

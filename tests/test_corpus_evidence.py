@@ -64,7 +64,8 @@ def test_bundle_difference_blocks_validation_equivalence() -> None:
         for name in corpus_evidence.INSTANCES
     }
     comparisons = corpus_evidence.compare_observations(observations)
-    assert len(comparisons) == 6
+    count = len(corpus_evidence.INSTANCES)
+    assert len(comparisons) == count * (count - 1) // 2
     unequal = next(row for row in comparisons if row["instances"] == ["pdbj_hosted", "bmrb_hosted"])
     assert unequal["input_bundle"]["status"] == "different"
     assert unequal["validation"]["status"] == "not_comparable"

@@ -1,0 +1,35 @@
+{
+  "pdb": "6SVC",
+  "files": [
+    {
+      "name": "6SVC.cif",
+      "url": "https://files.rcsb.org/download/6SVC.cif",
+      "size": 2040680,
+      "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+      "retrieved_at": "2026-11-05T17:29:46.239185+00:00"
+    },
+    {
+      "name": "6svc.mr.gz",
+      "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/sv/6svc.mr.gz",
+      "size": 207351,
+      "sha256": "504b3b0d49add491856cd151238f38a2b22206022a91c7b5e38a843429304217",
+      "retrieved_at": "2026-11-05T17:29:46.998056+00:00"
+    },
+    {
+      "name": "6svc.mr",
+      "derived_from": "6svc.mr.gz",
+      "transformation": "gzip decompression only",
+      "size": 962901,
+      "sha256": "b7d0972767a959e057aa3e9a610fb233234be76649726c93cb744618d1b574ba"
+    },
+    {
+      "name": "bmr34432_3.str",
+      "url": "https://bmrb.io/rest/bmrb/34432/nmr-star3",
+      "size": 86280,
+      "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
+      "retrieved_at": "2026-11-05T17:29:47.068703+00:00"
+    }
+  ],
+  "errors": [],
+  "scientific_verdict": "not_reviewed"
+}

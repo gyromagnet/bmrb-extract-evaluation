@@ -1,0 +1,136 @@
+{
+  "case_id": "6r28-unified",
+  "title": "6R28 — original coordinates and unified NMR-STAR",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "target": "onedep",
+  "conversion_id": 8000223,
+  "attempt_id": "5c4853fd-6b1d-475a-840a-4cdf78f40a02",
+  "observed_at": "2026-11-05T16:55:43.151652+00:00",
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T16:54:51.153927+00:00",
+    "status": "reported"
+  },
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "6R28.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee",
+        "size": 854725
+      },
+      {
+        "file_type": "nm-uni-str",
+        "name": "6R28_nmr-data.str",
+        "purpose": "nmr_star",
+        "role": "nmr_star",
+        "sha256": "43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795",
+        "size": 109044
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "provenance": [
+    {
+      "name": "6R28.cif",
+      "url": "https://raw.githubusercontent.com/wwPDB/backbone-extension/5fa917028d5c2a8e4ac563e1826961fcaf8f1a13/examples/6R28/6R28.cif",
+      "sha256": "982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee",
+      "size": 854725
+    },
+    {
+      "name": "6R28_cs.str",
+      "url": "https://raw.githubusercontent.com/wwPDB/backbone-extension/5fa917028d5c2a8e4ac563e1826961fcaf8f1a13/examples/6R28/6R28_cs.str",
+      "sha256": "71acc1f0ba77b9c6b171c569067c16062ba2fd189c066365b6ce465370d44f18",
+      "size": 12039
+    },
+    {
+      "name": "6R28.mr",
+      "url": "https://raw.githubusercontent.com/wwPDB/backbone-extension/5fa917028d5c2a8e4ac563e1826961fcaf8f1a13/examples/6R28/6R28.mr",
+      "sha256": "da65fe25dd91980c47655b58192baa76e0d54cb5f2bd99fabd03efef7c24883d",
+      "size": 459849
+    },
+    {
+      "name": "6R28_nmr-data.str",
+      "url": "https://raw.githubusercontent.com/wwPDB/backbone-extension/5fa917028d5c2a8e4ac563e1826961fcaf8f1a13/examples/6R28/6R28_nmr-data.str",
+      "sha256": "43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795",
+      "size": 109044
+    }
+  ],
+  "source_notes": "Original public wwPDB backbone-extension example files. The standalone shifts and MR archive are reference material only; only the CIF and unified STAR were uploaded. No controlled replacement shifts or synthetic reference models were used.",
+  "retrieval": {
+    "purpose": "manual scientific review; warnings acknowledged with explicit operator authorization",
+    "scientific_verdict": "not_reviewed",
+    "session_after": {
+      "conversion_id": 8000223,
+      "status": "completed",
+      "approved": true,
+      "downloaded": true
+    },
+    "artifacts": {
+      "status": "downloaded",
+      "files": [
+        {
+          "path": "C_8000223_model.cif",
+          "sha256": "24a30b657c30eb60f53a124d68f34d2a4a85fa7006c05cdd955faf0fe31cc1d3",
+          "size": 855213
+        },
+        {
+          "path": "C_8000223_nmr-data.str",
+          "sha256": "cc718ed6a110658b05ffd99199de84972cfa9c4d635d3c09ad9bc8c0efbeab1f",
+          "size": 175554
+        },
+        {
+          "path": "C_8000223_nmr-data.nef",
+          "sha256": "0752ec643783a8bbe1010d60c0ff2bfc0e132cce9ec95164cc8b83d0c945501c",
+          "size": 61010
+        },
+        {
+          "path": "C_8000223_report.pdf",
+          "sha256": "451675e4a0cd29b2b975c061e93826c9f8d259c4ab798b188dfe2e9e6368c384",
+          "size": 285725
+        },
+        {
+          "path": "C_8000223_report.json",
+          "sha256": "bc9173b97b2a39824047a8131c641b0fa22ad81f59e4d54be6f97e35a55c4ce0",
+          "size": 819272
+        }
+      ],
+      "archive": {
+        "path": "download.zip",
+        "sha256": "0b69e91ca633f224ef085b9e2b15fd270db37636e06967f77e65f69b141071cb",
+        "size": 450632
+      }
+    }
+  },
+  "execution_status": "completed",
+  "validation_status": "warning",
+  "scientific_verdict": "not_reviewed",
+  "tasks": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Warning",
+      "report_summary": "Found total 30 warnings in NMR data<br /><ul><li>Total of 12 Missing data found.</li><li>Total of 1 Enum mismatch found.</li><li>Total of 2 Unusual data found.</li><li>Total of 15 Hydrogen not instantiated found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "created_on": "2026-11-05",
+  "cases": [
+    {
+      "case": "2l9r-hbond-subset",
+      "title": "2L9R / BMRB 17484 \u2014 real-data hydrogen-bond subset",
+      "conversion_id": 8000225,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "scientific_verdict": "not_reviewed"
+    },
+    {
+      "case": "6r28-unified",
+      "title": "6R28 \u2014 original coordinates and unified NMR-STAR",
+      "conversion_id": 8000223,
+      "input_count": 2,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "scientific_verdict": "not_reviewed"
+    },
+    {
+      "case": "2mtx-biosym",
+      "title": "2MTX / BMRB 25190 \u2014 coordinates, shifts, and BIOSYM restraints",
+      "conversion_id": 8000224,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "scientific_verdict": "not_reviewed"
+    },
+    {
+      "case": "1pqx-nef",
+      "conversion_id": 8000226,
+      "input_count": 2,
+      "output_count": 3,
+      "initial_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "Official NEF/PDB corpus pair for PDB 1PQX. Source format is NEF 1.1, produced by PDBStat. This is a conversion-failure example: 954 shift rows, 1544 distance-restraint rows and 178 dihedral-restraint rows in the input are absent from the downloaded .str, which contains only a 91-residue NEF sequence loop. Do not treat completed/Warning as scientific preservation."
+    },
+    {
+      "case": "7uv4-nmrview",
+      "conversion_id": 8000230,
+      "input_count": 4,
+      "output_count": 5,
+      "initial_validation": "ok",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "Matched 7UV4/BMRB 31016 experimental set. NMRVIEW table decoded from spectral_peak_list_1.Text_data; NOE restraints copied exactly from archive lines 167-270. Reciprocal accessions and the exact 60-residue sequence agree. The complete STAR shift input also retains embedded peak tables, including this one: review re-merging/duplication as well as peak preservation. Initial progress OK conflicts with later detailed warnings; both are retained."
+    },
+    {
+      "case": "7uv4-ponderosa",
+      "conversion_id": 8000231,
+      "input_count": 4,
+      "output_count": 5,
+      "initial_validation": "ok",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "Matched 7UV4/BMRB 31016 experimental set. PONDEROSA table decoded from spectral_peak_list_8.Text_data; NOE restraints copied exactly from archive lines 167-270. Reciprocal accessions and the exact 60-residue sequence agree. The complete STAR shift input also retains embedded peak tables, including this one: review re-merging/duplication as well as peak preservation. Initial progress OK conflicts with later detailed warnings; both are retained."
+    },
+    {
+      "case": "6svc-sparky-save",
+      "title": "6svc-sparky-save",
+      "conversion_id": 8000233,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "position_only_derivative"
+    },
+    {
+      "case": "6qbz-dangle",
+      "title": "6qbz-dangle",
+      "conversion_id": 8000232,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "failure_example"
+    },
+    {
+      "case": "2bug-aria",
+      "title": "2bug-aria",
+      "conversion_id": 8000240,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "context_unverified"
+    },
+    {
+      "case": "2n7h-aria-xml",
+      "title": "2n7h-aria-xml",
+      "conversion_id": 8000241,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "context_unverified"
+    },
+    {
+      "case": "6bjf-cyana-noa",
+      "title": "6bjf-cyana-noa",
+      "conversion_id": 8000243,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "6svc-xeasy-peaks",
+      "title": "6svc-xeasy-peaks",
+      "conversion_id": 8000245,
+      "input_count": 5,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "5niq-sybyl-exact-atom-subset",
+      "title": "5niq-sybyl-exact-atom-subset",
+      "conversion_id": 8000257,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "diagnostic_variant"
+    },
+    {
+      "case": "6svc-sparky-volumes",
+      "title": "6svc-sparky-volumes",
+      "conversion_id": 8000252,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "diagnostic_variant"
+    },
+    {
+      "case": "ubiquitin-dynamo-with-star",
+      "title": "ubiquitin-dynamo-with-star",
+      "conversion_id": 8000258,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "diagnostic_variant"
+    },
+    {
+      "case": "6nom-aria-spectrum-derivative",
+      "title": "6nom-aria-spectrum-derivative",
+      "conversion_id": 8000263,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "6nom-native-ccpn",
+      "title": "6nom-native-ccpn",
+      "conversion_id": 8000262,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "6nom-study-amber",
+      "title": "6nom-study-amber",
+      "conversion_id": 8000266,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "6nom-study-gromacs-atom-map",
+      "title": "6nom-study-gromacs-atom-map",
+      "conversion_id": 8000274,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "6nom-study-pdb-topology",
+      "title": "6nom-study-pdb-topology",
+      "conversion_id": 8000268,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "6nom-study-rosetta",
+      "title": "6nom-study-rosetta",
+      "conversion_id": 8000269,
+      "input_count": 3,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "8ep5-native-bare-peaks",
+      "title": "8ep5-native-bare-peaks",
+      "conversion_id": 8000272,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Warning",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    },
+    {
+      "case": "8sg2-native-nmrpipe-peaks",
+      "title": "8sg2-native-nmrpipe-peaks",
+      "conversion_id": 8000273,
+      "input_count": 4,
+      "output_count": 5,
+      "execution_status": "completed",
+      "server_validation": "warning",
+      "detailed_validation": "Error",
+      "scientific_verdict": "not_reviewed",
+      "scope": "prepared"
+    }
+  ],
+  "input_output_pair_count": 6,
+  "blocked_attempts": [
+    "cyana-xeasy-shifts",
+    "cyana-legacy-shifts",
+    "1pqx-aria"
+  ]
+}

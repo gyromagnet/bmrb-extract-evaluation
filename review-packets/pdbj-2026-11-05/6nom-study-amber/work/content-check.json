@@ -1,0 +1,26 @@
+{
+  "star_sha256": "4cb78dc46cd0b5860efdabf73ada0dfe7fc708f84a828e58cdf62b090ba10bac",
+  "peak_saveframes": [
+    {
+      "frame": "CCPN_2D_spectral_peak_list_1",
+      "loops": [
+        {
+          "category": "_Peak",
+          "rows": 1153
+        }
+      ]
+    }
+  ],
+  "shift_loop_counts": [
+    489
+  ],
+  "restraint_loop_counts": [
+    263
+  ],
+  "distance_comparison": {
+    "input_rows": 263,
+    "comparable_output_rows": 263,
+    "exact_atom_pair_and_bounds": 263
+  },
+  "scope": "Downloaded STAR content inventory and the listed numerical comparisons."
+}

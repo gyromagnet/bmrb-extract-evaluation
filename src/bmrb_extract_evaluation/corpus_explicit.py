@@ -321,7 +321,7 @@ def _selected_instances(
     if remote and os.environ.get("BMRB_EXTRACT_ALLOW_REMOTE") != "1":
         msg = "Set BMRB_EXTRACT_ALLOW_REMOTE=1 to authorize hosted submissions"
         raise ValueError(msg)
-    selected = set(instances) if instances is not None else set(evidence.INSTANCES)
+    selected = set(instances) if instances is not None else {"pdbj_hosted", "bmrb_hosted", "pdbj_local", "bmrb_local"}
     if not selected:
         msg = "Select at least one execution instance"
         raise ValueError(msg)

@@ -1,0 +1,823 @@
+{
+  "source": "source-packets/2026-11-05/depositions/6SVC/bmr34432_3.str",
+  "source_sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
+  "source_rows": 374,
+  "selected_rows": 90,
+  "selection": "Atom_ID in N,H,HN,CA,C AND Ambiguity_code=1",
+  "mapping": [
+    {
+      "ID": "2",
+      "Comp_index_ID": "1",
+      "Comp_ID": "SER",
+      "Atom_ID": "CA",
+      "Val": "57.441",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "15",
+      "Comp_index_ID": "3",
+      "Comp_ID": "LEU",
+      "Atom_ID": "H",
+      "Val": "8.696",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "26",
+      "Comp_index_ID": "3",
+      "Comp_ID": "LEU",
+      "Atom_ID": "CA",
+      "Val": "53.207",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "31",
+      "Comp_index_ID": "3",
+      "Comp_ID": "LEU",
+      "Atom_ID": "N",
+      "Val": "125.143",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "49",
+      "Comp_index_ID": "5",
+      "Comp_ID": "PRO",
+      "Atom_ID": "CA",
+      "Val": "64.420",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "53",
+      "Comp_index_ID": "6",
+      "Comp_ID": "GLY",
+      "Atom_ID": "H",
+      "Val": "8.795",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "56",
+      "Comp_index_ID": "6",
+      "Comp_ID": "GLY",
+      "Atom_ID": "CA",
+      "Val": "45.153",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "57",
+      "Comp_index_ID": "6",
+      "Comp_ID": "GLY",
+      "Atom_ID": "N",
+      "Val": "112.094",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "58",
+      "Comp_index_ID": "7",
+      "Comp_ID": "TRP",
+      "Atom_ID": "H",
+      "Val": "7.334",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "68",
+      "Comp_index_ID": "7",
+      "Comp_ID": "TRP",
+      "Atom_ID": "CA",
+      "Val": "57.464",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "75",
+      "Comp_index_ID": "7",
+      "Comp_ID": "TRP",
+      "Atom_ID": "N",
+      "Val": "117.765",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "77",
+      "Comp_index_ID": "8",
+      "Comp_ID": "GLU",
+      "Atom_ID": "H",
+      "Val": "9.731",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "83",
+      "Comp_index_ID": "8",
+      "Comp_ID": "GLU",
+      "Atom_ID": "CA",
+      "Val": "54.803",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "86",
+      "Comp_index_ID": "8",
+      "Comp_ID": "GLU",
+      "Atom_ID": "N",
+      "Val": "121.053",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "87",
+      "Comp_index_ID": "9",
+      "Comp_ID": "LYS",
+      "Atom_ID": "H",
+      "Val": "9.023",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "97",
+      "Comp_index_ID": "9",
+      "Comp_ID": "LYS",
+      "Atom_ID": "CA",
+      "Val": "56.424",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "102",
+      "Comp_index_ID": "9",
+      "Comp_ID": "LYS",
+      "Atom_ID": "N",
+      "Val": "126.271",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "103",
+      "Comp_index_ID": "10",
+      "Comp_ID": "ARG",
+      "Atom_ID": "H",
+      "Val": "8.937",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "112",
+      "Comp_index_ID": "10",
+      "Comp_ID": "ARG",
+      "Atom_ID": "CA",
+      "Val": "54.684",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "116",
+      "Comp_index_ID": "10",
+      "Comp_ID": "ARG",
+      "Atom_ID": "N",
+      "Val": "128.367",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "117",
+      "Comp_index_ID": "11",
+      "Comp_ID": "MET",
+      "Atom_ID": "H",
+      "Val": "8.228",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "125",
+      "Comp_index_ID": "11",
+      "Comp_ID": "MET",
+      "Atom_ID": "N",
+      "Val": "117.847",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "126",
+      "Comp_index_ID": "12",
+      "Comp_ID": "SER",
+      "Atom_ID": "H",
+      "Val": "8.982",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "130",
+      "Comp_index_ID": "12",
+      "Comp_ID": "SER",
+      "Atom_ID": "CA",
+      "Val": "58.442",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "132",
+      "Comp_index_ID": "12",
+      "Comp_ID": "SER",
+      "Atom_ID": "N",
+      "Val": "121.904",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "133",
+      "Comp_index_ID": "13",
+      "Comp_ID": "ARG",
+      "Atom_ID": "H",
+      "Val": "9.276",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "141",
+      "Comp_index_ID": "13",
+      "Comp_ID": "ARG",
+      "Atom_ID": "CA",
+      "Val": "58.468",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "145",
+      "Comp_index_ID": "13",
+      "Comp_ID": "ARG",
+      "Atom_ID": "N",
+      "Val": "128.523",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "146",
+      "Comp_index_ID": "14",
+      "Comp_ID": "ASN",
+      "Atom_ID": "H",
+      "Val": "8.606",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "152",
+      "Comp_index_ID": "14",
+      "Comp_ID": "ASN",
+      "Atom_ID": "CA",
+      "Val": "55.303",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "154",
+      "Comp_index_ID": "14",
+      "Comp_ID": "ASN",
+      "Atom_ID": "N",
+      "Val": "116.322",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "159",
+      "Comp_index_ID": "15",
+      "Comp_ID": "SER",
+      "Atom_ID": "CA",
+      "Val": "58.357",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "161",
+      "Comp_index_ID": "16",
+      "Comp_ID": "GLY",
+      "Atom_ID": "H",
+      "Val": "8.019",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "164",
+      "Comp_index_ID": "16",
+      "Comp_ID": "GLY",
+      "Atom_ID": "CA",
+      "Val": "46.198",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "165",
+      "Comp_index_ID": "16",
+      "Comp_ID": "GLY",
+      "Atom_ID": "N",
+      "Val": "111.905",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "166",
+      "Comp_index_ID": "17",
+      "Comp_ID": "ARG",
+      "Atom_ID": "H",
+      "Val": "7.820",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "175",
+      "Comp_index_ID": "17",
+      "Comp_ID": "ARG",
+      "Atom_ID": "CA",
+      "Val": "56.555",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "178",
+      "Comp_index_ID": "17",
+      "Comp_ID": "ARG",
+      "Atom_ID": "N",
+      "Val": "119.770",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "180",
+      "Comp_index_ID": "18",
+      "Comp_ID": "VAL",
+      "Atom_ID": "H",
+      "Val": "8.652",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "189",
+      "Comp_index_ID": "18",
+      "Comp_ID": "VAL",
+      "Atom_ID": "CA",
+      "Val": "62.703",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "193",
+      "Comp_index_ID": "18",
+      "Comp_ID": "VAL",
+      "Atom_ID": "N",
+      "Val": "126.887",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "194",
+      "Comp_index_ID": "19",
+      "Comp_ID": "TYR",
+      "Atom_ID": "H",
+      "Val": "8.715",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "202",
+      "Comp_index_ID": "19",
+      "Comp_ID": "TYR",
+      "Atom_ID": "CA",
+      "Val": "55.873",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "206",
+      "Comp_index_ID": "19",
+      "Comp_ID": "TYR",
+      "Atom_ID": "N",
+      "Val": "123.244",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "207",
+      "Comp_index_ID": "20",
+      "Comp_ID": "TYR",
+      "Atom_ID": "H",
+      "Val": "9.158",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "215",
+      "Comp_index_ID": "20",
+      "Comp_ID": "TYR",
+      "Atom_ID": "CA",
+      "Val": "57.113",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "219",
+      "Comp_index_ID": "20",
+      "Comp_ID": "TYR",
+      "Atom_ID": "N",
+      "Val": "117.336",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "220",
+      "Comp_index_ID": "21",
+      "Comp_ID": "PHE",
+      "Atom_ID": "H",
+      "Val": "9.357",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "229",
+      "Comp_index_ID": "21",
+      "Comp_ID": "PHE",
+      "Atom_ID": "CA",
+      "Val": "55.947",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "234",
+      "Comp_index_ID": "21",
+      "Comp_ID": "PHE",
+      "Atom_ID": "N",
+      "Val": "124.521",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "235",
+      "Comp_index_ID": "22",
+      "Comp_ID": "ASN",
+      "Atom_ID": "H",
+      "Val": "8.229",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "241",
+      "Comp_index_ID": "22",
+      "Comp_ID": "ASN",
+      "Atom_ID": "CA",
+      "Val": "50.690",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "243",
+      "Comp_index_ID": "22",
+      "Comp_ID": "ASN",
+      "Atom_ID": "N",
+      "Val": "129.608",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "245",
+      "Comp_index_ID": "23",
+      "Comp_ID": "HIS",
+      "Atom_ID": "H",
+      "Val": "8.156",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "250",
+      "Comp_index_ID": "23",
+      "Comp_ID": "HIS",
+      "Atom_ID": "CA",
+      "Val": "57.447",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "253",
+      "Comp_index_ID": "23",
+      "Comp_ID": "HIS",
+      "Atom_ID": "N",
+      "Val": "120.552",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "254",
+      "Comp_index_ID": "24",
+      "Comp_ID": "ILE",
+      "Atom_ID": "H",
+      "Val": "8.368",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "265",
+      "Comp_index_ID": "24",
+      "Comp_ID": "ILE",
+      "Atom_ID": "CA",
+      "Val": "63.543",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "270",
+      "Comp_index_ID": "24",
+      "Comp_ID": "ILE",
+      "Atom_ID": "N",
+      "Val": "122.265",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "271",
+      "Comp_index_ID": "25",
+      "Comp_ID": "THR",
+      "Atom_ID": "H",
+      "Val": "7.304",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "278",
+      "Comp_index_ID": "25",
+      "Comp_ID": "THR",
+      "Atom_ID": "CA",
+      "Val": "61.386",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "281",
+      "Comp_index_ID": "25",
+      "Comp_ID": "THR",
+      "Atom_ID": "N",
+      "Val": "108.150",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "282",
+      "Comp_index_ID": "26",
+      "Comp_ID": "ASN",
+      "Atom_ID": "H",
+      "Val": "8.043",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "288",
+      "Comp_index_ID": "26",
+      "Comp_ID": "ASN",
+      "Atom_ID": "CA",
+      "Val": "55.256",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "290",
+      "Comp_index_ID": "26",
+      "Comp_ID": "ASN",
+      "Atom_ID": "N",
+      "Val": "118.273",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "292",
+      "Comp_index_ID": "27",
+      "Comp_ID": "ALA",
+      "Atom_ID": "H",
+      "Val": "7.120",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "297",
+      "Comp_index_ID": "27",
+      "Comp_ID": "ALA",
+      "Atom_ID": "CA",
+      "Val": "52.342",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "299",
+      "Comp_index_ID": "27",
+      "Comp_ID": "ALA",
+      "Atom_ID": "N",
+      "Val": "122.285",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "300",
+      "Comp_index_ID": "28",
+      "Comp_ID": "SER",
+      "Atom_ID": "H",
+      "Val": "8.395",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "304",
+      "Comp_index_ID": "28",
+      "Comp_ID": "SER",
+      "Atom_ID": "CA",
+      "Val": "57.193",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "306",
+      "Comp_index_ID": "28",
+      "Comp_ID": "SER",
+      "Atom_ID": "N",
+      "Val": "112.605",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "307",
+      "Comp_index_ID": "29",
+      "Comp_ID": "GLN",
+      "Atom_ID": "H",
+      "Val": "9.381",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "313",
+      "Comp_index_ID": "29",
+      "Comp_ID": "GLN",
+      "Atom_ID": "CA",
+      "Val": "54.987",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "315",
+      "Comp_index_ID": "29",
+      "Comp_ID": "GLN",
+      "Atom_ID": "N",
+      "Val": "117.286",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "317",
+      "Comp_index_ID": "30",
+      "Comp_ID": "PHE",
+      "Atom_ID": "H",
+      "Val": "8.993",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "326",
+      "Comp_index_ID": "30",
+      "Comp_ID": "PHE",
+      "Atom_ID": "CA",
+      "Val": "61.178",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "331",
+      "Comp_index_ID": "30",
+      "Comp_ID": "PHE",
+      "Atom_ID": "N",
+      "Val": "119.431",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "332",
+      "Comp_index_ID": "31",
+      "Comp_ID": "GLU",
+      "Atom_ID": "H",
+      "Val": "8.106",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "338",
+      "Comp_index_ID": "31",
+      "Comp_ID": "GLU",
+      "Atom_ID": "CA",
+      "Val": "56.293",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "341",
+      "Comp_index_ID": "31",
+      "Comp_ID": "GLU",
+      "Atom_ID": "N",
+      "Val": "119.112",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "342",
+      "Comp_index_ID": "32",
+      "Comp_ID": "ARG",
+      "Atom_ID": "H",
+      "Val": "8.631",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "348",
+      "Comp_index_ID": "32",
+      "Comp_ID": "ARG",
+      "Atom_ID": "CA",
+      "Val": "54.393",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "351",
+      "Comp_index_ID": "32",
+      "Comp_ID": "ARG",
+      "Atom_ID": "N",
+      "Val": "126.536",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "359",
+      "Comp_index_ID": "33",
+      "Comp_ID": "PRO",
+      "Atom_ID": "CA",
+      "Val": "62.190",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "363",
+      "Comp_index_ID": "34",
+      "Comp_ID": "SER",
+      "Atom_ID": "H",
+      "Val": "8.243",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "367",
+      "Comp_index_ID": "34",
+      "Comp_ID": "SER",
+      "Atom_ID": "CA",
+      "Val": "57.990",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "369",
+      "Comp_index_ID": "34",
+      "Comp_ID": "SER",
+      "Atom_ID": "N",
+      "Val": "116.029",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "370",
+      "Comp_index_ID": "35",
+      "Comp_ID": "GLY",
+      "Atom_ID": "H",
+      "Val": "7.981",
+      "Val_err": "0.020",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "373",
+      "Comp_index_ID": "35",
+      "Comp_ID": "GLY",
+      "Atom_ID": "CA",
+      "Val": "46.203",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    },
+    {
+      "ID": "374",
+      "Comp_index_ID": "35",
+      "Comp_ID": "GLY",
+      "Atom_ID": "N",
+      "Val": "117.079",
+      "Val_err": "0.400",
+      "Ambiguity_code": "1"
+    }
+  ],
+  "chain_rule": "The single chain of the matching manual PDB topology; each residue name/number and atom verified",
+  "missing_uncertainty_rule": "Empty XML error attribute; never substitute zero",
+  "provenance_class": "Operator-authorized derivative from original deposited measurements; not an original ARIA export",
+  "format_reference": "https://aria.pasteur.fr/documentation/input-format/version-2.3-1/chemical-shifts"
+}

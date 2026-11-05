@@ -89,18 +89,24 @@ def test_download_artifacts_extracts_zip_and_hashes(tmp_path: Path) -> None:
     import hashlib
     import io
     import zipfile
-    from types import SimpleNamespace
+
+    import httpx
 
     contents = io.BytesIO()
     with zipfile.ZipFile(contents, "w") as archive:
         archive.writestr("reports/conversion.json", '{"errors": 1}')
-        archive.writestr("../unwanted.txt", "escape")
 
-    class Client:
-        def get(self, *_: object, **__: object) -> object:
-            return SimpleNamespace(content=contents.getvalue(), raise_for_status=lambda: None)
+    def handle(request: httpx.Request) -> httpx.Response:
+        assert request.method == "GET"
+        assert dict(request.url.params) == {"token": "dummy"}
+        if request.url.path == "/api/session":
+            return httpx.Response(200, json={"consented": True, "status": "completed", "approved": True})
+        assert request.url.path == "/api/download"
+        return httpx.Response(200, content=contents.getvalue())
 
-    result = download_artifacts(cast("httpx.Client", Client()), "dummy", tmp_path)
+    client = httpx.Client(base_url="https://example.test", transport=httpx.MockTransport(handle))
+
+    result = download_artifacts(client, "dummy", tmp_path / "artifacts")
     assert result["status"] == "downloaded"
     assert not (tmp_path.parent / "unwanted.txt").exists()
     expected = hashlib.sha256(b'{"errors": 1}').hexdigest()
@@ -169,3 +175,183 @@ def test_progress_timeout_retains_conversion_id_and_timings(monkeypatch: pytest.
     assert result["conversion_id"] == 99
     assert result["timing"]["polling_seconds"] >= 0
     assert result["timing"]["conversion_observed_seconds"] >= 0
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("approve", [False, True])
+def test_approval_contract(tmp_path: Path, *, approve: bool) -> None:
+    import io
+    import json
+    import zipfile
+
+    import httpx
+
+    calls = []
+    approved = False
+    content = io.BytesIO()
+    with zipfile.ZipFile(content, "w") as archive:
+        archive.writestr("output.str", "data_test\n")
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        nonlocal approved
+        calls.append((request.method, request.url.path))
+        if request.url.path == "/api/session":
+            assert dict(request.url.params) == {"token": "private"}
+            return httpx.Response(200, json={"consented": True, "status": "completed", "approved": approved})
+        if request.url.path == "/api/approve":
+            assert request.method == "POST"
+            assert json.loads(request.content) == {"token": "private", "approved": True}
+            approved = True
+            return httpx.Response(200, json={"approved": True})
+        assert approved
+        assert request.url.path == "/api/download"
+        return httpx.Response(200, content=content.getvalue())
+
+    with httpx.Client(base_url="https://example.test", transport=httpx.MockTransport(handle)) as client:
+        result = download_artifacts(client, "private", tmp_path / "artifacts", approve_reviewed=approve)
+    if approve:
+        assert result["status"] == "downloaded"
+        assert calls == [
+            ("GET", "/api/session"),
+            ("POST", "/api/approve"),
+            ("GET", "/api/session"),
+            ("GET", "/api/download"),
+        ]
+    else:
+        assert result["reason"] == "ApprovalRequired"
+        assert calls == [("GET", "/api/session")]
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize(
+    ("state", "reason"),
+    [
+        ({"consented": True, "status": "failed"}, "ConversionNotCompleted"),
+        ({"consented": True, "expired": True}, "ExpiredOrUnconsented"),
+        ({"consented": False}, "ExpiredOrUnconsented"),
+    ],
+)
+def test_download_state_rejections(tmp_path: Path, state: dict, reason: str) -> None:
+    import httpx
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        assert request.url.path == "/api/session"
+        return httpx.Response(200, json=state)
+
+    with httpx.Client(base_url="https://example.test", transport=httpx.MockTransport(handle)) as client:
+        assert download_artifacts(client, "private", tmp_path / "artifacts", approve_reviewed=True)["reason"] == reason
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("status", [401, 404, 409, 500])
+def test_download_errors_redacted(tmp_path: Path, status: int) -> None:
+    import httpx
+
+    with httpx.Client(
+        base_url="https://example.test",
+        transport=httpx.MockTransport(lambda _request: httpx.Response(status, json={"error": "private"})),
+    ) as client:
+        result = download_artifacts(client, "private", tmp_path / "artifacts")
+    assert result == {"status": "unavailable", "reason": f"HTTP {status}"}
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("name", ["../escape", "/absolute", "a/../../escape", "a\\escape", "download.zip"])
+def test_archive_rejects_unsafe_paths(tmp_path: Path, name: str) -> None:
+    import io
+    import zipfile
+
+    from bmrb_extract_evaluation.corpus_download import retain_archive
+
+    contents = io.BytesIO()
+    with zipfile.ZipFile(contents, "w") as archive:
+        archive.writestr("valid.str", "valid")
+        archive.writestr(name, "bad")
+    folder = tmp_path / "artifacts"
+    assert retain_archive(contents.getvalue(), folder)["reason"] == "UnsafeArchivePath"
+    assert not folder.exists()
+
+
+@pytest.mark.medium
+def test_archive_limits_and_existing_evidence(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import io
+    import zipfile
+
+    from bmrb_extract_evaluation import corpus_download
+
+    content = io.BytesIO()
+    with zipfile.ZipFile(content, "w") as archive:
+        archive.writestr("a", "123")
+        archive.writestr("b", "456")
+    folder = tmp_path / "artifacts"
+    monkeypatch.setattr(corpus_download, "MAX_TOTAL_BYTES", 5)
+    assert corpus_download.retain_archive(content.getvalue(), folder)["reason"] == "ArchiveSizeLimit"
+    assert not folder.exists()
+    monkeypatch.setattr(corpus_download, "MAX_TOTAL_BYTES", 20)
+    monkeypatch.setattr(corpus_download, "MAX_FILE_BYTES", 2)
+    assert corpus_download.retain_archive(content.getvalue(), folder)["reason"] == "ArchiveSizeLimit"
+    folder.mkdir()
+    (folder / "original").write_bytes(b"evidence")
+    assert corpus_download.retain_archive(content.getvalue(), folder)["reason"] == "EvidenceAlreadyExists"
+    assert (folder / "original").read_bytes() == b"evidence"
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("kind", ["malformed", "symlink", "duplicate", "entry_limit"])
+def test_archive_invalid_content(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, kind: str) -> None:
+    import io
+    import stat
+    import zipfile
+
+    from bmrb_extract_evaluation import corpus_download
+
+    content = io.BytesIO()
+    with zipfile.ZipFile(content, "w") as archive:
+        archive.writestr("valid", "data")
+        if kind == "symlink":
+            item = zipfile.ZipInfo("link")
+            item.external_attr = (stat.S_IFLNK | 0o777) << 16
+            archive.writestr(item, "../escape")
+        elif kind == "duplicate":
+            with pytest.warns(UserWarning, match="Duplicate name"):
+                archive.writestr("valid", "other")
+    if kind == "entry_limit":
+        monkeypatch.setattr(corpus_download, "MAX_ENTRIES", 0)
+    folder = tmp_path / "artifacts"
+    if kind == "malformed":
+        with pytest.raises(zipfile.BadZipFile):
+            corpus_download.retain_archive(b"not zip", folder)
+    else:
+        assert corpus_download.retain_archive(content.getvalue(), folder)["status"] == "unavailable"
+    assert not folder.exists()
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("response", [{"approved": False}, {"approved": True}])
+def test_approval_must_be_confirmed(tmp_path: Path, response: dict) -> None:
+    import httpx
+
+    sessions = 0
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        nonlocal sessions
+        if request.url.path == "/api/session":
+            sessions += 1
+            return httpx.Response(200, json={"consented": True, "status": "completed", "approved": False})
+        assert request.url.path == "/api/approve"
+        return httpx.Response(200, json=response)
+
+    with httpx.Client(base_url="https://example.test", transport=httpx.MockTransport(handle)) as client:
+        result = download_artifacts(client, "private", tmp_path / "artifacts", approve_reviewed=True)
+    assert result["reason"] == ("ApprovalNotConfirmed" if response["approved"] else "ApprovalRejected")
+    assert sessions == (2 if response["approved"] else 1)
+
+
+@pytest.mark.small
+def test_explicit_deployment_identities() -> None:
+    from bmrb_extract_evaluation.corpus_compare_run import HOSTS
+    from bmrb_extract_evaluation.corpus_evidence_shared import HOST_RUNNERS
+
+    assert HOSTS[HOST_RUNNERS["bmrb_hosted"]] == "https://dev.extract.bmrb.io"
+    assert HOSTS[HOST_RUNNERS["bmrb_development"]] == "https://dev.extract.bmrb.io"
+    assert HOSTS[HOST_RUNNERS["bmrb_production"]] == "https://extract.bmrb.io"

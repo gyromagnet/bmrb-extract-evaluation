@@ -1,0 +1,14 @@
+[
+  {
+    "name": "2mtx-original-display.html",
+    "sha256": "44ef48fb7c701bb729b4693df1ee9063262ee0b5bf7506ff315e7e4b7fbd3272",
+    "size": 26489,
+    "url": "https://restraintsgrid.bmrb.io/NRG/MRGridServlet?pdb_id=2mtx&program=MR+format&request_type=org_mr_file"
+  },
+  {
+    "name": "bmrb-atom-nomenclature.tbl",
+    "sha256": "d6ca262f0ed9432b4956405dd5937c998f478fcb964dcbe6c290473edd7d9304",
+    "size": 12481,
+    "url": "https://bmrb.io/ref_info/atom_nom.tbl"
+  }
+]

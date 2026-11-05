@@ -1,0 +1,124 @@
+{
+  "case": "7uv4-nmrview",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "attempt_id": "183c2c0f-d937-4ffd-b52a-81d5afdb800a",
+  "conversion_id": 8000230,
+  "recorded_at": "2026-11-05T17:12:37.469183+00:00",
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "7uv4.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac",
+        "size": 1765292
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr31016_3.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "6bd546c3fcecaf03c163e6fb617268507bc34cbdb1a08d143104fce278fd4982",
+        "size": 487962
+      },
+      {
+        "file_type": "nm-res-xpl",
+        "name": "noe.tbl",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "0076d409bceea5668bc26e7b4bc0b43a8b5b9d7b83420a16bddb1fbd7e7a4226",
+        "size": 8632
+      },
+      {
+        "file_type": "nm-pea-vie",
+        "name": "spectral_peak_list_1.txt",
+        "purpose": "peaks",
+        "role": "peaks",
+        "sha256": "1eaa9e8d6f777e6dff188a7fd4f4ca063c958c75b22202e4daeecab41c9c968e",
+        "size": 1960
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T17:11:56.359628+00:00",
+    "status": "reported"
+  },
+  "initial_progress": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "OK",
+      "report_summary": null,
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "initial_validation_status": "ok",
+  "detailed_validation_status": "Warning",
+  "scientific_verdict": "not_reviewed",
+  "scope": "Matched 7UV4/BMRB 31016 experimental set. NMRVIEW table decoded from spectral_peak_list_1.Text_data; NOE restraints copied exactly from archive lines 167-270. Reciprocal accessions and the exact 60-residue sequence agree. The complete STAR shift input also retains embedded peak tables, including this one: review re-merging/duplication as well as peak preservation. Initial progress OK conflicts with later detailed warnings; both are retained.",
+  "retrieval": {
+    "purpose": "manual scientific review; explicit operator acknowledgment of reported findings",
+    "scientific_verdict": "not_reviewed",
+    "session_after": {
+      "conversion_id": 8000230,
+      "status": "completed",
+      "approved": true,
+      "downloaded": true
+    },
+    "artifacts": {
+      "status": "downloaded",
+      "files": [
+        {
+          "path": "C_8000230_model.cif",
+          "sha256": "f603f6c71ac4d5e9543def3debfb48a66cc6e4b73cccc1118f41759c59a7e9f2",
+          "size": 1765178
+        },
+        {
+          "path": "C_8000230_nmr-data.str",
+          "sha256": "78e374c840b30c5e58edee3c3e5321d4035c2985d730009f932d83eb0f67697b",
+          "size": 954009
+        },
+        {
+          "path": "C_8000230_nmr-data.nef",
+          "sha256": "8f01c0a72cc1533ec1ce52e3005c38cdfb50f723dc0585231f95e3f8fa738548",
+          "size": 450055
+        },
+        {
+          "path": "C_8000230_report.pdf",
+          "sha256": "900f713f47256d336d696356846f4510ff1523df1f28b520da27e8467663986f",
+          "size": 229696
+        },
+        {
+          "path": "C_8000230_report.json",
+          "sha256": "8cc7f115e116c56ae90368caed0e59e8d09bd1e403ca72a3106a7a57a3f893f7",
+          "size": 243602
+        }
+      ],
+      "archive": {
+        "path": "download.zip",
+        "sha256": "78ab5ad4e2e7bcfb90f412d9c57c469a59e2009a62d515f187203f72261f5852",
+        "size": 851805
+      }
+    }
+  }
+}

@@ -20,8 +20,14 @@ from bmrb_extract_evaluation import corpus_profiles, corpus_versions
 if TYPE_CHECKING:
     from pathlib import Path
 
-INSTANCES = ("pdbj_hosted", "bmrb_hosted", "pdbj_local", "bmrb_local")
-HOST_RUNNERS = {"pdbj_hosted": "hosted", "bmrb_hosted": "dev"}
+INSTANCES = ("pdbj_hosted", "bmrb_hosted", "bmrb_development", "bmrb_production", "pdbj_local", "bmrb_local")
+# bmrb_hosted is a historical development alias; never reinterpret it as production.
+HOST_RUNNERS = {
+    "pdbj_hosted": "hosted",
+    "bmrb_hosted": "dev",
+    "bmrb_development": "dev",
+    "bmrb_production": "production",
+}
 LOCAL_PROFILES = {"pdbj_local": "pdbj", "bmrb_local": "bmrb"}
 
 
@@ -31,6 +37,8 @@ def version_snapshot(instances: set[str] | None = None) -> dict:
     for instance, endpoint in (
         ("pdbj_hosted", corpus_versions.ENDPOINTS["PDBj"]),
         ("bmrb_hosted", corpus_versions.ENDPOINTS["BMRB"]),
+        ("bmrb_development", corpus_versions.ENDPOINTS["BMRB"]),
+        ("bmrb_production", "https://extract.bmrb.io/api/versions"),
     ):
         if instances is not None and instance not in instances:
             result[instance] = {"status": "not_inspected"}
@@ -122,7 +130,7 @@ def status_pair(left: object, right: object, *, comparable: bool) -> dict:
 def compare_observations(observations: dict[str, dict]) -> list[dict]:
     """Pairwise observations, not a certification of scientific equivalence."""
     comparisons = []
-    for first, second in itertools.combinations(INSTANCES, 2):
+    for first, second in itertools.combinations([name for name in INSTANCES if name in observations], 2):
         a, b = observations[first], observations[second]
         identity_a, identity_b = bundle_identity(a), bundle_identity(b)
         comparable = (

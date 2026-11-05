@@ -1,0 +1,8 @@
+#!/bin/bash
+
+${AMBERCLASSICHOME}/bin/nef_to_RST -nef 1pqx.nef -pdb 1pqx.pdb -rst 1pqx.RST \
+               -p4a 1pqx_renum.txt -rdc 1pqx.DIP 
+
+../dacdif 1pqx.RST.save 1pqx.RST
+
+exit 0

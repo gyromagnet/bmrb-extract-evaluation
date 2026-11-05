@@ -1,0 +1,412 @@
+{
+  "case": "6svc-xeasy-peaks",
+  "endpoint": "https://bmrb-extract.pdbj.org",
+  "conversion_id": 8000245,
+  "recorded_at": "2026-11-05T19:21:04.271723+00:00",
+  "submission": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "6SVC.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+        "size": 2040680
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr34432_3.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
+        "size": 86280
+      },
+      {
+        "file_type": "nm-res-cya",
+        "name": "4_bundleShort.upl",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
+        "size": 69460
+      },
+      {
+        "file_type": "nm-pea-xea",
+        "name": "C13NOESY_assigned.peaks",
+        "purpose": "peaks",
+        "role": "peaks",
+        "sha256": "1972f83e7fb229008affb03ae5d63c70dd6e24fd684f5ae3949a93023b62a491",
+        "size": 116328
+      },
+      {
+        "file_type": "nm-aux-xea",
+        "name": "ARTINA_strong.prot",
+        "purpose": "topology",
+        "role": "topology",
+        "sha256": "10ae5533f0f680e54c886ab09a5a748eaf664953d21975f33b5ea87bb7c6a0b4",
+        "size": 11253
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T19:19:30.877675+00:00",
+    "status": "reported"
+  },
+  "execution_status": "completed",
+  "validation_status": "warning",
+  "validation_errors": null,
+  "validation_warnings": 9,
+  "collection_status": "observed",
+  "scientific_verdict": "not_reviewed",
+  "retrieval": {
+    "status": "downloaded",
+    "files": [
+      {
+        "path": "C_8000245_model.cif",
+        "sha256": "8f191552afc005591da95519aa7f602d312b27ae70279f37d68b8f6c1bfd0889",
+        "size": 2040966
+      },
+      {
+        "path": "C_8000245_nmr-data.str",
+        "sha256": "953ed41659001ea1e4a9ad7744910350a3763fa1e38566cd17b04fe86c104345",
+        "size": 732875
+      },
+      {
+        "path": "C_8000245_nmr-data.nef",
+        "sha256": "286ab3ffc617fb26592291d2fc12a6df171939eb09508027f8587742d104fad0",
+        "size": 308399
+      },
+      {
+        "path": "C_8000245_report.pdf",
+        "sha256": "cca84391bfa1a0641a95b1da08f5718407b2f3ec24a70cd357f70e262eb63389",
+        "size": 298540
+      },
+      {
+        "path": "C_8000245_report.json",
+        "sha256": "58539e220cb1014c4dd9f35af5e9e8d41ed1125a6150fc55b36c97cd3aef94f2",
+        "size": 2372980
+      }
+    ],
+    "archive": {
+      "path": "download.zip",
+      "sha256": "fdb7dff3c021f0d001523c1fd3f2073aab6159d04be8d087516cfc8f0d8f5349",
+      "size": 861629
+    }
+  },
+  "stage_events": [
+    {
+      "at": "2026-11-05T19:19:30.914016+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:31.791584+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:31.793487+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:31.793770+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:31.794041+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:32.195230+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:32.196595+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:32.197279+00:00",
+      "detail": "onedep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:32.565555+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:32.566181+00:00",
+      "detail": "6SVC.cif (co-cif)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:34.995887+00:00",
+      "detail": "6SVC.cif",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:34.997329+00:00",
+      "detail": "bmr34432_3.str (nm-shi)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:35.435477+00:00",
+      "detail": "bmr34432_3.str",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:35.442236+00:00",
+      "detail": "4_bundleShort.upl (nm-res-cya)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:35.835796+00:00",
+      "detail": "4_bundleShort.upl",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:35.836426+00:00",
+      "detail": "C13NOESY_assigned.peaks (nm-pea-xea)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.4",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:36.253930+00:00",
+      "detail": "C13NOESY_assigned.peaks",
+      "instance": "pdbj_hosted",
+      "stage": "upload.4",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:36.254424+00:00",
+      "detail": "ARTINA_strong.prot (nm-aux-xea)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.5",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:36.624863+00:00",
+      "detail": "ARTINA_strong.prot",
+      "instance": "pdbj_hosted",
+      "stage": "upload.5",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:36.625096+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:37.538214+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:19:37.542233+00:00",
+      "detail": "conversion_id=8000245",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:37.542765+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:19:38.514610+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:19:38.515509+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:19:50.482637+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:19:50.484481+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:20:14.747038+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:20:14.747587+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:20:49.644338+00:00",
+      "detail": "72s elapsed; 13 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-05T19:21:01.179261+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:21:01.180334+00:00",
+      "detail": "server=completed, validation=warning; Found total 9 warnings in NMR data Total of 5 Unusual chemical shift found. Total of 4 Unusual/rare data found.",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T19:21:01.180880+00:00",
+      "detail": "15 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:21:01.181046+00:00",
+      "detail": "completed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:21:01.181348+00:00",
+      "detail": "warning; errors=None, warnings=9",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-05T19:21:01.181493+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:21:03.133661+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:21:03.134259+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:21:03.548704+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:21:03.549604+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:21:03.931353+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-05T19:21:03.935895+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-05T19:21:04.262774+00:00",
+      "detail": "ApprovalRequired",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "conversion_id": 8000227,
+  "input_bundle": {
+    "files": [
+      {
+        "file_type": "nm-shi-xea",
+        "name": "demo.prot",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "75b7aacc932f9fb2ce6d29a41f1bfa34767e0a7b3877fa20e578adc7109fa891",
+        "size": 67584
+      },
+      {
+        "file_type": "nm-aux-pdb",
+        "name": "demo.pdb",
+        "purpose": "topology",
+        "role": "topology",
+        "sha256": "9be057cb653510c462bf8e4c94f91c23f992e9f7f2812440b00cefb0c01c6c91",
+        "size": 2362226
+      }
+    ],
+    "target_depsys": "bmrbdep"
+  },
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-10-31",
+        "ccd_nmr": "2026-10-31",
+        "cs_stat": "2026-11-04",
+        "pdbx_dict": "5.418"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.5"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-05T17:07:11.309072+00:00",
+    "status": "reported"
+  },
+  "execution_status": "failed",
+  "validation_status": "unknown",
+  "diagnostics": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": null,
+      "report_summary": null,
+      "status": "failed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "scientific_verdict": "not_reviewed",
+  "artifact_status": "No official download; failed/blocked conversion; not an input-output pair"
+}

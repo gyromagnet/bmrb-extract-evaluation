@@ -1,0 +1,30 @@
+{
+  "pdb": "2BUG",
+  "files": [
+    {
+      "name": "2BUG.cif",
+      "url": "https://files.rcsb.org/download/2BUG.cif",
+      "sha256": "cffdd340a2accbd4610a1042bd41f508b7f6c4471ee71446c042f434b5cff279",
+      "size": 3882114
+    },
+    {
+      "name": "2bug.mr.gz",
+      "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/bu/2bug.mr.gz",
+      "sha256": "f1e010ad94e1324d16ae8d83720db6b9bb3ea87aa8c4400af0b2973326b78499",
+      "size": 596100
+    },
+    {
+      "name": "2bug.mr",
+      "derived_from": "2bug.mr.gz",
+      "sha256": "d8819226dea9e414ca7d8b5e6adb1034af9024db83f7a0d76db5410d2d5515dd",
+      "size": 4066910,
+      "transformation": "gzip decompression only"
+    },
+    {
+      "name": "bmr6696_3.str",
+      "url": "https://bmrb.io/rest/bmrb/6696/nmr-star3",
+      "sha256": "60f4e3f1418bc258c421379239396469c34d22fdef8f83934b7116ff994d6085",
+      "size": 218376
+    }
+  ]
+}

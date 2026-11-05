@@ -1,0 +1,42 @@
+{
+  "case": "6nom-study-gromacs",
+  "target_depsys": "onedep",
+  "state": "prepared",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6NOM.cif",
+      "file_type": "co-cif",
+      "purpose": "coordinates",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
+      "size": 1293747,
+      "source": "analysis/remaining-routes-20261105/sources/6NOM.cif"
+    },
+    {
+      "name": "bmr30561_3.str",
+      "file_type": "nm-shi",
+      "purpose": "chemical_shifts",
+      "sha256": "b8e9d8399b73141ae4fa80bf249c060d5f0afdf01cf50c3f406af501bd2ce2e0",
+      "size": 182092,
+      "source": "analysis/remaining-routes-20261105/sources/bmr30561_3.str"
+    },
+    {
+      "name": "6nom-study-distance-subset.itp",
+      "file_type": "nm-res-gro",
+      "purpose": "restraints",
+      "sha256": "2f40702a0b3b92744cc2567b3ff3b5a75fb0984251c2b084ada3a67ee7aaf99f",
+      "size": 10395,
+      "source": "analysis/remaining-routes-20261105/sources/6nom-study-distance-subset.itp"
+    },
+    {
+      "name": "6nom-amber14.top",
+      "file_type": "nm-aux-gro",
+      "purpose": "topology",
+      "sha256": "17cf95f4ec6a590e9cf0f311f3da7e10e81572f0469b0fedf6fbc28587783b5a",
+      "size": 400395,
+      "source": "analysis/remaining-routes-20261105/sources/6nom-amber14.top"
+    }
+  ],
+  "scope": "Study-backed derivative replacing the prior failed control. Selected 263 complete single-pair restraints from the 6NOM archive and preserved their experimental lower and upper limits. Topology files are newly generated from deposited model 1 and retain the verified order of 715 atoms. The original unambiguous restraint file and selection ledger are retained."
+}

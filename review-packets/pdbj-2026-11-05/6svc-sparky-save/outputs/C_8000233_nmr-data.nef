@@ -1,0 +1,1212 @@
+data_nef_c_8000233
+
+save_nef_nmr_meta_data
+   _nef_nmr_meta_data.sf_category           nef_nmr_meta_data
+   _nef_nmr_meta_data.sf_framecode          nef_nmr_meta_data
+   _nef_nmr_meta_data.format_name           nmr_exchange_format
+   _nef_nmr_meta_data.format_version        1.1
+   _nef_nmr_meta_data.program_name          .
+   _nef_nmr_meta_data.program_version       .
+   _nef_nmr_meta_data.creation_date         .
+   _nef_nmr_meta_data.uuid                  .
+   _nef_nmr_meta_data.coordinate_file_name  .
+   _nef_nmr_meta_data.signature             eyJjb252ZXJpb25faWQiOiJDXzgwMDAyMzMiLCJkZXBfc3lzX25hbWUiOiJvbmVkZXAifQ.1xacGo_qm-wFGgkF0ujAT5rSEN4
+   _nef_nmr_meta_data.signed_by             bmrb-extract.pdbj.org
+
+   loop_
+      _nef_related_entries.database_name
+      _nef_related_entries.database_accession_code
+
+     BMRB   34432   
+     PDB    6SVC    
+
+   stop_
+
+save_
+
+save_nef_molecular_system
+   _nef_molecular_system.sf_category   nef_molecular_system
+   _nef_molecular_system.sf_framecode  nef_molecular_system
+
+   loop_
+      _nef_sequence.index
+      _nef_sequence.chain_code
+      _nef_sequence.sequence_code
+      _nef_sequence.residue_name
+      _nef_sequence.linking
+      _nef_sequence.residue_variant
+      _nef_sequence.cis_peptide
+
+     1    A   5    SER   start    .   .       
+     2    A   6    LYS   middle   .   .       
+     3    A   7    LEU   middle   .   .       
+     4    A   8    PRO   middle   .   false   
+     5    A   9    PRO   middle   .   false   
+     6    A   10   GLY   middle   .   false   
+     7    A   11   TRP   middle   .   .       
+     8    A   12   GLU   middle   .   .       
+     9    A   13   LYS   middle   .   .       
+     10   A   14   ARG   middle   .   .       
+     11   A   15   MET   middle   .   .       
+     12   A   16   SER   middle   .   .       
+     13   A   17   ARG   middle   .   .       
+     14   A   18   ASN   middle   .   .       
+     15   A   19   SER   middle   .   .       
+     16   A   20   GLY   middle   .   false   
+     17   A   21   ARG   middle   .   .       
+     18   A   22   VAL   middle   .   .       
+     19   A   23   TYR   middle   .   .       
+     20   A   24   TYR   middle   .   .       
+     21   A   25   PHE   middle   .   .       
+     22   A   26   ASN   middle   .   .       
+     23   A   27   HIS   middle   .   .       
+     24   A   28   ILE   middle   .   .       
+     25   A   29   THR   middle   .   .       
+     26   A   30   ASN   middle   .   .       
+     27   A   31   ALA   middle   .   .       
+     28   A   32   SER   middle   .   .       
+     29   A   33   GLN   middle   .   .       
+     30   A   34   PHE   middle   .   .       
+     31   A   35   GLU   middle   .   .       
+     32   A   36   ARG   middle   .   .       
+     33   A   37   PRO   middle   .   false   
+     34   A   38   SER   middle   .   .       
+     35   A   39   GLY   end      .   false   
+
+   stop_
+
+save_
+
+save_nef_chemical_shift_list_assigned_chemical_shifts_1
+   _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+   _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_assigned_chemical_shifts_1
+
+   loop_
+      _nef_chemical_shift.chain_code
+      _nef_chemical_shift.sequence_code
+      _nef_chemical_shift.residue_name
+      _nef_chemical_shift.atom_name
+      _nef_chemical_shift.element
+      _nef_chemical_shift.isotope_number
+      _nef_chemical_shift.value
+      _nef_chemical_shift.value_uncertainty
+
+     A   5    SER   HA     H   1    4.098     0.020   
+     A   5    SER   CA     C   13   57.441    0.400   
+     A   6    LYS   HA     H   1    4.355     0.020   
+     A   6    LYS   HBy    H   1    1.825     0.020   
+     A   6    LYS   HBx    H   1    1.759     0.020   
+     A   6    LYS   HD2    H   1    1.684     0.020   
+     A   6    LYS   HEx    H   1    2.996     0.020   
+     A   6    LYS   HEy    H   1    2.996     0.020   
+     A   6    LYS   HGx    H   1    1.454     0.020   
+     A   6    LYS   HGy    H   1    1.454     0.020   
+     A   6    LYS   CB     C   13   33.510    0.400   
+     A   6    LYS   CD     C   13   29.416    0.400   
+     A   6    LYS   CE     C   13   42.187    0.400   
+     A   6    LYS   CG     C   13   24.657    0.400   
+     A   7    LEU   H      H   1    8.696     0.020   
+     A   7    LEU   HA     H   1    4.466     0.020   
+     A   7    LEU   HB2    H   1    1.791     0.020   
+     A   7    LEU   HB3    H   1    1.386     0.020   
+     A   7    LEU   HDx%   H   1    0.740     0.020   
+     A   7    LEU   HDy%   H   1    1.043     0.020   
+     A   7    LEU   HG     H   1    1.866     0.020   
+     A   7    LEU   CA     C   13   53.207    0.400   
+     A   7    LEU   CB     C   13   41.996    0.400   
+     A   7    LEU   CDy    C   13   26.598    0.400   
+     A   7    LEU   CDx    C   13   24.031    0.400   
+     A   7    LEU   CG     C   13   27.428    0.400   
+     A   7    LEU   N      N   15   125.143   0.400   
+     A   8    PRO   HA     H   1    4.818     0.020   
+     A   8    PRO   HB2    H   1    1.969     0.020   
+     A   8    PRO   HB3    H   1    2.583     0.020   
+     A   8    PRO   HD2    H   1    2.979     0.020   
+     A   8    PRO   HD3    H   1    3.653     0.020   
+     A   8    PRO   HG2    H   1    1.744     0.020   
+     A   8    PRO   HG3    H   1    1.617     0.020   
+     A   8    PRO   CB     C   13   29.919    0.400   
+     A   8    PRO   CD     C   13   50.542    0.400   
+     A   8    PRO   CG     C   13   27.543    0.400   
+     A   9    PRO   HA     H   1    4.329     0.020   
+     A   9    PRO   HBy    H   1    2.324     0.020   
+     A   9    PRO   HBx    H   1    1.843     0.020   
+     A   9    PRO   HD2    H   1    3.613     0.020   
+     A   9    PRO   HD3    H   1    3.903     0.020   
+     A   9    PRO   HGx    H   1    2.033     0.020   
+     A   9    PRO   HGy    H   1    2.126     0.020   
+     A   9    PRO   CA     C   13   64.420    0.400   
+     A   9    PRO   CB     C   13   32.170    0.400   
+     A   9    PRO   CD     C   13   50.683    0.400   
+     A   9    PRO   CG     C   13   27.899    0.400   
+     A   10   GLY   H      H   1    8.795     0.020   
+     A   10   GLY   HA2    H   1    3.210     0.020   
+     A   10   GLY   HA3    H   1    4.008     0.020   
+     A   10   GLY   CA     C   13   45.153    0.400   
+     A   10   GLY   N      N   15   112.094   0.400   
+     A   11   TRP   H      H   1    7.334     0.020   
+     A   11   TRP   HA     H   1    5.176     0.020   
+     A   11   TRP   HB2    H   1    3.212     0.020   
+     A   11   TRP   HB3    H   1    2.922     0.020   
+     A   11   TRP   HD1    H   1    6.928     0.020   
+     A   11   TRP   HE1    H   1    10.655    0.020   
+     A   11   TRP   HE3    H   1    7.336     0.020   
+     A   11   TRP   HH2    H   1    6.971     0.020   
+     A   11   TRP   HZ2    H   1    7.411     0.020   
+     A   11   TRP   HZ3    H   1    6.932     0.020   
+     A   11   TRP   CA     C   13   57.464    0.400   
+     A   11   TRP   CB     C   13   32.611    0.400   
+     A   11   TRP   CD1    C   13   127.989   0.400   
+     A   11   TRP   CE3    C   13   120.368   0.400   
+     A   11   TRP   CH2    C   13   125.402   0.400   
+     A   11   TRP   CZ2    C   13   115.036   0.400   
+     A   11   TRP   CZ3    C   13   123.048   0.400   
+     A   11   TRP   N      N   15   117.765   0.400   
+     A   11   TRP   NE1    N   15   130.091   0.400   
+     A   12   GLU   H      H   1    9.731     0.020   
+     A   12   GLU   HA     H   1    4.813     0.020   
+     A   12   GLU   HBx    H   1    2.205     0.020   
+     A   12   GLU   HBy    H   1    2.205     0.020   
+     A   12   GLU   HG2    H   1    2.510     0.020   
+     A   12   GLU   HG3    H   1    2.314     0.020   
+     A   12   GLU   CA     C   13   54.803    0.400   
+     A   12   GLU   CB     C   13   34.609    0.400   
+     A   12   GLU   CG     C   13   36.499    0.400   
+     A   12   GLU   N      N   15   121.053   0.400   
+     A   13   LYS   H      H   1    9.023     0.020   
+     A   13   LYS   HA     H   1    4.316     0.020   
+     A   13   LYS   HB2    H   1    1.619     0.020   
+     A   13   LYS   HB3    H   1    1.771     0.020   
+     A   13   LYS   HDx    H   1    1.657     0.020   
+     A   13   LYS   HDy    H   1    1.727     0.020   
+     A   13   LYS   HEx    H   1    2.908     0.020   
+     A   13   LYS   HEy    H   1    2.908     0.020   
+     A   13   LYS   HGy    H   1    1.039     0.020   
+     A   13   LYS   HGx    H   1    0.967     0.020   
+     A   13   LYS   CA     C   13   56.424    0.400   
+     A   13   LYS   CB     C   13   33.954    0.400   
+     A   13   LYS   CD     C   13   29.988    0.400   
+     A   13   LYS   CE     C   13   42.106    0.400   
+     A   13   LYS   CG     C   13   25.198    0.400   
+     A   13   LYS   N      N   15   126.271   0.400   
+     A   14   ARG   H      H   1    8.937     0.020   
+     A   14   ARG   HA     H   1    4.431     0.020   
+     A   14   ARG   HB2    H   1    0.084     0.020   
+     A   14   ARG   HB3    H   1    1.307     0.020   
+     A   14   ARG   HDy    H   1    2.885     0.020   
+     A   14   ARG   HDx    H   1    2.620     0.020   
+     A   14   ARG   HE     H   1    6.972     0.020   
+     A   14   ARG   HG2    H   1    1.370     0.020   
+     A   14   ARG   HG3    H   1    1.216     0.020   
+     A   14   ARG   CA     C   13   54.684    0.400   
+     A   14   ARG   CB     C   13   34.791    0.400   
+     A   14   ARG   CD     C   13   43.808    0.400   
+     A   14   ARG   CG     C   13   28.074    0.400   
+     A   14   ARG   N      N   15   128.367   0.400   
+     A   15   MET   H      H   1    8.228     0.020   
+     A   15   MET   HA     H   1    4.960     0.020   
+     A   15   MET   HBx    H   1    1.821     0.020   
+     A   15   MET   HBy    H   1    1.821     0.020   
+     A   15   MET   HGy    H   1    2.379     0.020   
+     A   15   MET   HGx    H   1    2.278     0.020   
+     A   15   MET   CB     C   13   34.645    0.400   
+     A   15   MET   CG     C   13   31.838    0.400   
+     A   15   MET   N      N   15   117.847   0.400   
+     A   16   SER   H      H   1    8.982     0.020   
+     A   16   SER   HA     H   1    4.647     0.020   
+     A   16   SER   HB2    H   1    4.050     0.020   
+     A   16   SER   HB3    H   1    4.113     0.020   
+     A   16   SER   CA     C   13   58.442    0.400   
+     A   16   SER   CB     C   13   63.671    0.400   
+     A   16   SER   N      N   15   121.904   0.400   
+     A   17   ARG   H      H   1    9.276     0.020   
+     A   17   ARG   HA     H   1    4.080     0.020   
+     A   17   ARG   HBx    H   1    1.847     0.020   
+     A   17   ARG   HBy    H   1    1.847     0.020   
+     A   17   ARG   HDx    H   1    3.195     0.020   
+     A   17   ARG   HDy    H   1    3.195     0.020   
+     A   17   ARG   HGx    H   1    1.665     0.020   
+     A   17   ARG   HGy    H   1    1.710     0.020   
+     A   17   ARG   CA     C   13   58.468    0.400   
+     A   17   ARG   CB     C   13   30.193    0.400   
+     A   17   ARG   CD     C   13   43.271    0.400   
+     A   17   ARG   CG     C   13   27.350    0.400   
+     A   17   ARG   N      N   15   128.523   0.400   
+     A   18   ASN   H      H   1    8.606     0.020   
+     A   18   ASN   HA     H   1    4.583     0.020   
+     A   18   ASN   HBx    H   1    2.814     0.020   
+     A   18   ASN   HBy    H   1    2.814     0.020   
+     A   18   ASN   HD21   H   1    7.825     0.020   
+     A   18   ASN   HD22   H   1    7.026     0.020   
+     A   18   ASN   CA     C   13   55.303    0.400   
+     A   18   ASN   CB     C   13   38.697    0.400   
+     A   18   ASN   N      N   15   116.322   0.400   
+     A   18   ASN   ND2    N   15   114.156   0.400   
+     A   19   SER   HA     H   1    4.509     0.020   
+     A   19   SER   HBx    H   1    3.829     0.020   
+     A   19   SER   HBy    H   1    3.966     0.020   
+     A   19   SER   CA     C   13   58.357    0.400   
+     A   19   SER   CB     C   13   65.094    0.400   
+     A   20   GLY   H      H   1    8.019     0.020   
+     A   20   GLY   HAy    H   1    4.029     0.020   
+     A   20   GLY   HAx    H   1    3.930     0.020   
+     A   20   GLY   CA     C   13   46.198    0.400   
+     A   20   GLY   N      N   15   111.905   0.400   
+     A   21   ARG   H      H   1    7.820     0.020   
+     A   21   ARG   HA     H   1    4.358     0.020   
+     A   21   ARG   HB2    H   1    1.723     0.020   
+     A   21   ARG   HB3    H   1    1.920     0.020   
+     A   21   ARG   HD2    H   1    2.982     0.020   
+     A   21   ARG   HD3    H   1    2.827     0.020   
+     A   21   ARG   HE     H   1    6.946     0.020   
+     A   21   ARG   HH2y   H   1    6.357     0.020   
+     A   21   ARG   HH2x   H   1    6.133     0.020   
+     A   21   ARG   CA     C   13   56.555    0.400   
+     A   21   ARG   CB     C   13   31.960    0.400   
+     A   21   ARG   CD     C   13   43.700    0.400   
+     A   21   ARG   N      N   15   119.770   0.400   
+     A   21   ARG   NH2    N   15   69.934    0.400   
+     A   22   VAL   H      H   1    8.652     0.020   
+     A   22   VAL   HA     H   1    4.557     0.020   
+     A   22   VAL   HB     H   1    1.944     0.020   
+     A   22   VAL   HGx%   H   1    0.752     0.020   
+     A   22   VAL   HGy%   H   1    1.030     0.020   
+     A   22   VAL   CA     C   13   62.703    0.400   
+     A   22   VAL   CB     C   13   32.954    0.400   
+     A   22   VAL   CGx    C   13   21.687    0.400   
+     A   22   VAL   CGy    C   13   22.494    0.400   
+     A   22   VAL   N      N   15   126.887   0.400   
+     A   23   TYR   H      H   1    8.715     0.020   
+     A   23   TYR   HA     H   1    4.797     0.020   
+     A   23   TYR   HB2    H   1    2.558     0.020   
+     A   23   TYR   HB3    H   1    2.872     0.020   
+     A   23   TYR   HD%    H   1    6.929     0.020   
+     A   23   TYR   HE%    H   1    6.438     0.020   
+     A   23   TYR   CA     C   13   55.873    0.400   
+     A   23   TYR   CB     C   13   40.221    0.400   
+     A   23   TYR   CDx    C   13   134.204   0.400   
+     A   23   TYR   CEx    C   13   117.581   0.400   
+     A   23   TYR   N      N   15   123.244   0.400   
+     A   24   TYR   H      H   1    9.158     0.020   
+     A   24   TYR   HA     H   1    5.283     0.020   
+     A   24   TYR   HB2    H   1    2.624     0.020   
+     A   24   TYR   HB3    H   1    2.882     0.020   
+     A   24   TYR   HD%    H   1    6.790     0.020   
+     A   24   TYR   HE%    H   1    6.703     0.020   
+     A   24   TYR   CA     C   13   57.113    0.400   
+     A   24   TYR   CB     C   13   41.444    0.400   
+     A   24   TYR   CDx    C   13   133.760   0.400   
+     A   24   TYR   CEx    C   13   117.149   0.400   
+     A   24   TYR   N      N   15   117.336   0.400   
+     A   25   PHE   H      H   1    9.357     0.020   
+     A   25   PHE   HA     H   1    5.648     0.020   
+     A   25   PHE   HB2    H   1    2.918     0.020   
+     A   25   PHE   HB3    H   1    2.531     0.020   
+     A   25   PHE   HD%    H   1    6.918     0.020   
+     A   25   PHE   HE%    H   1    6.997     0.020   
+     A   25   PHE   HZ     H   1    7.292     0.020   
+     A   25   PHE   CA     C   13   55.947    0.400   
+     A   25   PHE   CB     C   13   44.597    0.400   
+     A   25   PHE   CDx    C   13   131.648   0.400   
+     A   25   PHE   CEx    C   13   130.824   0.400   
+     A   25   PHE   CZ     C   13   130.560   0.400   
+     A   25   PHE   N      N   15   124.521   0.400   
+     A   26   ASN   H      H   1    8.229     0.020   
+     A   26   ASN   HA     H   1    4.349     0.020   
+     A   26   ASN   HB2    H   1    -0.763    0.020   
+     A   26   ASN   HB3    H   1    1.953     0.020   
+     A   26   ASN   HD21   H   1    4.123     0.020   
+     A   26   ASN   HD22   H   1    6.600     0.020   
+     A   26   ASN   CA     C   13   50.690    0.400   
+     A   26   ASN   CB     C   13   38.016    0.400   
+     A   26   ASN   N      N   15   129.608   0.400   
+     A   26   ASN   ND2    N   15   110.126   0.400   
+     A   27   HIS   H      H   1    8.156     0.020   
+     A   27   HIS   HA     H   1    4.114     0.020   
+     A   27   HIS   HBx    H   1    3.115     0.020   
+     A   27   HIS   HBy    H   1    3.367     0.020   
+     A   27   HIS   HD2    H   1    7.130     0.020   
+     A   27   HIS   CA     C   13   57.447    0.400   
+     A   27   HIS   CB     C   13   29.082    0.400   
+     A   27   HIS   CD2    C   13   120.564   0.400   
+     A   27   HIS   N      N   15   120.552   0.400   
+     A   28   ILE   H      H   1    8.368     0.020   
+     A   28   ILE   HA     H   1    3.804     0.020   
+     A   28   ILE   HB     H   1    1.959     0.020   
+     A   28   ILE   HD1%   H   1    0.692     0.020   
+     A   28   ILE   HG12   H   1    0.912     0.020   
+     A   28   ILE   HG13   H   1    1.208     0.020   
+     A   28   ILE   HG2%   H   1    0.734     0.020   
+     A   28   ILE   CA     C   13   63.543    0.400   
+     A   28   ILE   CB     C   13   37.323    0.400   
+     A   28   ILE   CD1    C   13   12.280    0.400   
+     A   28   ILE   CG1    C   13   28.031    0.400   
+     A   28   ILE   CG2    C   13   17.111    0.400   
+     A   28   ILE   N      N   15   122.265   0.400   
+     A   29   THR   H      H   1    7.304     0.020   
+     A   29   THR   HA     H   1    4.058     0.020   
+     A   29   THR   HB     H   1    4.201     0.020   
+     A   29   THR   HG1    H   1    5.104     0.020   
+     A   29   THR   HG2%   H   1    0.899     0.020   
+     A   29   THR   CA     C   13   61.386    0.400   
+     A   29   THR   CB     C   13   70.234    0.400   
+     A   29   THR   CG2    C   13   21.240    0.400   
+     A   29   THR   N      N   15   108.150   0.400   
+     A   30   ASN   H      H   1    8.043     0.020   
+     A   30   ASN   HA     H   1    4.102     0.020   
+     A   30   ASN   HB2    H   1    3.097     0.020   
+     A   30   ASN   HB3    H   1    2.897     0.020   
+     A   30   ASN   HD2y   H   1    7.503     0.020   
+     A   30   ASN   HD2x   H   1    6.885     0.020   
+     A   30   ASN   CA     C   13   55.256    0.400   
+     A   30   ASN   CB     C   13   37.640    0.400   
+     A   30   ASN   N      N   15   118.273   0.400   
+     A   30   ASN   ND2    N   15   113.682   0.400   
+     A   31   ALA   H      H   1    7.120     0.020   
+     A   31   ALA   HA     H   1    4.392     0.020   
+     A   31   ALA   HB%    H   1    1.221     0.020   
+     A   31   ALA   CA     C   13   52.342    0.400   
+     A   31   ALA   CB     C   13   20.990    0.400   
+     A   31   ALA   N      N   15   122.285   0.400   
+     A   32   SER   H      H   1    8.395     0.020   
+     A   32   SER   HA     H   1    6.063     0.020   
+     A   32   SER   HBy    H   1    3.870     0.020   
+     A   32   SER   HBx    H   1    3.777     0.020   
+     A   32   SER   CA     C   13   57.193    0.400   
+     A   32   SER   CB     C   13   66.775    0.400   
+     A   32   SER   N      N   15   112.605   0.400   
+     A   33   GLN   H      H   1    9.381     0.020   
+     A   33   GLN   HA     H   1    4.849     0.020   
+     A   33   GLN   HBy    H   1    2.527     0.020   
+     A   33   GLN   HBx    H   1    2.173     0.020   
+     A   33   GLN   HE2y   H   1    7.427     0.020   
+     A   33   GLN   HE2x   H   1    6.754     0.020   
+     A   33   GLN   CA     C   13   54.987    0.400   
+     A   33   GLN   CB     C   13   31.949    0.400   
+     A   33   GLN   N      N   15   117.286   0.400   
+     A   33   GLN   NE2    N   15   113.492   0.400   
+     A   34   PHE   H      H   1    8.993     0.020   
+     A   34   PHE   HA     H   1    4.787     0.020   
+     A   34   PHE   HB2    H   1    2.928     0.020   
+     A   34   PHE   HB3    H   1    3.399     0.020   
+     A   34   PHE   HD%    H   1    7.612     0.020   
+     A   34   PHE   HE%    H   1    7.232     0.020   
+     A   34   PHE   HZ     H   1    7.171     0.020   
+     A   34   PHE   CA     C   13   61.178    0.400   
+     A   34   PHE   CB     C   13   39.879    0.400   
+     A   34   PHE   CDx    C   13   131.952   0.400   
+     A   34   PHE   CEx    C   13   131.607   0.400   
+     A   34   PHE   CZ     C   13   130.138   0.400   
+     A   34   PHE   N      N   15   119.431   0.400   
+     A   35   GLU   H      H   1    8.106     0.020   
+     A   35   GLU   HA     H   1    4.284     0.020   
+     A   35   GLU   HB2    H   1    1.863     0.020   
+     A   35   GLU   HB3    H   1    1.788     0.020   
+     A   35   GLU   HG2    H   1    2.291     0.020   
+     A   35   GLU   HG3    H   1    2.209     0.020   
+     A   35   GLU   CA     C   13   56.293    0.400   
+     A   35   GLU   CB     C   13   29.898    0.400   
+     A   35   GLU   CG     C   13   36.508    0.400   
+     A   35   GLU   N      N   15   119.112   0.400   
+     A   36   ARG   H      H   1    8.631     0.020   
+     A   36   ARG   HA     H   1    2.707     0.020   
+     A   36   ARG   HBx    H   1    1.346     0.020   
+     A   36   ARG   HBy    H   1    1.346     0.020   
+     A   36   ARG   HGy    H   1    1.140     0.020   
+     A   36   ARG   HGx    H   1    0.845     0.020   
+     A   36   ARG   CA     C   13   54.393    0.400   
+     A   36   ARG   CB     C   13   30.048    0.400   
+     A   36   ARG   CG     C   13   27.235    0.400   
+     A   36   ARG   N      N   15   126.536   0.400   
+     A   37   PRO   HA     H   1    3.846     0.020   
+     A   37   PRO   HB2    H   1    0.778     0.020   
+     A   37   PRO   HB3    H   1    0.724     0.020   
+     A   37   PRO   HD2    H   1    2.155     0.020   
+     A   37   PRO   HD3    H   1    2.453     0.020   
+     A   37   PRO   HG2    H   1    0.450     0.020   
+     A   37   PRO   HG3    H   1    -0.157    0.020   
+     A   37   PRO   CA     C   13   62.190    0.400   
+     A   37   PRO   CB     C   13   31.457    0.400   
+     A   37   PRO   CD     C   13   50.131    0.400   
+     A   37   PRO   CG     C   13   25.752    0.400   
+     A   38   SER   H      H   1    8.243     0.020   
+     A   38   SER   HA     H   1    4.254     0.020   
+     A   38   SER   HBy    H   1    3.754     0.020   
+     A   38   SER   HBx    H   1    3.674     0.020   
+     A   38   SER   CA     C   13   57.990    0.400   
+     A   38   SER   CB     C   13   64.589    0.400   
+     A   38   SER   N      N   15   116.029   0.400   
+     A   39   GLY   H      H   1    7.981     0.020   
+     A   39   GLY   HAy    H   1    3.734     0.020   
+     A   39   GLY   HAx    H   1    3.707     0.020   
+     A   39   GLY   CA     C   13   46.203    0.400   
+     A   39   GLY   N      N   15   117.079   0.400   
+
+   stop_
+
+save_
+
+save_nef_distance_restraint_list_CYANA_distance_restraints_1
+   _nef_distance_restraint_list.sf_category       nef_distance_restraint_list
+   _nef_distance_restraint_list.sf_framecode      nef_distance_restraint_list_CYANA_distance_restraints_1
+   _nef_distance_restraint_list.restraint_origin  noe
+   _nef_distance_restraint_list.potential_type    upper-bound-parabolic
+
+   loop_
+      _nef_distance_restraint.index
+      _nef_distance_restraint.restraint_id
+      _nef_distance_restraint.restraint_combination_id
+      _nef_distance_restraint.chain_code_1
+      _nef_distance_restraint.sequence_code_1
+      _nef_distance_restraint.residue_name_1
+      _nef_distance_restraint.atom_name_1
+      _nef_distance_restraint.chain_code_2
+      _nef_distance_restraint.sequence_code_2
+      _nef_distance_restraint.residue_name_2
+      _nef_distance_restraint.atom_name_2
+      _nef_distance_restraint.weight
+      _nef_distance_restraint.target_value
+      _nef_distance_restraint.target_value_uncertainty
+      _nef_distance_restraint.lower_linear_limit
+      _nef_distance_restraint.lower_limit
+      _nef_distance_restraint.upper_limit
+      _nef_distance_restraint.upper_linear_limit
+
+     1     1     .   A   6    LYS   HA     A   6    LYS   HD2    1.0   .   .   .   .   6.5    .   
+     2     2     .   A   6    LYS   HA     A   7    LEU   H      1.0   .   .   .   .   2.67   .   
+     3     3     .   A   6    LYS   HA     A   7    LEU   HG     1.0   .   .   .   .   4.53   .   
+     4     4     .   A   7    LEU   H      A   7    LEU   HB2    1.0   .   .   .   .   2.39   .   
+     5     5     .   A   7    LEU   H      A   7    LEU   HB3    1.0   .   .   .   .   3.3    .   
+     6     6     .   A   7    LEU   H      A   7    LEU   HG     1.0   .   .   .   .   3.04   .   
+     7     7     .   A   7    LEU   H      A   7    LEU   HDy%   1.0   .   .   .   .   3.96   .   
+     8     8     .   A   7    LEU   HA     A   7    LEU   HB3    1.0   .   .   .   .   2.43   .   
+     9     9     .   A   7    LEU   HA     A   7    LEU   HG     1.0   .   .   .   .   3.64   .   
+     10    10    .   A   7    LEU   HA     A   7    LEU   HDy%   1.0   .   .   .   .   3.47   .   
+     11    11    .   A   7    LEU   HA     A   7    LEU   HDx%   1.0   .   .   .   .   2.79   .   
+     12    12    .   A   7    LEU   HA     A   8    PRO   HG3    1.0   .   .   .   .   5.33   .   
+     13    13    .   A   7    LEU   HA     A   8    PRO   HD3    1.0   .   .   .   .   2.0    .   
+     14    14    .   A   7    LEU   HA     A   8    PRO   HD2    1.0   .   .   .   .   2.39   .   
+     15    15    .   A   7    LEU   HB2    A   11   TRP   H      1.0   .   .   .   .   5.18   .   
+     16    16    .   A   7    LEU   HB2    A   11   TRP   HB2    1.0   .   .   .   .   3.23   .   
+     17    17    .   A   7    LEU   HB2    A   11   TRP   HB3    1.0   .   .   .   .   4.07   .   
+     18    18    .   A   7    LEU   HB3    A   7    LEU   HDy%   1.0   .   .   .   .   2.74   .   
+     19    19    .   A   7    LEU   HB3    A   7    LEU   HDx%   1.0   .   .   .   .   2.73   .   
+     20    20    .   A   7    LEU   HB3    A   8    PRO   HD3    1.0   .   .   .   .   3.5    .   
+     21    21    .   A   7    LEU   HB3    A   11   TRP   H      1.0   .   .   .   .   4.53   .   
+     22    22    .   A   7    LEU   HB3    A   11   TRP   HB2    1.0   .   .   .   .   2.34   .   
+     23    23    .   A   7    LEU   HB3    A   11   TRP   HB3    1.0   .   .   .   .   2.87   .   
+     24    24    .   A   7    LEU   HB2    A   7    LEU   HDy%   1.0   .   .   .   .   3.2    .   
+     25    25    .   A   7    LEU   HDy%   A   8    PRO   HD2    1.0   .   .   .   .   4.46   .   
+     26    26    .   A   7    LEU   HDy%   A   11   TRP   HB2    1.0   .   .   .   .   3.54   .   
+     27    27    .   A   7    LEU   HDy%   A   11   TRP   HB3    1.0   .   .   .   .   3.38   .   
+     28    28    .   A   7    LEU   HDy%   A   12   GLU   H      1.0   .   .   .   .   4.45   .   
+     29    29    .   A   7    LEU   HDy%   A   12   GLU   HA     1.0   .   .   .   .   3.19   .   
+     30    30    .   A   7    LEU   HDy%   A   37   PRO   HD2    1.0   .   .   .   .   4.33   .   
+     31    31    .   A   7    LEU   HB2    A   7    LEU   HDx%   1.0   .   .   .   .   3.58   .   
+     32    32    .   A   7    LEU   HDx%   A   8    PRO   HD3    1.0   .   .   .   .   3.56   .   
+     33    33    .   A   7    LEU   HDx%   A   8    PRO   HD2    1.0   .   .   .   .   3.31   .   
+     34    34    .   A   7    LEU   HDx%   A   11   TRP   HB2    1.0   .   .   .   .   3.83   .   
+     35    35    .   A   7    LEU   HDx%   A   11   TRP   HB3    1.0   .   .   .   .   3.47   .   
+     36    36    .   A   7    LEU   HDx%   A   13   LYS   H      1.0   .   .   .   .   4.45   .   
+     37    37    .   A   7    LEU   HDx%   A   24   TYR   HA     1.0   .   .   .   .   4.45   .   
+     38    38    .   A   7    LEU   HDx%   A   24   TYR   HB2    1.0   .   .   .   .   5.07   .   
+     39    39    .   A   7    LEU   HDx%   A   24   TYR   HD%    1.0   .   .   .   .   3.19   .   
+     40    40    .   A   7    LEU   HDx%   A   24   TYR   HE%    1.0   .   .   .   .   2.91   .   
+     41    41    .   A   8    PRO   HA     A   9    PRO   HD3    1.0   .   .   .   .   2.9    .   
+     42    42    .   A   8    PRO   HB2    A   11   TRP   HD1    1.0   .   .   .   .   2.29   .   
+     43    43    .   A   8    PRO   HB2    A   11   TRP   HE1    1.0   .   .   .   .   3.37   .   
+     44    44    .   A   8    PRO   HG3    A   11   TRP   HD1    1.0   .   .   .   .   3.5    .   
+     45    45    .   A   8    PRO   HG3    A   11   TRP   HE1    1.0   .   .   .   .   3.58   .   
+     46    46    .   A   8    PRO   HG3    A   39   GLY   H      1.0   .   .   .   .   4.37   .   
+     47    47    .   A   8    PRO   HG2    A   38   SER   HA     1.0   .   .   .   .   5.64   .   
+     48    48    .   A   8    PRO   HD3    A   37   PRO   HG2    1.0   .   .   .   .   3.45   .   
+     49    49    .   A   8    PRO   HD3    A   37   PRO   HG3    1.0   .   .   .   .   4.78   .   
+     50    50    .   A   8    PRO   HD2    A   11   TRP   HE1    1.0   .   .   .   .   5.27   .   
+     51    51    .   A   8    PRO   HD2    A   36   ARG   HA     1.0   .   .   .   .   4.83   .   
+     52    52    .   A   8    PRO   HD2    A   36   ARG   HGy    1.0   .   .   .   .   3.26   .   
+     53    53    .   A   8    PRO   HD2    A   36   ARG   HGx    1.0   .   .   .   .   3.26   .   
+     54    54    .   A   8    PRO   HD2    A   37   PRO   HG2    1.0   .   .   .   .   2.68   .   
+     55    55    .   A   8    PRO   HD2    A   37   PRO   HD2    1.0   .   .   .   .   4.75   .   
+     56    56    .   A   9    PRO   HA     A   10   GLY   H      1.0   .   .   .   .   1.94   .   
+     57    57    .   A   9    PRO   HA     A   10   GLY   HA2    1.0   .   .   .   .   3.92   .   
+     58    58    .   A   9    PRO   HA     A   11   TRP   H      1.0   .   .   .   .   3.15   .   
+     59    59    .   A   9    PRO   HBy    A   10   GLY   H      1.0   .   .   .   .   3.73   .   
+     60    60    .   A   9    PRO   HBx    A   10   GLY   H      1.0   .   .   .   .   3.73   .   
+     61    61    .   A   8    PRO   HB2    A   9    PRO   HD2    1.0   .   .   .   .   2.95   .   
+     62    62    .   A   10   GLY   H      A   10   GLY   HA2    1.0   .   .   .   .   2.16   .   
+     63    63    .   A   10   GLY   H      A   10   GLY   HA3    1.0   .   .   .   .   2.5    .   
+     64    64    .   A   10   GLY   H      A   11   TRP   H      1.0   .   .   .   .   2.5    .   
+     65    65    .   A   10   GLY   HA2    A   28   ILE   HG13   1.0   .   .   .   .   3.08   .   
+     66    66    .   A   10   GLY   HA2    A   28   ILE   HD1%   1.0   .   .   .   .   3.49   .   
+     67    67    .   A   10   GLY   HA3    A   11   TRP   H      1.0   .   .   .   .   2.84   .   
+     68    68    .   A   10   GLY   HA3    A   28   ILE   HG12   1.0   .   .   .   .   4.31   .   
+     69    69    .   A   10   GLY   HA3    A   28   ILE   HG13   1.0   .   .   .   .   3.06   .   
+     70    70    .   A   10   GLY   HA3    A   28   ILE   HD1%   1.0   .   .   .   .   3.07   .   
+     71    71    .   A   11   TRP   H      A   26   ASN   HB2    1.0   .   .   .   .   3.85   .   
+     72    72    .   A   11   TRP   HA     A   11   TRP   HB2    1.0   .   .   .   .   2.56   .   
+     73    73    .   A   11   TRP   HA     A   11   TRP   HB3    1.0   .   .   .   .   2.33   .   
+     74    74    .   A   11   TRP   HA     A   11   TRP   HE3    1.0   .   .   .   .   3.58   .   
+     75    75    .   A   11   TRP   HA     A   12   GLU   H      1.0   .   .   .   .   1.94   .   
+     76    76    .   A   11   TRP   HA     A   26   ASN   HA     1.0   .   .   .   .   2.1    .   
+     77    77    .   A   11   TRP   HA     A   27   HIS   H      1.0   .   .   .   .   4.78   .   
+     78    78    .   A   8    PRO   HD2    A   11   TRP   HB2    1.0   .   .   .   .   3.54   .   
+     79    79    .   A   11   TRP   H      A   11   TRP   HB2    1.0   .   .   .   .   2.61   .   
+     80    80    .   A   11   TRP   HB2    A   11   TRP   HD1    1.0   .   .   .   .   2.57   .   
+     81    81    .   A   11   TRP   HB2    A   12   GLU   H      1.0   .   .   .   .   3.52   .   
+     82    82    .   A   11   TRP   HB3    A   11   TRP   HE3    1.0   .   .   .   .   2.76   .   
+     83    83    .   A   11   TRP   HB3    A   12   GLU   H      1.0   .   .   .   .   2.59   .   
+     84    84    .   A   8    PRO   HB3    A   11   TRP   HD1    1.0   .   .   .   .   4.41   .   
+     85    85    .   A   11   TRP   H      A   11   TRP   HD1    1.0   .   .   .   .   3.47   .   
+     86    86    .   A   11   TRP   HE3    A   24   TYR   HB2    1.0   .   .   .   .   3.22   .   
+     87    87    .   A   11   TRP   HE3    A   25   PHE   H      1.0   .   .   .   .   2.76   .   
+     88    88    .   A   11   TRP   HE3    A   25   PHE   HA     1.0   .   .   .   .   4.2    .   
+     89    89    .   A   11   TRP   HE3    A   37   PRO   HG3    1.0   .   .   .   .   3.38   .   
+     90    90    .   A   8    PRO   HB3    A   11   TRP   HE1    1.0   .   .   .   .   4.97   .   
+     91    91    .   A   11   TRP   HE1    A   26   ASN   HD21   1.0   .   .   .   .   2.8    .   
+     92    92    .   A   11   TRP   HE1    A   26   ASN   HD22   1.0   .   .   .   .   3.55   .   
+     93    93    .   A   11   TRP   HE1    A   37   PRO   HG3    1.0   .   .   .   .   4.12   .   
+     94    94    .   A   11   TRP   HZ3    A   26   ASN   H      1.0   .   .   .   .   3.52   .   
+     95    95    .   A   11   TRP   HZ3    A   26   ASN   HB2    1.0   .   .   .   .   3.66   .   
+     96    96    .   A   11   TRP   HZ2    A   26   ASN   HD21   1.0   .   .   .   .   3.05   .   
+     97    97    .   A   11   TRP   HZ2    A   31   ALA   HB%    1.0   .   .   .   .   3.93   .   
+     98    98    .   A   11   TRP   HH2    A   31   ALA   HB%    1.0   .   .   .   .   3.03   .   
+     99    99    .   A   11   TRP   H      A   12   GLU   H      1.0   .   .   .   .   4.95   .   
+     100   100   .   A   11   TRP   HE3    A   12   GLU   H      1.0   .   .   .   .   3.31   .   
+     101   101   .   A   12   GLU   H      A   12   GLU   HBx    1.0   .   .   .   .   2.67   .   
+     102   101   .   A   12   GLU   H      A   12   GLU   HBy    1.0   .   .   .   .   2.67   .   
+     103   102   .   A   12   GLU   H      A   12   GLU   HG2    1.0   .   .   .   .   3.08   .   
+     104   103   .   A   12   GLU   H      A   25   PHE   H      1.0   .   .   .   .   2.49   .   
+     105   104   .   A   12   GLU   H      A   25   PHE   HB2    1.0   .   .   .   .   5.06   .   
+     106   105   .   A   12   GLU   H      A   25   PHE   HB3    1.0   .   .   .   .   4.24   .   
+     107   106   .   A   12   GLU   H      A   26   ASN   HA     1.0   .   .   .   .   3.17   .   
+     108   107   .   A   12   GLU   HA     A   12   GLU   HBx    1.0   .   .   .   .   2.38   .   
+     109   107   .   A   12   GLU   HA     A   12   GLU   HBy    1.0   .   .   .   .   2.38   .   
+     110   108   .   A   12   GLU   HA     A   13   LYS   H      1.0   .   .   .   .   2.06   .   
+     111   109   .   A   12   GLU   HBx    A   13   LYS   H      1.0   .   .   .   .   3.18   .   
+     112   109   .   A   12   GLU   HBy    A   13   LYS   H      1.0   .   .   .   .   3.18   .   
+     113   110   .   A   12   GLU   HBx    A   25   PHE   H      1.0   .   .   .   .   4.09   .   
+     114   110   .   A   12   GLU   HBy    A   25   PHE   H      1.0   .   .   .   .   4.09   .   
+     115   111   .   A   12   GLU   HBx    A   27   HIS   HD2    1.0   .   .   .   .   3.85   .   
+     116   111   .   A   12   GLU   HBy    A   27   HIS   HD2    1.0   .   .   .   .   3.85   .   
+     117   112   .   A   12   GLU   HG2    A   13   LYS   H      1.0   .   .   .   .   3.18   .   
+     118   113   .   A   12   GLU   HG2    A   14   ARG   HG2    1.0   .   .   .   .   3.6    .   
+     119   114   .   A   12   GLU   H      A   12   GLU   HG3    1.0   .   .   .   .   4.1    .   
+     120   115   .   A   7    LEU   HDy%   A   13   LYS   H      1.0   .   .   .   .   4.34   .   
+     121   116   .   A   13   LYS   H      A   13   LYS   HB2    1.0   .   .   .   .   2.4    .   
+     122   117   .   A   13   LYS   HA     A   14   ARG   H      1.0   .   .   .   .   2.38   .   
+     123   118   .   A   13   LYS   HA     A   24   TYR   HA     1.0   .   .   .   .   2.57   .   
+     124   119   .   A   13   LYS   HA     A   24   TYR   HD%    1.0   .   .   .   .   3.02   .   
+     125   120   .   A   13   LYS   HA     A   24   TYR   HE%    1.0   .   .   .   .   3.85   .   
+     126   121   .   A   13   LYS   HA     A   25   PHE   H      1.0   .   .   .   .   4.17   .   
+     127   122   .   A   7    LEU   HA     A   13   LYS   HB2    1.0   .   .   .   .   5.16   .   
+     128   123   .   A   13   LYS   HB2    A   14   ARG   H      1.0   .   .   .   .   4.61   .   
+     129   124   .   A   13   LYS   HB2    A   24   TYR   HE%    1.0   .   .   .   .   2.74   .   
+     130   125   .   A   13   LYS   H      A   13   LYS   HB3    1.0   .   .   .   .   2.86   .   
+     131   126   .   A   13   LYS   HB3    A   14   ARG   H      1.0   .   .   .   .   4.37   .   
+     132   127   .   A   13   LYS   HB3    A   24   TYR   HE%    1.0   .   .   .   .   4.29   .   
+     133   128   .   A   13   LYS   H      A   13   LYS   HEx    1.0   .   .   .   .   5.91   .   
+     134   128   .   A   13   LYS   H      A   13   LYS   HEy    1.0   .   .   .   .   5.91   .   
+     135   129   .   A   13   LYS   HB2    A   13   LYS   HEx    1.0   .   .   .   .   3.86   .   
+     136   129   .   A   13   LYS   HB2    A   13   LYS   HEy    1.0   .   .   .   .   3.86   .   
+     137   130   .   A   13   LYS   HEx    A   22   VAL   HGy%   1.0   .   .   .   .   4.74   .   
+     138   130   .   A   13   LYS   HEy    A   22   VAL   HGy%   1.0   .   .   .   .   4.74   .   
+     139   131   .   A   13   LYS   HEx    A   22   VAL   HGx%   1.0   .   .   .   .   4.34   .   
+     140   131   .   A   13   LYS   HEy    A   22   VAL   HGx%   1.0   .   .   .   .   4.34   .   
+     141   132   .   A   13   LYS   HEx    A   24   TYR   HE%    1.0   .   .   .   .   3.88   .   
+     142   132   .   A   13   LYS   HEy    A   24   TYR   HE%    1.0   .   .   .   .   3.88   .   
+     143   133   .   A   14   ARG   H      A   14   ARG   HB2    1.0   .   .   .   .   2.43   .   
+     144   134   .   A   14   ARG   H      A   14   ARG   HB3    1.0   .   .   .   .   3.39   .   
+     145   135   .   A   14   ARG   H      A   14   ARG   HG2    1.0   .   .   .   .   3.82   .   
+     146   136   .   A   14   ARG   H      A   22   VAL   HGx%   1.0   .   .   .   .   3.88   .   
+     147   137   .   A   14   ARG   H      A   23   TYR   H      1.0   .   .   .   .   2.83   .   
+     148   138   .   A   14   ARG   H      A   24   TYR   HA     1.0   .   .   .   .   2.84   .   
+     149   139   .   A   14   ARG   HA     A   14   ARG   HG2    1.0   .   .   .   .   2.45   .   
+     150   140   .   A   14   ARG   HA     A   14   ARG   HDy    1.0   .   .   .   .   3.93   .   
+     151   141   .   A   14   ARG   HA     A   14   ARG   HDx    1.0   .   .   .   .   3.93   .   
+     152   142   .   A   14   ARG   HA     A   15   MET   H      1.0   .   .   .   .   2.19   .   
+     153   143   .   A   14   ARG   HB2    A   14   ARG   HG2    1.0   .   .   .   .   2.33   .   
+     154   144   .   A   14   ARG   HB2    A   14   ARG   HDy    1.0   .   .   .   .   3.25   .   
+     155   145   .   A   14   ARG   HB2    A   14   ARG   HDx    1.0   .   .   .   .   3.25   .   
+     156   146   .   A   14   ARG   HB2    A   15   MET   H      1.0   .   .   .   .   3.27   .   
+     157   147   .   A   14   ARG   HB2    A   23   TYR   H      1.0   .   .   .   .   4.36   .   
+     158   148   .   A   14   ARG   HB2    A   23   TYR   HE%    1.0   .   .   .   .   2.98   .   
+     159   149   .   A   14   ARG   HB3    A   15   MET   H      1.0   .   .   .   .   2.24   .   
+     160   150   .   A   14   ARG   HB3    A   23   TYR   HE%    1.0   .   .   .   .   3.28   .   
+     161   151   .   A   14   ARG   HG2    A   14   ARG   HDy    1.0   .   .   .   .   2.68   .   
+     162   152   .   A   14   ARG   HG2    A   14   ARG   HDx    1.0   .   .   .   .   2.68   .   
+     163   153   .   A   12   GLU   HG2    A   14   ARG   HG3    1.0   .   .   .   .   4.56   .   
+     164   154   .   A   14   ARG   H      A   14   ARG   HG3    1.0   .   .   .   .   4.24   .   
+     165   155   .   A   14   ARG   HB2    A   14   ARG   HG3    1.0   .   .   .   .   2.65   .   
+     166   156   .   A   14   ARG   HG3    A   25   PHE   H      1.0   .   .   .   .   4.48   .   
+     167   157   .   A   14   ARG   HG3    A   25   PHE   HA     1.0   .   .   .   .   5.18   .   
+     168   158   .   A   14   ARG   HG3    A   25   PHE   HB2    1.0   .   .   .   .   4.41   .   
+     169   159   .   A   14   ARG   HG3    A   25   PHE   HB3    1.0   .   .   .   .   3.24   .   
+     170   160   .   A   14   ARG   HB3    A   14   ARG   HDy    1.0   .   .   .   .   3.39   .   
+     171   161   .   A   14   ARG   HB3    A   14   ARG   HDx    1.0   .   .   .   .   3.39   .   
+     172   162   .   A   14   ARG   HG2    A   15   MET   H      1.0   .   .   .   .   4.75   .   
+     173   163   .   A   15   MET   H      A   15   MET   HBx    1.0   .   .   .   .   2.54   .   
+     174   163   .   A   15   MET   H      A   15   MET   HBy    1.0   .   .   .   .   2.54   .   
+     175   164   .   A   15   MET   H      A   23   TYR   HE%    1.0   .   .   .   .   3.9    .   
+     176   165   .   A   15   MET   HA     A   16   SER   H      1.0   .   .   .   .   3.08   .   
+     177   166   .   A   14   ARG   HA     A   15   MET   HBx    1.0   .   .   .   .   4.15   .   
+     178   166   .   A   14   ARG   HA     A   15   MET   HBy    1.0   .   .   .   .   4.15   .   
+     179   167   .   A   15   MET   HBx    A   16   SER   H      1.0   .   .   .   .   3.48   .   
+     180   167   .   A   15   MET   HBy    A   16   SER   H      1.0   .   .   .   .   3.48   .   
+     181   168   .   A   15   MET   HBx    A   20   GLY   H      1.0   .   .   .   .   5.39   .   
+     182   168   .   A   15   MET   HBy    A   20   GLY   H      1.0   .   .   .   .   5.39   .   
+     183   169   .   A   15   MET   HBx    A   22   VAL   HA     1.0   .   .   .   .   3.94   .   
+     184   169   .   A   15   MET   HBy    A   22   VAL   HA     1.0   .   .   .   .   3.94   .   
+     185   170   .   A   15   MET   H      A   15   MET   HGy    1.0   .   .   .   .   4.75   .   
+     186   171   .   A   15   MET   HGy    A   16   SER   H      1.0   .   .   .   .   3.8    .   
+     187   172   .   A   15   MET   HGy    A   22   VAL   HGy%   1.0   .   .   .   .   5.58   .   
+     188   173   .   A   15   MET   H      A   15   MET   HGx    1.0   .   .   .   .   4.75   .   
+     189   174   .   A   15   MET   HGx    A   16   SER   H      1.0   .   .   .   .   3.8    .   
+     190   175   .   A   15   MET   HGx    A   22   VAL   HGy%   1.0   .   .   .   .   5.58   .   
+     191   176   .   A   15   MET   H      A   16   SER   H      1.0   .   .   .   .   4.87   .   
+     192   177   .   A   16   SER   H      A   21   ARG   H      1.0   .   .   .   .   3.22   .   
+     193   178   .   A   16   SER   H      A   22   VAL   HA     1.0   .   .   .   .   3.29   .   
+     194   179   .   A   16   SER   H      A   23   TYR   HD%    1.0   .   .   .   .   3.08   .   
+     195   180   .   A   16   SER   H      A   23   TYR   HE%    1.0   .   .   .   .   3.24   .   
+     196   181   .   A   16   SER   HA     A   17   ARG   H      1.0   .   .   .   .   2.05   .   
+     197   182   .   A   16   SER   HA     A   23   TYR   HE%    1.0   .   .   .   .   2.56   .   
+     198   183   .   A   16   SER   H      A   16   SER   HB3    1.0   .   .   .   .   3.35   .   
+     199   184   .   A   16   SER   HB3    A   21   ARG   H      1.0   .   .   .   .   4.0    .   
+     200   185   .   A   16   SER   H      A   16   SER   HB2    1.0   .   .   .   .   2.85   .   
+     201   186   .   A   16   SER   HB2    A   23   TYR   HD%    1.0   .   .   .   .   3.76   .   
+     202   187   .   A   16   SER   HB2    A   23   TYR   HE%    1.0   .   .   .   .   3.92   .   
+     203   188   .   A   17   ARG   H      A   17   ARG   HBx    1.0   .   .   .   .   2.4    .   
+     204   188   .   A   17   ARG   H      A   17   ARG   HBy    1.0   .   .   .   .   2.4    .   
+     205   189   .   A   17   ARG   H      A   18   ASN   H      1.0   .   .   .   .   2.9    .   
+     206   190   .   A   17   ARG   HA     A   17   ARG   HBx    1.0   .   .   .   .   2.45   .   
+     207   190   .   A   17   ARG   HA     A   17   ARG   HBy    1.0   .   .   .   .   2.45   .   
+     208   191   .   A   17   ARG   HA     A   17   ARG   HDx    1.0   .   .   .   .   4.48   .   
+     209   191   .   A   17   ARG   HA     A   17   ARG   HDy    1.0   .   .   .   .   4.48   .   
+     210   192   .   A   17   ARG   HA     A   18   ASN   H      1.0   .   .   .   .   2.59   .   
+     211   193   .   A   17   ARG   HA     A   18   ASN   HA     1.0   .   .   .   .   5.7    .   
+     212   194   .   A   17   ARG   HA     A   18   ASN   HBx    1.0   .   .   .   .   5.35   .   
+     213   194   .   A   17   ARG   HA     A   18   ASN   HBy    1.0   .   .   .   .   5.35   .   
+     214   195   .   A   16   SER   HA     A   17   ARG   HBx    1.0   .   .   .   .   4.23   .   
+     215   195   .   A   16   SER   HA     A   17   ARG   HBy    1.0   .   .   .   .   4.23   .   
+     216   196   .   A   17   ARG   HBx    A   17   ARG   HDx    1.0   .   .   .   .   3.09   .   
+     217   196   .   A   17   ARG   HBx    A   17   ARG   HDy    1.0   .   .   .   .   3.09   .   
+     218   196   .   A   17   ARG   HBy    A   17   ARG   HDx    1.0   .   .   .   .   3.09   .   
+     219   196   .   A   17   ARG   HBy    A   17   ARG   HDy    1.0   .   .   .   .   3.09   .   
+     220   197   .   A   17   ARG   HBx    A   18   ASN   H      1.0   .   .   .   .   2.84   .   
+     221   197   .   A   17   ARG   HBy    A   18   ASN   H      1.0   .   .   .   .   2.84   .   
+     222   198   .   A   17   ARG   HBx    A   18   ASN   HA     1.0   .   .   .   .   4.86   .   
+     223   198   .   A   17   ARG   HBy    A   18   ASN   HA     1.0   .   .   .   .   4.86   .   
+     224   199   .   A   17   ARG   H      A   17   ARG   HDx    1.0   .   .   .   .   4.58   .   
+     225   199   .   A   17   ARG   H      A   17   ARG   HDy    1.0   .   .   .   .   4.58   .   
+     226   200   .   A   18   ASN   H      A   18   ASN   HA     1.0   .   .   .   .   2.46   .   
+     227   201   .   A   18   ASN   H      A   18   ASN   HBx    1.0   .   .   .   .   2.67   .   
+     228   201   .   A   18   ASN   H      A   18   ASN   HBy    1.0   .   .   .   .   2.67   .   
+     229   202   .   A   18   ASN   HA     A   18   ASN   HBx    1.0   .   .   .   .   2.41   .   
+     230   202   .   A   18   ASN   HA     A   18   ASN   HBy    1.0   .   .   .   .   2.41   .   
+     231   203   .   A   18   ASN   HBx    A   19   SER   HA     1.0   .   .   .   .   4.61   .   
+     232   203   .   A   18   ASN   HBy    A   19   SER   HA     1.0   .   .   .   .   4.61   .   
+     233   204   .   A   18   ASN   HBx    A   19   SER   HBx    1.0   .   .   .   .   4.3    .   
+     234   204   .   A   18   ASN   HBy    A   19   SER   HBx    1.0   .   .   .   .   4.3    .   
+     235   205   .   A   18   ASN   HBx    A   19   SER   HBy    1.0   .   .   .   .   4.3    .   
+     236   205   .   A   18   ASN   HBy    A   19   SER   HBy    1.0   .   .   .   .   4.3    .   
+     237   206   .   A   18   ASN   HBx    A   20   GLY   H      1.0   .   .   .   .   5.01   .   
+     238   206   .   A   18   ASN   HBy    A   20   GLY   H      1.0   .   .   .   .   5.01   .   
+     239   207   .   A   18   ASN   H      A   18   ASN   HD21   1.0   .   .   .   .   4.4    .   
+     240   208   .   A   18   ASN   HA     A   18   ASN   HD21   1.0   .   .   .   .   4.9    .   
+     241   209   .   A   19   SER   HA     A   19   SER   HBx    1.0   .   .   .   .   2.43   .   
+     242   210   .   A   19   SER   HA     A   19   SER   HBy    1.0   .   .   .   .   2.43   .   
+     243   211   .   A   19   SER   HA     A   20   GLY   H      1.0   .   .   .   .   2.95   .   
+     244   212   .   A   19   SER   HBx    A   20   GLY   H      1.0   .   .   .   .   4.52   .   
+     245   213   .   A   19   SER   HBy    A   20   GLY   H      1.0   .   .   .   .   4.52   .   
+     246   214   .   A   20   GLY   H      A   21   ARG   H      1.0   .   .   .   .   2.66   .   
+     247   215   .   A   15   MET   HBx    A   20   GLY   HAx    1.0   .   .   .   .   5.07   .   
+     248   215   .   A   15   MET   HBy    A   20   GLY   HAx    1.0   .   .   .   .   5.07   .   
+     249   216   .   A   19   SER   HA     A   21   ARG   H      1.0   .   .   .   .   5.36   .   
+     250   217   .   A   21   ARG   H      A   21   ARG   HB2    1.0   .   .   .   .   2.32   .   
+     251   218   .   A   21   ARG   HA     A   21   ARG   HB2    1.0   .   .   .   .   2.61   .   
+     252   219   .   A   21   ARG   HA     A   21   ARG   HD2    1.0   .   .   .   .   4.02   .   
+     253   220   .   A   21   ARG   HA     A   22   VAL   HB     1.0   .   .   .   .   5.07   .   
+     254   221   .   A   21   ARG   HA     A   22   VAL   HGy%   1.0   .   .   .   .   5.35   .   
+     255   222   .   A   21   ARG   H      A   21   ARG   HB3    1.0   .   .   .   .   3.15   .   
+     256   223   .   A   21   ARG   HB3    A   21   ARG   HD3    1.0   .   .   .   .   3.33   .   
+     257   224   .   A   21   ARG   HB3    A   21   ARG   HD2    1.0   .   .   .   .   3.69   .   
+     258   225   .   A   21   ARG   H      A   21   ARG   HD3    1.0   .   .   .   .   4.81   .   
+     259   226   .   A   21   ARG   HB2    A   21   ARG   HD3    1.0   .   .   .   .   3.27   .   
+     260   227   .   A   21   ARG   H      A   21   ARG   HD2    1.0   .   .   .   .   5.52   .   
+     261   228   .   A   21   ARG   HB2    A   21   ARG   HD2    1.0   .   .   .   .   3.14   .   
+     262   229   .   A   21   ARG   HB2    A   21   ARG   HE     1.0   .   .   .   .   4.68   .   
+     263   230   .   A   21   ARG   HB3    A   21   ARG   HE     1.0   .   .   .   .   4.82   .   
+     264   231   .   A   21   ARG   HD3    A   21   ARG   HH2y   1.0   .   .   .   .   4.42   .   
+     265   232   .   A   21   ARG   HD3    A   21   ARG   HH2x   1.0   .   .   .   .   4.42   .   
+     266   233   .   A   21   ARG   H      A   22   VAL   H      1.0   .   .   .   .   4.61   .   
+     267   234   .   A   21   ARG   HA     A   22   VAL   H      1.0   .   .   .   .   2.58   .   
+     268   235   .   A   21   ARG   HB2    A   22   VAL   H      1.0   .   .   .   .   4.15   .   
+     269   236   .   A   21   ARG   HB3    A   22   VAL   H      1.0   .   .   .   .   3.57   .   
+     270   237   .   A   22   VAL   H      A   22   VAL   HB     1.0   .   .   .   .   2.69   .   
+     271   238   .   A   22   VAL   H      A   22   VAL   HGy%   1.0   .   .   .   .   3.44   .   
+     272   239   .   A   22   VAL   H      A   22   VAL   HGx%   1.0   .   .   .   .   4.64   .   
+     273   240   .   A   22   VAL   HA     A   22   VAL   HGy%   1.0   .   .   .   .   2.73   .   
+     274   241   .   A   22   VAL   HA     A   22   VAL   HGx%   1.0   .   .   .   .   2.76   .   
+     275   242   .   A   22   VAL   HA     A   23   TYR   H      1.0   .   .   .   .   2.01   .   
+     276   243   .   A   22   VAL   HB     A   23   TYR   H      1.0   .   .   .   .   3.75   .   
+     277   244   .   A   14   ARG   H      A   22   VAL   HGy%   1.0   .   .   .   .   3.7    .   
+     278   245   .   A   15   MET   HBx    A   22   VAL   HGy%   1.0   .   .   .   .   4.77   .   
+     279   245   .   A   15   MET   HBy    A   22   VAL   HGy%   1.0   .   .   .   .   4.77   .   
+     280   246   .   A   22   VAL   HGy%   A   23   TYR   H      1.0   .   .   .   .   4.27   .   
+     281   247   .   A   22   VAL   HGy%   A   23   TYR   HA     1.0   .   .   .   .   4.3    .   
+     282   248   .   A   15   MET   HBx    A   22   VAL   HGx%   1.0   .   .   .   .   5.31   .   
+     283   248   .   A   15   MET   HBy    A   22   VAL   HGx%   1.0   .   .   .   .   5.31   .   
+     284   249   .   A   22   VAL   HGx%   A   23   TYR   H      1.0   .   .   .   .   2.81   .   
+     285   250   .   A   22   VAL   HGx%   A   23   TYR   HA     1.0   .   .   .   .   2.89   .   
+     286   251   .   A   23   TYR   H      A   23   TYR   HB2    1.0   .   .   .   .   3.72   .   
+     287   252   .   A   23   TYR   H      A   23   TYR   HD%    1.0   .   .   .   .   2.74   .   
+     288   253   .   A   23   TYR   HA     A   23   TYR   HB2    1.0   .   .   .   .   2.11   .   
+     289   254   .   A   23   TYR   HA     A   23   TYR   HB3    1.0   .   .   .   .   2.16   .   
+     290   255   .   A   23   TYR   HB2    A   24   TYR   H      1.0   .   .   .   .   2.07   .   
+     291   256   .   A   23   TYR   HB2    A   34   PHE   HA     1.0   .   .   .   .   2.7    .   
+     292   257   .   A   23   TYR   HA     A   23   TYR   HD%    1.0   .   .   .   .   7.13   .   
+     293   258   .   A   23   TYR   HD%    A   24   TYR   H      1.0   .   .   .   .   2.91   .   
+     294   259   .   A   23   TYR   H      A   23   TYR   HE%    1.0   .   .   .   .   7.13   .   
+     295   260   .   A   23   TYR   HE%    A   25   PHE   HB2    1.0   .   .   .   .   2.47   .   
+     296   261   .   A   23   TYR   HE%    A   25   PHE   HB3    1.0   .   .   .   .   3.39   .   
+     297   262   .   A   23   TYR   HA     A   24   TYR   H      1.0   .   .   .   .   2.25   .   
+     298   263   .   A   23   TYR   HB3    A   24   TYR   H      1.0   .   .   .   .   3.55   .   
+     299   264   .   A   24   TYR   H      A   24   TYR   HB2    1.0   .   .   .   .   2.28   .   
+     300   265   .   A   24   TYR   H      A   24   TYR   HD%    1.0   .   .   .   .   2.61   .   
+     301   266   .   A   24   TYR   H      A   33   GLN   H      1.0   .   .   .   .   2.68   .   
+     302   267   .   A   24   TYR   HA     A   24   TYR   HB2    1.0   .   .   .   .   2.58   .   
+     303   268   .   A   24   TYR   HA     A   25   PHE   H      1.0   .   .   .   .   1.98   .   
+     304   269   .   A   11   TRP   HE3    A   24   TYR   HB3    1.0   .   .   .   .   2.49   .   
+     305   270   .   A   24   TYR   HA     A   24   TYR   HB3    1.0   .   .   .   .   2.48   .   
+     306   271   .   A   24   TYR   HB3    A   37   PRO   HD2    1.0   .   .   .   .   4.64   .   
+     307   272   .   A   24   TYR   HB3    A   37   PRO   HD3    1.0   .   .   .   .   3.64   .   
+     308   273   .   A   24   TYR   HA     A   24   TYR   HD%    1.0   .   .   .   .   7.13   .   
+     309   274   .   A   24   TYR   H      A   24   TYR   HE%    1.0   .   .   .   .   7.13   .   
+     310   275   .   A   24   TYR   HE%    A   36   ARG   H      1.0   .   .   .   .   3.55   .   
+     311   276   .   A   24   TYR   HE%    A   36   ARG   HA     1.0   .   .   .   .   2.91   .   
+     312   277   .   A   24   TYR   HE%    A   36   ARG   HBx    1.0   .   .   .   .   3.38   .   
+     313   277   .   A   24   TYR   HE%    A   36   ARG   HBy    1.0   .   .   .   .   3.38   .   
+     314   278   .   A   24   TYR   HE%    A   37   PRO   HD2    1.0   .   .   .   .   3.69   .   
+     315   279   .   A   24   TYR   HB2    A   25   PHE   H      1.0   .   .   .   .   3.73   .   
+     316   280   .   A   25   PHE   H      A   25   PHE   HB2    1.0   .   .   .   .   2.7    .   
+     317   281   .   A   25   PHE   H      A   25   PHE   HB3    1.0   .   .   .   .   2.28   .   
+     318   282   .   A   11   TRP   HZ3    A   25   PHE   HA     1.0   .   .   .   .   3.23   .   
+     319   283   .   A   25   PHE   HA     A   25   PHE   HB2    1.0   .   .   .   .   2.21   .   
+     320   284   .   A   25   PHE   HA     A   25   PHE   HB3    1.0   .   .   .   .   2.64   .   
+     321   285   .   A   25   PHE   HA     A   25   PHE   HD%    1.0   .   .   .   .   2.55   .   
+     322   286   .   A   25   PHE   HA     A   26   ASN   H      1.0   .   .   .   .   1.98   .   
+     323   287   .   A   25   PHE   HA     A   32   SER   H      1.0   .   .   .   .   5.59   .   
+     324   288   .   A   25   PHE   HA     A   32   SER   HA     1.0   .   .   .   .   2.25   .   
+     325   289   .   A   25   PHE   HA     A   33   GLN   H      1.0   .   .   .   .   4.49   .   
+     326   290   .   A   25   PHE   HB2    A   26   ASN   H      1.0   .   .   .   .   3.65   .   
+     327   291   .   A   25   PHE   HB2    A   32   SER   HA     1.0   .   .   .   .   4.31   .   
+     328   292   .   A   25   PHE   HB3    A   26   ASN   H      1.0   .   .   .   .   3.79   .   
+     329   293   .   A   25   PHE   H      A   25   PHE   HD%    1.0   .   .   .   .   7.13   .   
+     330   294   .   A   25   PHE   HE%    A   30   ASN   HA     1.0   .   .   .   .   3.41   .   
+     331   295   .   A   26   ASN   H      A   26   ASN   HB2    1.0   .   .   .   .   2.46   .   
+     332   296   .   A   26   ASN   H      A   31   ALA   H      1.0   .   .   .   .   3.14   .   
+     333   297   .   A   26   ASN   H      A   32   SER   HA     1.0   .   .   .   .   3.26   .   
+     334   298   .   A   26   ASN   HA     A   26   ASN   HB2    1.0   .   .   .   .   2.33   .   
+     335   299   .   A   26   ASN   HA     A   27   HIS   H      1.0   .   .   .   .   2.0    .   
+     336   300   .   A   11   TRP   HE3    A   26   ASN   HB2    1.0   .   .   .   .   3.72   .   
+     337   301   .   A   11   TRP   HZ2    A   26   ASN   HB2    1.0   .   .   .   .   4.12   .   
+     338   302   .   A   26   ASN   HB2    A   26   ASN   HD21   1.0   .   .   .   .   2.16   .   
+     339   303   .   A   26   ASN   HB2    A   26   ASN   HD22   1.0   .   .   .   .   3.44   .   
+     340   304   .   A   26   ASN   HB2    A   27   HIS   H      1.0   .   .   .   .   4.99   .   
+     341   305   .   A   26   ASN   HB2    A   28   ILE   H      1.0   .   .   .   .   5.65   .   
+     342   306   .   A   26   ASN   HB2    A   31   ALA   H      1.0   .   .   .   .   3.66   .   
+     343   307   .   A   26   ASN   H      A   26   ASN   HB3    1.0   .   .   .   .   2.9    .   
+     344   308   .   A   26   ASN   HB3    A   30   ASN   H      1.0   .   .   .   .   3.6    .   
+     345   309   .   A   26   ASN   HB3    A   30   ASN   HA     1.0   .   .   .   .   5.12   .   
+     346   310   .   A   26   ASN   HB3    A   31   ALA   H      1.0   .   .   .   .   3.06   .   
+     347   311   .   A   26   ASN   HB3    A   31   ALA   HB%    1.0   .   .   .   .   4.43   .   
+     348   312   .   A   26   ASN   H      A   26   ASN   HD21   1.0   .   .   .   .   4.47   .   
+     349   313   .   A   10   GLY   HA3    A   26   ASN   HD22   1.0   .   .   .   .   3.5    .   
+     350   314   .   A   26   ASN   HD22   A   29   THR   H      1.0   .   .   .   .   4.72   .   
+     351   315   .   A   26   ASN   HD22   A   29   THR   HG2%   1.0   .   .   .   .   3.36   .   
+     352   316   .   A   27   HIS   H      A   27   HIS   HBx    1.0   .   .   .   .   2.89   .   
+     353   317   .   A   27   HIS   H      A   27   HIS   HBy    1.0   .   .   .   .   2.89   .   
+     354   318   .   A   27   HIS   H      A   27   HIS   HD2    1.0   .   .   .   .   2.95   .   
+     355   319   .   A   27   HIS   H      A   28   ILE   H      1.0   .   .   .   .   2.57   .   
+     356   320   .   A   27   HIS   HA     A   27   HIS   HBx    1.0   .   .   .   .   2.43   .   
+     357   321   .   A   27   HIS   HA     A   27   HIS   HBy    1.0   .   .   .   .   2.43   .   
+     358   322   .   A   27   HIS   HA     A   28   ILE   H      1.0   .   .   .   .   3.02   .   
+     359   323   .   A   26   ASN   HA     A   28   ILE   H      1.0   .   .   .   .   3.8    .   
+     360   324   .   A   27   HIS   HD2    A   28   ILE   H      1.0   .   .   .   .   5.28   .   
+     361   325   .   A   28   ILE   H      A   28   ILE   HB     1.0   .   .   .   .   2.25   .   
+     362   326   .   A   28   ILE   H      A   28   ILE   HG2%   1.0   .   .   .   .   3.89   .   
+     363   327   .   A   28   ILE   H      A   28   ILE   HG12   1.0   .   .   .   .   3.09   .   
+     364   328   .   A   28   ILE   H      A   28   ILE   HG13   1.0   .   .   .   .   2.51   .   
+     365   329   .   A   28   ILE   H      A   28   ILE   HD1%   1.0   .   .   .   .   3.98   .   
+     366   330   .   A   28   ILE   H      A   29   THR   H      1.0   .   .   .   .   2.16   .   
+     367   331   .   A   28   ILE   H      A   29   THR   HA     1.0   .   .   .   .   5.68   .   
+     368   332   .   A   28   ILE   H      A   30   ASN   H      1.0   .   .   .   .   3.35   .   
+     369   333   .   A   28   ILE   HA     A   28   ILE   HB     1.0   .   .   .   .   2.57   .   
+     370   334   .   A   28   ILE   HA     A   28   ILE   HG2%   1.0   .   .   .   .   2.59   .   
+     371   335   .   A   28   ILE   HA     A   28   ILE   HG12   1.0   .   .   .   .   2.99   .   
+     372   336   .   A   28   ILE   HA     A   28   ILE   HG13   1.0   .   .   .   .   3.05   .   
+     373   337   .   A   28   ILE   HA     A   28   ILE   HD1%   1.0   .   .   .   .   4.53   .   
+     374   338   .   A   28   ILE   HB     A   28   ILE   HG12   1.0   .   .   .   .   2.6    .   
+     375   339   .   A   28   ILE   HB     A   28   ILE   HG13   1.0   .   .   .   .   2.55   .   
+     376   340   .   A   28   ILE   HB     A   28   ILE   HD1%   1.0   .   .   .   .   2.66   .   
+     377   341   .   A   28   ILE   HB     A   29   THR   H      1.0   .   .   .   .   2.29   .   
+     378   342   .   A   28   ILE   HG2%   A   29   THR   H      1.0   .   .   .   .   3.63   .   
+     379   343   .   A   28   ILE   HG2%   A   29   THR   HA     1.0   .   .   .   .   3.63   .   
+     380   344   .   A   10   GLY   HA2    A   28   ILE   HG12   1.0   .   .   .   .   4.59   .   
+     381   345   .   A   27   HIS   H      A   28   ILE   HG12   1.0   .   .   .   .   5.7    .   
+     382   346   .   A   27   HIS   HD2    A   28   ILE   HG12   1.0   .   .   .   .   4.55   .   
+     383   347   .   A   27   HIS   H      A   28   ILE   HG13   1.0   .   .   .   .   4.31   .   
+     384   348   .   A   27   HIS   HD2    A   28   ILE   HG13   1.0   .   .   .   .   3.83   .   
+     385   349   .   A   28   ILE   HG13   A   29   THR   H      1.0   .   .   .   .   4.69   .   
+     386   350   .   A   28   ILE   HG13   A   29   THR   HA     1.0   .   .   .   .   5.55   .   
+     387   351   .   A   10   GLY   H      A   28   ILE   HD1%   1.0   .   .   .   .   4.78   .   
+     388   352   .   A   26   ASN   HD22   A   28   ILE   HD1%   1.0   .   .   .   .   4.41   .   
+     389   353   .   A   27   HIS   H      A   28   ILE   HD1%   1.0   .   .   .   .   5.57   .   
+     390   354   .   A   27   HIS   HD2    A   28   ILE   HD1%   1.0   .   .   .   .   4.68   .   
+     391   355   .   A   27   HIS   H      A   29   THR   H      1.0   .   .   .   .   4.88   .   
+     392   356   .   A   29   THR   H      A   29   THR   HA     1.0   .   .   .   .   2.59   .   
+     393   357   .   A   29   THR   H      A   29   THR   HB     1.0   .   .   .   .   3.44   .   
+     394   358   .   A   29   THR   H      A   29   THR   HG2%   1.0   .   .   .   .   2.6    .   
+     395   359   .   A   29   THR   H      A   30   ASN   H      1.0   .   .   .   .   2.13   .   
+     396   360   .   A   29   THR   HA     A   29   THR   HB     1.0   .   .   .   .   2.34   .   
+     397   361   .   A   29   THR   HA     A   29   THR   HG2%   1.0   .   .   .   .   2.63   .   
+     398   362   .   A   29   THR   HB     A   31   ALA   H      1.0   .   .   .   .   3.27   .   
+     399   363   .   A   29   THR   HB     A   31   ALA   HB%    1.0   .   .   .   .   3.39   .   
+     400   364   .   A   26   ASN   HD21   A   29   THR   HG2%   1.0   .   .   .   .   4.16   .   
+     401   365   .   A   29   THR   HG2%   A   30   ASN   H      1.0   .   .   .   .   4.35   .   
+     402   366   .   A   29   THR   HG2%   A   31   ALA   H      1.0   .   .   .   .   4.78   .   
+     403   367   .   A   29   THR   HG1    A   31   ALA   H      1.0   .   .   .   .   3.89   .   
+     404   368   .   A   29   THR   HG1    A   31   ALA   HB%    1.0   .   .   .   .   4.08   .   
+     405   369   .   A   27   HIS   HA     A   30   ASN   H      1.0   .   .   .   .   3.88   .   
+     406   370   .   A   29   THR   HB     A   30   ASN   H      1.0   .   .   .   .   4.8    .   
+     407   371   .   A   30   ASN   H      A   30   ASN   HA     1.0   .   .   .   .   1.98   .   
+     408   372   .   A   30   ASN   H      A   31   ALA   H      1.0   .   .   .   .   2.49   .   
+     409   373   .   A   25   PHE   HD%    A   30   ASN   HA     1.0   .   .   .   .   3.5    .   
+     410   374   .   A   30   ASN   HA     A   31   ALA   H      1.0   .   .   .   .   2.72   .   
+     411   375   .   A   30   ASN   HA     A   31   ALA   HB%    1.0   .   .   .   .   4.61   .   
+     412   376   .   A   30   ASN   HB3    A   31   ALA   H      1.0   .   .   .   .   4.65   .   
+     413   377   .   A   25   PHE   HE%    A   30   ASN   HB2    1.0   .   .   .   .   4.45   .   
+     414   378   .   A   30   ASN   HB2    A   31   ALA   H      1.0   .   .   .   .   4.5    .   
+     415   379   .   A   29   THR   HA     A   31   ALA   H      1.0   .   .   .   .   5.19   .   
+     416   380   .   A   31   ALA   H      A   31   ALA   HB%    1.0   .   .   .   .   2.51   .   
+     417   381   .   A   31   ALA   H      A   32   SER   H      1.0   .   .   .   .   3.88   .   
+     418   382   .   A   31   ALA   HA     A   32   SER   H      1.0   .   .   .   .   2.06   .   
+     419   383   .   A   31   ALA   HA     A   32   SER   HA     1.0   .   .   .   .   4.61   .   
+     420   384   .   A   26   ASN   H      A   31   ALA   HB%    1.0   .   .   .   .   3.9    .   
+     421   385   .   A   26   ASN   HB2    A   31   ALA   HB%    1.0   .   .   .   .   3.51   .   
+     422   386   .   A   30   ASN   H      A   31   ALA   HB%    1.0   .   .   .   .   4.92   .   
+     423   387   .   A   31   ALA   HB%    A   32   SER   H      1.0   .   .   .   .   2.89   .   
+     424   388   .   A   31   ALA   HB%    A   32   SER   HA     1.0   .   .   .   .   4.21   .   
+     425   389   .   A   32   SER   H      A   33   GLN   H      1.0   .   .   .   .   4.1    .   
+     426   390   .   A   11   TRP   HZ3    A   32   SER   HA     1.0   .   .   .   .   3.17   .   
+     427   391   .   A   32   SER   HA     A   33   GLN   H      1.0   .   .   .   .   2.09   .   
+     428   392   .   A   32   SER   HA     A   33   GLN   HBy    1.0   .   .   .   .   4.4    .   
+     429   393   .   A   32   SER   HA     A   33   GLN   HBx    1.0   .   .   .   .   4.4    .   
+     430   394   .   A   23   TYR   HD%    A   32   SER   HBy    1.0   .   .   .   .   3.41   .   
+     431   395   .   A   23   TYR   HE%    A   32   SER   HBy    1.0   .   .   .   .   4.37   .   
+     432   396   .   A   25   PHE   HA     A   32   SER   HBy    1.0   .   .   .   .   4.37   .   
+     433   397   .   A   32   SER   HBy    A   33   GLN   H      1.0   .   .   .   .   3.63   .   
+     434   398   .   A   23   TYR   HD%    A   32   SER   HBx    1.0   .   .   .   .   3.41   .   
+     435   399   .   A   23   TYR   HE%    A   32   SER   HBx    1.0   .   .   .   .   4.37   .   
+     436   400   .   A   25   PHE   HA     A   32   SER   HBx    1.0   .   .   .   .   4.37   .   
+     437   401   .   A   32   SER   HBx    A   33   GLN   H      1.0   .   .   .   .   3.63   .   
+     438   402   .   A   11   TRP   HZ3    A   33   GLN   H      1.0   .   .   .   .   3.39   .   
+     439   403   .   A   23   TYR   HB2    A   33   GLN   H      1.0   .   .   .   .   3.65   .   
+     440   404   .   A   23   TYR   HD%    A   33   GLN   H      1.0   .   .   .   .   3.38   .   
+     441   405   .   A   23   TYR   HE%    A   33   GLN   H      1.0   .   .   .   .   5.11   .   
+     442   406   .   A   33   GLN   H      A   33   GLN   HBy    1.0   .   .   .   .   3.02   .   
+     443   407   .   A   33   GLN   H      A   33   GLN   HBx    1.0   .   .   .   .   3.02   .   
+     444   408   .   A   33   GLN   HA     A   33   GLN   HBy    1.0   .   .   .   .   2.42   .   
+     445   409   .   A   33   GLN   HA     A   33   GLN   HBx    1.0   .   .   .   .   2.42   .   
+     446   410   .   A   33   GLN   HA     A   34   PHE   H      1.0   .   .   .   .   3.18   .   
+     447   411   .   A   33   GLN   HBy    A   33   GLN   HE2y   1.0   .   .   .   .   3.84   .   
+     448   412   .   A   33   GLN   HBy    A   33   GLN   HE2x   1.0   .   .   .   .   3.84   .   
+     449   413   .   A   33   GLN   HBy    A   34   PHE   H      1.0   .   .   .   .   3.27   .   
+     450   414   .   A   33   GLN   HBx    A   33   GLN   HE2y   1.0   .   .   .   .   3.84   .   
+     451   415   .   A   33   GLN   HBx    A   33   GLN   HE2x   1.0   .   .   .   .   3.84   .   
+     452   416   .   A   33   GLN   HBx    A   34   PHE   H      1.0   .   .   .   .   3.27   .   
+     453   417   .   A   33   GLN   HE2y   A   37   PRO   HA     1.0   .   .   .   .   3.06   .   
+     454   418   .   A   33   GLN   HE2y   A   37   PRO   HG3    1.0   .   .   .   .   4.27   .   
+     455   419   .   A   33   GLN   HE2y   A   37   PRO   HD3    1.0   .   .   .   .   3.97   .   
+     456   420   .   A   33   GLN   HE2x   A   37   PRO   HA     1.0   .   .   .   .   3.06   .   
+     457   421   .   A   33   GLN   HE2x   A   37   PRO   HG3    1.0   .   .   .   .   4.27   .   
+     458   422   .   A   33   GLN   HE2x   A   37   PRO   HD3    1.0   .   .   .   .   3.97   .   
+     459   423   .   A   34   PHE   H      A   34   PHE   HB2    1.0   .   .   .   .   2.28   .   
+     460   424   .   A   34   PHE   H      A   34   PHE   HB3    1.0   .   .   .   .   3.1    .   
+     461   425   .   A   34   PHE   H      A   34   PHE   HD%    1.0   .   .   .   .   2.88   .   
+     462   426   .   A   34   PHE   H      A   35   GLU   H      1.0   .   .   .   .   2.32   .   
+     463   427   .   A   22   VAL   HGx%   A   34   PHE   HA     1.0   .   .   .   .   5.61   .   
+     464   428   .   A   34   PHE   HA     A   34   PHE   HB2    1.0   .   .   .   .   2.61   .   
+     465   429   .   A   34   PHE   HA     A   34   PHE   HB3    1.0   .   .   .   .   2.29   .   
+     466   430   .   A   34   PHE   HA     A   34   PHE   HD%    1.0   .   .   .   .   2.49   .   
+     467   431   .   A   34   PHE   HB2    A   35   GLU   H      1.0   .   .   .   .   2.73   .   
+     468   432   .   A   34   PHE   HB3    A   35   GLU   H      1.0   .   .   .   .   3.55   .   
+     469   433   .   A   34   PHE   HA     A   35   GLU   H      1.0   .   .   .   .   3.08   .   
+     470   434   .   A   35   GLU   HA     A   36   ARG   H      1.0   .   .   .   .   2.06   .   
+     471   435   .   A   35   GLU   HA     A   36   ARG   HA     1.0   .   .   .   .   4.67   .   
+     472   436   .   A   35   GLU   HA     A   36   ARG   HBx    1.0   .   .   .   .   4.12   .   
+     473   436   .   A   35   GLU   HA     A   36   ARG   HBy    1.0   .   .   .   .   4.12   .   
+     474   437   .   A   33   GLN   HE2y   A   35   GLU   HB2    1.0   .   .   .   .   3.92   .   
+     475   438   .   A   33   GLN   HE2x   A   35   GLU   HB2    1.0   .   .   .   .   3.92   .   
+     476   439   .   A   35   GLU   H      A   35   GLU   HB2    1.0   .   .   .   .   2.82   .   
+     477   440   .   A   35   GLU   HB3    A   36   ARG   H      1.0   .   .   .   .   3.44   .   
+     478   441   .   A   35   GLU   H      A   35   GLU   HG2    1.0   .   .   .   .   4.24   .   
+     479   442   .   A   35   GLU   H      A   35   GLU   HG3    1.0   .   .   .   .   3.29   .   
+     480   443   .   A   35   GLU   HA     A   35   GLU   HG3    1.0   .   .   .   .   3.16   .   
+     481   444   .   A   35   GLU   HG3    A   36   ARG   H      1.0   .   .   .   .   4.86   .   
+     482   445   .   A   35   GLU   H      A   36   ARG   H      1.0   .   .   .   .   5.35   .   
+     483   446   .   A   36   ARG   H      A   36   ARG   HA     1.0   .   .   .   .   2.62   .   
+     484   447   .   A   36   ARG   H      A   36   ARG   HBx    1.0   .   .   .   .   2.16   .   
+     485   447   .   A   36   ARG   H      A   36   ARG   HBy    1.0   .   .   .   .   2.16   .   
+     486   448   .   A   36   ARG   H      A   36   ARG   HGy    1.0   .   .   .   .   4.18   .   
+     487   449   .   A   36   ARG   H      A   36   ARG   HGx    1.0   .   .   .   .   4.18   .   
+     488   450   .   A   36   ARG   HA     A   36   ARG   HBx    1.0   .   .   .   .   2.32   .   
+     489   450   .   A   36   ARG   HA     A   36   ARG   HBy    1.0   .   .   .   .   2.32   .   
+     490   451   .   A   36   ARG   HA     A   36   ARG   HGy    1.0   .   .   .   .   2.96   .   
+     491   452   .   A   36   ARG   HA     A   36   ARG   HGx    1.0   .   .   .   .   2.96   .   
+     492   453   .   A   36   ARG   HA     A   37   PRO   HG2    1.0   .   .   .   .   4.7    .   
+     493   454   .   A   36   ARG   HBx    A   37   PRO   HD2    1.0   .   .   .   .   3.57   .   
+     494   454   .   A   36   ARG   HBy    A   37   PRO   HD2    1.0   .   .   .   .   3.57   .   
+     495   455   .   A   36   ARG   HBx    A   37   PRO   HD3    1.0   .   .   .   .   5.12   .   
+     496   455   .   A   36   ARG   HBy    A   37   PRO   HD3    1.0   .   .   .   .   5.12   .   
+     497   456   .   A   36   ARG   HGy    A   37   PRO   HD2    1.0   .   .   .   .   2.76   .   
+     498   457   .   A   36   ARG   HGy    A   37   PRO   HD3    1.0   .   .   .   .   4.44   .   
+     499   458   .   A   36   ARG   HGx    A   37   PRO   HD2    1.0   .   .   .   .   2.76   .   
+     500   459   .   A   36   ARG   HGx    A   37   PRO   HD3    1.0   .   .   .   .   4.44   .   
+     501   460   .   A   37   PRO   HA     A   38   SER   H      1.0   .   .   .   .   2.08   .   
+     502   461   .   A   8    PRO   HG3    A   37   PRO   HB2    1.0   .   .   .   .   3.31   .   
+     503   462   .   A   37   PRO   HB2    A   39   GLY   H      1.0   .   .   .   .   4.95   .   
+     504   463   .   A   11   TRP   HE3    A   37   PRO   HB3    1.0   .   .   .   .   4.21   .   
+     505   464   .   A   11   TRP   HZ2    A   37   PRO   HB3    1.0   .   .   .   .   3.89   .   
+     506   465   .   A   33   GLN   HE2y   A   37   PRO   HB3    1.0   .   .   .   .   3.95   .   
+     507   466   .   A   33   GLN   HE2x   A   37   PRO   HB3    1.0   .   .   .   .   3.95   .   
+     508   467   .   A   11   TRP   HB2    A   37   PRO   HG2    1.0   .   .   .   .   4.51   .   
+     509   468   .   A   11   TRP   HB3    A   37   PRO   HG2    1.0   .   .   .   .   4.14   .   
+     510   469   .   A   7    LEU   HDx%   A   37   PRO   HG3    1.0   .   .   .   .   4.88   .   
+     511   470   .   A   8    PRO   HD2    A   37   PRO   HG3    1.0   .   .   .   .   4.26   .   
+     512   471   .   A   11   TRP   HB2    A   37   PRO   HG3    1.0   .   .   .   .   4.64   .   
+     513   472   .   A   24   TYR   HB2    A   37   PRO   HG3    1.0   .   .   .   .   4.04   .   
+     514   473   .   A   33   GLN   HBy    A   37   PRO   HG3    1.0   .   .   .   .   5.17   .   
+     515   474   .   A   33   GLN   HBx    A   37   PRO   HG3    1.0   .   .   .   .   5.17   .   
+     516   475   .   A   7    LEU   HDx%   A   37   PRO   HD2    1.0   .   .   .   .   3.9    .   
+     517   476   .   A   24   TYR   HB2    A   37   PRO   HD2    1.0   .   .   .   .   3.98   .   
+     518   477   .   A   24   TYR   HB2    A   37   PRO   HD3    1.0   .   .   .   .   3.14   .   
+     519   478   .   A   36   ARG   H      A   37   PRO   HD3    1.0   .   .   .   .   5.68   .   
+     520   479   .   A   38   SER   H      A   39   GLY   H      1.0   .   .   .   .   3.2    .   
+     521   480   .   A   38   SER   HA     A   39   GLY   H      1.0   .   .   .   .   2.53   .   
+     522   481   .   A   38   SER   H      A   38   SER   HBx    1.0   .   .   .   .   3.68   .   
+     523   482   .   A   37   PRO   HA     A   39   GLY   H      1.0   .   .   .   .   5.25   .   
+     524   483   .   A   6    LYS   HBy    A   7    LEU   H      1.0   .   .   .   .   4.44   .   
+     525   484   .   A   6    LYS   HBx    A   7    LEU   H      1.0   .   .   .   .   4.44   .   
+     526   485   .   A   6    LYS   HGx    A   7    LEU   H      1.0   .   .   .   .   5.36   .   
+     527   485   .   A   6    LYS   HGy    A   7    LEU   H      1.0   .   .   .   .   5.36   .   
+     528   486   .   A   8    PRO   HG3    A   37   PRO   HB3    1.0   .   .   .   .   4.53   .   
+     529   487   .   A   8    PRO   HG3    A   39   GLY   HAy    1.0   .   .   .   .   4.39   .   
+     530   488   .   A   8    PRO   HG3    A   39   GLY   HAx    1.0   .   .   .   .   4.39   .   
+     531   489   .   A   8    PRO   HD3    A   37   PRO   HB2    1.0   .   .   .   .   4.94   .   
+     532   490   .   A   8    PRO   HD2    A   37   PRO   HB2    1.0   .   .   .   .   4.03   .   
+     533   491   .   A   8    PRO   HG2    A   11   TRP   HE1    1.0   .   .   .   .   5.5    .   
+     534   492   .   A   11   TRP   HE1    A   37   PRO   HB2    1.0   .   .   .   .   4.64   .   
+     535   493   .   A   11   TRP   HE1    A   37   PRO   HB3    1.0   .   .   .   .   4.61   .   
+     536   494   .   A   12   GLU   HG3    A   13   LYS   H      1.0   .   .   .   .   5.1    .   
+     537   495   .   A   13   LYS   HA     A   13   LYS   HEx    1.0   .   .   .   .   6.33   .   
+     538   495   .   A   13   LYS   HA     A   13   LYS   HEy    1.0   .   .   .   .   6.33   .   
+     539   496   .   A   13   LYS   HB3    A   13   LYS   HEx    1.0   .   .   .   .   5.41   .   
+     540   496   .   A   13   LYS   HB3    A   13   LYS   HEy    1.0   .   .   .   .   5.41   .   
+     541   497   .   A   13   LYS   HGy    A   14   ARG   H      1.0   .   .   .   .   4.13   .   
+     542   498   .   A   13   LYS   HGx    A   14   ARG   H      1.0   .   .   .   .   4.13   .   
+     543   499   .   A   15   MET   HBx    A   20   GLY   HAy    1.0   .   .   .   .   5.07   .   
+     544   499   .   A   15   MET   HBy    A   20   GLY   HAy    1.0   .   .   .   .   5.07   .   
+     545   500   .   A   16   SER   HB3    A   17   ARG   H      1.0   .   .   .   .   3.88   .   
+     546   501   .   A   16   SER   HB2    A   17   ARG   H      1.0   .   .   .   .   4.45   .   
+     547   502   .   A   17   ARG   H      A   17   ARG   HGx    1.0   .   .   .   .   4.01   .   
+     548   503   .   A   17   ARG   H      A   17   ARG   HGy    1.0   .   .   .   .   4.01   .   
+     549   504   .   A   16   SER   HB3    A   20   GLY   H      1.0   .   .   .   .   4.56   .   
+     550   505   .   A   16   SER   HB2    A   20   GLY   H      1.0   .   .   .   .   4.39   .   
+     551   506   .   A   16   SER   HB2    A   21   ARG   H      1.0   .   .   .   .   3.59   .   
+     552   507   .   A   16   SER   HB3    A   21   ARG   HB2    1.0   .   .   .   .   4.5    .   
+     553   508   .   A   16   SER   HB2    A   21   ARG   HB2    1.0   .   .   .   .   3.62   .   
+     554   509   .   A   16   SER   HB3    A   21   ARG   HB3    1.0   .   .   .   .   4.6    .   
+     555   510   .   A   16   SER   HB2    A   21   ARG   HB3    1.0   .   .   .   .   4.25   .   
+     556   511   .   A   24   TYR   HB3    A   25   PHE   H      1.0   .   .   .   .   3.61   .   
+     557   512   .   A   26   ASN   HB3    A   28   ILE   H      1.0   .   .   .   .   5.3    .   
+     558   513   .   A   25   PHE   HZ     A   30   ASN   HA     1.0   .   .   .   .   3.87   .   
+     559   514   .   A   33   GLN   HE2y   A   37   PRO   HB2    1.0   .   .   .   .   4.63   .   
+     560   515   .   A   33   GLN   HE2x   A   37   PRO   HB2    1.0   .   .   .   .   4.63   .   
+     561   516   .   A   35   GLU   HB2    A   36   ARG   H      1.0   .   .   .   .   4.58   .   
+     562   517   .   A   35   GLU   HG2    A   36   ARG   H      1.0   .   .   .   .   5.89   .   
+     563   518   .   A   24   TYR   HB3    A   37   PRO   HG2    1.0   .   .   .   .   5.35   .   
+     564   519   .   A   24   TYR   HB3    A   37   PRO   HG3    1.0   .   .   .   .   4.12   .   
+     565   520   .   A   38   SER   H      A   38   SER   HBy    1.0   .   .   .   .   3.68   .   
+     566   521   .   A   38   SER   HBy    A   39   GLY   H      1.0   .   .   .   .   4.61   .   
+     567   522   .   A   38   SER   HBx    A   39   GLY   H      1.0   .   .   .   .   4.61   .   
+     568   523   .   A   8    PRO   HG3    A   39   GLY   HAy    1.0   .   .   .   .   3.82   .   
+     569   523   .   A   8    PRO   HG3    A   39   GLY   HAx    1.0   .   .   .   .   3.82   .   
+     570   524   .   A   9    PRO   HBy    A   10   GLY   H      1.0   .   .   .   .   3.16   .   
+     571   524   .   A   9    PRO   HBx    A   10   GLY   H      1.0   .   .   .   .   3.16   .   
+     572   525   .   A   11   TRP   HZ3    A   33   GLN   HBy    1.0   .   .   .   .   3.63   .   
+     573   525   .   A   11   TRP   HZ3    A   33   GLN   HBx    1.0   .   .   .   .   3.63   .   
+     574   526   .   A   11   TRP   HH2    A   33   GLN   HBy    1.0   .   .   .   .   3.54   .   
+     575   526   .   A   11   TRP   HH2    A   33   GLN   HBx    1.0   .   .   .   .   3.54   .   
+     576   527   .   A   13   LYS   HDx    A   22   VAL   HGy%   1.0   .   .   .   .   5.1    .   
+     577   527   .   A   13   LYS   HDy    A   22   VAL   HGy%   1.0   .   .   .   .   5.1    .   
+     578   528   .   A   14   ARG   HB3    A   14   ARG   HDy    1.0   .   .   .   .   2.82   .   
+     579   528   .   A   14   ARG   HB3    A   14   ARG   HDx    1.0   .   .   .   .   2.82   .   
+     580   529   .   A   14   ARG   HG2    A   14   ARG   HDy    1.0   .   .   .   .   2.33   .   
+     581   529   .   A   14   ARG   HG2    A   14   ARG   HDx    1.0   .   .   .   .   2.33   .   
+     582   530   .   A   14   ARG   HDy    A   23   TYR   HE%    1.0   .   .   .   .   3.48   .   
+     583   530   .   A   14   ARG   HDx    A   23   TYR   HE%    1.0   .   .   .   .   3.48   .   
+     584   531   .   A   15   MET   H      A   15   MET   HGy    1.0   .   .   .   .   4.04   .   
+     585   531   .   A   15   MET   H      A   15   MET   HGx    1.0   .   .   .   .   4.04   .   
+     586   532   .   A   15   MET   HBx    A   20   GLY   HAy    1.0   .   .   .   .   4.43   .   
+     587   532   .   A   15   MET   HBx    A   20   GLY   HAx    1.0   .   .   .   .   4.43   .   
+     588   532   .   A   15   MET   HBy    A   20   GLY   HAy    1.0   .   .   .   .   4.43   .   
+     589   532   .   A   15   MET   HBy    A   20   GLY   HAx    1.0   .   .   .   .   4.43   .   
+     590   533   .   A   15   MET   HGy    A   20   GLY   H      1.0   .   .   .   .   5.5    .   
+     591   533   .   A   15   MET   HGx    A   20   GLY   H      1.0   .   .   .   .   5.5    .   
+     592   534   .   A   15   MET   HGy    A   22   VAL   HA     1.0   .   .   .   .   4.08   .   
+     593   534   .   A   15   MET   HGx    A   22   VAL   HA     1.0   .   .   .   .   4.08   .   
+     594   535   .   A   15   MET   HGy    A   22   VAL   HGx%   1.0   .   .   .   .   5.76   .   
+     595   535   .   A   15   MET   HGx    A   22   VAL   HGx%   1.0   .   .   .   .   5.76   .   
+     596   536   .   A   17   ARG   H      A   17   ARG   HGx    1.0   .   .   .   .   3.52   .   
+     597   536   .   A   17   ARG   H      A   17   ARG   HGy    1.0   .   .   .   .   3.52   .   
+     598   537   .   A   17   ARG   HGx    A   18   ASN   H      1.0   .   .   .   .   3.66   .   
+     599   537   .   A   17   ARG   HGy    A   18   ASN   H      1.0   .   .   .   .   3.66   .   
+     600   538   .   A   17   ARG   HGx    A   18   ASN   HA     1.0   .   .   .   .   5.42   .   
+     601   538   .   A   17   ARG   HGy    A   18   ASN   HA     1.0   .   .   .   .   5.42   .   
+     602   539   .   A   19   SER   HBx    A   20   GLY   H      1.0   .   .   .   .   3.97   .   
+     603   539   .   A   19   SER   HBy    A   20   GLY   H      1.0   .   .   .   .   3.97   .   
+     604   540   .   A   19   SER   HBx    A   21   ARG   H      1.0   .   .   .   .   3.87   .   
+     605   540   .   A   19   SER   HBy    A   21   ARG   H      1.0   .   .   .   .   3.87   .   
+     606   541   .   A   21   ARG   HD3    A   21   ARG   HH2y   1.0   .   .   .   .   3.88   .   
+     607   541   .   A   21   ARG   HD3    A   21   ARG   HH2x   1.0   .   .   .   .   3.88   .   
+     608   542   .   A   23   TYR   HD%    A   32   SER   HBy    1.0   .   .   .   .   2.9    .   
+     609   542   .   A   23   TYR   HD%    A   32   SER   HBx    1.0   .   .   .   .   2.9    .   
+     610   543   .   A   23   TYR   HE%    A   32   SER   HBy    1.0   .   .   .   .   3.7    .   
+     611   543   .   A   23   TYR   HE%    A   32   SER   HBx    1.0   .   .   .   .   3.7    .   
+     612   544   .   A   24   TYR   HB3    A   33   GLN   HBy    1.0   .   .   .   .   5.13   .   
+     613   544   .   A   24   TYR   HB3    A   33   GLN   HBx    1.0   .   .   .   .   5.13   .   
+     614   545   .   A   24   TYR   HE%    A   36   ARG   HGy    1.0   .   .   .   .   3.59   .   
+     615   545   .   A   24   TYR   HE%    A   36   ARG   HGx    1.0   .   .   .   .   3.59   .   
+     616   546   .   A   25   PHE   HA     A   32   SER   HBy    1.0   .   .   .   .   3.71   .   
+     617   546   .   A   25   PHE   HA     A   32   SER   HBx    1.0   .   .   .   .   3.71   .   
+     618   547   .   A   25   PHE   HD%    A   32   SER   HBy    1.0   .   .   .   .   3.39   .   
+     619   547   .   A   25   PHE   HD%    A   32   SER   HBx    1.0   .   .   .   .   3.39   .   
+     620   548   .   A   27   HIS   HBx    A   27   HIS   HD2    1.0   .   .   .   .   2.98   .   
+     621   548   .   A   27   HIS   HBy    A   27   HIS   HD2    1.0   .   .   .   .   2.98   .   
+     622   549   .   A   27   HIS   HBx    A   28   ILE   H      1.0   .   .   .   .   3.46   .   
+     623   549   .   A   27   HIS   HBy    A   28   ILE   H      1.0   .   .   .   .   3.46   .   
+     624   550   .   A   32   SER   H      A   32   SER   HBy    1.0   .   .   .   .   3.22   .   
+     625   550   .   A   32   SER   H      A   32   SER   HBx    1.0   .   .   .   .   3.22   .   
+     626   551   .   A   32   SER   HA     A   33   GLN   HBy    1.0   .   .   .   .   3.72   .   
+     627   551   .   A   32   SER   HA     A   33   GLN   HBx    1.0   .   .   .   .   3.72   .   
+     628   552   .   A   33   GLN   H      A   33   GLN   HBy    1.0   .   .   .   .   2.58   .   
+     629   552   .   A   33   GLN   H      A   33   GLN   HBx    1.0   .   .   .   .   2.58   .   
+     630   553   .   A   33   GLN   HBy    A   33   GLN   HE2y   1.0   .   .   .   .   2.55   .   
+     631   553   .   A   33   GLN   HBy    A   33   GLN   HE2x   1.0   .   .   .   .   2.55   .   
+     632   553   .   A   33   GLN   HBx    A   33   GLN   HE2y   1.0   .   .   .   .   2.55   .   
+     633   553   .   A   33   GLN   HBx    A   33   GLN   HE2x   1.0   .   .   .   .   2.55   .   
+     634   554   .   A   33   GLN   HBy    A   34   PHE   H      1.0   .   .   .   .   2.69   .   
+     635   554   .   A   33   GLN   HBx    A   34   PHE   H      1.0   .   .   .   .   2.69   .   
+     636   555   .   A   33   GLN   HBy    A   35   GLU   H      1.0   .   .   .   .   3.25   .   
+     637   555   .   A   33   GLN   HBx    A   35   GLU   H      1.0   .   .   .   .   3.25   .   
+     638   556   .   A   33   GLN   HE2y   A   35   GLU   H      1.0   .   .   .   .   3.57   .   
+     639   556   .   A   33   GLN   HE2x   A   35   GLU   H      1.0   .   .   .   .   3.57   .   
+     640   557   .   A   33   GLN   HE2y   A   35   GLU   HB2    1.0   .   .   .   .   3.26   .   
+     641   557   .   A   33   GLN   HE2x   A   35   GLU   HB2    1.0   .   .   .   .   3.26   .   
+     642   558   .   A   33   GLN   HE2y   A   35   GLU   HB3    1.0   .   .   .   .   3.99   .   
+     643   558   .   A   33   GLN   HE2x   A   35   GLU   HB3    1.0   .   .   .   .   3.99   .   
+     644   559   .   A   33   GLN   HE2y   A   37   PRO   HA     1.0   .   .   .   .   2.61   .   
+     645   559   .   A   33   GLN   HE2x   A   37   PRO   HA     1.0   .   .   .   .   2.61   .   
+     646   560   .   A   33   GLN   HE2y   A   37   PRO   HB2    1.0   .   .   .   .   4.03   .   
+     647   560   .   A   33   GLN   HE2x   A   37   PRO   HB2    1.0   .   .   .   .   4.03   .   
+     648   561   .   A   33   GLN   HE2y   A   37   PRO   HB3    1.0   .   .   .   .   3.42   .   
+     649   561   .   A   33   GLN   HE2x   A   37   PRO   HB3    1.0   .   .   .   .   3.42   .   
+     650   562   .   A   33   GLN   HE2y   A   37   PRO   HG3    1.0   .   .   .   .   3.6    .   
+     651   562   .   A   33   GLN   HE2x   A   37   PRO   HG3    1.0   .   .   .   .   3.6    .   
+     652   563   .   A   33   GLN   HE2y   A   37   PRO   HD2    1.0   .   .   .   .   4.67   .   
+     653   563   .   A   33   GLN   HE2x   A   37   PRO   HD2    1.0   .   .   .   .   4.67   .   
+     654   564   .   A   33   GLN   HE2y   A   37   PRO   HD3    1.0   .   .   .   .   3.42   .   
+     655   564   .   A   33   GLN   HE2x   A   37   PRO   HD3    1.0   .   .   .   .   3.42   .   
+     656   565   .   A   36   ARG   H      A   36   ARG   HGy    1.0   .   .   .   .   3.55   .   
+     657   565   .   A   36   ARG   H      A   36   ARG   HGx    1.0   .   .   .   .   3.55   .   
+     658   566   .   A   36   ARG   HA     A   36   ARG   HGy    1.0   .   .   .   .   2.53   .   
+     659   566   .   A   36   ARG   HA     A   36   ARG   HGx    1.0   .   .   .   .   2.53   .   
+     660   567   .   A   36   ARG   HBx    A   36   ARG   HGy    1.0   .   .   .   .   2.16   .   
+     661   567   .   A   36   ARG   HBx    A   36   ARG   HGx    1.0   .   .   .   .   2.16   .   
+     662   567   .   A   36   ARG   HBy    A   36   ARG   HGy    1.0   .   .   .   .   2.16   .   
+     663   567   .   A   36   ARG   HBy    A   36   ARG   HGx    1.0   .   .   .   .   2.16   .   
+     664   568   .   A   36   ARG   HGy    A   37   PRO   HD2    1.0   .   .   .   .   2.4    .   
+     665   568   .   A   36   ARG   HGx    A   37   PRO   HD2    1.0   .   .   .   .   2.4    .   
+     666   569   .   A   36   ARG   HGy    A   37   PRO   HD3    1.0   .   .   .   .   3.84   .   
+     667   569   .   A   36   ARG   HGx    A   37   PRO   HD3    1.0   .   .   .   .   3.84   .   
+     668   570   .   A   38   SER   H      A   38   SER   HBy    1.0   .   .   .   .   3.23   .   
+     669   570   .   A   38   SER   H      A   38   SER   HBx    1.0   .   .   .   .   3.23   .   
+
+   stop_
+
+save_
+
+save_nef_distance_restraint_list_CYANA_distance_restraints_2
+   _nef_distance_restraint_list.sf_category       nef_distance_restraint_list
+   _nef_distance_restraint_list.sf_framecode      nef_distance_restraint_list_CYANA_distance_restraints_2
+   _nef_distance_restraint_list.restraint_origin  undefined
+   _nef_distance_restraint_list.potential_type    upper-bound-parabolic
+
+   loop_
+      _nef_distance_restraint.index
+      _nef_distance_restraint.restraint_id
+      _nef_distance_restraint.restraint_combination_id
+      _nef_distance_restraint.chain_code_1
+      _nef_distance_restraint.sequence_code_1
+      _nef_distance_restraint.residue_name_1
+      _nef_distance_restraint.atom_name_1
+      _nef_distance_restraint.chain_code_2
+      _nef_distance_restraint.sequence_code_2
+      _nef_distance_restraint.residue_name_2
+      _nef_distance_restraint.atom_name_2
+      _nef_distance_restraint.weight
+      _nef_distance_restraint.target_value
+      _nef_distance_restraint.target_value_uncertainty
+      _nef_distance_restraint.lower_linear_limit
+      _nef_distance_restraint.lower_limit
+      _nef_distance_restraint.upper_limit
+      _nef_distance_restraint.upper_linear_limit
+
+     1    1    .   A   8    PRO   HG2    A   39   GLY   H     1.0   .   .   .   .   6.12   .   
+     2    2    .   A   21   ARG   HD2    A   22   VAL   H     1.0   .   .   .   .   6.44   .   
+     3    3    .   A   22   VAL   HA     A   23   TYR   HD%   1.0   .   .   .   .   7.13   .   
+     4    4    .   A   23   TYR   HD%    A   32   SER   H     1.0   .   .   .   .   7.13   .   
+     5    5    .   A   23   TYR   HD%    A   32   SER   HA    1.0   .   .   .   .   7.13   .   
+     6    6    .   A   7    LEU   HDy%   A   24   TYR   HD%   1.0   .   .   .   .   7.13   .   
+     7    7    .   A   11   TRP   H      A   24   TYR   HD%   1.0   .   .   .   .   7.13   .   
+     8    8    .   A   11   TRP   HE1    A   24   TYR   HD%   1.0   .   .   .   .   7.13   .   
+     9    9    .   A   23   TYR   H      A   24   TYR   HD%   1.0   .   .   .   .   7.13   .   
+     10   10   .   A   24   TYR   HD%    A   25   PHE   H     1.0   .   .   .   .   7.13   .   
+     11   11   .   A   24   TYR   HD%    A   36   ARG   HA    1.0   .   .   .   .   7.13   .   
+     12   12   .   A   24   TYR   HD%    A   37   PRO   HD2   1.0   .   .   .   .   7.13   .   
+     13   13   .   A   7    LEU   HDy%   A   24   TYR   HE%   1.0   .   .   .   .   7.13   .   
+     14   14   .   A   22   VAL   HGx%   A   24   TYR   HE%   1.0   .   .   .   .   7.13   .   
+     15   15   .   A   24   TYR   HE%    A   35   GLU   HA    1.0   .   .   .   .   7.13   .   
+     16   16   .   A   25   PHE   HE%    A   27   HIS   H     1.0   .   .   .   .   7.13   .   
+     17   17   .   A   25   PHE   HE%    A   27   HIS   HA    1.0   .   .   .   .   7.13   .   
+     18   18   .   A   25   PHE   HE%    A   27   HIS   HBx   1.0   .   .   .   .   7.13   .   
+     19   19   .   A   25   PHE   HE%    A   27   HIS   HBy   1.0   .   .   .   .   7.13   .   
+     20   20   .   A   30   ASN   HB3    A   31   ALA   HB%   1.0   .   .   .   .   6.36   .   
+     21   21   .   A   23   TYR   HA     A   34   PHE   HD%   1.0   .   .   .   .   7.13   .   
+     22   22   .   A   23   TYR   HB2    A   34   PHE   HD%   1.0   .   .   .   .   7.13   .   
+     23   23   .   A   23   TYR   HB3    A   34   PHE   HD%   1.0   .   .   .   .   7.13   .   
+     24   24   .   A   21   ARG   HB2    A   34   PHE   HE%   1.0   .   .   .   .   7.13   .   
+     25   25   .   A   21   ARG   HD3    A   34   PHE   HE%   1.0   .   .   .   .   7.13   .   
+     26   26   .   A   23   TYR   HB3    A   34   PHE   HE%   1.0   .   .   .   .   7.13   .   
+     27   27   .   A   7    LEU   HDx%   A   24   TYR   HB3   1.0   .   .   .   .   6.48   .   
+     28   28   .   A   14   ARG   HG3    A   15   MET   H     1.0   .   .   .   .   6.33   .   
+     29   29   .   A   16   SER   HB3    A   23   TYR   HD%   1.0   .   .   .   .   7.13   .   
+     30   30   .   A   16   SER   HB3    A   23   TYR   HE%   1.0   .   .   .   .   7.13   .   
+     31   31   .   A   13   LYS   HGy    A   24   TYR   HE%   1.0   .   .   .   .   7.13   .   
+     32   32   .   A   13   LYS   HGx    A   24   TYR   HE%   1.0   .   .   .   .   7.13   .   
+     33   33   .   A   13   LYS   HDx    A   24   TYR   HE%   1.0   .   .   .   .   6.82   .   
+     34   33   .   A   13   LYS   HDy    A   24   TYR   HE%   1.0   .   .   .   .   6.82   .   
+
+   stop_
+
+save_

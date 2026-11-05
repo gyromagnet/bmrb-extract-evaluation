@@ -4,12 +4,19 @@
 
 ### Added
 
+- Explicit BMRB development and production deployment identities, preserving the
+  historical development alias and existing execution defaults.
+
 - Reproducible matched 2L9R/BMRB 17484 CNS hydrogen-bond subset, immutable public
   originals, fact-checked RDC exclusions, all-model geometry and independent
   shift/restraint/coordinate preservation checks. Retain every raw violation and
   unresolved native warning; do not certify the complete deposition.
 
 ### Fixed
+
+- Discover hosted download approval state and support explicit acknowledgment of
+  reviewed results before retrieval. Preserve original ZIPs and hashes, enforce
+  aggregate extraction limits, and protect retained evidence during failed retries.
 
 - Accept valid whitespace-separated loop values following a semicolon text
   delimiter; preserve their tokens and source positions instead of rejecting

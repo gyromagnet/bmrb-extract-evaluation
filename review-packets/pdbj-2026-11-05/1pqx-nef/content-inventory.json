@@ -1,0 +1,14 @@
+{
+  "input": "analysis/pdbj-format-expansion-20261105/sources/nef-1pqx/1pqx.nef",
+  "output": "analysis/pdbj-format-expansion-20261105/runs/1pqx-nef/attempts/6031ee67-4a01-49bb-a99b-58896814ea3d/review-download/C_8000226_nmr-data.str",
+  "input_loop_counts": {
+    "_nef_sequence": 91,
+    "_nef_chemical_shift": 954,
+    "_nef_distance_restraint": 1544,
+    "_nef_dihedral_restraint": 178
+  },
+  "output_loop_counts": {
+    "_nef_sequence": 91
+  },
+  "finding": "Downloaded .str contains NEF molecular-system data only; no chemical-shift or restraint loops. Conversion completion and warning status do not establish preservation."
+}

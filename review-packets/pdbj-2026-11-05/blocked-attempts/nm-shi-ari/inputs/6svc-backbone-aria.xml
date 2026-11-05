@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chemical_shift_list>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="1" name="CA" />
+      <chemical_shift value="57.441" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="3" name="H" />
+      <chemical_shift value="8.696" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="3" name="CA" />
+      <chemical_shift value="53.207" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="3" name="N" />
+      <chemical_shift value="125.143" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="5" name="CA" />
+      <chemical_shift value="64.420" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="6" name="H" />
+      <chemical_shift value="8.795" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="6" name="CA" />
+      <chemical_shift value="45.153" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="6" name="N" />
+      <chemical_shift value="112.094" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="7" name="H" />
+      <chemical_shift value="7.334" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="7" name="CA" />
+      <chemical_shift value="57.464" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="7" name="N" />
+      <chemical_shift value="117.765" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="8" name="H" />
+      <chemical_shift value="9.731" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="8" name="CA" />
+      <chemical_shift value="54.803" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="8" name="N" />
+      <chemical_shift value="121.053" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="9" name="H" />
+      <chemical_shift value="9.023" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="9" name="CA" />
+      <chemical_shift value="56.424" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="9" name="N" />
+      <chemical_shift value="126.271" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="10" name="H" />
+      <chemical_shift value="8.937" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="10" name="CA" />
+      <chemical_shift value="54.684" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="10" name="N" />
+      <chemical_shift value="128.367" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="11" name="H" />
+      <chemical_shift value="8.228" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="11" name="N" />
+      <chemical_shift value="117.847" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="12" name="H" />
+      <chemical_shift value="8.982" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="12" name="CA" />
+      <chemical_shift value="58.442" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="12" name="N" />
+      <chemical_shift value="121.904" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="13" name="H" />
+      <chemical_shift value="9.276" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="13" name="CA" />
+      <chemical_shift value="58.468" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="13" name="N" />
+      <chemical_shift value="128.523" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="14" name="H" />
+      <chemical_shift value="8.606" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="14" name="CA" />
+      <chemical_shift value="55.303" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="14" name="N" />
+      <chemical_shift value="116.322" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="15" name="CA" />
+      <chemical_shift value="58.357" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="16" name="H" />
+      <chemical_shift value="8.019" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="16" name="CA" />
+      <chemical_shift value="46.198" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="16" name="N" />
+      <chemical_shift value="111.905" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="17" name="H" />
+      <chemical_shift value="7.820" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="17" name="CA" />
+      <chemical_shift value="56.555" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="17" name="N" />
+      <chemical_shift value="119.770" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="18" name="H" />
+      <chemical_shift value="8.652" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="18" name="CA" />
+      <chemical_shift value="62.703" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="18" name="N" />
+      <chemical_shift value="126.887" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="19" name="H" />
+      <chemical_shift value="8.715" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="19" name="CA" />
+      <chemical_shift value="55.873" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="19" name="N" />
+      <chemical_shift value="123.244" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="20" name="H" />
+      <chemical_shift value="9.158" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="20" name="CA" />
+      <chemical_shift value="57.113" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="20" name="N" />
+      <chemical_shift value="117.336" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="21" name="H" />
+      <chemical_shift value="9.357" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="21" name="CA" />
+      <chemical_shift value="55.947" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="21" name="N" />
+      <chemical_shift value="124.521" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="22" name="H" />
+      <chemical_shift value="8.229" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="22" name="CA" />
+      <chemical_shift value="50.690" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="22" name="N" />
+      <chemical_shift value="129.608" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="23" name="H" />
+      <chemical_shift value="8.156" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="23" name="CA" />
+      <chemical_shift value="57.447" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="23" name="N" />
+      <chemical_shift value="120.552" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="24" name="H" />
+      <chemical_shift value="8.368" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="24" name="CA" />
+      <chemical_shift value="63.543" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="24" name="N" />
+      <chemical_shift value="122.265" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="25" name="H" />
+      <chemical_shift value="7.304" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="25" name="CA" />
+      <chemical_shift value="61.386" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="25" name="N" />
+      <chemical_shift value="108.150" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="26" name="H" />
+      <chemical_shift value="8.043" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="26" name="CA" />
+      <chemical_shift value="55.256" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="26" name="N" />
+      <chemical_shift value="118.273" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="27" name="H" />
+      <chemical_shift value="7.120" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="27" name="CA" />
+      <chemical_shift value="52.342" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="27" name="N" />
+      <chemical_shift value="122.285" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="28" name="H" />
+      <chemical_shift value="8.395" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="28" name="CA" />
+      <chemical_shift value="57.193" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="28" name="N" />
+      <chemical_shift value="112.605" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="29" name="H" />
+      <chemical_shift value="9.381" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="29" name="CA" />
+      <chemical_shift value="54.987" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="29" name="N" />
+      <chemical_shift value="117.286" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="30" name="H" />
+      <chemical_shift value="8.993" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="30" name="CA" />
+      <chemical_shift value="61.178" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="30" name="N" />
+      <chemical_shift value="119.431" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="31" name="H" />
+      <chemical_shift value="8.106" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="31" name="CA" />
+      <chemical_shift value="56.293" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="31" name="N" />
+      <chemical_shift value="119.112" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="32" name="H" />
+      <chemical_shift value="8.631" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="32" name="CA" />
+      <chemical_shift value="54.393" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="32" name="N" />
+      <chemical_shift value="126.536" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="33" name="CA" />
+      <chemical_shift value="62.190" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="34" name="H" />
+      <chemical_shift value="8.243" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="34" name="CA" />
+      <chemical_shift value="57.990" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="34" name="N" />
+      <chemical_shift value="116.029" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="35" name="H" />
+      <chemical_shift value="7.981" error="0.020" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="35" name="CA" />
+      <chemical_shift value="46.203" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+  <shift_assignment method="STEREO_SPECIFIC">
+    <spin_system averaging_method="NONE">
+      <atom segid="A" residue="35" name="N" />
+      <chemical_shift value="117.079" error="0.400" />
+    </spin_system>
+  </shift_assignment>
+</chemical_shift_list>

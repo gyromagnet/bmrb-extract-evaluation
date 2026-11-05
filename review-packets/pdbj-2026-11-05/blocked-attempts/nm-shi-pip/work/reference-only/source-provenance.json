@@ -1,0 +1,11 @@
+{
+  "archive": {
+    "url": "https://spin.niddk.nih.gov/dgarrett/Xipp/MediaFiles/unix/Exmpl_Linux_Titration.sh",
+    "sha256": "13244690a9153f49afeff469d3015744f2a0094aac75b2e739c57b1babf16e3a",
+    "size": 6252334
+  },
+  "member": ".i4j_external_20/ExampleData/HprE1/Asgnmts/hpr_3dn.shifts",
+  "sha256": "07b6f39cc8095f14e62681b5e08893158db27d7b80f6d2e00cab93522944f589",
+  "size": 23023,
+  "producer_context": "XIPP publisher example, explicitly headed PIPP V4 Assignment Table; installer was not executed"
+}

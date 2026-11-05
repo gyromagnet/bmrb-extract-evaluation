@@ -1,0 +1,42 @@
+{
+  "case": "8ep5-native-bare-peaks",
+  "target_depsys": "onedep",
+  "state": "prepared",
+  "service_status": "downloaded",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "8EP5.cif",
+      "file_type": "co-cif",
+      "purpose": "coordinates",
+      "sha256": "f31bd91a1dbf3050f5587f9111e42af89fccbb0fac23eac5b7a3ff1049041ef5",
+      "size": 266938,
+      "source": "analysis/remaining-routes-20261105/sources/8EP5.cif"
+    },
+    {
+      "name": "bmr31045_3.str",
+      "file_type": "nm-shi",
+      "purpose": "chemical_shifts",
+      "sha256": "45541fec52bec932b384296988799f39603a11a753c335a41876c3ef0b095747",
+      "size": 94857,
+      "source": "analysis/remaining-routes-20261105/sources/bmr31045_3.str"
+    },
+    {
+      "name": "8ep5-distance_constraints_unambig",
+      "file_type": "nm-res-xpl",
+      "purpose": "restraints",
+      "sha256": "8e772f2e54e28bc52f925b3eaf1ca49748353146802c61bc3864c8c4c19b242e",
+      "size": 80171,
+      "source": "analysis/remaining-routes-20261105/sources/8ep5-distance_constraints_unambig"
+    },
+    {
+      "name": "8ep5-native-bare-peaks.txt",
+      "file_type": "nm-pea-bar",
+      "purpose": "peaks",
+      "sha256": "5aa8632c43c41e586b73523e9dccc9d0ab2ec5720175a6f050d9b520f6ec6358",
+      "size": 24694,
+      "source": "analysis/remaining-routes-20261105/sources/8ep5-native-bare-peaks.txt"
+    }
+  ],
+  "scope": "Study-backed replacement for the SPARKY file previously sent to the bare reader. The deposited table has the original Index/1Dim/2Dim/Intensity/Workbook fields. The full STAR and coordinates agree across 15 polymer residues. The distance restraint subfile is an exact archive extraction."
+}

@@ -1,0 +1,44 @@
+{
+  "case": "6svc-xeasy-shifts-onedep",
+  "parent_case": "6svc-xeasy-shifts",
+  "target_depsys": "onedep",
+  "state": "diagnostic_variant",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "6SVC.cif",
+      "purpose": "coordinates",
+      "file_type": "co-cif",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/6svc-sparky-cyana/inputs/6SVC.cif",
+      "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+      "size": 2040680
+    },
+    {
+      "name": "manual_shift_list.prot",
+      "purpose": "chemical_shifts",
+      "file_type": "nm-shi-xea",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/6svc-xeasy-shifts/inputs/manual_shift_list.prot",
+      "sha256": "6fb9264a22aab2078f108203cd33df166d220779d40ad7c918c6c66c65e1e783",
+      "size": 11456
+    },
+    {
+      "name": "4_bundleShort.upl",
+      "purpose": "restraints",
+      "file_type": "nm-res-cya",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/6svc-sparky-cyana/inputs/4_bundleShort.upl",
+      "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
+      "size": 69460
+    },
+    {
+      "name": "manual_structure.pdb",
+      "purpose": "topology",
+      "file_type": "nm-aux-pdb",
+      "source_path": "review-packets/pdbj-2026-11-05/blocked-attempts/6svc-xeasy-shifts/inputs/manual_structure.pdb",
+      "sha256": "096878dec965b8c40fed126160ca85c733fe489728a04e1097954aa09fd99671",
+      "size": 1516326
+    }
+  ],
+  "scope": "Tests the same unchanged XEASY assignment table and topology in OneDep using matched 6SVC coordinates and CYANA restraints. This contrasts with the prior BMRB-only failure.",
+  "public_sources": {}
+}

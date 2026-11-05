@@ -1,0 +1,1806 @@
+data_nef_c_8000243
+
+save_deposited_data_files
+   _Deposited_data_files.Sf_category                    deposited_data_files
+   _Deposited_data_files.Sf_framecode                   deposited_data_files
+   _Deposited_data_files.Entry_ID                       C_8000243
+   _Deposited_data_files.ID                             1
+   _Deposited_data_files.Atomic_coordinate_file_name    .
+   _Deposited_data_files.Atomic_coordinate_file_syntax  .
+   _Deposited_data_files.Constraint_file_name           .
+   _Deposited_data_files.Constraint_file_syntax         .
+   _Deposited_data_files.Precheck_flag                  .
+   _Deposited_data_files.Validate_flag                  .
+
+   loop_
+      _Upload_data.Data_file_ID
+      _Upload_data.Data_file_name
+      _Upload_data.Data_file_content_type
+      _Upload_data.Data_file_Sf_category
+      _Upload_data.Data_file_syntax
+      _Upload_data.Entry_ID
+      _Upload_data.Deposoted_data_files_ID
+
+     1   bmr30371_3.str        nmr-chemical-shifts   entity,assigned_chemical_shifts,chem_shift_reference   'NMR-STAR V3'   C_8000243   1   
+     2   1_cycle7.noa          nmr-restraints        general_distance_constraints                           CYANA           C_8000243   1   
+     3   C_8000243_model.cif   model                 conformer_family_coord_set                             PDBx/mmCIF      C_8000243   1   
+
+   stop_
+
+save_
+
+save_entry_information
+   _Entry.Sf_category                   entry_information
+   _Entry.Sf_framecode                  entry_information
+   _Entry.ID                            C_8000243
+   _Entry.Title
+;
+
+
+NMR Structural and biophysical functional analysis of intracellular loop 5 of the NHE1 isoform of the Na+/H+ exchanger.
+;
+   _Entry.Type                          macromolecule
+   _Entry.Version_type                  original
+   _Entry.Submission_date               2017-11-06
+   _Entry.Accession_date                2017-11-06
+   _Entry.Last_release_date             2018-01-25
+   _Entry.Original_release_date         2018-01-25
+   _Entry.Origination                   author
+   _Entry.Format_name                   .
+   _Entry.NMR_STAR_version              3.2.14.0
+   _Entry.Original_NMR_STAR_version     3.1
+   _Entry.Experimental_method           NMR
+   _Entry.Experimental_method_subtype   SOLUTION
+   _Entry.Source_data_format            .
+   _Entry.Source_data_format_version    .
+   _Entry.Generated_software_name       .
+   _Entry.Generated_software_version    .
+   _Entry.Generated_software_ID         .
+   _Entry.Generated_software_label      .
+   _Entry.Generated_date                .
+   _Entry.DOI                           .
+   _Entry.UUID                          .
+   _Entry.Related_coordinate_file_name  .
+   _Entry.Details                       .
+   _Entry.BMRB_internal_directory_name  .
+   _Entry.Signed_by                     bmrb-extract.pdbj.org
+   _Entry.Signature                     eyJjb252ZXJpb25faWQiOiJDXzgwMDAyNDMiLCJkZXBfc3lzX25hbWUiOiJvbmVkZXAifQ.fNWpN9tRztEijnsaHDjwkTM-6l8
+   _Entry.NMR_STAR_dict_location        .
+
+   loop_
+      _Entry_experimental_methods.ID
+      _Entry_experimental_methods.Method
+      _Entry_experimental_methods.Subtype
+      _Entry_experimental_methods.Entry_ID
+
+     1   'SOLUTION NMR'   'SOLUTION NMR'   C_8000243   
+
+   stop_
+
+   loop_
+      _Entry_author.Ordinal
+      _Entry_author.Given_name
+      _Entry_author.Family_name
+      _Entry_author.First_initial
+      _Entry_author.Middle_initials
+      _Entry_author.Family_title
+      _Entry_author.ORCID
+      _Entry_author.Entry_ID
+
+     1   R.   McKay     R.   .   .   .   C_8000243   
+     2   K.   Wong      K.   .   .   .   C_8000243   
+     3   K.   Towle     K.   .   .   .   C_8000243   
+     4   L.   Fliegel   L.   .   .   .   C_8000243   
+
+   stop_
+
+   loop_
+      _Struct_keywords.Keywords
+      _Struct_keywords.Text
+      _Struct_keywords.Entry_ID
+
+     'MEMBRANE PROTEIN'           .   C_8000243   
+     'STRUCTURE FROM CYANA 2.1'   .   C_8000243   
+
+   stop_
+
+   loop_
+      _Data_set.Type
+      _Data_set.Count
+      _Data_set.Entry_ID
+
+     assigned_chemical_shifts   1   C_8000243   
+     spectral_peak_list         1   C_8000243   
+
+   stop_
+
+   loop_
+      _Datum.Type
+      _Datum.Count
+      _Datum.Entry_ID
+
+     '1H chemical shifts'               97    C_8000243   
+     'distance constraints'             251   C_8000243   
+     'ambiguous distance constraints'   34    C_8000243   
+
+   stop_
+
+   loop_
+      _Release.Release_number
+      _Release.Format_type
+      _Release.Format_version
+      _Release.Date
+      _Release.Submission_date
+      _Release.Type
+      _Release.Author
+      _Release.Detail
+      _Release.Entry_ID
+
+     2   .   .   2023-03-09   2017-11-06   update     BMRB     'update entry citation'   C_8000243   
+     1   .   .   2018-11-06   2017-11-06   original   author   'original release'        C_8000243   
+
+   stop_
+
+   loop_
+      _Related_entries.Database_name
+      _Related_entries.Database_accession_code
+      _Related_entries.Relationship
+      _Related_entries.Entry_ID
+
+     BMRB   30371   
+;
+
+
+NMR Structural and biophysical functional analysis of intracellular loop 5 of the NHE1 isoform of the Na+/H+ exchanger.
+;
+C_8000243   
+     PDB    6BJF    .   C_8000243   
+
+   stop_
+
+save_
+
+save_citation_1
+   _Citation.Sf_category                 citations
+   _Citation.Sf_framecode                citation_1
+   _Citation.Entry_ID                    C_8000243
+   _Citation.ID                          1
+   _Citation.Name                        .
+   _Citation.Class                       'entry citation'
+   _Citation.CAS_abstract_code           .
+   _Citation.MEDLINE_UI_code             .
+   _Citation.DOI                         .
+   _Citation.PubMed_ID                   30071192
+   _Citation.Full_citation               .
+   _Citation.Title
+;
+
+
+Diverse residues of intracellular loop 5 of the Na+/H+ exchanger modulate proton sensing, expression, activity and targeting
+;
+   _Citation.Status                      published
+   _Citation.Type                        journal
+   _Citation.Journal_abbrev              'Biochim. Biophys. Acta Biomembr.'
+   _Citation.Journal_name_full           'Biochimica et biophysica acta. Biomembranes'
+   _Citation.Journal_volume              1861
+   _Citation.Journal_issue               1
+   _Citation.Journal_ASTM                .
+   _Citation.Journal_ISSN                1879-2642
+   _Citation.Journal_CSD                 0353
+   _Citation.Book_title                  .
+   _Citation.Book_chapter_title          .
+   _Citation.Book_volume                 .
+   _Citation.Book_series                 .
+   _Citation.Book_publisher              .
+   _Citation.Book_publisher_city         .
+   _Citation.Book_ISBN                   .
+   _Citation.Conference_title            .
+   _Citation.Conference_site             .
+   _Citation.Conference_state_province   .
+   _Citation.Conference_country          .
+   _Citation.Conference_start_date       .
+   _Citation.Conference_end_date         .
+   _Citation.Conference_abstract_number  .
+   _Citation.Thesis_institution          .
+   _Citation.Thesis_institution_city     .
+   _Citation.Thesis_institution_country  .
+   _Citation.WWW_URL                     .
+   _Citation.Page_first                  191
+   _Citation.Page_last                   200
+   _Citation.Year                        2019
+   _Citation.Details                     .
+
+   loop_
+      _Citation_author.Ordinal
+      _Citation_author.Given_name
+      _Citation_author.Family_name
+      _Citation_author.First_initial
+      _Citation_author.Middle_initials
+      _Citation_author.Family_title
+      _Citation_author.ORCID
+      _Citation_author.Entry_ID
+      _Citation_author.Citation_ID
+
+     1    'Ka Yee'    Wong      K.   Y.   .   .   C_8000243   1   
+     2    Ryan        McKay     R.   .    .   .   C_8000243   1   
+     3    Yongsheng   Liu       Y.   .    .   .   C_8000243   1   
+     4    Kaitlyn     Towle     K.   .    .   .   C_8000243   1   
+     5    Yesmine     Elloumi   Y.   .    .   .   C_8000243   1   
+     6    Xiuju       Li        X.   .    .   .   C_8000243   1   
+     7    Sicheng     Quan      S.   .    .   .   C_8000243   1   
+     8    Debajyoti   Dutta     D.   .    .   .   C_8000243   1   
+     9    Brian       Sykes     B.   D.   .   .   C_8000243   1   
+     10   Larry       Fliegel   L.   .    .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_assembly
+   _Assembly.Sf_category                      assembly
+   _Assembly.Sf_framecode                     assembly
+   _Assembly.Entry_ID                         C_8000243
+   _Assembly.ID                               1
+   _Assembly.Name                             GLY-LEU-THR-TRP-PHE-ILE-ASN-LYS-PHE-ARG-ILE-VAL-LYS
+   _Assembly.BMRB_code                        .
+   _Assembly.Number_of_components             1
+   _Assembly.Organic_ligands                  .
+   _Assembly.Metal_ions                       .
+   _Assembly.Non_standard_bonds               .
+   _Assembly.Ambiguous_conformational_states  .
+   _Assembly.Ambiguous_chem_comp_sites        .
+   _Assembly.Molecules_in_chemical_exchange   .
+   _Assembly.Paramagnetic                     no
+   _Assembly.Thiol_state                      'not present'
+   _Assembly.Molecular_mass                   1624.988
+   _Assembly.Enzyme_commission_number         .
+   _Assembly.Details                          .
+   _Assembly.DB_query_date                    .
+   _Assembly.DB_query_revised_last_date       .
+
+   loop_
+      _Entity_assembly.ID
+      _Entity_assembly.Entity_assembly_name
+      _Entity_assembly.Entity_ID
+      _Entity_assembly.Entity_label
+      _Entity_assembly.Asym_ID
+      _Entity_assembly.PDB_chain_ID
+      _Entity_assembly.Experimental_data_reported
+      _Entity_assembly.Physical_state
+      _Entity_assembly.Conformational_isomer
+      _Entity_assembly.Chemical_exchange_state
+      _Entity_assembly.Magnetic_equivalence_group_code
+      _Entity_assembly.Role
+      _Entity_assembly.Details
+      _Entity_assembly.Entry_ID
+      _Entity_assembly.Assembly_ID
+
+     1   entity_1   1   $entity_1   A   A   yes   .   .   .   .   .   'Synthetic peptide'   C_8000243   1   
+
+   stop_
+
+   loop_
+      _Chem_comp_assembly.Entity_assembly_ID
+      _Chem_comp_assembly.Entity_ID
+      _Chem_comp_assembly.Comp_index_ID
+      _Chem_comp_assembly.Comp_ID
+      _Chem_comp_assembly.Seq_ID
+      _Chem_comp_assembly.Auth_asym_ID
+      _Chem_comp_assembly.Auth_seq_ID
+      _Chem_comp_assembly.Auth_comp_ID
+      _Chem_comp_assembly.Auth_variant_ID
+      _Chem_comp_assembly.Sequence_linking
+      _Chem_comp_assembly.Cis_residue
+      _Chem_comp_assembly.Entry_ID
+      _Chem_comp_assembly.Assembly_ID
+
+     1   1   1    GLY   1    A   1    GLY   .   start    no   C_8000243   1   
+     1   1   2    LEU   2    A   2    LEU   .   middle   .    C_8000243   1   
+     1   1   3    THR   3    A   3    THR   .   middle   .    C_8000243   1   
+     1   1   4    TRP   4    A   4    TRP   .   middle   .    C_8000243   1   
+     1   1   5    PHE   5    A   5    PHE   .   middle   .    C_8000243   1   
+     1   1   6    ILE   6    A   6    ILE   .   middle   .    C_8000243   1   
+     1   1   7    ASN   7    A   7    ASN   .   middle   .    C_8000243   1   
+     1   1   8    LYS   8    A   8    LYS   .   middle   .    C_8000243   1   
+     1   1   9    PHE   9    A   9    PHE   .   middle   .    C_8000243   1   
+     1   1   10   ARG   10   A   10   ARG   .   middle   .    C_8000243   1   
+     1   1   11   ILE   11   A   11   ILE   .   middle   .    C_8000243   1   
+     1   1   12   VAL   12   A   12   VAL   .   middle   .    C_8000243   1   
+     1   1   13   LYS   13   A   13   LYS   .   end      .    C_8000243   1   
+
+   stop_
+
+save_
+
+save_entity_1
+   _Entity.Sf_category                      entity
+   _Entity.Sf_framecode                     entity_1
+   _Entity.Entry_ID                         C_8000243
+   _Entity.ID                               1
+   _Entity.BMRB_code                        .
+   _Entity.Name                             GLY-LEU-THR-TRP-PHE-ILE-ASN-LYS-PHE-ARG-ILE-VAL-LYS
+   _Entity.Type                             polymer
+   _Entity.Polymer_common_type              protein
+   _Entity.Polymer_type                     polypeptide(L)
+   _Entity.Polymer_type_details             .
+   _Entity.Polymer_strand_ID                A
+   _Entity.Polymer_seq_one_letter_code_can  GLTWFINKFRIVK
+   _Entity.Polymer_seq_one_letter_code      GLTWFINKFRIVK
+   _Entity.Target_identifier                .
+   _Entity.Polymer_author_defined_seq       .
+   _Entity.Polymer_author_seq_details       .
+   _Entity.Ambiguous_conformational_states  .
+   _Entity.Ambiguous_chem_comp_sites        .
+   _Entity.Nstd_monomer                     no
+   _Entity.Nstd_chirality                   .
+   _Entity.Nstd_linkage                     no
+   _Entity.Nonpolymer_comp_ID               .
+   _Entity.Nonpolymer_comp_label            .
+   _Entity.Number_of_monomers               13
+   _Entity.Number_of_nonpolymer_components  .
+   _Entity.Paramagnetic                     no
+   _Entity.Thiol_state                      'not present'
+   _Entity.Src_method                       syn
+   _Entity.Parent_entity_ID                 .
+   _Entity.Fragment                         ?
+   _Entity.Mutation                         ?
+   _Entity.EC_number                        ?
+   _Entity.Calc_isoelectric_point           .
+   _Entity.Formula_weight                   1624.988
+   _Entity.Formula_weight_exptl             .
+   _Entity.Formula_weight_exptl_meth        .
+   _Entity.Details                          'Synthetic peptide'
+   _Entity.DB_query_date                    .
+   _Entity.DB_query_revised_last_date       .
+
+   loop_
+      _Entity_comp_index.ID
+      _Entity_comp_index.Auth_seq_ID
+      _Entity_comp_index.Comp_ID
+      _Entity_comp_index.Comp_label
+      _Entity_comp_index.Entry_ID
+      _Entity_comp_index.Entity_ID
+
+     1    1    GLY   .   C_8000243   1   
+     2    2    LEU   .   C_8000243   1   
+     3    3    THR   .   C_8000243   1   
+     4    4    TRP   .   C_8000243   1   
+     5    5    PHE   .   C_8000243   1   
+     6    6    ILE   .   C_8000243   1   
+     7    7    ASN   .   C_8000243   1   
+     8    8    LYS   .   C_8000243   1   
+     9    9    PHE   .   C_8000243   1   
+     10   10   ARG   .   C_8000243   1   
+     11   11   ILE   .   C_8000243   1   
+     12   12   VAL   .   C_8000243   1   
+     13   13   LYS   .   C_8000243   1   
+
+   stop_
+
+   loop_
+      _Entity_poly_seq.Hetero
+      _Entity_poly_seq.Mon_ID
+      _Entity_poly_seq.Num
+      _Entity_poly_seq.Comp_index_ID
+      _Entity_poly_seq.Entry_ID
+      _Entity_poly_seq.Entity_ID
+
+     .   GLY   1    1    C_8000243   1   
+     .   LEU   2    2    C_8000243   1   
+     .   THR   3    3    C_8000243   1   
+     .   TRP   4    4    C_8000243   1   
+     .   PHE   5    5    C_8000243   1   
+     .   ILE   6    6    C_8000243   1   
+     .   ASN   7    7    C_8000243   1   
+     .   LYS   8    8    C_8000243   1   
+     .   PHE   9    9    C_8000243   1   
+     .   ARG   10   10   C_8000243   1   
+     .   ILE   11   11   C_8000243   1   
+     .   VAL   12   12   C_8000243   1   
+     .   LYS   13   13   C_8000243   1   
+
+   stop_
+
+save_
+
+save_natural_source
+   _Entity_natural_src_list.Sf_category   natural_source
+   _Entity_natural_src_list.Sf_framecode  natural_source
+   _Entity_natural_src_list.Entry_ID      C_8000243
+   _Entity_natural_src_list.ID            1
+
+   loop_
+      _Entity_natural_src.ID
+      _Entity_natural_src.Entity_ID
+      _Entity_natural_src.Entity_label
+      _Entity_natural_src.Entity_chimera_segment_ID
+      _Entity_natural_src.NCBI_taxonomy_ID
+      _Entity_natural_src.Type
+      _Entity_natural_src.Common
+      _Entity_natural_src.Organism_name_scientific
+      _Entity_natural_src.Organism_name_common
+      _Entity_natural_src.Organism_acronym
+      _Entity_natural_src.ICTVdb_decimal_code
+      _Entity_natural_src.Superkingdom
+      _Entity_natural_src.Kingdom
+      _Entity_natural_src.Genus
+      _Entity_natural_src.Species
+      _Entity_natural_src.Strain
+      _Entity_natural_src.Variant
+      _Entity_natural_src.Organ
+      _Entity_natural_src.Tissue
+      _Entity_natural_src.Tissue_fraction
+      _Entity_natural_src.Cell_line
+      _Entity_natural_src.Cell_type
+      _Entity_natural_src.ATCC_number
+      _Entity_natural_src.Organelle
+      _Entity_natural_src.Secretion
+      _Entity_natural_src.Plasmid
+      _Entity_natural_src.Gene_mnemonic
+      _Entity_natural_src.Details
+      _Entity_natural_src.Entry_ID
+      _Entity_natural_src.Entity_natural_src_list_ID
+
+     1   1   $entity_1   .   9606   organism   .   'Homo sapiens'   Human   .   .   Eukaryota   Metazoa   Homo   sapiens   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_experimental_source
+   _Entity_experimental_src_list.Sf_category   experimental_source
+   _Entity_experimental_src_list.Sf_framecode  experimental_source
+   _Entity_experimental_src_list.Entry_ID      C_8000243
+   _Entity_experimental_src_list.ID            1
+
+   loop_
+      _Entity_experimental_src.ID
+      _Entity_experimental_src.Entity_ID
+      _Entity_experimental_src.Entity_label
+      _Entity_experimental_src.Entity_chimera_segment_ID
+      _Entity_experimental_src.Production_method
+      _Entity_experimental_src.Host_org_scientific_name
+      _Entity_experimental_src.Host_org_name_common
+      _Entity_experimental_src.Host_org_details
+      _Entity_experimental_src.Host_org_NCBI_taxonomy_ID
+      _Entity_experimental_src.Host_org_genus
+      _Entity_experimental_src.Host_org_species
+      _Entity_experimental_src.Host_org_strain
+      _Entity_experimental_src.Host_org_variant
+      _Entity_experimental_src.Host_org_ATCC_number
+      _Entity_experimental_src.Vector_type
+      _Entity_experimental_src.PDBview_host_org_vector_name
+      _Entity_experimental_src.PDBview_plasmid_name
+      _Entity_experimental_src.Vector_name
+      _Entity_experimental_src.Vector_details
+      _Entity_experimental_src.Vendor_name
+      _Entity_experimental_src.Details
+      _Entity_experimental_src.Entry_ID
+      _Entity_experimental_src.Entity_experimental_src_list_ID
+
+     1   1   $entity_1   .   'chemical synthesis'   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_sample_1
+   _Sample.Sf_category                     sample
+   _Sample.Sf_framecode                    sample_1
+   _Sample.Entry_ID                        C_8000243
+   _Sample.ID                              1
+   _Sample.Name                            .
+   _Sample.Type                            micelle
+   _Sample.Sub_type                        .
+   _Sample.Details                         '5 mM peptide, 90% H2O/10% D2O'
+   _Sample.Aggregate_sample_number         .
+   _Sample.Solvent_system                  '90% H2O/10% D2O'
+   _Sample.Preparation_date                .
+   _Sample.Preparation_expiration_date     .
+   _Sample.Polycrystallization_protocol    .
+   _Sample.Single_crystal_protocol         .
+   _Sample.Crystal_grow_apparatus          .
+   _Sample.Crystal_grow_atmosphere         .
+   _Sample.Crystal_grow_details            .
+   _Sample.Crystal_grow_method             .
+   _Sample.Crystal_grow_method_cit_ID      .
+   _Sample.Crystal_grow_pH                 .
+   _Sample.Crystal_grow_pH_range           .
+   _Sample.Crystal_grow_pressure           .
+   _Sample.Crystal_grow_pressure_esd       .
+   _Sample.Crystal_grow_seeding            .
+   _Sample.Crystal_grow_seeding_cit_ID     .
+   _Sample.Crystal_grow_temp               .
+   _Sample.Crystal_grow_temp_details       .
+   _Sample.Crystal_grow_temp_esd           .
+   _Sample.Crystal_grow_time               .
+   _Sample.Oriented_sample_prep_protocol   .
+   _Sample.Lyophilization_cryo_protectant  .
+   _Sample.Storage_protocol                .
+
+   loop_
+      _Sample_component.ID
+      _Sample_component.Mol_common_name
+      _Sample_component.Isotopic_labeling
+      _Sample_component.Assembly_ID
+      _Sample_component.Assembly_label
+      _Sample_component.Entity_ID
+      _Sample_component.Entity_label
+      _Sample_component.Product_ID
+      _Sample_component.Type
+      _Sample_component.Concentration_val
+      _Sample_component.Concentration_val_min
+      _Sample_component.Concentration_val_max
+      _Sample_component.Concentration_val_units
+      _Sample_component.Concentration_val_err
+      _Sample_component.Vendor
+      _Sample_component.Vendor_product_name
+      _Sample_component.Vendor_product_code
+      _Sample_component.Entry_ID
+      _Sample_component.Sample_ID
+
+     1   peptide   'natural abundance'   1   $assembly   1   $entity_1   .   peptide   5    .   .   mM   0.5   .   .   .   C_8000243   1   
+     2   H2O       'natural abundance'   .   .           .   .           .   solvent   90   .   .   %    .     .   .   .   C_8000243   1   
+     3   D2O       [U-2H]                .   .           .   .           .   solvent   10   .   .   %    .     .   .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_sample_conditions_1
+   _Sample_condition_list.Sf_category   sample_conditions
+   _Sample_condition_list.Sf_framecode  sample_conditions_1
+   _Sample_condition_list.Entry_ID      C_8000243
+   _Sample_condition_list.ID            1
+   _Sample_condition_list.Name          .
+   _Sample_condition_list.Details       .
+
+   loop_
+      _Sample_condition_variable.Type
+      _Sample_condition_variable.Val
+      _Sample_condition_variable.Val_err
+      _Sample_condition_variable.Val_units
+      _Sample_condition_variable.Entry_ID
+      _Sample_condition_variable.Sample_condition_list_ID
+
+     'ionic strength'   440   10    mM     C_8000243   1   
+     pH                 6     0.2   pH     C_8000243   1   
+     pressure           960   20    mbar   C_8000243   1   
+     temperature        300   0.1   K      C_8000243   1   
+
+   stop_
+
+save_
+
+save_software_1
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_1
+   _Software.Entry_ID      C_8000243
+   _Software.ID            1
+   _Software.Type          .
+   _Software.Name          VNMRJ
+   _Software.Version       4.2
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     Agilent   .   .   C_8000243   1   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     collection   C_8000243   1   .   
+
+   stop_
+
+save_
+
+save_software_2
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_2
+   _Software.Entry_ID      C_8000243
+   _Software.ID            2
+   _Software.Type          .
+   _Software.Name          NMRPipe
+   _Software.Version       8.9
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     'Delaglio, Grzesiek, Vuister, Zhu, Pfeifer and Bax'   .   .   C_8000243   2   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     processing   C_8000243   2   .   
+
+   stop_
+
+save_
+
+save_software_3
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_3
+   _Software.Entry_ID      C_8000243
+   _Software.ID            3
+   _Software.Type          .
+   _Software.Name          NMRView
+   _Software.Version       .
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     'Johnson, One Moon Scientific'   .   .   C_8000243   3   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     'peak picking'   C_8000243   3   .   
+
+   stop_
+
+save_
+
+save_software_4
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_4
+   _Software.Entry_ID      C_8000243
+   _Software.ID            4
+   _Software.Type          .
+   _Software.Name          CYANA
+   _Software.Version       2.1
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     'Guntert, Mumenthaler and Wuthrich'   .   .   C_8000243   4   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     'structure calculation'   C_8000243   4   .   
+
+   stop_
+
+save_
+
+save_NMR_spectrometer_1
+   _NMR_spectrometer.Sf_category     NMR_spectrometer
+   _NMR_spectrometer.Sf_framecode    NMR_spectrometer_1
+   _NMR_spectrometer.Entry_ID        C_8000243
+   _NMR_spectrometer.ID              1
+   _NMR_spectrometer.Name            .
+   _NMR_spectrometer.Details         'HCN probe'
+   _NMR_spectrometer.Manufacturer    Varian
+   _NMR_spectrometer.Model           VNMRS
+   _NMR_spectrometer.Serial_number   .
+   _NMR_spectrometer.Field_strength  600
+
+save_
+
+save_NMR_spectrometer_list
+   _NMR_spectrometer_list.Sf_category   NMR_spectrometer_list
+   _NMR_spectrometer_list.Sf_framecode  NMR_spectrometer_list
+   _NMR_spectrometer_list.Entry_ID      C_8000243
+   _NMR_spectrometer_list.ID            1
+   _NMR_spectrometer_list.Name          .
+
+   loop_
+      _NMR_spectrometer_view.ID
+      _NMR_spectrometer_view.Name
+      _NMR_spectrometer_view.Manufacturer
+      _NMR_spectrometer_view.Model
+      _NMR_spectrometer_view.Serial_number
+      _NMR_spectrometer_view.Field_strength
+      _NMR_spectrometer_view.Details
+      _NMR_spectrometer_view.Citation_ID
+      _NMR_spectrometer_view.Citation_label
+      _NMR_spectrometer_view.Entry_ID
+      _NMR_spectrometer_view.NMR_spectrometer_list_ID
+
+     1   NMR_spectrometer_1   Varian   VNMRS   .   600   .   .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_experiment_list
+   _Experiment_list.Sf_category   experiment_list
+   _Experiment_list.Sf_framecode  experiment_list
+   _Experiment_list.Entry_ID      C_8000243
+   _Experiment_list.ID            1
+   _Experiment_list.Details       .
+
+   loop_
+      _Experiment.ID
+      _Experiment.Name
+      _Experiment.Raw_data_flag
+      _Experiment.NUS_flag
+      _Experiment.Interleaved_flag
+      _Experiment.NMR_spec_expt_ID
+      _Experiment.NMR_spec_expt_label
+      _Experiment.MS_expt_ID
+      _Experiment.MS_expt_label
+      _Experiment.SAXS_expt_ID
+      _Experiment.SAXS_expt_label
+      _Experiment.FRET_expt_ID
+      _Experiment.FRET_expt_label
+      _Experiment.EMR_expt_ID
+      _Experiment.EMR_expt_label
+      _Experiment.Sample_ID
+      _Experiment.Sample_label
+      _Experiment.Sample_state
+      _Experiment.Sample_volume
+      _Experiment.Sample_volume_units
+      _Experiment.Sample_condition_list_ID
+      _Experiment.Sample_condition_list_label
+      _Experiment.Sample_spinning_rate
+      _Experiment.Sample_angle
+      _Experiment.NMR_tube_type
+      _Experiment.NMR_spectrometer_ID
+      _Experiment.NMR_spectrometer_label
+      _Experiment.NMR_spectrometer_probe_ID
+      _Experiment.NMR_spectrometer_probe_label
+      _Experiment.NMR_spectral_processing_ID
+      _Experiment.NMR_spectral_processing_label
+      _Experiment.Mass_spectrometer_ID
+      _Experiment.Mass_spectrometer_label
+      _Experiment.Xray_instrument_ID
+      _Experiment.Xray_instrument_label
+      _Experiment.Fluorescence_instrument_ID
+      _Experiment.Fluorescence_instrument_label
+      _Experiment.EMR_instrument_ID
+      _Experiment.EMR_instrument_label
+      _Experiment.Chromatographic_system_ID
+      _Experiment.Chromatographic_system_label
+      _Experiment.Chromatographic_column_ID
+      _Experiment.Chromatographic_column_label
+      _Experiment.Entry_ID
+      _Experiment.Experiment_list_ID
+      _Experiment.Details
+
+     1   '1D Proton'   no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   .   
+     2   '2D NOESY'    no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   .   
+     3   '2D HSQC'     no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   .   
+     4   '2D TOCSY'    no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   .   
+
+   stop_
+
+save_
+
+save_chem_shift_reference_1
+   _Chem_shift_reference.Sf_category             chem_shift_reference
+   _Chem_shift_reference.Sf_framecode            chem_shift_reference_1
+   _Chem_shift_reference.Entry_ID                C_8000243
+   _Chem_shift_reference.ID                      1
+   _Chem_shift_reference.Name                    .
+   _Chem_shift_reference.Proton_shifts_flag      yes
+   _Chem_shift_reference.Carbon_shifts_flag      no
+   _Chem_shift_reference.Nitrogen_shifts_flag    no
+   _Chem_shift_reference.Phosphorus_shifts_flag  no
+   _Chem_shift_reference.Other_shifts_flag       no
+   _Chem_shift_reference.Details                 'referenced to water'
+
+   loop_
+      _Chem_shift_ref.Atom_type
+      _Chem_shift_ref.Atom_isotope_number
+      _Chem_shift_ref.Mol_common_name
+      _Chem_shift_ref.Atom_group
+      _Chem_shift_ref.Concentration_val
+      _Chem_shift_ref.Concentration_units
+      _Chem_shift_ref.Solvent
+      _Chem_shift_ref.Rank
+      _Chem_shift_ref.Chem_shift_units
+      _Chem_shift_ref.Chem_shift_val
+      _Chem_shift_ref.Ref_method
+      _Chem_shift_ref.Ref_type
+      _Chem_shift_ref.Indirect_shift_ratio
+      _Chem_shift_ref.External_ref_loc
+      _Chem_shift_ref.External_ref_sample_geometry
+      _Chem_shift_ref.External_ref_axis
+      _Chem_shift_ref.Ref_correction_type
+      _Chem_shift_ref.Correction_val
+      _Chem_shift_ref.Entry_ID
+      _Chem_shift_ref.Chem_shift_reference_ID
+
+     H   1   water   protons   .   .   .   .   ppm   4.7   internal   direct   1.0   .   .   .   .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_assigned_chemical_shifts_1
+   _Assigned_chem_shift_list.Sf_category                  assigned_chemical_shifts
+   _Assigned_chem_shift_list.Sf_framecode                 assigned_chemical_shifts_1
+   _Assigned_chem_shift_list.Entry_ID                     C_8000243
+   _Assigned_chem_shift_list.ID                           1
+   _Assigned_chem_shift_list.Name                         .
+   _Assigned_chem_shift_list.Data_file_name               bmr30371_3.str
+   _Assigned_chem_shift_list.Sample_condition_list_ID     1
+   _Assigned_chem_shift_list.Sample_condition_list_label  $sample_conditions_1
+   _Assigned_chem_shift_list.Chem_shift_reference_ID      1
+   _Assigned_chem_shift_list.Chem_shift_reference_label   $chem_shift_reference_1
+   _Assigned_chem_shift_list.Chem_shift_1H_err            0.03
+   _Assigned_chem_shift_list.Chem_shift_13C_err           .
+   _Assigned_chem_shift_list.Chem_shift_15N_err           .
+   _Assigned_chem_shift_list.Chem_shift_31P_err           .
+   _Assigned_chem_shift_list.Chem_shift_2H_err            .
+   _Assigned_chem_shift_list.Chem_shift_19F_err           .
+   _Assigned_chem_shift_list.Error_derivation_method      referencing
+   _Assigned_chem_shift_list.Details                      'error was based on certainty and reference'
+   _Assigned_chem_shift_list.Text_data_format             .
+   _Assigned_chem_shift_list.Text_data                    .
+
+   loop_
+      _Chem_shift_experiment.Experiment_ID
+      _Chem_shift_experiment.Experiment_name
+      _Chem_shift_experiment.Sample_ID
+      _Chem_shift_experiment.Sample_label
+      _Chem_shift_experiment.Sample_state
+      _Chem_shift_experiment.Entry_ID
+      _Chem_shift_experiment.Assigned_chem_shift_list_ID
+
+     1   '1D Proton'   1   $sample_1   isotropic   C_8000243   1   
+     2   '2D NOESY'    1   $sample_1   isotropic   C_8000243   1   
+     3   '2D HSQC'     1   $sample_1   isotropic   C_8000243   1   
+     4   '2D TOCSY'    1   $sample_1   isotropic   C_8000243   1   
+
+   stop_
+
+   loop_
+      _Atom_chem_shift.ID
+      _Atom_chem_shift.Entity_assembly_ID
+      _Atom_chem_shift.Entity_ID
+      _Atom_chem_shift.Comp_index_ID
+      _Atom_chem_shift.Seq_ID
+      _Atom_chem_shift.Comp_ID
+      _Atom_chem_shift.Atom_ID
+      _Atom_chem_shift.Atom_type
+      _Atom_chem_shift.Atom_isotope_number
+      _Atom_chem_shift.Val
+      _Atom_chem_shift.Val_err
+      _Atom_chem_shift.Assign_fig_of_merit
+      _Atom_chem_shift.Ambiguity_code
+      _Atom_chem_shift.Ambiguity_set_ID
+      _Atom_chem_shift.Occupancy
+      _Atom_chem_shift.Resonance_ID
+      _Atom_chem_shift.Auth_asym_ID
+      _Atom_chem_shift.Auth_seq_ID
+      _Atom_chem_shift.Auth_comp_ID
+      _Atom_chem_shift.Auth_atom_ID
+      _Atom_chem_shift.Original_PDB_strand_ID
+      _Atom_chem_shift.Original_PDB_residue_no
+      _Atom_chem_shift.Original_PDB_residue_name
+      _Atom_chem_shift.Original_PDB_atom_name
+      _Atom_chem_shift.Details
+      _Atom_chem_shift.Entry_ID
+      _Atom_chem_shift.Assigned_chem_shift_list_ID
+
+     1    1   1   1    1    GLY   H      H   1   8.1290   0.03   .   1   .   .   .   A   1    GLY   H      A   1    GLY   H      .   C_8000243   1   
+     2    1   1   1    1    GLY   HA2    H   1   3.9120   0.03   .   1   .   .   .   A   1    GLY   HA2    A   1    GLY   HA2    .   C_8000243   1   
+     3    1   1   1    1    GLY   HA3    H   1   4.0310   0.03   .   1   .   .   .   A   1    GLY   HA3    A   1    GLY   HA3    .   C_8000243   1   
+     4    1   1   2    2    LEU   H      H   1   8.4030   0.03   .   1   .   .   .   A   2    LEU   H      A   2    LEU   H      .   C_8000243   1   
+     5    1   1   2    2    LEU   HA     H   1   4.3510   0.03   .   1   .   .   .   A   2    LEU   HA     A   2    LEU   HA     .   C_8000243   1   
+     6    1   1   2    2    LEU   HB2    H   1   1.8170   0.03   .   1   .   .   .   A   2    LEU   HB2    A   2    LEU   HB2    .   C_8000243   1   
+     7    1   1   2    2    LEU   HD11   H   1   0.9670   0.03   .   1   .   .   .   A   2    LEU   HD11   A   2    LEU   HD11   .   C_8000243   1   
+     8    1   1   2    2    LEU   HD12   H   1   0.9670   0.03   .   1   .   .   .   A   2    LEU   HD12   A   2    LEU   HD12   .   C_8000243   1   
+     9    1   1   2    2    LEU   HD13   H   1   0.9670   0.03   .   1   .   .   .   A   2    LEU   HD13   A   2    LEU   HD13   .   C_8000243   1   
+     10   1   1   2    2    LEU   HD21   H   1   1.0230   0.03   .   1   .   .   .   A   2    LEU   HD21   A   2    LEU   HD21   .   C_8000243   1   
+     11   1   1   2    2    LEU   HD22   H   1   1.0230   0.03   .   1   .   .   .   A   2    LEU   HD22   A   2    LEU   HD22   .   C_8000243   1   
+     12   1   1   2    2    LEU   HD23   H   1   1.0230   0.03   .   1   .   .   .   A   2    LEU   HD23   A   2    LEU   HD23   .   C_8000243   1   
+     13   1   1   3    3    THR   H      H   1   8.0580   0.03   .   1   .   .   .   A   3    THR   H      A   3    THR   H      .   C_8000243   1   
+     14   1   1   3    3    THR   HA     H   1   3.9240   0.03   .   1   .   .   .   A   3    THR   HA     A   3    THR   HA     .   C_8000243   1   
+     15   1   1   3    3    THR   HB     H   1   4.2370   0.03   .   1   .   .   .   A   3    THR   HB     A   3    THR   HB     .   C_8000243   1   
+     16   1   1   3    3    THR   HG21   H   1   1.3130   0.03   .   1   .   .   .   A   3    THR   HG21   A   3    THR   HG21   .   C_8000243   1   
+     17   1   1   3    3    THR   HG22   H   1   1.3130   0.03   .   1   .   .   .   A   3    THR   HG22   A   3    THR   HG22   .   C_8000243   1   
+     18   1   1   3    3    THR   HG23   H   1   1.3130   0.03   .   1   .   .   .   A   3    THR   HG23   A   3    THR   HG23   .   C_8000243   1   
+     19   1   1   4    4    TRP   H      H   1   7.9030   0.03   .   1   .   .   .   A   4    TRP   H      A   4    TRP   H      .   C_8000243   1   
+     20   1   1   4    4    TRP   HA     H   1   4.3620   0.03   .   1   .   .   .   A   4    TRP   HA     A   4    TRP   HA     .   C_8000243   1   
+     21   1   1   4    4    TRP   HB2    H   1   3.4440   0.03   .   1   .   .   .   A   4    TRP   HB2    A   4    TRP   HB2    .   C_8000243   1   
+     22   1   1   4    4    TRP   HB3    H   1   3.3090   0.03   .   1   .   .   .   A   4    TRP   HB3    A   4    TRP   HB3    .   C_8000243   1   
+     23   1   1   4    4    TRP   HD1    H   1   7.2680   0.03   .   1   .   .   .   A   4    TRP   HD1    A   4    TRP   HD1    .   C_8000243   1   
+     24   1   1   4    4    TRP   HE1    H   1   9.9040   0.03   .   1   .   .   .   A   4    TRP   HE1    A   4    TRP   HE1    .   C_8000243   1   
+     25   1   1   4    4    TRP   HE3    H   1   7.4590   0.03   .   1   .   .   .   A   4    TRP   HE3    A   4    TRP   HE3    .   C_8000243   1   
+     26   1   1   4    4    TRP   HH2    H   1   7.0440   0.03   .   1   .   .   .   A   4    TRP   HH2    A   4    TRP   HH2    .   C_8000243   1   
+     27   1   1   4    4    TRP   HZ2    H   1   7.4510   0.03   .   1   .   .   .   A   4    TRP   HZ2    A   4    TRP   HZ2    .   C_8000243   1   
+     28   1   1   4    4    TRP   HZ3    H   1   6.8080   0.03   .   1   .   .   .   A   4    TRP   HZ3    A   4    TRP   HZ3    .   C_8000243   1   
+     29   1   1   5    5    PHE   H      H   1   8.0380   0.03   .   1   .   .   .   A   5    PHE   H      A   5    PHE   H      .   C_8000243   1   
+     30   1   1   5    5    PHE   HA     H   1   3.8920   0.03   .   1   .   .   .   A   5    PHE   HA     A   5    PHE   HA     .   C_8000243   1   
+     31   1   1   5    5    PHE   HB2    H   1   3.2870   0.03   .   1   .   .   .   A   5    PHE   HB2    A   5    PHE   HB2    .   C_8000243   1   
+     32   1   1   5    5    PHE   HB3    H   1   3.2270   0.03   .   1   .   .   .   A   5    PHE   HB3    A   5    PHE   HB3    .   C_8000243   1   
+     33   1   1   5    5    PHE   HD1    H   1   7.2860   0.03   .   1   .   .   .   A   5    PHE   HD1    A   5    PHE   HD1    .   C_8000243   1   
+     34   1   1   5    5    PHE   HD2    H   1   7.2870   0.03   .   1   .   .   .   A   5    PHE   HD2    A   5    PHE   HD2    .   C_8000243   1   
+     35   1   1   5    5    PHE   HE1    H   1   7.1230   0.03   .   1   .   .   .   A   5    PHE   HE1    A   5    PHE   HE1    .   C_8000243   1   
+     36   1   1   6    6    ILE   H      H   1   8.3740   0.03   .   1   .   .   .   A   6    ILE   H      A   6    ILE   H      .   C_8000243   1   
+     37   1   1   6    6    ILE   HA     H   1   3.6240   0.03   .   1   .   .   .   A   6    ILE   HA     A   6    ILE   HA     .   C_8000243   1   
+     38   1   1   6    6    ILE   HB     H   1   1.9350   0.03   .   1   .   .   .   A   6    ILE   HB     A   6    ILE   HB     .   C_8000243   1   
+     39   1   1   6    6    ILE   HD11   H   1   0.8940   0.03   .   1   .   .   .   A   6    ILE   HD11   A   6    ILE   HD11   .   C_8000243   1   
+     40   1   1   6    6    ILE   HD12   H   1   0.8940   0.03   .   1   .   .   .   A   6    ILE   HD12   A   6    ILE   HD12   .   C_8000243   1   
+     41   1   1   6    6    ILE   HD13   H   1   0.8940   0.03   .   1   .   .   .   A   6    ILE   HD13   A   6    ILE   HD13   .   C_8000243   1   
+     42   1   1   6    6    ILE   HG12   H   1   1.2480   0.03   .   1   .   .   .   A   6    ILE   HG12   A   6    ILE   HG12   .   C_8000243   1   
+     43   1   1   6    6    ILE   HG13   H   1   1.7970   0.03   .   1   .   .   .   A   6    ILE   HG13   A   6    ILE   HG13   .   C_8000243   1   
+     44   1   1   6    6    ILE   HG21   H   1   0.9670   0.03   .   1   .   .   .   A   6    ILE   HG21   A   6    ILE   HG21   .   C_8000243   1   
+     45   1   1   6    6    ILE   HG22   H   1   0.9670   0.03   .   1   .   .   .   A   6    ILE   HG22   A   6    ILE   HG22   .   C_8000243   1   
+     46   1   1   6    6    ILE   HG23   H   1   0.9670   0.03   .   1   .   .   .   A   6    ILE   HG23   A   6    ILE   HG23   .   C_8000243   1   
+     47   1   1   7    7    ASN   H      H   1   7.9760   0.03   .   1   .   .   .   A   7    ASN   H      A   7    ASN   H      .   C_8000243   1   
+     48   1   1   7    7    ASN   HA     H   1   4.3690   0.03   .   1   .   .   .   A   7    ASN   HA     A   7    ASN   HA     .   C_8000243   1   
+     49   1   1   7    7    ASN   HB2    H   1   2.8150   0.03   .   1   .   .   .   A   7    ASN   HB2    A   7    ASN   HB2    .   C_8000243   1   
+     50   1   1   7    7    ASN   HB3    H   1   2.6370   0.03   .   1   .   .   .   A   7    ASN   HB3    A   7    ASN   HB3    .   C_8000243   1   
+     51   1   1   8    8    LYS   H      H   1   7.6340   0.03   .   1   .   .   .   A   8    LYS   H      A   8    LYS   H      .   C_8000243   1   
+     52   1   1   8    8    LYS   HA     H   1   3.8250   0.03   .   1   .   .   .   A   8    LYS   HA     A   8    LYS   HA     .   C_8000243   1   
+     53   1   1   8    8    LYS   HB2    H   1   1.3090   0.03   .   1   .   .   .   A   8    LYS   HB2    A   8    LYS   HB2    .   C_8000243   1   
+     54   1   1   8    8    LYS   HD2    H   1   0.8270   0.03   .   1   .   .   .   A   8    LYS   HD2    A   8    LYS   HD2    .   C_8000243   1   
+     55   1   1   8    8    LYS   HE2    H   1   2.4600   0.03   .   1   .   .   .   A   8    LYS   HE2    A   8    LYS   HE2    .   C_8000243   1   
+     56   1   1   8    8    LYS   HE3    H   1   2.6740   0.03   .   1   .   .   .   A   8    LYS   HE3    A   8    LYS   HE3    .   C_8000243   1   
+     57   1   1   8    8    LYS   HG2    H   1   0.6030   0.03   .   1   .   .   .   A   8    LYS   HG2    A   8    LYS   HG2    .   C_8000243   1   
+     58   1   1   9    9    PHE   H      H   1   8.1910   0.03   .   1   .   .   .   A   9    PHE   H      A   9    PHE   H      .   C_8000243   1   
+     59   1   1   9    9    PHE   HA     H   1   4.0420   0.03   .   1   .   .   .   A   9    PHE   HA     A   9    PHE   HA     .   C_8000243   1   
+     60   1   1   9    9    PHE   HB2    H   1   2.7980   0.03   .   1   .   .   .   A   9    PHE   HB2    A   9    PHE   HB2    .   C_8000243   1   
+     61   1   1   9    9    PHE   HB3    H   1   3.1370   0.03   .   1   .   .   .   A   9    PHE   HB3    A   9    PHE   HB3    .   C_8000243   1   
+     62   1   1   9    9    PHE   HD1    H   1   7.1070   0.03   .   1   .   .   .   A   9    PHE   HD1    A   9    PHE   HD1    .   C_8000243   1   
+     63   1   1   9    9    PHE   HE1    H   1   7.0390   0.03   .   1   .   .   .   A   9    PHE   HE1    A   9    PHE   HE1    .   C_8000243   1   
+     64   1   1   10   10   ARG   H      H   1   8.0280   0.03   .   1   .   .   .   A   10   ARG   H      A   10   ARG   H      .   C_8000243   1   
+     65   1   1   10   10   ARG   HA     H   1   3.8800   0.03   .   1   .   .   .   A   10   ARG   HA     A   10   ARG   HA     .   C_8000243   1   
+     66   1   1   10   10   ARG   HB2    H   1   1.9110   0.03   .   1   .   .   .   A   10   ARG   HB2    A   10   ARG   HB2    .   C_8000243   1   
+     67   1   1   10   10   ARG   HD2    H   1   3.1890   0.03   .   1   .   .   .   A   10   ARG   HD2    A   10   ARG   HD2    .   C_8000243   1   
+     68   1   1   10   10   ARG   HE     H   1   7.0300   0.03   .   1   .   .   .   A   10   ARG   HE     A   10   ARG   HE     .   C_8000243   1   
+     69   1   1   10   10   ARG   HG2    H   1   1.6890   0.03   .   1   .   .   .   A   10   ARG   HG2    A   10   ARG   HG2    .   C_8000243   1   
+     70   1   1   10   10   ARG   HH12   H   1   7.4520   0.03   .   1   .   .   .   A   10   ARG   HH12   A   10   ARG   HH12   .   C_8000243   1   
+     71   1   1   10   10   ARG   HH21   H   1   6.8100   0.03   .   1   .   .   .   A   10   ARG   HH21   A   10   ARG   HH21   .   C_8000243   1   
+     72   1   1   11   11   ILE   H      H   1   7.5590   0.03   .   1   .   .   .   A   11   ILE   H      A   11   ILE   H      .   C_8000243   1   
+     73   1   1   11   11   ILE   HA     H   1   3.8450   0.03   .   1   .   .   .   A   11   ILE   HA     A   11   ILE   HA     .   C_8000243   1   
+     74   1   1   11   11   ILE   HB     H   1   1.9350   0.03   .   1   .   .   .   A   11   ILE   HB     A   11   ILE   HB     .   C_8000243   1   
+     75   1   1   11   11   ILE   HD11   H   1   0.7970   0.03   .   1   .   .   .   A   11   ILE   HD11   A   11   ILE   HD11   .   C_8000243   1   
+     76   1   1   11   11   ILE   HD12   H   1   0.7970   0.03   .   1   .   .   .   A   11   ILE   HD12   A   11   ILE   HD12   .   C_8000243   1   
+     77   1   1   11   11   ILE   HD13   H   1   0.7970   0.03   .   1   .   .   .   A   11   ILE   HD13   A   11   ILE   HD13   .   C_8000243   1   
+     78   1   1   11   11   ILE   HG12   H   1   1.1790   0.03   .   1   .   .   .   A   11   ILE   HG12   A   11   ILE   HG12   .   C_8000243   1   
+     79   1   1   11   11   ILE   HG21   H   1   0.8740   0.03   .   1   .   .   .   A   11   ILE   HG21   A   11   ILE   HG21   .   C_8000243   1   
+     80   1   1   11   11   ILE   HG22   H   1   0.8740   0.03   .   1   .   .   .   A   11   ILE   HG22   A   11   ILE   HG22   .   C_8000243   1   
+     81   1   1   11   11   ILE   HG23   H   1   0.8740   0.03   .   1   .   .   .   A   11   ILE   HG23   A   11   ILE   HG23   .   C_8000243   1   
+     82   1   1   12   12   VAL   H      H   1   7.7000   0.03   .   1   .   .   .   A   12   VAL   H      A   12   VAL   H      .   C_8000243   1   
+     83   1   1   12   12   VAL   HA     H   1   3.8450   0.03   .   1   .   .   .   A   12   VAL   HA     A   12   VAL   HA     .   C_8000243   1   
+     84   1   1   12   12   VAL   HB     H   1   2.0420   0.03   .   1   .   .   .   A   12   VAL   HB     A   12   VAL   HB     .   C_8000243   1   
+     85   1   1   12   12   VAL   HG11   H   1   0.8980   0.03   .   1   .   .   .   A   12   VAL   HG11   A   12   VAL   HG11   .   C_8000243   1   
+     86   1   1   12   12   VAL   HG12   H   1   0.8980   0.03   .   1   .   .   .   A   12   VAL   HG12   A   12   VAL   HG12   .   C_8000243   1   
+     87   1   1   12   12   VAL   HG13   H   1   0.8980   0.03   .   1   .   .   .   A   12   VAL   HG13   A   12   VAL   HG13   .   C_8000243   1   
+     88   1   1   12   12   VAL   HG21   H   1   0.9700   0.03   .   1   .   .   .   A   12   VAL   HG21   A   12   VAL   HG21   .   C_8000243   1   
+     89   1   1   12   12   VAL   HG22   H   1   0.9700   0.03   .   1   .   .   .   A   12   VAL   HG22   A   12   VAL   HG22   .   C_8000243   1   
+     90   1   1   12   12   VAL   HG23   H   1   0.9700   0.03   .   1   .   .   .   A   12   VAL   HG23   A   12   VAL   HG23   .   C_8000243   1   
+     91   1   1   13   13   LYS   H      H   1   7.8340   0.03   .   1   .   .   .   A   13   LYS   H      A   13   LYS   H      .   C_8000243   1   
+     92   1   1   13   13   LYS   HA     H   1   4.0780   0.03   .   1   .   .   .   A   13   LYS   HA     A   13   LYS   HA     .   C_8000243   1   
+     93   1   1   13   13   LYS   HB2    H   1   1.9530   0.03   .   1   .   .   .   A   13   LYS   HB2    A   13   LYS   HB2    .   C_8000243   1   
+     94   1   1   13   13   LYS   HD2    H   1   1.5820   0.03   .   1   .   .   .   A   13   LYS   HD2    A   13   LYS   HD2    .   C_8000243   1   
+     95   1   1   13   13   LYS   HE2    H   1   2.9490   0.03   .   1   .   .   .   A   13   LYS   HE2    A   13   LYS   HE2    .   C_8000243   1   
+     96   1   1   13   13   LYS   HG2    H   1   1.4240   0.03   .   1   .   .   .   A   13   LYS   HG2    A   13   LYS   HG2    .   C_8000243   1   
+     97   1   1   13   13   LYS   HG3    H   1   1.3450   0.03   .   1   .   .   .   A   13   LYS   HG3    A   13   LYS   HG3    .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_NMRVIEW_2D_spectral_peak_list_1
+   _Spectral_peak_list.Sf_category                    spectral_peak_list
+   _Spectral_peak_list.Sf_framecode                   NMRVIEW_2D_spectral_peak_list_1
+   _Spectral_peak_list.Entry_ID                       C_8000243
+   _Spectral_peak_list.ID                             1
+   _Spectral_peak_list.Data_file_name                 bmr30371_3.str
+   _Spectral_peak_list.Sample_ID                      1
+   _Spectral_peak_list.Sample_label                   $sample_1
+   _Spectral_peak_list.Sample_condition_list_ID       1
+   _Spectral_peak_list.Sample_condition_list_label    $sample_conditions_1
+   _Spectral_peak_list.Experiment_class               H_H.through-space
+   _Spectral_peak_list.Experiment_type                carmen_noesy.nv
+   _Spectral_peak_list.Number_of_spectral_dimensions  2
+   _Spectral_peak_list.Chemical_shift_list            assigned_chemical_shifts_1
+   _Spectral_peak_list.Details                        .
+
+   loop_
+      _Spectral_dim.ID
+      _Spectral_dim.Axis_code
+      _Spectral_dim.Spectrometer_frequency
+      _Spectral_dim.Atom_type
+      _Spectral_dim.Atom_isotope_number
+      _Spectral_dim.Spectral_region
+      _Spectral_dim.Under_sampling_type
+      _Spectral_dim.Sweep_width
+      _Spectral_dim.Sweep_width_units
+      _Spectral_dim.Value_first_point
+      _Spectral_dim.Absolute_peak_positions
+      _Spectral_dim.Acquisition
+      _Spectral_dim.Center_frequency_offset
+      _Spectral_dim.Entry_ID
+      _Spectral_dim.Spectral_peak_list_ID
+
+     1   H-ind   599.927001953   H   1   H   'not observed'   7183.90820313   Hz   .   .   yes   .   C_8000243   1   
+     2   H-acq   599.927001953   H   1   H   aliased          7183.90820313   Hz   .   .   no    .   C_8000243   1   
+
+   stop_
+
+   loop_
+      _Spectral_dim_transfer.Spectral_dim_ID_1
+      _Spectral_dim_transfer.Spectral_dim_ID_2
+      _Spectral_dim_transfer.Indirect
+      _Spectral_dim_transfer.Type
+      _Spectral_dim_transfer.Entry_ID
+      _Spectral_dim_transfer.Spectral_peak_list_ID
+
+     1   2   yes   through-space   C_8000243   1   
+
+   stop_
+
+   loop_
+      _Peak_row_format.Index_ID
+      _Peak_row_format.ID
+      _Peak_row_format.Volume
+      _Peak_row_format.Volume_uncertainty
+      _Peak_row_format.Height
+      _Peak_row_format.Height_uncertainty
+      _Peak_row_format.Figure_of_merit
+      _Peak_row_format.Position_1
+      _Peak_row_format.Position_uncertainty_1
+      _Peak_row_format.Line_width_1
+      _Peak_row_format.Line_width_uncertainty_1
+      _Peak_row_format.Position_2
+      _Peak_row_format.Position_uncertainty_2
+      _Peak_row_format.Line_width_2
+      _Peak_row_format.Line_width_uncertainty_2
+      _Peak_row_format.Entity_assembly_ID_1
+      _Peak_row_format.Entity_ID_1
+      _Peak_row_format.Comp_index_ID_1
+      _Peak_row_format.Comp_ID_1
+      _Peak_row_format.Atom_ID_1
+      _Peak_row_format.Ambiguity_code_1
+      _Peak_row_format.Ambiguity_set_ID_1
+      _Peak_row_format.Entity_assembly_ID_2
+      _Peak_row_format.Entity_ID_2
+      _Peak_row_format.Comp_index_ID_2
+      _Peak_row_format.Comp_ID_2
+      _Peak_row_format.Atom_ID_2
+      _Peak_row_format.Ambiguity_code_2
+      _Peak_row_format.Ambiguity_set_ID_2
+      _Peak_row_format.Auth_asym_ID_1
+      _Peak_row_format.Auth_seq_ID_1
+      _Peak_row_format.Auth_comp_ID_1
+      _Peak_row_format.Auth_atom_ID_1
+      _Peak_row_format.Auth_ambiguity_code_1
+      _Peak_row_format.Auth_asym_ID_2
+      _Peak_row_format.Auth_seq_ID_2
+      _Peak_row_format.Auth_comp_ID_2
+      _Peak_row_format.Auth_atom_ID_2
+      _Peak_row_format.Auth_ambiguity_code_2
+      _Peak_row_format.Details
+      _Peak_row_format.Entry_ID
+      _Peak_row_format.Spectral_peak_list_ID
+
+     1     0     3.10817813873     .   0.1822    .   .   7.44921   0.06382   0.02769   .   9.90421   0.04479   0.01194   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     2     1     7.07668447495     .   0.4856    .   .   7.26875   0.06123   0.02077   .   9.9044    0.04541   0.01151   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     3     2     3.0645031929      .   0.1770    .   .   4.56824   0.09148   0.03158   .   9.90418   0.03781   0.01204   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     4     3     0.153755098581    .   0.0121    .   .   4.15916   0.03249   0.03786   .   9.90369   0.00775   0.00907   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     5     4     0.112849503756    .   0.0083    .   .   3.43835   0.02263   0.03617   .   9.90586   0.00681   0.00928   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     6     5     0.201671853662    .   0.0109    .   .   3.30929   0.05288   0.04518   .   9.90496   0.01213   0.00558   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     7     6     0.611306428909    .   0.0251    .   .   2.45384   0.06424   0.04646   .   9.9041    0.016     0.01137   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     8     7     0.368648171425    .   0.0158    .   .   2.66883   0.05001   0.03616   .   9.90517   0.01472   0.01057   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     9     8     0.171198144555    .   0.0111    .   .   1.22251   0.02947   0.0359    .   9.90463   0.0066    0.00838   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     10    9     0.306817978621    .   0.0219    .   .   7.04681   0.04158   0.03156   .   9.90413   0.01322   0.00929   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     11    10    1.00761246681     .   0.0807    .   .   8.40324   0.04292   0.02547   .   8.12961   0.03045   0.00866   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     12    11    1.91588747501     .   0.0657    .   .   8.13218   0.06014   0.03351   .   8.40455   0.03044   0.01688   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     13    12    5.40236282349     .   0.1964    .   .   8.06052   0.07674   0.03367   .   8.40454   0.0402    0.01518   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     14    13    5.37045669556     .   0.1365    .   .   8.03858   0.07275   0.03326   .   8.37411   0.04341   0.02512   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     15    14    5.33148574829     .   0.1708    .   .   7.975     0.07549   0.03142   .   8.37377   0.05315   0.02032   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     16    15    1.96597397327     .   0.0331    .   .   7.9815    0.05344   0.03643   .   8.1908    0.03078   0.02347   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     17    16    5.12715673447     .   0.1925    .   .   8.40299   0.05786   0.02749   .   8.0569    0.05075   0.01806   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     18    17    4.94951200485     .   0.1304    .   .   8.374     0.06722   0.03001   .   8.03727   0.05387   0.02365   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     19    18    4.66696834564     .   0.1779    .   .   8.37415   0.06785   0.02849   .   7.97477   0.03606   0.01662   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     20    19    3.48166203499     .   0.1258    .   .   8.19214   0.05576   0.02862   .   8.02679   0.03533   0.01755   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     21    20    5.33988904953     .   0.1875    .   .   7.90055   0.05818   0.03337   .   8.05921   0.06204   0.01688   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     22    21    5.62882089615     .   0.1516    .   .   7.90302   0.09004   0.03611   .   8.03679   0.04037   0.01913   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     23    22    6.9516620636      .   0.2007    .   .   8.05012   0.07426   0.03749   .   7.90195   0.04092   0.0165    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     24    23    6.43129777908     .   0.1543    .   .   8.02941   0.04928   0.03643   .   8.19203   0.06023   0.02347   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     25    24    5.35738325119     .   0.1708    .   .   7.63425   0.06684   0.03288   .   8.19075   0.05102   0.02088   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     26    25    3.27802157402     .   0.1131    .   .   7.55913   0.04991   0.0254    .   8.02851   0.04046   0.01962   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     27    26    1.35361897945     .   0.0309    .   .   7.63456   0.03889   0.04075   .   8.02939   0.03799   0.02031   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     28    27    1.53535711765     .   0.0254    .   .   7.70246   0.04376   0.04335   .   8.03147   0.03839   0.03134   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     29    28    4.78416204453     .   0.1711    .   .   7.63377   0.07128   0.03356   .   7.97518   0.04583   0.01852   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     30    29    0.378761738539    .   0.0100    .   .   7.03584   0.02469   0.03455   .   7.83484   0.02028   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     31    30    2.45120334625     .   0.0988    .   .   7.83191   0.0626    0.03294   .   7.69953   0.04515   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     32    31    2.4345164299      .   0.1102    .   .   7.55779   0.06003   0.03      .   7.7006    0.04302   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     33    32    3.46149134636     .   0.1235    .   .   7.9754    0.06002   0.02905   .   7.63416   0.04039   0.01528   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     34    33    3.88548207283     .   0.1389    .   .   8.19182   0.09005   0.0282    .   7.63436   0.07145   0.0154    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     35    34    2.03394603729     .   0.0809    .   .   8.02745   0.05691   0.02775   .   7.55962   0.04661   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     36    35    2.07132363319     .   0.0993    .   .   7.70055   0.04905   0.02558   .   7.55944   0.04556   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     37    36    1.03394591808     .   0.0350    .   .   7.27128   0.04439   0.03318   .   7.9035    0.0324    0.01837   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     38    37    2.00637984276     .   0.0497    .   .   7.28326   0.04081   0.03329   .   8.03815   0.03548   0.0272    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     39    38    0.420232623816    .   0.0330    .   .   6.99919   0.04678   0.03036   .   7.8343    0.02716   0.0059    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     40    39    0.333979159594    .   0.0205    .   .   6.87355   0.05248   0.03248   .   7.83503   0.03043   0.00687   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     41    40    3.71206283569     .   0.0931    .   .   7.04686   0.05514   0.0343    .   8.03553   0.04139   0.02454   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     42    41    1.05784606934     .   0.0354    .   .   7.03698   0.0313    0.03081   .   8.19196   0.02261   0.02175   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     43    42    0.400412648916    .   0.0181    .   .   7.56151   0.04158   0.03928   .   7.83586   0.0326    0.00723   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     44    43    3.65001821518     .   0.1026    .   .   7.7005    0.06217   0.03455   .   7.83467   0.04852   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     45    44    21.8881454468     .   0.6329    .   .   6.80922   0.15715   0.0287    .   7.46092   0.12235   0.02222   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     46    45    3.30803370476     .   0.1737    .   .   7.04293   0.07177   0.02458   .   7.44975   0.04407   0.00743   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     47    46    0.606846570969    .   0.0172    .   .   6.80889   0.05565   0.04254   .   7.2878    0.02489   0.00733   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     48    47    1.65113306046     .   0.1146    .   .   7.04608   0.0673    0.04842   .   7.28049   0.06354   0.00637   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     49    48    4.68088054657     .   0.4633    .   .   7.44849   0.04972   0.02481   .   7.04274   0.0519    0.00791   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     50    49    1.31849598885     .   0.0410    .   .   8.03572   0.05098   0.02737   .   7.04937   0.03496   0.00875   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     51    50    0.280008465052    .   0.0089    .   .   8.04019   0.04656   0.02499   .   7.28644   0.02343   0.00722   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     52    51    0.090154863894    .   0.0031    .   .   7.90485   0.04153   0.02894   .   7.05213   0.03193   0.00787   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     53    52    0.280940681696    .   0.0321    .   .   8.19242   0.03362   0.02495   .   7.03825   0.03276   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     54    53    1.19023180008     .   0.0557    .   .   7.83445   0.04443   0.02893   .   6.99916   0.02548   0.01514   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     55    54    0.713993489742    .   0.0345    .   .   7.83423   0.03941   0.03096   .   6.87364   0.01968   0.01492   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     56    55    24.9612045288     .   0.6959    .   .   7.46009   0.1778    0.03636   .   6.80938   0.13459   0.02122   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     57    56    0.473537147045    .   0.0459    .   .   7.28447   0.04245   0.03028   .   6.80856   0.03924   0.00681   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     58    57    9.5313501358      .   0.6823    .   .   7.04446   0.07616   0.02829   .   6.80862   0.05017   0.00929   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     59    58    28.1315689087     .   1.2736    .   .   7.00216   0.07771   0.02854   .   6.87274   0.09771   0.01566   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     60    59    1.07249653339     .   0.0494    .   .   8.03041   0.04615   0.02737   .   7.03514   0.0247    0.00875   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     61    60    0.146102502942    .   0.0052    .   .   8.37467   0.03316   0.02717   .   7.28526   0.02425   0.0068    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     62    61    0.199320703745    .   0.0226    .   .   8.0392    0.03118   0.03063   .   7.26865   0.00958   0.00439   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     63    62    0.80421423912     .   0.0616    .   .   7.9029    0.0439    0.02874   .   7.26804   0.0156    0.00914   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     64    63    44.4745254517     .   2.3624    .   .   7.17793   0.0669    0.02859   .   7.04285   0.02951   0.01343   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     65    64    1.06265091896     .   0.1042    .   .   7.28118   0.04707   0.02045   .   7.129     0.01726   0.00632   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     66    65    17.8679828644     .   0.8124    .   .   7.22122   0.06954   0.03053   .   7.12778   0.03066   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     67    66    3.81492733955     .   0.5557    .   .   7.22456   0.04076   0.03395   .   7.11323   0.00698   0.00303   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     68    67    30.2192306519     .   1.3250    .   .   6.87311   0.0694    0.03194   .   6.99972   0.08474   0.0156    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     69    68    13.3674888611     .   0.9464    .   .   6.80867   0.08092   0.02778   .   7.04381   0.04198   0.00924   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     70    69    50.0797576904     .   3.3996    .   .   7.03757   0.07673   0.03061   .   7.17504   0.02264   0.01038   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     71    70    30.8406085968     .   0.7217    .   .   7.12275   0.06244   0.03508   .   7.22016   0.03071   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     72    71    0.75122910738     .   0.0330    .   .   4.56926   0.05424   0.03182   .   8.05793   0.02497   0.0157    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     73    72    2.66904520988     .   0.0694    .   .   4.35261   0.07276   0.0309    .   8.05604   0.03055   0.02139   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     74    73    4.23428297043     .   0.0765    .   .   4.35938   0.08037   0.03986   .   8.03285   0.0402    0.02814   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     75    74    4.57289505005     .   0.1552    .   .   4.36735   0.07624   0.03102   .   7.9758    0.06194   0.0183    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     76    75    0.359944373369    .   0.0171    .   .   4.35012   0.05205   0.03762   .   7.90278   0.03118   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     77    76    0.180289044976    .   0.0129    .   .   4.36578   0.0388    0.02906   .   8.19163   0.02515   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     78    77    1.07400405407     .   0.0304    .   .   4.35635   0.0642    0.03845   .   8.37486   0.02412   0.01688   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     79    78    3.87700772285     .   0.1442    .   .   4.3516    0.08162   0.03079   .   8.40164   0.07895   0.01767   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     80    79    0.409796118736    .   0.0111    .   .   4.23557   0.04326   0.04068   .   8.40409   0.02027   0.01944   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     81    80    6.00157260895     .   0.1702    .   .   4.23599   0.09801   0.03781   .   8.05907   0.07604   0.01865   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     82    81    2.14060735703     .   0.0877    .   .   4.23616   0.08406   0.03129   .   7.90255   0.04481   0.01454   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     83    82    0.721477389336    .   0.0407    .   .   4.36608   0.05731   0.03093   .   7.63589   0.03489   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     84    83    0.910711586475    .   0.0306    .   .   4.15747   0.05726   0.03505   .   7.97434   0.04279   0.01545   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     85    84    1.6161210537      .   0.0356    .   .   4.15411   0.05966   0.03355   .   8.03944   0.0617    0.02843   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     86    85    0.345312058926    .   0.0186    .   .   4.02869   0.06193   0.04276   .   8.05928   0.01849   0.0059    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     87    86    2.24321579933     .   0.0637    .   .   4.04057   0.07142   0.03466   .   8.02856   0.04477   0.02038   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     88    87    3.71863746643     .   0.1242    .   .   4.15538   0.08764   0.0335    .   7.90339   0.07309   0.01754   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     89    88    0.381606072187    .   0.0138    .   .   4.01789   0.04768   0.04135   .   7.90211   0.01592   0.01422   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     90    89    3.13051891327     .   0.0961    .   .   4.0779    0.06347   0.03561   .   7.83538   0.05009   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     91    90    0.771523118019    .   0.0249    .   .   4.04158   0.06986   0.04104   .   7.69898   0.03941   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     92    91    0.145199015737    .   0.0094    .   .   4.15211   0.03817   0.0418    .   7.63524   0.01653   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     93    92    0.100151881576    .   0.0073    .   .   4.03984   0.0257    0.03744   .   7.63535   0.01658   0.00638   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     94    93    3.57397460937     .   0.2663    .   .   4.03057   0.06488   0.03483   .   8.1295    0.04592   0.00847   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     95    94    4.03019618988     .   0.1146    .   .   4.04051   0.08688   0.03478   .   8.19024   0.07623   0.02085   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     96    95    3.6542365551      .   0.1248    .   .   4.02262   0.09531   0.03629   .   8.40177   0.05359   0.01392   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     97    96    2.62475752831     .   0.1054    .   .   3.92215   0.07413   0.0251    .   8.40131   0.03377   0.01577   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     98    97    2.48111772537     .   0.0665    .   .   3.92167   0.05282   0.02548   .   8.37427   0.03698   0.02589   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     99    98    4.67116355896     .   0.1624    .   .   3.9242    0.07365   0.0291    .   8.05936   0.09992   0.01706   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     100   99    9.19791126251     .   0.1915    .   .   3.88673   0.06674   0.03646   .   8.03332   0.08021   0.02545   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     101   100   0.950246095657    .   0.0349    .   .   3.9223    0.05118   0.02768   .   7.97518   0.028     0.01856   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     102   101   1.51571786404     .   0.0659    .   .   3.92323   0.05037   0.02583   .   7.90167   0.04224   0.01492   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     103   102   1.20131278038     .   0.0287    .   .   3.89196   0.08029   0.04369   .   8.19016   0.04668   0.02019   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     104   103   0.290861457586    .   0.0098    .   .   3.90953   0.06092   0.01551   .   8.13069   0.05462   0.00921   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     105   104   1.48456561565     .   0.0456    .   .   3.82492   0.06346   0.03293   .   8.19091   0.04289   0.0203    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     106   105   0.301410734653    .   0.0099    .   .   4.36419   0.0311    0.02448   .   7.55921   0.02187   0.02118   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     107   106   0.254529058933    .   0.0112    .   .   4.03882   0.04068   0.02468   .   7.55939   0.02571   0.00937   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     108   107   1.78915381432     .   0.0458    .   .   3.89255   0.08487   0.04067   .   7.63434   0.05016   0.01644   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     109   108   3.85793685913     .   0.1173    .   .   3.82399   0.07159   0.0346    .   7.63366   0.06098   0.01523   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     110   109   3.91198825836     .   0.1358    .   .   3.8437    0.07956   0.04318   .   7.56027   0.05905   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     111   110   3.74050879478     .   0.1380    .   .   3.84594   0.0942    0.0367    .   7.70131   0.0645    0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     112   111   2.9119591713      .   0.0618    .   .   3.87039   0.07668   0.04318   .   7.55947   0.04278   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     113   112   2.21967935562     .   0.0606    .   .   3.84803   0.07304   0.03497   .   7.83439   0.05363   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     114   113   0.206702381372    .   0.0085    .   .   3.82922   0.03082   0.04914   .   7.97723   0.02011   0.00787   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     115   114   0.387200832367    .   0.0157    .   .   3.62362   0.04613   0.03559   .   7.63466   0.02396   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     116   115   1.47786724567     .   0.0518    .   .   3.62315   0.0624    0.03444   .   7.97439   0.04303   0.01574   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     117   116   0.688674509525    .   0.0264    .   .   3.62337   0.05521   0.03613   .   8.03353   0.03907   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     118   117   1.75029730797     .   0.0502    .   .   3.62232   0.06422   0.0351    .   8.19037   0.04617   0.02012   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     119   118   4.07542228699     .   0.0753    .   .   3.44327   0.10262   0.05054   .   8.03764   0.06323   0.02146   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     120   119   7.33233213425     .   0.1724    .   .   3.44278   0.09678   0.04757   .   7.90276   0.07747   0.01768   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     121   120   8.02127552032     .   0.1955    .   .   3.30709   0.08132   0.04747   .   7.90253   0.07244   0.01782   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     122   121   9.28355789185     .   0.1663    .   .   3.28644   0.09004   0.04874   .   8.0377    0.08317   0.02312   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     123   122   7.16573381424     .   0.1279    .   .   3.22519   0.06432   0.04502   .   8.03719   0.06936   0.02362   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     124   123   5.77209186554     .   0.1072    .   .   3.14005   0.11577   0.05942   .   8.02771   0.05805   0.01706   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     125   124   0.674333751202    .   0.0124    .   .   3.22402   0.06578   0.05958   .   7.97594   0.02348   0.0208    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     126   125   0.300224006176    .   0.0109    .   .   3.29376   0.05473   0.04674   .   7.97735   0.02399   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     127   126   0.256463170052    .   0.0079    .   .   3.13861   0.05165   0.05686   .   7.63571   0.02186   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     128   127   6.67171144485     .   0.1436    .   .   3.1371    0.12528   0.04089   .   8.19127   0.07394   0.02071   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     129   128   3.79088306427     .   0.1047    .   .   3.62283   0.07601   0.03553   .   8.37464   0.06296   0.02159   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     130   129   3.00138664246     .   0.0624    .   .   3.28381   0.06432   0.04502   .   8.37457   0.05071   0.02112   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     131   130   3.91451001167     .   0.0855    .   .   3.22406   0.09004   0.04826   .   8.37405   0.05921   0.01942   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     132   131   8.93995666504     .   0.1978    .   .   2.81403   0.11501   0.05059   .   7.97551   0.06335   0.01836   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     133   132   2.75728774071     .   0.0600    .   .   2.80065   0.09458   0.04096   .   8.02757   0.05306   0.02031   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     134   133   8.90585231781     .   0.1841    .   .   2.79822   0.13457   0.04772   .   8.19108   0.06635   0.02055   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     135   134   4.12566947937     .   0.1095    .   .   2.63689   0.07539   0.0364    .   7.97599   0.04852   0.01879   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     136   135   2.05159974098     .   0.0488    .   .   2.63513   0.08301   0.03819   .   7.63474   0.04494   0.01624   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     137   136   1.88076043129     .   0.0560    .   .   2.81096   0.09471   0.04754   .   7.63493   0.0516    0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     138   137   0.392615705729    .   0.0168    .   .   2.81197   0.05607   0.04373   .   8.37458   0.02908   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     139   138   3.85659456253     .   0.3048    .   .   2.06342   0.04805   0.01836   .   8.12945   0.04926   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     140   139   17.1629371643     .   0.1968    .   .   1.90027   0.19224   0.09515   .   8.02902   0.05841   0.01781   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     141   140   4.79606533051     .   0.1236    .   .   1.93565   0.09796   0.0439    .   7.97502   0.0528    0.01654   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     142   141   0.786741137505    .   0.0208    .   .   1.79234   0.06412   0.04299   .   7.97615   0.01995   0.01473   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     143   142   1.58784377575     .   0.0442    .   .   1.68724   0.08447   0.03992   .   8.02752   0.04211   0.01633   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     144   143   6.20387792587     .   0.1503    .   .   1.8206    0.11691   0.04551   .   8.05684   0.06919   0.01855   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     145   144   9.12085056305     .   0.1328    .   .   1.79363   0.16255   0.05425   .   8.37425   0.03698   0.02589   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     146   145   8.49509429932     .   0.1900    .   .   1.93567   0.10158   0.04277   .   8.37392   0.08245   0.02032   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     147   146   13.0043582916     .   0.3681    .   .   1.81875   0.24927   0.04698   .   8.40133   0.10227   0.01452   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     148   147   0.223136246204    .   0.0142    .   .   2.06263   0.02464   0.02058   .   8.40117   0.01677   0.01427   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     149   148   0.109931752086    .   0.0125    .   .   2.06404   0.02486   0.02156   .   8.05757   0.02108   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     150   149   0.165492117405    .   0.0102    .   .   2.06236   0.02933   0.02291   .   7.90352   0.0207    0.00756   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     151   150   3.05667424202     .   0.0631    .   .   1.24847   0.10417   0.05253   .   8.37464   0.04499   0.01956   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     152   151   5.13798952103     .   0.1227    .   .   1.30316   0.12095   0.03915   .   8.19104   0.05062   0.0199    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     153   152   2.05847430229     .   0.0828    .   .   1.31441   0.0504    0.02228   .   8.05823   0.05835   0.01824   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     154   153   0.878213942051    .   0.0283    .   .   1.30944   0.06436   0.0399    .   7.97538   0.0236    0.01427   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     155   154   0.289542466402    .   0.0121    .   .   1.2502    0.04595   0.02701   .   7.97632   0.02036   0.01068   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     156   155   0.642715990543    .   0.0354    .   .   1.31514   0.04585   0.02244   .   7.90302   0.02327   0.01215   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     157   156   0.728408157825    .   0.0200    .   .   1.31045   0.0504    0.02228   .   8.03865   0.03695   0.01824   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     158   158   0.118322305381    .   0.0106    .   .   1.31643   0.0253    0.02796   .   8.40189   0.01077   0.00754   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     159   159   2.32666134834     .   0.0514    .   .   2.04204   0.08935   0.04351   .   7.8347    0.03265   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     160   160   1.7679476738      .   0.0467    .   .   1.57697   0.08789   0.04663   .   7.83506   0.04563   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     161   161   2.61602306366     .   0.0653    .   .   1.42196   0.09086   0.04894   .   7.83486   0.05739   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     162   162   0.971000790596    .   0.0262    .   .   1.26788   0.06944   0.03413   .   7.83441   0.03636   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     163   163   0.103360719979    .   0.0083    .   .   1.81767   0.0421    0.0435    .   7.90268   0.01873   0.0044    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     164   164   0.351723879576    .   0.0127    .   .   1.91889   0.09695   0.06347   .   8.19168   0.02484   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     165   165   0.210171118379    .   0.0133    .   .   1.82328   0.03953   0.04168   .   8.12949   0.00816   0.009     .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     166   166   1.70555734634     .   0.0647    .   .   0.96408   0.0505    0.02435   .   8.37438   0.0369    0.01867   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     167   167   1.11030566692     .   0.0403    .   .   0.89518   0.0513    0.03074   .   8.37451   0.03091   0.01875   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     168   168   0.317019939423    .   0.0127    .   .   1.02252   0.02344   0.02719   .   8.37451   0.01867   0.02059   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     169   169   0.62172293663     .   0.0280    .   .   1.02485   0.04021   0.02579   .   8.40098   0.02251   0.01526   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     170   170   0.481427282095    .   0.0270    .   .   0.96441   0.03395   0.0208    .   8.40119   0.0209    0.01463   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     171   171   0.0707237198949   .   0.0091    .   .   0.967     0.03098   0.03741   .   8.19273   0.01179   0.00372   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     172   172   0.13303552568     .   0.0120    .   .   0.81773   0.0437    0.04943   .   8.19326   0.00724   0.00396   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     173   173   0.183096453547    .   0.0176    .   .   0.96369   0.02657   0.0221    .   8.05724   0.01938   0.00658   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     174   174   0.828124165535    .   0.0280    .   .   0.9644    0.03926   0.02509   .   8.03117   0.02821   0.02154   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     175   175   0.183658465743    .   0.0130    .   .   1.02312   0.01706   0.01887   .   8.05866   0.01487   0.01597   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     176   176   1.63268125057     .   0.0674    .   .   0.96387   0.04935   0.02309   .   7.97689   0.03097   0.01685   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     177   177   0.179427444935    .   0.0132    .   .   0.89495   0.02618   0.0288    .   7.97457   0.00931   0.01308   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     178   178   0.645114600658    .   0.0281    .   .   0.91134   0.06491   0.03095   .   7.83495   0.03189   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     179   179   0.653868854046    .   0.0293    .   .   0.971     0.04729   0.02818   .   7.83482   0.03215   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     180   180   0.117374442518    .   0.0083    .   .   0.60135   0.02285   0.04164   .   8.19003   0.00902   0.00537   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     181   181   3.71454405785     .   0.0652    .   .   0.81574   0.10319   0.056     .   7.63525   0.03994   0.01678   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     182   182   0.619353711605    .   0.0235    .   .   0.60048   0.07816   0.04275   .   7.63491   0.03293   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     183   183   0.60556268692     .   0.0238    .   .   0.79427   0.05111   0.0247    .   7.5597    0.02911   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     184   184   1.22948729992     .   0.0513    .   .   0.87419   0.0562    0.03026   .   7.55991   0.04329   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     185   185   0.110789604485    .   0.0115    .   .   0.97008   0.04563   0.02643   .   7.55826   0.02195   0.00483   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     186   186   0.127859711647    .   0.0075    .   .   0.79757   0.03787   0.04342   .   7.70006   0.01945   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     187   187   3.90444040298     .   0.1589    .   .   0.96948   0.07229   0.02967   .   7.70018   0.05572   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     188   188   0.70051074028     .   0.0509    .   .   0.91039   0.05847   0.01766   .   7.69881   0.0402    0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     189   189   1.36375164986     .   0.0470    .   .   0.87532   0.06052   0.04236   .   7.70098   0.03495   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     190   190   0.0433815196157   .   0.0007    .   .   0.81171   0.05623   0.05162   .   7.44981   0.02346   0.00575   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     191   191   0.0399076417089   .   0.0014    .   .   0.59876   0.06877   0.05547   .   7.45052   0.0266    0.0057    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     192   192   -0.107830271125   .   -0.0165   .   .   1.0951    0.03776   0.02748   .   7.4465    0.02277   0.00333   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     193   193   0.0604979135096   .   0.0049    .   .   0.96486   0.02924   0.02873   .   7.63421   0.01699   0.00526   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     194   194   1.60979199409     .   0.0435    .   .   1.17918   0.12281   0.05349   .   7.55961   0.04115   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     195   195   9.01088142395     .   0.2314    .   .   1.30349   0.10888   0.03899   .   7.63366   0.07318   0.01581   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     196   196   0.0706444308162   .   0.0018    .   .   1.22138   0.06416   0.04074   .   7.44957   0.0285    0.00593   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     197   197   0.264741122723    .   0.0076    .   .   1.3103    0.07122   0.03634   .   7.44873   0.02412   0.01058   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     198   198   0.0490898452699   .   0.0054    .   .   1.18149   0.03794   0.04123   .   7.7022    0.01883   0.00338   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     199   199   0.188269153237    .   0.0110    .   .   1.59416   0.07568   0.05361   .   7.70122   0.02899   0.00523   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     200   200   2.39210724831     .   0.0744    .   .   1.59273   0.09266   0.0427    .   7.55969   0.05468   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     201   201   0.111914813519    .   0.0088    .   .   1.68945   0.05597   0.05744   .   7.55982   0.02339   0.00359   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     202   202   1.35075807571     .   0.0288    .   .   1.22395   0.06432   0.04502   .   7.63475   0.03055   0.0152    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     203   203   0.104647658765    .   0.0044    .   .   1.26795   0.0343    0.02921   .   7.4276    0.02589   0.00923   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     204   204   0.336828708649    .   0.0143    .   .   1.31427   0.03965   0.03634   .   7.46789   0.01923   0.01058   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     205   205   0.404226928949    .   0.0098    .   .   1.57352   0.07874   0.04377   .   7.4269    0.04006   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     206   206   7.07499790192     .   0.1746    .   .   1.93481   0.11817   0.04454   .   7.55945   0.07341   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     207   207   0.100036680698    .   0.0060    .   .   2.03873   0.04826   0.035     .   7.55974   0.02172   0.0064    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     208   208   0.398898005486    .   0.0151    .   .   1.93424   0.07537   0.05036   .   7.63363   0.03914   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     209   209   2.43271493912     .   0.0727    .   .   1.93794   0.11568   0.04615   .   7.70039   0.0626    0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     210   210   3.39729976654     .   0.1056    .   .   2.04168   0.09618   0.04286   .   7.6998    0.06105   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     211   211   0.163647398353    .   0.0066    .   .   1.59301   0.05949   0.07787   .   8.02746   0.01812   0.00512   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     212   212   0.171710714698    .   0.0068    .   .   2.63385   0.05214   0.03837   .   8.02566   0.03541   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     213   213   0.750259160995    .   0.0157    .   .   3.22773   0.08131   0.04747   .   7.90344   0.02407   0.01782   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     214   214   0.147148579359    .   0.0071    .   .   3.15199   0.06473   0.04426   .   7.56153   0.0218    0.00602   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     215   215   0.68057256937     .   0.0233    .   .   7.04767   0.03963   0.03385   .   7.90147   0.02918   0.01832   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     216   216   0.352326124907    .   0.0154    .   .   7.46037   0.04364   0.05039   .   7.97657   0.01677   0.00779   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     217   217   0.329022228718    .   0.0154    .   .   7.27941   0.03061   0.0361    .   7.97342   0.01215   0.01537   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     218   218   0.294388711452    .   0.0085    .   .   8.02645   0.03309   0.05524   .   7.6997    0.02199   0.01463   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     219   219   0.219467490911    .   0.0193    .   .   8.02731   0.05118   0.0155    .   7.63529   0.03034   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     220   220   0.135968521237    .   0.0114    .   .   8.37195   0.03013   0.02735   .   7.63347   0.02212   0.00562   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     221   221   0.412030279636    .   0.0136    .   .   8.39131   0.05855   0.0494    .   7.90375   0.01821   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     222   222   0.641909182072    .   0.0193    .   .   8.19108   0.07021   0.03762   .   7.97713   0.02369   0.01783   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     223   223   0.120062619448    .   0.0068    .   .   8.19475   0.03044   0.03209   .   7.55977   0.01984   0.0074    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     224   224   0.109326846898    .   0.0057    .   .   7.83316   0.03535   0.03987   .   7.55927   0.02084   0.00609   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     225   225   0.0895204246044   .   0.0018    .   .   2.45337   0.06613   0.04473   .   7.44817   0.03221   0.00556   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     226   226   0.20283716917     .   0.0047    .   .   2.66486   0.08273   0.04869   .   7.45003   0.03174   0.00659   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     227   227   0.394650012255    .   0.0142    .   .   2.6341    0.06256   0.05576   .   7.46173   0.0343    0.00593   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     228   228   0.440197408199    .   0.0229    .   .   2.81482   0.06293   0.0395    .   7.46025   0.03908   0.0094    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     229   229   0.250440359116    .   0.0139    .   .   2.94426   0.06192   0.05284   .   7.4158    0.03854   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     230   230   17.8221282959     .   0.2924    .   .   4.56848   0.11035   0.03274   .   7.4222    0.1139    0.04005   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     231   231   2.31244826317     .   0.1140    .   .   3.44247   0.11801   0.04601   .   7.26849   0.02491   0.00884   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     232   232   3.26759552956     .   0.0514    .   .   2.45445   0.07226   0.05106   .   7.26596   0.04418   0.02678   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     233   233   3.47034144402     .   0.0602    .   .   2.66501   0.06685   0.05019   .   7.26437   0.03201   0.02704   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     234   234   0.997062981129    .   0.0207    .   .   1.2244    0.05702   0.04446   .   7.28496   0.02551   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     235   235   0.291260153055    .   0.0280    .   .   1.30455   0.03958   0.03406   .   7.27938   0.03393   0.00581   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     236   236   0.094734095037    .   0.0063    .   .   0.9689    0.03491   0.02206   .   7.28761   0.02203   0.00603   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     237   237   0.112953640521    .   0.0049    .   .   1.02268   0.03306   0.02076   .   7.28698   0.02512   0.00692   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     238   238   1.75548386574     .   0.0511    .   .   1.22514   0.06667   0.04475   .   7.26595   0.04417   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     239   239   0.568919539452    .   0.0194    .   .   2.66657   0.05409   0.05578   .   7.28253   0.02307   0.00788   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     240   240   0.425919622183    .   0.0233    .   .   2.45488   0.0513    0.04483   .   7.28197   0.02419   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     241   241   5.24552726746     .   0.2479    .   .   3.30679   0.10112   0.04671   .   7.26857   0.02817   0.00926   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     242   242   1.13463187218     .   0.0245    .   .   3.28476   0.08522   0.04644   .   7.28597   0.02988   0.00749   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     243   243   1.09234404564     .   0.0219    .   .   3.22583   0.08941   0.04676   .   7.28649   0.0334    0.00766   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     244   244   0.144218966365    .   0.0039    .   .   3.62323   0.05828   0.03493   .   7.28701   0.02996   0.00697   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     245   245   0.672429978848    .   0.0255    .   .   3.89298   0.06917   0.03601   .   7.28722   0.03194   0.0065    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     246   246   0.391812205315    .   0.0266    .   .   3.88454   0.05203   0.03083   .   7.17494   0.02042   0.01005   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     247   247   0.225713416934    .   0.0140    .   .   3.89376   0.06399   0.03493   .   7.231     0.0241    0.00633   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     248   248   2.26160860062     .   0.1555    .   .   4.15512   0.062     0.03046   .   7.26859   0.02387   0.00894   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     249   249   0.500071227551    .   0.0262    .   .   3.89397   0.04834   0.03601   .   7.2717    0.01551   0.0065    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     250   250   0.701416373253    .   0.0435    .   .   4.04078   0.056     0.03657   .   7.1753    0.01325   0.00834   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     251   251   0.472996026278    .   0.0135    .   .   4.34999   0.05824   0.03097   .   7.28596   0.02898   0.00769   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     252   252   18.8637390137     .   0.3851    .   .   4.5685    0.14889   0.03278   .   7.263     0.082     0.033     .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     253   253   3.6383626461      .   0.0587    .   .   6.62712   0.16264   0.09299   .   7.02912   0.04343   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     254   254   1.14562225342     .   0.0570    .   .   4.56937   0.06057   0.034     .   7.0642    0.02657   0.01476   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     255   255   0.167672634125    .   0.0161    .   .   3.89138   0.05923   0.03493   .   7.21568   0.01033   0.00633   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     256   256   0.103426150978    .   0.0037    .   .   3.44606   0.05111   0.03747   .   7.28887   0.02009   0.00717   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     257   257   0.714867055416    .   0.0417    .   .   3.13549   0.07909   0.04087   .   7.17552   0.01825   0.00706   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     258   258   0.175961986184    .   0.0156    .   .   3.62265   0.04024   0.03088   .   7.17498   0.00932   0.00713   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     259   259   0.379779458046    .   0.0140    .   .   3.22585   0.07357   0.02764   .   7.23054   0.02081   0.00921   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     260   260   0.190344467759    .   0.0134    .   .   3.22383   0.04219   0.04456   .   7.21653   0.00743   0.0052    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     261   261   0.368719011545    .   0.0084    .   .   3.28399   0.05822   0.04726   .   7.22962   0.02353   0.00776   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     262   262   0.167884081602    .   0.0109    .   .   3.28268   0.03554   0.05351   .   7.21765   0.01051   0.00626   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     263   263   0.520369410515    .   0.0169    .   .   2.93492   0.04439   0.03967   .   7.17874   0.01586   0.01426   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     264   264   3.86323475838     .   0.0927    .   .   2.79874   0.10734   0.03527   .   7.03868   0.04637   0.02247   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     265   265   0.678744792938    .   0.0398    .   .   2.79794   0.07896   0.04049   .   7.17511   0.01586   0.00785   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     266   266   0.288624078035    .   0.0181    .   .   2.45083   0.0526    0.04535   .   7.04177   0.00781   0.00661   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     267   267   0.223791599274    .   0.0167    .   .   2.66505   0.05304   0.04495   .   7.04283   0.00776   0.00625   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     268   268   1.19381761551     .   0.0665    .   .   1.948     0.08526   0.02429   .   7.02951   0.04254   0.01013   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     269   269   1.59226059914     .   0.0509    .   .   1.89611   0.06432   0.04502   .   7.02973   0.03243   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     270   270   2.23390388489     .   0.0775    .   .   1.68814   0.08514   0.0441    .   7.03009   0.03962   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     271   271   0.848887205124    .   0.0206    .   .   1.5765    0.07108   0.05496   .   7.04013   0.01779   0.01368   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     272   272   0.429933339357    .   0.0159    .   .   1.58122   0.05224   0.04712   .   6.99977   0.01339   0.01231   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     273   273   1.01948964596     .   0.0521    .   .   0.96704   0.06762   0.04502   .   7.03546   0.03415   0.00758   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     274   274   0.718259930611    .   0.0530    .   .   1.27217   0.07522   0.04049   .   7.17361   0.00804   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     275   275   0.203571856022    .   0.0161    .   .   0.90099   0.04112   0.0185    .   7.03484   0.02259   0.00762   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     276   276   0.787347555161    .   0.0394    .   .   1.30136   0.05037   0.0366    .   7.04187   0.03802   0.00897   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     277   277   0.346722573042    .   0.0279    .   .   1.2227    0.05964   0.06367   .   7.04304   0.03743   0.00354   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     278   278   1.7764955759      .   0.0278    .   .   3.44328   0.08605   0.04952   .   7.05073   0.03874   0.0091    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     279   279   2.12305140495     .   0.0296    .   .   3.29375   0.10446   0.0579    .   7.05093   0.03571   0.00926   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     280   280   0.797516167164    .   0.0150    .   .   3.22676   0.06432   0.04502   .   7.04979   0.02657   0.00948   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     281   281   7.48505449295     .   0.1498    .   .   3.16766   0.05555   0.05621   .   7.03021   0.04114   0.02216   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     282   282   0.263962775469    .   0.0208    .   .   3.62418   0.03993   0.03272   .   7.03777   0.02514   0.00563   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     283   283   2.76207971573     .   0.0648    .   .   3.89277   0.07373   0.03676   .   7.05136   0.03836   0.00973   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     284   284   1.62483358383     .   0.0641    .   .   3.88585   0.08738   0.03734   .   7.03208   0.0209    0.00968   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     285   285   0.138080000877    .   0.0202    .   .   3.84738   0.03435   0.01689   .   6.99849   0.00945   0.01069   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     286   286   3.33047842979     .   0.0923    .   .   4.04057   0.06441   0.03418   .   7.03909   0.03993   0.02213   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     287   287   0.203184500337    .   0.0064    .   .   4.15219   0.04144   0.03235   .   7.0523    0.02858   0.0079    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     288   288   0.395113140345    .   0.0191    .   .   4.07796   0.03037   0.03445   .   7.00045   0.01271   0.01497   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     289   289   0.108566150069    .   0.0167    .   .   3.87993   0.03435   0.01689   .   6.99893   0.00945   0.01069   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     290   290   7.73979043961     .   0.1074    .   .   3.14528   0.09903   0.06236   .   7.03896   0.03857   0.02006   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     291   291   1.49953484535     .   0.0159    .   .   3.89265   0.05659   0.06236   .   6.81539   0.03136   0.02006   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     292   292   8.29367160797     .   0.6373    .   .   9.90369   0.07586   0.02768   .   7.26828   0.04563   0.00941   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     293   293   0.243459179997    .   0.0124    .   .   9.90569   0.06072   0.02562   .   7.45006   0.04621   0.00514   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     294   294   0.137403696775    .   0.0077    .   .   9.90489   0.037     0.0263    .   7.03559   0.02459   0.0079    .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     295   295   1.70525670052     .   0.0675    .   .   4.56825   0.05886   0.02995   .   6.80729   0.05136   0.01773   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     296   296   2.88137125969     .   0.0792    .   .   4.56833   0.07534   0.03182   .   6.87956   0.08509   0.01688   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     297   297   1.02381849289     .   0.0393    .   .   1.31107   0.0628    0.03633   .   6.80918   0.04239   0.01646   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     298   298   1.93378376961     .   0.0363    .   .   1.82048   0.06244   0.04299   .   4.34786   0.03239   0.02658   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     299   299   1.99087882042     .   0.0796    .   .   1.43515   0.06729   0.04055   .   4.0834    0.01769   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     300   300   0.947968184948    .   0.0421    .   .   1.27431   0.07187   0.04944   .   4.07182   0.01608   0.00921   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     301   301   3.39860510826     .   0.1207    .   .   1.5798    0.10204   0.02482   .   4.07597   0.06768   0.01238   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+     302   302   2.10521578789     .   0.0356    .   .   2.04514   0.06111   0.0477    .   4.03791   0.03377   0.02364   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000243   1   
+
+   stop_
+
+save_
+
+save_constraint_statistics
+   _Constraint_stat_list.Sf_category                      constraint_statistics
+   _Constraint_stat_list.Sf_framecode                     constraint_statistics
+   _Constraint_stat_list.Entry_ID                         C_8000243
+   _Constraint_stat_list.ID                               1
+   _Constraint_stat_list.Data_file_name                   1_cycle7.noa
+   _Constraint_stat_list.NOE_tot_num                      219
+   _Constraint_stat_list.NOE_intraresidue_tot_num         79
+   _Constraint_stat_list.NOE_sequential_tot_num           78
+   _Constraint_stat_list.NOE_medium_range_tot_num         62
+   _Constraint_stat_list.NOE_long_range_tot_num           0
+   _Constraint_stat_list.NOE_unique_tot_num               219
+   _Constraint_stat_list.NOE_intraresidue_unique_tot_num  79
+   _Constraint_stat_list.NOE_sequential_unique_tot_num    78
+   _Constraint_stat_list.NOE_medium_range_unique_tot_num  62
+   _Constraint_stat_list.NOE_long_range_unique_tot_num    0
+   _Constraint_stat_list.NOE_unamb_intramol_tot_num       219
+   _Constraint_stat_list.NOE_unamb_intermol_tot_num       0
+   _Constraint_stat_list.NOE_ambig_intramol_tot_num       0
+   _Constraint_stat_list.NOE_ambig_intermol_tot_num       0
+   _Constraint_stat_list.NOE_interentity_tot_num          0
+   _Constraint_stat_list.NOE_other_tot_num                0
+
+   loop_
+      _Constraint_file.ID
+      _Constraint_file.Constraint_filename
+      _Constraint_file.Software_ID
+      _Constraint_file.Software_label
+      _Constraint_file.Software_name
+      _Constraint_file.Block_ID
+      _Constraint_file.Constraint_type
+      _Constraint_file.Constraint_subtype
+      _Constraint_file.Constraint_subsubtype
+      _Constraint_file.Constraint_number
+      _Constraint_file.Entry_ID
+      _Constraint_file.Constraint_stat_list_ID
+
+     1   1_cycle7.noa   4   $software_4   CYANA   1   distance   NOE   simple   219   C_8000243   1   
+
+   stop_
+
+save_
+
+save_CYANA_distance_restraints_1
+   _Gen_dist_constraint_list.Sf_category         general_distance_constraints
+   _Gen_dist_constraint_list.Sf_framecode        CYANA_distance_restraints_1
+   _Gen_dist_constraint_list.Entry_ID            C_8000243
+   _Gen_dist_constraint_list.ID                  1
+   _Gen_dist_constraint_list.Data_file_name      1_cycle7.noa
+   _Gen_dist_constraint_list.Constraint_type     NOE
+   _Gen_dist_constraint_list.Constraint_file_ID  1
+   _Gen_dist_constraint_list.Potential_type      upper-bound-parabolic
+   _Gen_dist_constraint_list.Block_ID            1
+   _Gen_dist_constraint_list.Details             .
+
+   loop_
+      _Gen_dist_constraint.Index_ID
+      _Gen_dist_constraint.ID
+      _Gen_dist_constraint.Combination_ID
+      _Gen_dist_constraint.Member_ID
+      _Gen_dist_constraint.Member_logic_code
+      _Gen_dist_constraint.Entity_assembly_ID_1
+      _Gen_dist_constraint.Entity_ID_1
+      _Gen_dist_constraint.Comp_index_ID_1
+      _Gen_dist_constraint.Comp_ID_1
+      _Gen_dist_constraint.Atom_ID_1
+      _Gen_dist_constraint.Entity_assembly_ID_2
+      _Gen_dist_constraint.Entity_ID_2
+      _Gen_dist_constraint.Comp_index_ID_2
+      _Gen_dist_constraint.Comp_ID_2
+      _Gen_dist_constraint.Atom_ID_2
+      _Gen_dist_constraint.Distance_val
+      _Gen_dist_constraint.Target_val
+      _Gen_dist_constraint.Target_val_uncertainty
+      _Gen_dist_constraint.Lower_linear_limit
+      _Gen_dist_constraint.Upper_linear_limit
+      _Gen_dist_constraint.Distance_lower_bound_val
+      _Gen_dist_constraint.Distance_upper_bound_val
+      _Gen_dist_constraint.Weight
+      _Gen_dist_constraint.Auth_asym_ID_1
+      _Gen_dist_constraint.Auth_seq_ID_1
+      _Gen_dist_constraint.Auth_comp_ID_1
+      _Gen_dist_constraint.Auth_atom_ID_1
+      _Gen_dist_constraint.Auth_atom_name_1
+      _Gen_dist_constraint.Auth_asym_ID_2
+      _Gen_dist_constraint.Auth_seq_ID_2
+      _Gen_dist_constraint.Auth_comp_ID_2
+      _Gen_dist_constraint.Auth_atom_ID_2
+      _Gen_dist_constraint.Auth_atom_name_2
+      _Gen_dist_constraint.Entry_ID
+      _Gen_dist_constraint.Gen_dist_constraint_list_ID
+
+     1     1     .   .   .    1   1   4    TRP   HZ2    1   1   4    TRP   HE1    .   .   .   .   .   .   3.13   0.99   A   4    TRP   HZ2    HZ2    A   4    TRP   HE1    HE1    C_8000243   1   
+     2     2     .   .   .    1   1   4    TRP   HD1    1   1   4    TRP   HE1    .   .   .   .   .   .   2.66   1.0    A   4    TRP   HD1    HD1    A   4    TRP   HE1    HE1    C_8000243   1   
+     3     3     .   .   .    1   1   4    TRP   HB2    1   1   4    TRP   HE1    .   .   .   .   .   .   5.5    0.92   A   4    TRP   HB2    HB2    A   4    TRP   HE1    HE1    C_8000243   1   
+     4     4     .   .   .    1   1   4    TRP   HB3    1   1   4    TRP   HE1    .   .   .   .   .   .   5.01   1.0    A   4    TRP   HB3    HB3    A   4    TRP   HE1    HE1    C_8000243   1   
+     5     5     .   .   .    1   1   8    LYS   HE2    1   1   4    TRP   HE1    .   .   .   .   .   .   4.36   0.89   A   8    LYS   HE2    HE2    A   4    TRP   HE1    HE1    C_8000243   1   
+     6     6     .   .   .    1   1   8    LYS   HE3    1   1   4    TRP   HE1    .   .   .   .   .   .   4.71   0.93   A   8    LYS   HE3    HE3    A   4    TRP   HE1    HE1    C_8000243   1   
+     7     7     .   .   .    1   1   4    TRP   HH2    1   1   4    TRP   HE1    .   .   .   .   .   .   5.02   0.98   A   4    TRP   HH2    HH2    A   4    TRP   HE1    HE1    C_8000243   1   
+     8     8     .   .   .    1   1   3    THR   H      1   1   2    LEU   H      .   .   .   .   .   .   3.09   0.98   A   3    THR   H      H      A   2    LEU   H      H      C_8000243   1   
+     9     9     .   .   .    1   1   5    PHE   H      1   1   6    ILE   H      .   .   .   .   .   .   3.29   0.99   A   5    PHE   H      H      A   6    ILE   H      H      C_8000243   1   
+     10    10    .   .   .    1   1   7    ASN   H      1   1   6    ILE   H      .   .   .   .   .   .   3.17   1.0    A   7    ASN   H      H      A   6    ILE   H      H      C_8000243   1   
+     11    11    .   .   .    1   1   7    ASN   H      1   1   9    PHE   H      .   .   .   .   .   .   4.16   0.92   A   7    ASN   H      H      A   9    PHE   H      H      C_8000243   1   
+     12    12    .   .   .    1   1   2    LEU   H      1   1   3    THR   H      .   .   .   .   .   .   3.1    1.0    A   2    LEU   H      H      A   3    THR   H      H      C_8000243   1   
+     13    13    .   .   .    1   1   6    ILE   H      1   1   5    PHE   H      .   .   .   .   .   .   3.31   1.0    A   6    ILE   H      H      A   5    PHE   H      H      C_8000243   1   
+     14    14    .   .   .    1   1   6    ILE   H      1   1   7    ASN   H      .   .   .   .   .   .   3.15   0.99   A   6    ILE   H      H      A   7    ASN   H      H      C_8000243   1   
+     15    15    .   .   .    1   1   9    PHE   H      1   1   10   ARG   H      .   .   .   .   .   .   3.33   0.99   A   9    PHE   H      H      A   10   ARG   H      H      C_8000243   1   
+     16    16    .   .   .    1   1   4    TRP   H      1   1   3    THR   H      .   .   .   .   .   .   3.12   0.85   A   4    TRP   H      H      A   3    THR   H      H      C_8000243   1   
+     17    17    .   .   .    1   1   4    TRP   H      1   1   5    PHE   H      .   .   .   .   .   .   3.23   0.83   A   4    TRP   H      H      A   5    PHE   H      H      C_8000243   1   
+     18    18    .   1   .    1   1   3    THR   H      1   1   4    TRP   H      .   .   .   .   .   .   3.08   0.83   A   3    THR   H      H      A   4    TRP   H      H      C_8000243   1   
+     19    18    .   2   .    1   1   5    PHE   H      1   1   4    TRP   H      .   .   .   .   .   .   3.08   0.62   A   5    PHE   H      H      A   4    TRP   H      H      C_8000243   1   
+     20    19    .   .   .    1   1   10   ARG   H      1   1   9    PHE   H      .   .   .   .   .   .   3.22   0.98   A   10   ARG   H      H      A   9    PHE   H      H      C_8000243   1   
+     21    20    .   .   .    1   1   8    LYS   H      1   1   9    PHE   H      .   .   .   .   .   .   3.17   1.0    A   8    LYS   H      H      A   9    PHE   H      H      C_8000243   1   
+     22    21    .   .   .    1   1   11   ILE   H      1   1   10   ARG   H      .   .   .   .   .   .   3.39   0.98   A   11   ILE   H      H      A   10   ARG   H      H      C_8000243   1   
+     23    22    .   .   .    1   1   8    LYS   H      1   1   10   ARG   H      .   .   .   .   .   .   4.21   0.99   A   8    LYS   H      H      A   10   ARG   H      H      C_8000243   1   
+     24    23    .   .   .    1   1   12   VAL   H      1   1   10   ARG   H      .   .   .   .   .   .   4.35   0.92   A   12   VAL   H      H      A   10   ARG   H      H      C_8000243   1   
+     25    24    .   .   .    1   1   8    LYS   H      1   1   7    ASN   H      .   .   .   .   .   .   3.17   0.99   A   8    LYS   H      H      A   7    ASN   H      H      C_8000243   1   
+     26    25    .   .   .    1   1   10   ARG   HE     1   1   13   LYS   H      .   .   .   .   .   .   5.4    0.83   A   10   ARG   HE     HE     A   13   LYS   H      H      C_8000243   1   
+     27    26    .   .   .    1   1   13   LYS   H      1   1   12   VAL   H      .   .   .   .   .   .   3.47   0.99   A   13   LYS   H      H      A   12   VAL   H      H      C_8000243   1   
+     28    27    .   .   .    1   1   11   ILE   H      1   1   12   VAL   H      .   .   .   .   .   .   3.41   0.99   A   11   ILE   H      H      A   12   VAL   H      H      C_8000243   1   
+     29    28    .   .   .    1   1   7    ASN   H      1   1   8    LYS   H      .   .   .   .   .   .   3.34   1.0    A   7    ASN   H      H      A   8    LYS   H      H      C_8000243   1   
+     30    29    .   .   .    1   1   9    PHE   H      1   1   8    LYS   H      .   .   .   .   .   .   3.28   1.0    A   9    PHE   H      H      A   8    LYS   H      H      C_8000243   1   
+     31    30    .   .   .    1   1   10   ARG   H      1   1   11   ILE   H      .   .   .   .   .   .   3.59   1.0    A   10   ARG   H      H      A   11   ILE   H      H      C_8000243   1   
+     32    31    .   .   .    1   1   12   VAL   H      1   1   11   ILE   H      .   .   .   .   .   .   3.47   1.0    A   12   VAL   H      H      A   11   ILE   H      H      C_8000243   1   
+     33    32    .   .   .    1   1   4    TRP   HD1    1   1   4    TRP   H      .   .   .   .   .   .   4.38   0.97   A   4    TRP   HD1    HD1    A   4    TRP   H      H      C_8000243   1   
+     34    33    .   .   .    1   1   5    PHE   HD2    1   1   5    PHE   H      .   .   .   .   .   .   3.89   0.92   A   5    PHE   HD2    HD2    A   5    PHE   H      H      C_8000243   1   
+     35    34    .   .   .    1   1   10   ARG   HE     1   1   10   ARG   H      .   .   .   .   .   .   3.5    0.42   A   10   ARG   HE     HE     A   10   ARG   H      H      C_8000243   1   
+     36    35    .   .   .    1   1   10   ARG   HE     1   1   9    PHE   H      .   .   .   .   .   .   4.89   0.88   A   10   ARG   HE     HE     A   9    PHE   H      H      C_8000243   1   
+     37    36    .   .   .    1   1   11   ILE   H      1   1   13   LYS   H      .   .   .   .   .   .   4.6    0.93   A   11   ILE   H      H      A   13   LYS   H      H      C_8000243   1   
+     38    37    .   .   .    1   1   12   VAL   H      1   1   13   LYS   H      .   .   .   .   .   .   3.45   0.99   A   12   VAL   H      H      A   13   LYS   H      H      C_8000243   1   
+     39    38    .   .   .    1   1   4    TRP   HZ3    1   1   4    TRP   HE3    .   .   .   .   .   .   2.55   0.99   A   4    TRP   HZ3    HZ3    A   4    TRP   HE3    HE3    C_8000243   1   
+     40    39    .   .   .    1   1   4    TRP   HH2    1   1   4    TRP   HZ2    .   .   .   .   .   .   3.16   0.99   A   4    TRP   HH2    HH2    A   4    TRP   HZ2    HZ2    C_8000243   1   
+     41    40    .   .   .    1   1   9    PHE   HE1    1   1   5    PHE   HD1    .   .   .   .   .   .   3.39   0.51   A   9    PHE   HE1    HE1    A   5    PHE   HD1    HD1    C_8000243   1   
+     42    41    .   .   .    1   1   4    TRP   HZ2    1   1   4    TRP   HH2    .   .   .   .   .   .   2.68   0.98   A   4    TRP   HZ2    HZ2    A   4    TRP   HH2    HH2    C_8000243   1   
+     43    42    .   .   .    1   1   10   ARG   H      1   1   10   ARG   HE     .   .   .   .   .   .   4.02   0.34   A   10   ARG   H      H      A   10   ARG   HE     HE     C_8000243   1   
+     44    43    .   .   OR   1   1   5    PHE   H      1   1   5    PHE   HD2    .   .   .   .   .   .   5.18   0.99   A   5    PHE   H      H      A   5    PHE   HD2    HD2    C_8000243   1   
+     45    43    .   .   OR   1   1   5    PHE   H      1   1   5    PHE   HD1    .   .   .   .   .   .   5.18   0.99   A   5    PHE   H      H      A   5    PHE   HD1    HD1    C_8000243   1   
+     46    44    .   .   .    1   1   9    PHE   H      1   1   10   ARG   HE     .   .   .   .   .   .   4.71   0.84   A   9    PHE   H      H      A   10   ARG   HE     HE     C_8000243   1   
+     47    45    .   .   .    1   1   4    TRP   HE3    1   1   4    TRP   HZ3    .   .   .   .   .   .   2.51   0.99   A   4    TRP   HE3    HE3    A   4    TRP   HZ3    HZ3    C_8000243   1   
+     48    46    .   1   .    1   1   4    TRP   HH2    1   1   4    TRP   HZ3    .   .   .   .   .   .   2.51   1.0    A   4    TRP   HH2    HH2    A   4    TRP   HZ3    HZ3    C_8000243   1   
+     49    46    .   2   .    1   1   10   ARG   HE     1   1   10   ARG   HH21   .   .   .   .   .   .   2.51   0.59   A   10   ARG   HE     HE     A   10   ARG   HH21   HH21   C_8000243   1   
+     50    47    .   .   .    1   1   10   ARG   H      1   1   10   ARG   HE     .   .   .   .   .   .   3.89   0.92   A   10   ARG   H      H      A   10   ARG   HE     HE     C_8000243   1   
+     51    48    .   .   OR   1   1   6    ILE   H      1   1   5    PHE   HD1    .   .   .   .   .   .   5.5    1.0    A   6    ILE   H      H      A   5    PHE   HD1    HD1    C_8000243   1   
+     52    48    .   .   OR   1   1   6    ILE   H      1   1   5    PHE   HD2    .   .   .   .   .   .   5.5    0.99   A   6    ILE   H      H      A   5    PHE   HD2    HD2    C_8000243   1   
+     53    49    .   .   .    1   1   5    PHE   H      1   1   5    PHE   HD2    .   .   .   .   .   .   4.44   0.42   A   5    PHE   H      H      A   5    PHE   HD2    HD2    C_8000243   1   
+     54    50    .   .   .    1   1   4    TRP   H      1   1   4    TRP   HD1    .   .   .   .   .   .   4.46   1.0    A   4    TRP   H      H      A   4    TRP   HD1    HD1    C_8000243   1   
+     55    51    .   .   .    1   1   5    PHE   HD1    1   1   5    PHE   HE1    .   .   .   .   .   .   3.44   0.86   A   5    PHE   HD1    HD1    A   5    PHE   HE1    HE1    C_8000243   1   
+     56    52    .   1   .    1   1   4    TRP   HZ3    1   1   4    TRP   HH2    .   .   .   .   .   .   2.4    0.95   A   4    TRP   HZ3    HZ3    A   4    TRP   HH2    HH2    C_8000243   1   
+     57    52    .   2   .    1   1   10   ARG   HH21   1   1   10   ARG   HE     .   .   .   .   .   .   2.4    0.62   A   10   ARG   HH21   HH21   A   10   ARG   HE     HE     C_8000243   1   
+     58    53    .   1   .    1   1   2    LEU   HA     1   1   3    THR   H      .   .   .   .   .   .   3.68   0.98   A   2    LEU   HA     HA     A   3    THR   H      H      C_8000243   1   
+     59    53    .   2   .    1   1   4    TRP   HA     1   1   5    PHE   H      .   .   .   .   .   .   3.68   0.36   A   4    TRP   HA     HA     A   5    PHE   H      H      C_8000243   1   
+     60    54    .   1   .    1   1   4    TRP   HA     1   1   5    PHE   H      .   .   .   .   .   .   3.62   0.92   A   4    TRP   HA     HA     A   5    PHE   H      H      C_8000243   1   
+     61    54    .   2   .    1   1   2    LEU   HA     1   1   5    PHE   H      .   .   .   .   .   .   3.62   0.24   A   2    LEU   HA     HA     A   5    PHE   H      H      C_8000243   1   
+     62    55    .   .   .    1   1   7    ASN   HA     1   1   7    ASN   H      .   .   .   .   .   .   3.22   0.99   A   7    ASN   HA     HA     A   7    ASN   H      H      C_8000243   1   
+     63    56    .   1   .    1   1   2    LEU   HA     1   1   4    TRP   H      .   .   .   .   .   .   4.65   0.96   A   2    LEU   HA     HA     A   4    TRP   H      H      C_8000243   1   
+     64    56    .   2   .    1   1   4    TRP   HA     1   1   4    TRP   H      .   .   .   .   .   .   4.65   0.7    A   4    TRP   HA     HA     A   4    TRP   H      H      C_8000243   1   
+     65    57    .   .   .    1   1   7    ASN   HA     1   1   9    PHE   H      .   .   .   .   .   .   4.87   0.96   A   7    ASN   HA     HA     A   9    PHE   H      H      C_8000243   1   
+     66    58    .   1   .    1   1   4    TRP   HA     1   1   6    ILE   H      .   .   .   .   .   .   5.28   0.86   A   4    TRP   HA     HA     A   6    ILE   H      H      C_8000243   1   
+     67    58    .   2   .    1   1   2    LEU   HA     1   1   6    ILE   H      .   .   .   .   .   .   5.28   0.69   A   2    LEU   HA     HA     A   6    ILE   H      H      C_8000243   1   
+     68    58    .   3   .    1   1   7    ASN   HA     1   1   6    ILE   H      .   .   .   .   .   .   5.28   0.67   A   7    ASN   HA     HA     A   6    ILE   H      H      C_8000243   1   
+     69    59    .   .   .    1   1   2    LEU   HA     1   1   2    LEU   H      .   .   .   .   .   .   3.26   0.99   A   2    LEU   HA     HA     A   2    LEU   H      H      C_8000243   1   
+     70    60    .   .   .    1   1   3    THR   HB     1   1   2    LEU   H      .   .   .   .   .   .   5.0    0.97   A   3    THR   HB     HB     A   2    LEU   H      H      C_8000243   1   
+     71    61    .   .   .    1   1   3    THR   HB     1   1   3    THR   H      .   .   .   .   .   .   3.17   0.83   A   3    THR   HB     HB     A   3    THR   H      H      C_8000243   1   
+     72    62    .   .   .    1   1   3    THR   HB     1   1   4    TRP   H      .   .   .   .   .   .   4.2    0.98   A   3    THR   HB     HB     A   4    TRP   H      H      C_8000243   1   
+     73    63    .   .   .    1   1   7    ASN   HA     1   1   8    LYS   H      .   .   .   .   .   .   4.02   0.97   A   7    ASN   HA     HA     A   8    LYS   H      H      C_8000243   1   
+     74    64    .   .   .    1   1   1    GLY   HA3    1   1   3    THR   H      .   .   .   .   .   .   4.58   0.89   A   1    GLY   HA3    HA3    A   3    THR   H      H      C_8000243   1   
+     75    65    .   .   .    1   1   9    PHE   HA     1   1   10   ARG   H      .   .   .   .   .   .   3.73   0.99   A   9    PHE   HA     HA     A   10   ARG   H      H      C_8000243   1   
+     76    66    .   .   .    1   1   1    GLY   HA3    1   1   4    TRP   H      .   .   .   .   .   .   4.82   0.48   A   1    GLY   HA3    HA3    A   4    TRP   H      H      C_8000243   1   
+     77    67    .   .   .    1   1   13   LYS   HA     1   1   13   LYS   H      .   .   .   .   .   .   3.49   1.0    A   13   LYS   HA     HA     A   13   LYS   H      H      C_8000243   1   
+     78    68    .   .   .    1   1   9    PHE   HA     1   1   12   VAL   H      .   .   .   .   .   .   4.37   0.91   A   9    PHE   HA     HA     A   12   VAL   H      H      C_8000243   1   
+     79    69    .   .   .    1   1   9    PHE   HA     1   1   8    LYS   H      .   .   .   .   .   .   5.36   0.98   A   9    PHE   HA     HA     A   8    LYS   H      H      C_8000243   1   
+     80    70    .   .   .    1   1   9    PHE   HA     1   1   9    PHE   H      .   .   .   .   .   .   3.39   0.99   A   9    PHE   HA     HA     A   9    PHE   H      H      C_8000243   1   
+     81    71    .   .   .    1   1   1    GLY   HA3    1   1   2    LEU   H      .   .   .   .   .   .   3.34   0.81   A   1    GLY   HA3    HA3    A   2    LEU   H      H      C_8000243   1   
+     82    72    .   .   .    1   1   1    GLY   HA2    1   1   2    LEU   H      .   .   .   .   .   .   3.43   0.75   A   1    GLY   HA2    HA2    A   2    LEU   H      H      C_8000243   1   
+     83    73    .   .   .    1   1   3    THR   HA     1   1   6    ILE   H      .   .   .   .   .   .   4.17   0.68   A   3    THR   HA     HA     A   6    ILE   H      H      C_8000243   1   
+     84    74    .   .   .    1   1   3    THR   HA     1   1   3    THR   H      .   .   .   .   .   .   3.19   1.0    A   3    THR   HA     HA     A   3    THR   H      H      C_8000243   1   
+     85    75    .   1   .    1   1   5    PHE   HA     1   1   5    PHE   H      .   .   .   .   .   .   3.11   0.88   A   5    PHE   HA     HA     A   5    PHE   H      H      C_8000243   1   
+     86    75    .   2   .    1   1   10   ARG   HA     1   1   10   ARG   H      .   .   .   .   .   .   3.11   0.83   A   10   ARG   HA     HA     A   10   ARG   H      H      C_8000243   1   
+     87    76    .   .   .    1   1   3    THR   HA     1   1   7    ASN   H      .   .   .   .   .   .   4.13   0.48   A   3    THR   HA     HA     A   7    ASN   H      H      C_8000243   1   
+     88    77    .   .   .    1   1   3    THR   HA     1   1   4    TRP   H      .   .   .   .   .   .   3.71   0.99   A   3    THR   HA     HA     A   4    TRP   H      H      C_8000243   1   
+     89    78    .   .   .    1   1   5    PHE   HA     1   1   9    PHE   H      .   .   .   .   .   .   4.26   0.73   A   5    PHE   HA     HA     A   9    PHE   H      H      C_8000243   1   
+     90    79    .   .   .    1   1   8    LYS   HA     1   1   9    PHE   H      .   .   .   .   .   .   3.95   1.0    A   8    LYS   HA     HA     A   9    PHE   H      H      C_8000243   1   
+     91    80    .   .   .    1   1   7    ASN   HA     1   1   11   ILE   H      .   .   .   .   .   .   5.09   0.48   A   7    ASN   HA     HA     A   11   ILE   H      H      C_8000243   1   
+     92    81    .   .   .    1   1   9    PHE   HA     1   1   11   ILE   H      .   .   .   .   .   .   4.99   0.97   A   9    PHE   HA     HA     A   11   ILE   H      H      C_8000243   1   
+     93    82    .   .   .    1   1   5    PHE   HA     1   1   8    LYS   H      .   .   .   .   .   .   3.94   0.71   A   5    PHE   HA     HA     A   8    LYS   H      H      C_8000243   1   
+     94    83    .   .   .    1   1   8    LYS   HA     1   1   8    LYS   H      .   .   .   .   .   .   3.37   1.0    A   8    LYS   HA     HA     A   8    LYS   H      H      C_8000243   1   
+     95    84    .   .   .    1   1   11   ILE   HA     1   1   11   ILE   H      .   .   .   .   .   .   3.29   0.99   A   11   ILE   HA     HA     A   11   ILE   H      H      C_8000243   1   
+     96    85    .   .   .    1   1   12   VAL   HA     1   1   12   VAL   H      .   .   .   .   .   .   3.28   0.99   A   12   VAL   HA     HA     A   12   VAL   H      H      C_8000243   1   
+     97    86    .   .   .    1   1   10   ARG   HA     1   1   11   ILE   H      .   .   .   .   .   .   3.75   0.79   A   10   ARG   HA     HA     A   11   ILE   H      H      C_8000243   1   
+     98    87    .   .   .    1   1   12   VAL   HA     1   1   13   LYS   H      .   .   .   .   .   .   3.76   0.98   A   12   VAL   HA     HA     A   13   LYS   H      H      C_8000243   1   
+     99    88    .   .   .    1   1   8    LYS   HA     1   1   7    ASN   H      .   .   .   .   .   .   5.5    0.95   A   8    LYS   HA     HA     A   7    ASN   H      H      C_8000243   1   
+     100   89    .   .   .    1   1   6    ILE   HA     1   1   8    LYS   H      .   .   .   .   .   .   4.71   1.0    A   6    ILE   HA     HA     A   8    LYS   H      H      C_8000243   1   
+     101   90    .   .   .    1   1   6    ILE   HA     1   1   7    ASN   H      .   .   .   .   .   .   3.86   0.99   A   6    ILE   HA     HA     A   7    ASN   H      H      C_8000243   1   
+     102   91    .   .   .    1   1   6    ILE   HA     1   1   10   ARG   H      .   .   .   .   .   .   4.32   0.87   A   6    ILE   HA     HA     A   10   ARG   H      H      C_8000243   1   
+     103   92    .   .   .    1   1   6    ILE   HA     1   1   9    PHE   H      .   .   .   .   .   .   3.88   0.91   A   6    ILE   HA     HA     A   9    PHE   H      H      C_8000243   1   
+     104   93    .   .   .    1   1   4    TRP   HB2    1   1   5    PHE   H      .   .   .   .   .   .   3.63   0.85   A   4    TRP   HB2    HB2    A   5    PHE   H      H      C_8000243   1   
+     105   94    .   .   .    1   1   4    TRP   HB2    1   1   4    TRP   H      .   .   .   .   .   .   3.16   0.74   A   4    TRP   HB2    HB2    A   4    TRP   H      H      C_8000243   1   
+     106   95    .   .   .    1   1   4    TRP   HB3    1   1   4    TRP   H      .   .   .   .   .   .   3.1    0.91   A   4    TRP   HB3    HB3    A   4    TRP   H      H      C_8000243   1   
+     107   96    .   .   .    1   1   5    PHE   HB2    1   1   5    PHE   H      .   .   .   .   .   .   3.58   0.99   A   5    PHE   HB2    HB2    A   5    PHE   H      H      C_8000243   1   
+     108   97    .   .   .    1   1   5    PHE   HB3    1   1   5    PHE   H      .   .   .   .   .   .   3.32   0.96   A   5    PHE   HB3    HB3    A   5    PHE   H      H      C_8000243   1   
+     109   98    .   .   .    1   1   9    PHE   HB3    1   1   10   ARG   H      .   .   .   .   .   .   3.42   0.94   A   9    PHE   HB3    HB3    A   10   ARG   H      H      C_8000243   1   
+     110   99    .   .   .    1   1   5    PHE   HB3    1   1   7    ASN   H      .   .   .   .   .   .   4.9    0.94   A   5    PHE   HB3    HB3    A   7    ASN   H      H      C_8000243   1   
+     111   100   .   .   .    1   1   5    PHE   HB2    1   1   7    ASN   H      .   .   .   .   .   .   5.32   0.88   A   5    PHE   HB2    HB2    A   7    ASN   H      H      C_8000243   1   
+     112   101   .   .   .    1   1   9    PHE   HB3    1   1   8    LYS   H      .   .   .   .   .   .   5.5    0.98   A   9    PHE   HB3    HB3    A   8    LYS   H      H      C_8000243   1   
+     113   102   .   .   .    1   1   9    PHE   HB3    1   1   9    PHE   H      .   .   .   .   .   .   3.46   0.98   A   9    PHE   HB3    HB3    A   9    PHE   H      H      C_8000243   1   
+     114   103   .   .   .    1   1   6    ILE   HA     1   1   6    ILE   H      .   .   .   .   .   .   3.44   1.0    A   6    ILE   HA     HA     A   6    ILE   H      H      C_8000243   1   
+     115   104   .   .   .    1   1   5    PHE   HB2    1   1   6    ILE   H      .   .   .   .   .   .   3.75   0.96   A   5    PHE   HB2    HB2    A   6    ILE   H      H      C_8000243   1   
+     116   105   .   .   .    1   1   5    PHE   HB3    1   1   6    ILE   H      .   .   .   .   .   .   3.55   0.95   A   5    PHE   HB3    HB3    A   6    ILE   H      H      C_8000243   1   
+     117   106   .   .   .    1   1   7    ASN   HB2    1   1   7    ASN   H      .   .   .   .   .   .   3.09   0.89   A   7    ASN   HB2    HB2    A   7    ASN   H      H      C_8000243   1   
+     118   107   .   .   .    1   1   9    PHE   HB2    1   1   10   ARG   H      .   .   .   .   .   .   3.77   0.97   A   9    PHE   HB2    HB2    A   10   ARG   H      H      C_8000243   1   
+     119   108   .   .   .    1   1   9    PHE   HB2    1   1   9    PHE   H      .   .   .   .   .   .   3.13   0.9    A   9    PHE   HB2    HB2    A   9    PHE   H      H      C_8000243   1   
+     120   109   .   .   .    1   1   7    ASN   HB3    1   1   7    ASN   H      .   .   .   .   .   .   3.62   0.99   A   7    ASN   HB3    HB3    A   7    ASN   H      H      C_8000243   1   
+     121   110   .   .   .    1   1   7    ASN   HB3    1   1   8    LYS   H      .   .   .   .   .   .   3.9    0.97   A   7    ASN   HB3    HB3    A   8    LYS   H      H      C_8000243   1   
+     122   111   .   .   .    1   1   7    ASN   HB2    1   1   8    LYS   H      .   .   .   .   .   .   3.81   0.94   A   7    ASN   HB2    HB2    A   8    LYS   H      H      C_8000243   1   
+     123   112   .   .   .    1   1   7    ASN   HB2    1   1   6    ILE   H      .   .   .   .   .   .   4.66   0.93   A   7    ASN   HB2    HB2    A   6    ILE   H      H      C_8000243   1   
+     124   113   .   .   .    1   1   10   ARG   HB2    1   1   10   ARG   H      .   .   .   .   .   .   3.09   0.61   A   10   ARG   HB2    HB2    A   10   ARG   H      H      C_8000243   1   
+     125   114   .   .   .    1   1   6    ILE   HB     1   1   7    ASN   H      .   .   .   .   .   .   3.34   0.94   A   6    ILE   HB     HB     A   7    ASN   H      H      C_8000243   1   
+     126   115   .   .   .    1   1   6    ILE   HG13   1   1   7    ASN   H      .   .   .   .   .   .   4.5    0.94   A   6    ILE   HG13   HG13   A   7    ASN   H      H      C_8000243   1   
+     127   116   .   .   .    1   1   10   ARG   HG2    1   1   10   ARG   H      .   .   .   .   .   .   4.22   0.98   A   10   ARG   HG2    HG2    A   10   ARG   H      H      C_8000243   1   
+     128   117   .   .   .    1   1   2    LEU   HB2    1   1   3    THR   H      .   .   .   .   .   .   3.24   0.81   A   2    LEU   HB2    HB2    A   3    THR   H      H      C_8000243   1   
+     129   118   .   .   .    1   1   6    ILE   HG13   1   1   6    ILE   H      .   .   .   .   .   .   3.3    0.93   A   6    ILE   HG13   HG13   A   6    ILE   H      H      C_8000243   1   
+     130   119   .   .   .    1   1   6    ILE   HB     1   1   6    ILE   H      .   .   .   .   .   .   3.11   0.96   A   6    ILE   HB     HB     A   6    ILE   H      H      C_8000243   1   
+     131   120   .   .   .    1   1   2    LEU   HB2    1   1   2    LEU   H      .   .   .   .   .   .   2.96   0.8    A   2    LEU   HB2    HB2    A   2    LEU   H      H      C_8000243   1   
+     132   121   .   .   .    1   1   6    ILE   HG12   1   1   6    ILE   H      .   .   .   .   .   .   3.74   0.99   A   6    ILE   HG12   HG12   A   6    ILE   H      H      C_8000243   1   
+     133   122   .   .   .    1   1   8    LYS   HB2    1   1   9    PHE   H      .   .   .   .   .   .   3.35   0.82   A   8    LYS   HB2    HB2    A   9    PHE   H      H      C_8000243   1   
+     134   123   .   .   OR   1   1   3    THR   HG22   1   1   3    THR   H      .   .   .   .   .   .   3.57   0.82   A   3    THR   HG22   HG22   A   3    THR   H      H      C_8000243   1   
+     135   123   .   .   OR   1   1   3    THR   HG21   1   1   3    THR   H      .   .   .   .   .   .   3.57   0.81   A   3    THR   HG21   HG21   A   3    THR   H      H      C_8000243   1   
+     136   123   .   .   OR   1   1   3    THR   HG23   1   1   3    THR   H      .   .   .   .   .   .   3.57   0.81   A   3    THR   HG23   HG23   A   3    THR   H      H      C_8000243   1   
+     137   124   .   .   .    1   1   8    LYS   HB2    1   1   7    ASN   H      .   .   .   .   .   .   5.08   0.99   A   8    LYS   HB2    HB2    A   7    ASN   H      H      C_8000243   1   
+     138   125   .   .   .    1   1   6    ILE   HG12   1   1   7    ASN   H      .   .   .   .   .   .   5.23   0.99   A   6    ILE   HG12   HG12   A   7    ASN   H      H      C_8000243   1   
+     139   126   .   .   OR   1   1   3    THR   HG21   1   1   4    TRP   H      .   .   .   .   .   .   4.12   0.85   A   3    THR   HG21   HG21   A   4    TRP   H      H      C_8000243   1   
+     140   126   .   .   OR   1   1   3    THR   HG22   1   1   4    TRP   H      .   .   .   .   .   .   4.12   0.8    A   3    THR   HG22   HG22   A   4    TRP   H      H      C_8000243   1   
+     141   126   .   .   OR   1   1   3    THR   HG23   1   1   4    TRP   H      .   .   .   .   .   .   4.12   0.78   A   3    THR   HG23   HG23   A   4    TRP   H      H      C_8000243   1   
+     142   127   .   .   OR   1   1   3    THR   HG22   1   1   3    THR   H      .   .   .   .   .   .   4.53   0.35   A   3    THR   HG22   HG22   A   3    THR   H      H      C_8000243   1   
+     143   127   .   .   OR   1   1   3    THR   HG21   1   1   3    THR   H      .   .   .   .   .   .   4.53   0.33   A   3    THR   HG21   HG21   A   3    THR   H      H      C_8000243   1   
+     144   127   .   .   OR   1   1   3    THR   HG23   1   1   3    THR   H      .   .   .   .   .   .   4.53   0.33   A   3    THR   HG23   HG23   A   3    THR   H      H      C_8000243   1   
+     145   128   .   .   .    1   1   6    ILE   HG12   1   1   6    ILE   H      .   .   .   .   .   .   3.74   0.99   A   6    ILE   HG12   HG12   A   6    ILE   H      H      C_8000243   1   
+     146   129   .   .   OR   1   1   3    THR   HG22   1   1   2    LEU   H      .   .   .   .   .   .   5.35   0.88   A   3    THR   HG22   HG22   A   2    LEU   H      H      C_8000243   1   
+     147   129   .   .   OR   1   1   3    THR   HG23   1   1   2    LEU   H      .   .   .   .   .   .   5.35   0.87   A   3    THR   HG23   HG23   A   2    LEU   H      H      C_8000243   1   
+     148   129   .   .   OR   1   1   3    THR   HG21   1   1   2    LEU   H      .   .   .   .   .   .   5.35   0.83   A   3    THR   HG21   HG21   A   2    LEU   H      H      C_8000243   1   
+     149   130   .   .   .    1   1   12   VAL   HB     1   1   13   LYS   H      .   .   .   .   .   .   3.87   0.96   A   12   VAL   HB     HB     A   13   LYS   H      H      C_8000243   1   
+     150   131   .   .   .    1   1   13   LYS   HD2    1   1   13   LYS   H      .   .   .   .   .   .   3.93   0.89   A   13   LYS   HD2    HD2    A   13   LYS   H      H      C_8000243   1   
+     151   132   .   .   .    1   1   13   LYS   HG2    1   1   13   LYS   H      .   .   .   .   .   .   4.18   0.94   A   13   LYS   HG2    HG2    A   13   LYS   H      H      C_8000243   1   
+     152   133   .   .   .    1   1   2    LEU   HB2    1   1   4    TRP   H      .   .   .   .   .   .   5.24   0.98   A   2    LEU   HB2    HB2    A   4    TRP   H      H      C_8000243   1   
+     153   134   .   .   .    1   1   10   ARG   HB2    1   1   9    PHE   H      .   .   .   .   .   .   5.19   0.83   A   10   ARG   HB2    HB2    A   9    PHE   H      H      C_8000243   1   
+     154   135   .   .   OR   1   1   6    ILE   HG21   1   1   6    ILE   H      .   .   .   .   .   .   4.65   0.98   A   6    ILE   HG21   HG21   A   6    ILE   H      H      C_8000243   1   
+     155   135   .   .   OR   1   1   6    ILE   HG23   1   1   6    ILE   H      .   .   .   .   .   .   4.65   0.98   A   6    ILE   HG23   HG23   A   6    ILE   H      H      C_8000243   1   
+     156   135   .   .   OR   1   1   6    ILE   HG22   1   1   6    ILE   H      .   .   .   .   .   .   4.65   0.98   A   6    ILE   HG22   HG22   A   6    ILE   H      H      C_8000243   1   
+     157   136   .   .   OR   1   1   6    ILE   HD13   1   1   6    ILE   H      .   .   .   .   .   .   4.53   0.94   A   6    ILE   HD13   HD13   A   6    ILE   H      H      C_8000243   1   
+     158   136   .   .   OR   1   1   6    ILE   HD12   1   1   6    ILE   H      .   .   .   .   .   .   4.53   0.84   A   6    ILE   HD12   HD12   A   6    ILE   H      H      C_8000243   1   
+     159   136   .   .   OR   1   1   6    ILE   HD11   1   1   6    ILE   H      .   .   .   .   .   .   4.53   0.59   A   6    ILE   HD11   HD11   A   6    ILE   H      H      C_8000243   1   
+     160   137   .   .   OR   1   1   2    LEU   HD13   1   1   2    LEU   H      .   .   .   .   .   .   4.31   0.82   A   2    LEU   HD13   HD13   A   2    LEU   H      H      C_8000243   1   
+     161   137   .   .   OR   1   1   2    LEU   HD11   1   1   2    LEU   H      .   .   .   .   .   .   4.31   0.32   A   2    LEU   HD11   HD11   A   2    LEU   H      H      C_8000243   1   
+     162   137   .   .   OR   1   1   2    LEU   HD12   1   1   2    LEU   H      .   .   .   .   .   .   4.31   0.27   A   2    LEU   HD12   HD12   A   2    LEU   H      H      C_8000243   1   
+     163   138   .   1   OR   1   1   6    ILE   HG21   1   1   9    PHE   H      .   .   .   .   .   .   5.49   0.98   A   6    ILE   HG21   HG21   A   9    PHE   H      H      C_8000243   1   
+     164   138   .   2   OR   1   1   6    ILE   HG22   1   1   9    PHE   H      .   .   .   .   .   .   5.49   0.91   A   6    ILE   HG22   HG22   A   9    PHE   H      H      C_8000243   1   
+     165   138   .   3   OR   1   1   12   VAL   HG21   1   1   9    PHE   H      .   .   .   .   .   .   5.49   0.38   A   12   VAL   HG21   HG21   A   9    PHE   H      H      C_8000243   1   
+     166   138   .   4   OR   1   1   12   VAL   HG22   1   1   9    PHE   H      .   .   .   .   .   .   5.49   0.35   A   12   VAL   HG22   HG22   A   9    PHE   H      H      C_8000243   1   
+     167   138   .   5   OR   1   1   12   VAL   HG23   1   1   9    PHE   H      .   .   .   .   .   .   5.49   0.25   A   12   VAL   HG23   HG23   A   9    PHE   H      H      C_8000243   1   
+     168   139   .   .   .    1   1   8    LYS   HD2    1   1   9    PHE   H      .   .   .   .   .   .   5.24   0.79   A   8    LYS   HD2    HD2    A   9    PHE   H      H      C_8000243   1   
+     169   140   .   .   OR   1   1   2    LEU   HD13   1   1   3    THR   H      .   .   .   .   .   .   5.49   0.85   A   2    LEU   HD13   HD13   A   3    THR   H      H      C_8000243   1   
+     170   140   .   .   OR   1   1   2    LEU   HD11   1   1   3    THR   H      .   .   .   .   .   .   5.49   0.33   A   2    LEU   HD11   HD11   A   3    THR   H      H      C_8000243   1   
+     171   140   .   .   OR   1   1   2    LEU   HD12   1   1   3    THR   H      .   .   .   .   .   .   5.49   0.24   A   2    LEU   HD12   HD12   A   3    THR   H      H      C_8000243   1   
+     172   141   .   .   OR   1   1   6    ILE   HG22   1   1   10   ARG   H      .   .   .   .   .   .   4.82   0.82   A   6    ILE   HG22   HG22   A   10   ARG   H      H      C_8000243   1   
+     173   141   .   .   OR   1   1   6    ILE   HG21   1   1   10   ARG   H      .   .   .   .   .   .   4.82   0.79   A   6    ILE   HG21   HG21   A   10   ARG   H      H      C_8000243   1   
+     174   142   .   .   OR   1   1   2    LEU   HD22   1   1   3    THR   H      .   .   .   .   .   .   5.5    0.78   A   2    LEU   HD22   HD22   A   3    THR   H      H      C_8000243   1   
+     175   142   .   .   OR   1   1   2    LEU   HD23   1   1   3    THR   H      .   .   .   .   .   .   5.5    0.68   A   2    LEU   HD23   HD23   A   3    THR   H      H      C_8000243   1   
+     176   142   .   .   OR   1   1   2    LEU   HD21   1   1   3    THR   H      .   .   .   .   .   .   5.5    0.34   A   2    LEU   HD21   HD21   A   3    THR   H      H      C_8000243   1   
+     177   143   .   .   .    1   1   6    ILE   HG21   1   1   7    ASN   H      .   .   .   .   .   .   3.93   0.93   A   6    ILE   HG21   HG21   A   7    ASN   H      H      C_8000243   1   
+     178   144   .   .   OR   1   1   12   VAL   HG12   1   1   13   LYS   H      .   .   .   .   .   .   4.81   0.58   A   12   VAL   HG12   HG12   A   13   LYS   H      H      C_8000243   1   
+     179   144   .   .   OR   1   1   12   VAL   HG13   1   1   13   LYS   H      .   .   .   .   .   .   4.81   0.55   A   12   VAL   HG13   HG13   A   13   LYS   H      H      C_8000243   1   
+     180   144   .   .   OR   1   1   12   VAL   HG11   1   1   13   LYS   H      .   .   .   .   .   .   4.81   0.46   A   12   VAL   HG11   HG11   A   13   LYS   H      H      C_8000243   1   
+     181   145   .   .   OR   1   1   12   VAL   HG22   1   1   13   LYS   H      .   .   .   .   .   .   5.05   0.93   A   12   VAL   HG22   HG22   A   13   LYS   H      H      C_8000243   1   
+     182   145   .   .   OR   1   1   12   VAL   HG23   1   1   13   LYS   H      .   .   .   .   .   .   5.05   0.92   A   12   VAL   HG23   HG23   A   13   LYS   H      H      C_8000243   1   
+     183   145   .   .   OR   1   1   12   VAL   HG21   1   1   13   LYS   H      .   .   .   .   .   .   5.05   0.88   A   12   VAL   HG21   HG21   A   13   LYS   H      H      C_8000243   1   
+     184   146   .   .   .    1   1   8    LYS   HG2    1   1   9    PHE   H      .   .   .   .   .   .   5.24   0.99   A   8    LYS   HG2    HG2    A   9    PHE   H      H      C_8000243   1   
+     185   147   .   .   .    1   1   8    LYS   HD2    1   1   8    LYS   H      .   .   .   .   .   .   3.95   0.67   A   8    LYS   HD2    HD2    A   8    LYS   H      H      C_8000243   1   
+     186   148   .   .   .    1   1   8    LYS   HG2    1   1   8    LYS   H      .   .   .   .   .   .   4.41   0.98   A   8    LYS   HG2    HG2    A   8    LYS   H      H      C_8000243   1   
+     187   149   .   .   OR   1   1   11   ILE   HD13   1   1   11   ILE   H      .   .   .   .   .   .   4.67   0.96   A   11   ILE   HD13   HD13   A   11   ILE   H      H      C_8000243   1   
+     188   149   .   .   OR   1   1   11   ILE   HD12   1   1   11   ILE   H      .   .   .   .   .   .   4.67   0.96   A   11   ILE   HD12   HD12   A   11   ILE   H      H      C_8000243   1   
+     189   149   .   .   OR   1   1   11   ILE   HD11   1   1   11   ILE   H      .   .   .   .   .   .   4.67   0.92   A   11   ILE   HD11   HD11   A   11   ILE   H      H      C_8000243   1   
+     190   150   .   .   OR   1   1   11   ILE   HG21   1   1   11   ILE   H      .   .   .   .   .   .   4.84   1.0    A   11   ILE   HG21   HG21   A   11   ILE   H      H      C_8000243   1   
+     191   150   .   .   OR   1   1   11   ILE   HG22   1   1   11   ILE   H      .   .   .   .   .   .   4.84   1.0    A   11   ILE   HG22   HG22   A   11   ILE   H      H      C_8000243   1   
+     192   150   .   .   OR   1   1   11   ILE   HG23   1   1   11   ILE   H      .   .   .   .   .   .   4.84   0.99   A   11   ILE   HG23   HG23   A   11   ILE   H      H      C_8000243   1   
+     193   151   .   .   OR   1   1   12   VAL   HG22   1   1   11   ILE   H      .   .   .   .   .   .   5.5    0.72   A   12   VAL   HG22   HG22   A   11   ILE   H      H      C_8000243   1   
+     194   151   .   .   OR   1   1   12   VAL   HG21   1   1   11   ILE   H      .   .   .   .   .   .   5.5    0.62   A   12   VAL   HG21   HG21   A   11   ILE   H      H      C_8000243   1   
+     195   151   .   .   OR   1   1   12   VAL   HG23   1   1   11   ILE   H      .   .   .   .   .   .   5.5    0.61   A   12   VAL   HG23   HG23   A   11   ILE   H      H      C_8000243   1   
+     196   152   .   .   OR   1   1   11   ILE   HD13   1   1   12   VAL   H      .   .   .   .   .   .   5.5    0.44   A   11   ILE   HD13   HD13   A   12   VAL   H      H      C_8000243   1   
+     197   152   .   .   OR   1   1   11   ILE   HD11   1   1   12   VAL   H      .   .   .   .   .   .   5.5    0.3    A   11   ILE   HD11   HD11   A   12   VAL   H      H      C_8000243   1   
+     198   152   .   .   OR   1   1   11   ILE   HD12   1   1   12   VAL   H      .   .   .   .   .   .   5.5    0.3    A   11   ILE   HD12   HD12   A   12   VAL   H      H      C_8000243   1   
+     199   153   .   .   OR   1   1   12   VAL   HG22   1   1   12   VAL   H      .   .   .   .   .   .   3.81   0.91   A   12   VAL   HG22   HG22   A   12   VAL   H      H      C_8000243   1   
+     200   153   .   .   OR   1   1   12   VAL   HG21   1   1   12   VAL   H      .   .   .   .   .   .   3.81   0.89   A   12   VAL   HG21   HG21   A   12   VAL   H      H      C_8000243   1   
+     201   153   .   .   OR   1   1   12   VAL   HG23   1   1   12   VAL   H      .   .   .   .   .   .   3.81   0.88   A   12   VAL   HG23   HG23   A   12   VAL   H      H      C_8000243   1   
+     202   154   .   .   OR   1   1   12   VAL   HG13   1   1   12   VAL   H      .   .   .   .   .   .   4.84   0.68   A   12   VAL   HG13   HG13   A   12   VAL   H      H      C_8000243   1   
+     203   154   .   .   OR   1   1   12   VAL   HG12   1   1   12   VAL   H      .   .   .   .   .   .   4.84   0.67   A   12   VAL   HG12   HG12   A   12   VAL   H      H      C_8000243   1   
+     204   154   .   .   OR   1   1   12   VAL   HG11   1   1   12   VAL   H      .   .   .   .   .   .   4.84   0.67   A   12   VAL   HG11   HG11   A   12   VAL   H      H      C_8000243   1   
+     205   155   .   .   OR   1   1   11   ILE   HG22   1   1   12   VAL   H      .   .   .   .   .   .   4.91   0.97   A   11   ILE   HG22   HG22   A   12   VAL   H      H      C_8000243   1   
+     206   155   .   .   OR   1   1   11   ILE   HG23   1   1   12   VAL   H      .   .   .   .   .   .   4.91   0.97   A   11   ILE   HG23   HG23   A   12   VAL   H      H      C_8000243   1   
+     207   155   .   .   OR   1   1   11   ILE   HG21   1   1   12   VAL   H      .   .   .   .   .   .   4.91   0.78   A   11   ILE   HG21   HG21   A   12   VAL   H      H      C_8000243   1   
+     208   156   .   1   .    1   1   8    LYS   HD2    1   1   4    TRP   HZ2    .   .   .   .   .   .   5.5    0.44   A   8    LYS   HD2    HD2    A   4    TRP   HZ2    HZ2    C_8000243   1   
+     209   156   .   2   .    1   1   8    LYS   HD2    1   1   4    TRP   HE3    .   .   .   .   .   .   5.5    0.29   A   8    LYS   HD2    HD2    A   4    TRP   HE3    HE3    C_8000243   1   
+     210   157   .   1   .    1   1   8    LYS   HG2    1   1   4    TRP   HZ2    .   .   .   .   .   .   5.5    0.77   A   8    LYS   HG2    HG2    A   4    TRP   HZ2    HZ2    C_8000243   1   
+     211   157   .   2   .    1   1   8    LYS   HG2    1   1   4    TRP   HE3    .   .   .   .   .   .   5.5    0.69   A   8    LYS   HG2    HG2    A   4    TRP   HE3    HE3    C_8000243   1   
+     212   158   .   .   .    1   1   6    ILE   HG21   1   1   8    LYS   H      .   .   .   .   .   .   5.5    0.99   A   6    ILE   HG21   HG21   A   8    LYS   H      H      C_8000243   1   
+     213   159   .   .   .    1   1   11   ILE   HG12   1   1   11   ILE   H      .   .   .   .   .   .   3.98   0.98   A   11   ILE   HG12   HG12   A   11   ILE   H      H      C_8000243   1   
+     214   160   .   .   .    1   1   8    LYS   HB2    1   1   8    LYS   H      .   .   .   .   .   .   3.01   0.8    A   8    LYS   HB2    HB2    A   8    LYS   H      H      C_8000243   1   
+     215   161   .   .   .    1   1   8    LYS   HB2    1   1   4    TRP   HE3    .   .   .   .   .   .   5.32   0.73   A   8    LYS   HB2    HB2    A   4    TRP   HE3    HE3    C_8000243   1   
+     216   162   .   .   .    1   1   11   ILE   HG12   1   1   12   VAL   H      .   .   .   .   .   .   5.5    0.97   A   11   ILE   HG12   HG12   A   12   VAL   H      H      C_8000243   1   
+     217   163   .   .   .    1   1   13   LYS   HD2    1   1   12   VAL   H      .   .   .   .   .   .   5.0    0.51   A   13   LYS   HD2    HD2    A   12   VAL   H      H      C_8000243   1   
+     218   164   .   .   .    1   1   10   ARG   HG2    1   1   11   ILE   H      .   .   .   .   .   .   5.19   0.81   A   10   ARG   HG2    HG2    A   11   ILE   H      H      C_8000243   1   
+     219   165   .   .   .    1   1   8    LYS   HB2    1   1   4    TRP   HE3    .   .   .   .   .   .   4.79   0.62   A   8    LYS   HB2    HB2    A   4    TRP   HE3    HE3    C_8000243   1   
+     220   166   .   .   .    1   1   11   ILE   HB     1   1   11   ILE   H      .   .   .   .   .   .   3.16   0.89   A   11   ILE   HB     HB     A   11   ILE   H      H      C_8000243   1   
+     221   167   .   .   .    1   1   12   VAL   HB     1   1   11   ILE   H      .   .   .   .   .   .   5.5    0.97   A   12   VAL   HB     HB     A   11   ILE   H      H      C_8000243   1   
+     222   168   .   .   .    1   1   6    ILE   HB     1   1   8    LYS   H      .   .   .   .   .   .   5.34   1.0    A   6    ILE   HB     HB     A   8    LYS   H      H      C_8000243   1   
+     223   169   .   .   .    1   1   11   ILE   HB     1   1   12   VAL   H      .   .   .   .   .   .   3.65   0.91   A   11   ILE   HB     HB     A   12   VAL   H      H      C_8000243   1   
+     224   170   .   .   .    1   1   12   VAL   HB     1   1   12   VAL   H      .   .   .   .   .   .   3.43   0.96   A   12   VAL   HB     HB     A   12   VAL   H      H      C_8000243   1   
+     225   171   .   .   .    1   1   13   LYS   HD2    1   1   10   ARG   H      .   .   .   .   .   .   5.45   0.56   A   13   LYS   HD2    HD2    A   10   ARG   H      H      C_8000243   1   
+     226   172   .   .   .    1   1   5    PHE   HB3    1   1   4    TRP   H      .   .   .   .   .   .   4.71   0.88   A   5    PHE   HB3    HB3    A   4    TRP   H      H      C_8000243   1   
+     227   173   .   .   .    1   1   9    PHE   HB3    1   1   11   ILE   H      .   .   .   .   .   .   5.38   0.52   A   9    PHE   HB3    HB3    A   11   ILE   H      H      C_8000243   1   
+     228   174   .   .   .    1   1   10   ARG   H      1   1   12   VAL   H      .   .   .   .   .   .   5.22   0.99   A   10   ARG   H      H      A   12   VAL   H      H      C_8000243   1   
+     229   175   .   .   .    1   1   10   ARG   H      1   1   8    LYS   H      .   .   .   .   .   .   4.56   0.99   A   10   ARG   H      H      A   8    LYS   H      H      C_8000243   1   
+     230   176   .   .   .    1   1   6    ILE   H      1   1   8    LYS   H      .   .   .   .   .   .   4.97   0.99   A   6    ILE   H      H      A   8    LYS   H      H      C_8000243   1   
+     231   177   .   1   .    1   1   2    LEU   H      1   1   4    TRP   H      .   .   .   .   .   .   4.83   0.7    A   2    LEU   H      H      A   4    TRP   H      H      C_8000243   1   
+     232   177   .   2   .    1   1   6    ILE   H      1   1   4    TRP   H      .   .   .   .   .   .   4.83   0.38   A   6    ILE   H      H      A   4    TRP   H      H      C_8000243   1   
+     233   178   .   .   .    1   1   9    PHE   H      1   1   7    ASN   H      .   .   .   .   .   .   4.56   1.0    A   9    PHE   H      H      A   7    ASN   H      H      C_8000243   1   
+     234   179   .   .   .    1   1   9    PHE   H      1   1   11   ILE   H      .   .   .   .   .   .   5.42   0.96   A   9    PHE   H      H      A   11   ILE   H      H      C_8000243   1   
+     235   180   .   .   .    1   1   13   LYS   H      1   1   11   ILE   H      .   .   .   .   .   .   5.5    1.0    A   13   LYS   H      H      A   11   ILE   H      H      C_8000243   1   
+     236   181   .   1   .    1   1   8    LYS   HE2    1   1   4    TRP   HZ2    .   .   .   .   .   .   5.5    0.88   A   8    LYS   HE2    HE2    A   4    TRP   HZ2    HZ2    C_8000243   1   
+     237   181   .   2   .    1   1   8    LYS   HE2    1   1   4    TRP   HE3    .   .   .   .   .   .   5.5    0.56   A   8    LYS   HE2    HE2    A   4    TRP   HE3    HE3    C_8000243   1   
+     238   182   .   1   .    1   1   8    LYS   HE3    1   1   4    TRP   HZ2    .   .   .   .   .   .   5.5    0.81   A   8    LYS   HE3    HE3    A   4    TRP   HZ2    HZ2    C_8000243   1   
+     239   182   .   2   .    1   1   8    LYS   HE3    1   1   4    TRP   HE3    .   .   .   .   .   .   5.5    0.62   A   8    LYS   HE3    HE3    A   4    TRP   HE3    HE3    C_8000243   1   
+     240   183   .   .   .    1   1   4    TRP   HB2    1   1   4    TRP   HD1    .   .   .   .   .   .   4.02   0.99   A   4    TRP   HB2    HB2    A   4    TRP   HD1    HD1    C_8000243   1   
+     241   184   .   .   .    1   1   8    LYS   HE2    1   1   4    TRP   HD1    .   .   .   .   .   .   4.59   0.87   A   8    LYS   HE2    HE2    A   4    TRP   HD1    HD1    C_8000243   1   
+     242   185   .   .   OR   1   1   2    LEU   HD13   1   1   5    PHE   HD2    .   .   .   .   .   .   5.49   0.6    A   2    LEU   HD13   HD13   A   5    PHE   HD2    HD2    C_8000243   1   
+     243   185   .   .   OR   1   1   2    LEU   HD11   1   1   5    PHE   HD2    .   .   .   .   .   .   5.49   0.54   A   2    LEU   HD11   HD11   A   5    PHE   HD2    HD2    C_8000243   1   
+     244   185   .   .   OR   1   1   2    LEU   HD12   1   1   5    PHE   HD2    .   .   .   .   .   .   5.49   0.36   A   2    LEU   HD12   HD12   A   5    PHE   HD2    HD2    C_8000243   1   
+     245   186   .   .   OR   1   1   2    LEU   HD23   1   1   5    PHE   HD2    .   .   .   .   .   .   5.5    0.37   A   2    LEU   HD23   HD23   A   5    PHE   HD2    HD2    C_8000243   1   
+     246   186   .   .   OR   1   1   2    LEU   HD21   1   1   5    PHE   HD2    .   .   .   .   .   .   5.5    0.36   A   2    LEU   HD21   HD21   A   5    PHE   HD2    HD2    C_8000243   1   
+     247   186   .   .   OR   1   1   2    LEU   HD22   1   1   5    PHE   HD2    .   .   .   .   .   .   5.5    0.32   A   2    LEU   HD22   HD22   A   5    PHE   HD2    HD2    C_8000243   1   
+     248   187   .   .   .    1   1   8    LYS   HE3    1   1   4    TRP   HD1    .   .   .   .   .   .   5.5    0.51   A   8    LYS   HE3    HE3    A   4    TRP   HD1    HD1    C_8000243   1   
+     249   188   .   .   .    1   1   8    LYS   HE2    1   1   4    TRP   HD1    .   .   .   .   .   .   4.41   0.55   A   8    LYS   HE2    HE2    A   4    TRP   HD1    HD1    C_8000243   1   
+     250   189   .   .   .    1   1   4    TRP   HB3    1   1   4    TRP   HD1    .   .   .   .   .   .   2.98   0.68   A   4    TRP   HB3    HB3    A   4    TRP   HD1    HD1    C_8000243   1   
+     251   190   .   .   OR   1   1   5    PHE   HB2    1   1   5    PHE   HD1    .   .   .   .   .   .   4.38   0.99   A   5    PHE   HB2    HB2    A   5    PHE   HD1    HD1    C_8000243   1   
+     252   190   .   .   OR   1   1   5    PHE   HB2    1   1   5    PHE   HD2    .   .   .   .   .   .   4.38   0.98   A   5    PHE   HB2    HB2    A   5    PHE   HD2    HD2    C_8000243   1   
+     253   191   .   .   OR   1   1   5    PHE   HB3    1   1   5    PHE   HD2    .   .   .   .   .   .   4.46   1.0    A   5    PHE   HB3    HB3    A   5    PHE   HD2    HD2    C_8000243   1   
+     254   191   .   .   OR   1   1   5    PHE   HB3    1   1   5    PHE   HD1    .   .   .   .   .   .   4.46   1.0    A   5    PHE   HB3    HB3    A   5    PHE   HD1    HD1    C_8000243   1   
+     255   192   .   .   .    1   1   6    ILE   HA     1   1   5    PHE   HD1    .   .   .   .   .   .   5.5    0.43   A   6    ILE   HA     HA     A   5    PHE   HD1    HD1    C_8000243   1   
+     256   193   .   .   OR   1   1   5    PHE   HA     1   1   5    PHE   HD2    .   .   .   .   .   .   4.35   1.0    A   5    PHE   HA     HA     A   5    PHE   HD2    HD2    C_8000243   1   
+     257   193   .   .   OR   1   1   5    PHE   HA     1   1   5    PHE   HD1    .   .   .   .   .   .   4.35   0.99   A   5    PHE   HA     HA     A   5    PHE   HD1    HD1    C_8000243   1   
+     258   194   .   .   OR   1   1   5    PHE   HA     1   1   5    PHE   HD1    .   .   .   .   .   .   4.33   0.59   A   5    PHE   HA     HA     A   5    PHE   HD1    HD1    C_8000243   1   
+     259   194   .   .   OR   1   1   5    PHE   HA     1   1   5    PHE   HD2    .   .   .   .   .   .   4.33   0.55   A   5    PHE   HA     HA     A   5    PHE   HD2    HD2    C_8000243   1   
+     260   195   .   1   .    1   1   2    LEU   HA     1   1   5    PHE   HD2    .   .   .   .   .   .   4.83   0.67   A   2    LEU   HA     HA     A   5    PHE   HD2    HD2    C_8000243   1   
+     261   195   .   2   .    1   1   4    TRP   HA     1   1   4    TRP   HD1    .   .   .   .   .   .   4.83   0.31   A   4    TRP   HA     HA     A   4    TRP   HD1    HD1    C_8000243   1   
+     262   196   .   .   .    1   1   4    TRP   HB2    1   1   5    PHE   HD2    .   .   .   .   .   .   5.5    0.85   A   4    TRP   HB2    HB2    A   5    PHE   HD2    HD2    C_8000243   1   
+     263   197   .   .   .    1   1   9    PHE   HB2    1   1   10   ARG   HE     .   .   .   .   .   .   3.51   0.74   A   9    PHE   HB2    HB2    A   10   ARG   HE     HE     C_8000243   1   
+     264   198   .   .   .    1   1   8    LYS   HE2    1   1   4    TRP   HH2    .   .   .   .   .   .   5.18   0.8    A   8    LYS   HE2    HE2    A   4    TRP   HH2    HH2    C_8000243   1   
+     265   199   .   .   .    1   1   8    LYS   HE3    1   1   4    TRP   HH2    .   .   .   .   .   .   4.67   0.78   A   8    LYS   HE3    HE3    A   4    TRP   HH2    HH2    C_8000243   1   
+     266   200   .   .   .    1   1   13   LYS   HB2    1   1   10   ARG   HE     .   .   .   .   .   .   4.4    0.6    A   13   LYS   HB2    HB2    A   10   ARG   HE     HE     C_8000243   1   
+     267   201   .   .   .    1   1   10   ARG   HB2    1   1   10   ARG   HE     .   .   .   .   .   .   4.12   0.55   A   10   ARG   HB2    HB2    A   10   ARG   HE     HE     C_8000243   1   
+     268   202   .   .   .    1   1   10   ARG   HG2    1   1   10   ARG   HE     .   .   .   .   .   .   3.61   1.0    A   10   ARG   HG2    HG2    A   10   ARG   HE     HE     C_8000243   1   
+     269   203   .   .   .    1   1   13   LYS   HD2    1   1   10   ARG   HE     .   .   .   .   .   .   5.07   0.62   A   13   LYS   HD2    HD2    A   10   ARG   HE     HE     C_8000243   1   
+     270   204   .   .   .    1   1   6    ILE   HG22   1   1   10   ARG   HE     .   .   .   .   .   .   3.86   0.5    A   6    ILE   HG22   HG22   A   10   ARG   HE     HE     C_8000243   1   
+     271   205   .   .   .    1   1   5    PHE   HB2    1   1   9    PHE   HE1    .   .   .   .   .   .   4.24   0.58   A   5    PHE   HB2    HB2    A   9    PHE   HE1    HE1    C_8000243   1   
+     272   206   .   .   .    1   1   5    PHE   HB3    1   1   9    PHE   HE1    .   .   .   .   .   .   5.34   0.75   A   5    PHE   HB3    HB3    A   9    PHE   HE1    HE1    C_8000243   1   
+     273   207   .   .   .    1   1   6    ILE   HA     1   1   10   ARG   HE     .   .   .   .   .   .   4.5    0.79   A   6    ILE   HA     HA     A   10   ARG   HE     HE     C_8000243   1   
+     274   208   .   .   .    1   1   5    PHE   HA     1   1   9    PHE   HE1    .   .   .   .   .   .   4.65   0.66   A   5    PHE   HA     HA     A   9    PHE   HE1    HE1    C_8000243   1   
+     275   209   .   .   .    1   1   10   ARG   HA     1   1   10   ARG   HE     .   .   .   .   .   .   3.73   0.81   A   10   ARG   HA     HA     A   10   ARG   HE     HE     C_8000243   1   
+     276   210   .   .   .    1   1   9    PHE   HB3    1   1   10   ARG   HE     .   .   .   .   .   .   3.42   0.6    A   9    PHE   HB3    HB3    A   10   ARG   HE     HE     C_8000243   1   
+     277   211   .   .   .    1   1   10   ARG   HA     1   1   10   ARG   HH21   .   .   .   .   .   .   4.7    0.62   A   10   ARG   HA     HA     A   10   ARG   HH21   HH21   C_8000243   1   
+     278   212   .   .   .    1   1   4    TRP   HE1    1   1   4    TRP   HD1    .   .   .   .   .   .   2.7    1.0    A   4    TRP   HE1    HE1    A   4    TRP   HD1    HD1    C_8000243   1   
+     279   213   .   .   .    1   1   4    TRP   HE1    1   1   4    TRP   HZ2    .   .   .   .   .   .   4.9    0.99   A   4    TRP   HE1    HE1    A   4    TRP   HZ2    HZ2    C_8000243   1   
+     280   214   .   .   .    1   1   4    TRP   HE1    1   1   4    TRP   HH2    .   .   .   .   .   .   5.31   0.84   A   4    TRP   HE1    HE1    A   4    TRP   HH2    HH2    C_8000243   1   
+     281   215   .   .   .    1   1   8    LYS   HB2    1   1   4    TRP   HZ3    .   .   .   .   .   .   4.8    0.77   A   8    LYS   HB2    HB2    A   4    TRP   HZ3    HZ3    C_8000243   1   
+     282   216   .   .   .    1   1   2    LEU   HB2    1   1   2    LEU   HA     .   .   .   .   .   .   4.1    0.95   A   2    LEU   HB2    HB2    A   2    LEU   HA     HA     C_8000243   1   
+     283   217   .   .   .    1   1   13   LYS   HG2    1   1   13   LYS   HA     .   .   .   .   .   .   3.6    0.62   A   13   LYS   HG2    HG2    A   13   LYS   HA     HA     C_8000243   1   
+     284   218   .   .   .    1   1   13   LYS   HD2    1   1   13   LYS   HA     .   .   .   .   .   .   3.78   0.91   A   13   LYS   HD2    HD2    A   13   LYS   HA     HA     C_8000243   1   
+     285   219   .   .   .    1   1   12   VAL   HB     1   1   9    PHE   HA     .   .   .   .   .   .   4.11   0.62   A   12   VAL   HB     HB     A   9    PHE   HA     HA     C_8000243   1   
+
+   stop_
+
+save_

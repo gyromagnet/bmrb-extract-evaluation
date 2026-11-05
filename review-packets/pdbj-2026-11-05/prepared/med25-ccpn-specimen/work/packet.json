@@ -1,0 +1,18 @@
+{
+  "case": "med25-ccpn-specimen",
+  "target_depsys": "onedep",
+  "state": "specimen_only",
+  "service_status": "not_run",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "0.txt",
+      "purpose": "peaks",
+      "file_type": "nm-pea-ccp",
+      "source_path": "source-packets/2026-11-05/ccpn-med25/0.txt",
+      "sha256": "8d4023d7ecf0a05039140ead4f6b17554733e0b813a81607d9fe28a23179d708",
+      "size": 15678
+    }
+  ],
+  "scope": "Original study-linked MED25 CCPN titration peak export. A coordinate model and MICS prediction output are retained as references because exact construct and shift correspondence are unverified."
+}

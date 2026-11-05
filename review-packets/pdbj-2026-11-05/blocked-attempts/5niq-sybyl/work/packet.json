@@ -1,0 +1,34 @@
+{
+  "case": "5niq-sybyl",
+  "target_depsys": "onedep",
+  "state": "context_unverified",
+  "service_status": "failed",
+  "scientific_verdict": "not_reviewed",
+  "files": [
+    {
+      "name": "5NIQ.cif",
+      "purpose": "coordinates",
+      "file_type": "co-cif",
+      "source_path": "source-packets/2026-11-05/depositions/5NIQ/5NIQ.cif",
+      "sha256": "7e5d8b493c154e7e6323ef71ab2faf8383a092c0b14a59c827fce52b2587628b",
+      "size": 619747
+    },
+    {
+      "name": "bmr34119_3.str",
+      "purpose": "chemical_shifts",
+      "file_type": "nm-shi",
+      "source_path": "source-packets/2026-11-05/depositions/5NIQ/bmr34119_3.str",
+      "sha256": "18cf8d5a61d67702d702ae4b49dda197991991e7fddad9c982c7791a8ca93c54",
+      "size": 112116
+    },
+    {
+      "name": "1_Peptide14_restraints.txt",
+      "purpose": "restraints",
+      "file_type": "nm-res-syb",
+      "source_path": "source-packets/2026-11-05/depositions/5NIQ/native/1_Peptide14_restraints.txt",
+      "sha256": "0a463b54da4c97046634f57fd78dcf9f7de06f0f355aa1d15d7fe97f6cc744b2",
+      "size": 13051
+    }
+  ],
+  "scope": "Native deposited Peptide14 restraints. PDB and BMRB sequences have equal lengths but differ in content, and restraint-to-atom correspondence remains open."
+}

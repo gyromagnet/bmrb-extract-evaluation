@@ -1,0 +1,58 @@
+upload_code,frontend_label,status,review_pairs,local_specimens,scientific_verdict
+co-cif,Coordinates (PDBx/mmCIF format),downloaded pair available; review case-specific findings,2l9r-hbond-subset;2mtx-biosym;6r28-unified;7uv4-nmrview;7uv4-ponderosa;2bug-aria;2n7h-aria-xml;5niq-sybyl-exact-atom-subset;6bjf-cyana-noa;6qbz-dangle;6svc-sparky-save;6svc-sparky-volumes;6svc-xeasy-peaks;ubiquitin-dynamo-with-star,coordinates/mmcif/1VII.cif,not_reviewed
+co-pdb,Coordinates (PDB format),downloaded pair available; review case-specific findings,1pqx-nef,coordinates/pdb/1vii.pdb,not_reviewed
+nm-shi,Assigned chemical shifts (NMR-STAR V3 or NEF),downloaded pair available; review case-specific findings,2l9r-hbond-subset;2mtx-biosym;7uv4-nmrview;7uv4-ponderosa;2bug-aria;2n7h-aria-xml;5niq-sybyl-exact-atom-subset;6bjf-cyana-noa;6qbz-dangle;6svc-sparky-save;6svc-sparky-volumes;6svc-xeasy-peaks;ubiquitin-dynamo-with-star,chemical_shifts/nmr_star/6R28_cs.str; unified/nef/cis-citral.nef; unified/nef/digitoxin.nef; unified/nef/ethylamine.nef,not_reviewed
+nm-shi-ari,Assigned chemical shifts (ARIA format),failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-shi-gar,Assigned chemical shifts (GARRET format),acquire or verify real matched source,,,not_reviewed
+nm-shi-npi,Assigned chemical shifts (NMRPIPE format),failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-shi-oli,Assigned chemical shifts (OLIVIA format),acquire or verify real matched source,,,not_reviewed
+nm-shi-pip,Assigned chemical shifts (PIPP format),failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-shi-ppm,Assigned chemical shifts (PPM/CAMRA format),acquire or verify real matched source,,,not_reviewed
+nm-shi-st2,"Assigned chemical shifts (NMR-STAR V2, seq+cs loop)",real producer source attempted; conversion failed/blocked,,,not_reviewed
+nm-shi-vie,Assigned chemical shifts (NMRVIEW format),failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-shi-xea,"Assigned chemical shifts (XEASY format, aka. prot)",failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-csp-ari,Perturbed chemical shifts (ARIA format),acquire or verify real matched source,,,not_reviewed
+nm-csp-gar,Perturbed chemical shifts (GARRET format),acquire or verify real matched source,,,not_reviewed
+nm-csp-npi,Perturbed chemical shifts (NMRPIPE format),acquire or verify real matched source,,,not_reviewed
+nm-csp-oli,Perturbed chemical shifts (OLIVIA format),acquire or verify real matched source,,,not_reviewed
+nm-csp-pip,Perturbed chemical shifts (PIPP format),acquire or verify real matched source,,,not_reviewed
+nm-csp-ppm,Perturbed chemical shifts (PPM/CAMRA format),acquire or verify real matched source,,,not_reviewed
+nm-csp-st2,"Perturbed chemical shifts (NMR-STAR V2 format, seq+cs loop)",acquire or verify real matched source,,,not_reviewed
+nm-csp-vie,Perturbed chemical shifts (NMRVIEW format),acquire or verify real matched source,,,not_reviewed
+nm-csp-xea,"Perturbed chemical shifts (XEASY format, aka. prot)",acquire or verify real matched source,,,not_reviewed
+nm-res-amb,NMR restraints (AMBER format),failed PDBj submission; diagnostics retained,,restraints/amber/2hou_dih.txt; restraints/amber/2hou_dis.txt; restraints/amber/COM_dist.RST,not_reviewed
+nm-res-ari,NMR restraints (ARIA format),downloaded pair available; review case-specific findings,2bug-aria,restraints/aria/1pqx_ARIA_distances.tbl; restraints/aria/2BUG_first_three_complete_groups.mr; restraints/aria/2k2e_ARIA_dihedrals.tbl; restraints/aria/2loy_ARIA_rdcs.tbl,not_reviewed
+nm-res-arx,NMR restraints (ARIA XML format),downloaded pair available; review case-specific findings,2n7h-aria-xml,,not_reviewed
+nm-res-bio,"NMR restraints (BIOSYM format, incl. INSIGHT-II)",input/output pair available; scientific review pending,2mtx-biosym,restraints/biosym/1ykg_distance_discover.txt,not_reviewed
+nm-res-cha,NMR restraints (CHARMM format),acquire or verify real matched source,,,not_reviewed
+nm-res-cns,NMR restraints (CNS format),downloaded pair available; review case-specific findings,2l9r-hbond-subset,restraints/cns/3wne_unambig.tbl,not_reviewed
+nm-res-cya,NMR restraints (CYANA format),downloaded pair available; review case-specific findings,6svc-sparky-save;6svc-sparky-volumes;6svc-xeasy-peaks,restraints/cyana/Lasp_cyana_ss.upl,not_reviewed
+nm-res-noa,"NMR restraints (CYANA NOA format, aka. noe assignment)",downloaded pair available; review case-specific findings,6bjf-cyana-noa,,not_reviewed
+nm-res-dyn,NMR restraints (DYNAMO/PALES/TALOS format),downloaded pair available; review case-specific findings,ubiquitin-dynamo-with-star,restraints/pales/asyn_PALES.in; restraints/talos/1d3z_pred.tab,not_reviewed
+nm-res-gro,NMR restraints (GROMACS format),failed PDBj submission; diagnostics retained,,restraints/gromacs/1C05_dihedral.itp; restraints/gromacs/1C05_orientation.itp,not_reviewed
+nm-res-isd,NMR restraints (ISD format),real source candidate on disk; matched packet not established,,restraints/isd/6YEG_hbonds.txt,not_reviewed
+nm-res-ros,NMR restraints (ROSETTA format),failed PDBj submission; diagnostics retained,,restraints/rosetta/6VLJ.cst,not_reviewed
+nm-res-sch,NMR restraints (Schrödinger/ASL format),acquire or verify real matched source,,,not_reviewed
+nm-res-syb,NMR restraints (SYBYL format),downloaded pair available; review case-specific findings,5niq-sybyl-exact-atom-subset,restraints/sybyl/5NIQ_Peptide14_restraints.txt,not_reviewed
+nm-res-xpl,NMR restraints (XPLOR-NIH format),downloaded pair available; review case-specific findings,7uv4-nmrview;7uv4-ponderosa,restraints/xplor_nih/2juw_interchain_wildcards.tbl; restraints/xplor_nih/2kw5_tensor_pseudoatoms.tbl; restraints/xplor_nih/2png_ambiguous_or.tbl; restraints/xplor_nih/L22_hbond.tbl,not_reviewed
+nm-res-oth,NMR restraints (other plain text format),downloaded failure example; scientific review pending,6qbz-dangle,,not_reviewed
+nm-aux-amb,Topology (AMBER format),failed PDBj submission; diagnostics retained,,topology/amber/methanol_T0.prmtop,not_reviewed
+nm-aux-cha,Topology (CHARMM format),real source candidate on disk; matched packet not established,,topology/charmm/ala_ala_ala.psf.xplor; topology/charmm/methanol_ions.psf; topology/charmm/water.crd,not_reviewed
+nm-aux-gro,Topology (GROMACS format),failed PDBj submission; diagnostics retained,,topology/gromacs/01.1water/tip3p.itp; topology/gromacs/01.1water/topol.top,not_reviewed
+nm-aux-pdb,Topology (PDB format),failed PDBj submission; diagnostics retained,,coordinates/pdb/1vii.pdb,not_reviewed
+nm-aux-xea,"Topology (XEASY format, aka. prot)",downloaded pair available; review case-specific findings,6svc-xeasy-peaks,topology/xeasy/TUDOR_4DNOESY_assignedall.proofread.prot; topology/xeasy/nEIt_4DNOESY_assignedall.proofread.prot,not_reviewed
+nm-pea-ari,Spectral peak list (ARIA format),failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-pea-ccp,Spectral peak list (CCPN format),specimen retained; verified companions missing,,,not_reviewed
+nm-pea-oli,Spectral peak list (OLIVIA format),acquire or verify real matched source,,,not_reviewed
+nm-pea-pip,Spectral peak list (NMRPIPE/PIPP format),specimen retained; verified companions missing,,,not_reviewed
+nm-pea-pon,Spectral peak list (PONDEROSA format),downloaded pair available; review case-specific findings,7uv4-ponderosa,,not_reviewed
+nm-pea-spa,Spectral peak list (SPARKY format),downloaded pair available; review case-specific findings,6svc-sparky-volumes,,not_reviewed
+nm-pea-sps,"Spectral peak list (SPARKY's save format, aka. ornament)",downloaded pair available; review case-specific findings,6svc-sparky-save,,not_reviewed
+nm-pea-top,Spectral peak list (TOPSPIN format),acquire or verify real matched source,,,not_reviewed
+nm-pea-vie,Spectral peak list (NMRVIEW format),downloaded pair available; review case-specific findings,7uv4-nmrview,,not_reviewed
+nm-pea-vnm,Spectral peak list (VNMR format),acquire or verify real matched source,,,not_reviewed
+nm-pea-xea,Spectral peak list (XEASY format),downloaded pair available; review case-specific findings,6svc-xeasy-peaks,,not_reviewed
+nm-pea-xwi,Spectral peak list (XWINNMR format),acquire or verify real matched source,,,not_reviewed
+nm-pea-bar,Spectral peak list (WSV/TSV with a header),failed PDBj submission; diagnostics retained,,,not_reviewed
+nm-uni-nef,NMR unified data (NEF),downloaded failure example; scientific review pending,1pqx-nef,unified/nef/CCPN_Commented_Example_0_2.nef; unified/nef/cis-citral.nef; unified/nef/digitoxin.nef; unified/nef/ethylamine.nef,not_reviewed
+nm-uni-str,NMR unified data (NMR-STAR V3),downloaded pair available; review case-specific findings,6r28-unified,unified/nmr_star/BMRB4968.str,not_reviewed

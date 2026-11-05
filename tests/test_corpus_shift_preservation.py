@@ -329,3 +329,25 @@ def test_semicolon_close_still_requires_whitespace() -> None:
 
     with pytest.raises(StarFormatError, match="close syntax"):
         _Lexer("data_x\n_x.text\n;\ntext\n;unseparated\n").tokenize()
+
+
+@pytest.mark.small
+def test_shift_only_entity_id_loss_is_not_hidden_by_matching_values() -> None:
+    """Hosted positive control: six rows survive but their Entity_ID is erased."""
+    tags = "\n".join(f"_Atom_chem_shift.{tag}" for tag in ("Entity_ID", "Comp_index_ID", "Comp_ID", "Atom_ID", "Val"))
+    rows = (
+        "1 1 ALA HA 4.210",
+        "1 1 ALA HB1 1.390",
+        "1 1 ALA HB2 1.390",
+        "1 1 ALA HB3 1.390",
+        "1 2 GLY HA2 3.850",
+        "1 2 GLY HA3 3.920",
+    )
+    source = "data_test\nsave_shifts\nloop_\n" + tags + "\n" + "\n".join(rows) + "\nstop_\nsave_\n"
+    output = source.replace("\n1 ", "\n. ")
+    report = compare_shifts(source, output)
+    assert report["source_count"] == report["output_count"] == 6
+    assert report["status"] == "unaccounted"
+    assert report["matched_count"] == 0
+    assert all(row["fields"]["entity_id"] == "1" for row in report["omitted"])
+    assert all(row["fields"]["entity_id"] == "." for row in report["unmatched_output"])

@@ -1,0 +1,42 @@
+{
+  "captured_at": "2026-11-05T18:55:52.068348+00:00",
+  "conversion_id": 8000235,
+  "progress_summary": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": null,
+      "report_summary": null,
+      "status": "failed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "session": {
+    "status": "failed",
+    "approved": false,
+    "expired": false,
+    "downloaded": false
+  },
+  "nmr_validation": {
+    "available": false
+  },
+  "coordinate_validation": {
+    "available": false,
+    "metrics": []
+  },
+  "output_files": {
+    "files": [],
+    "nef_generating": false,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": false
+  },
+  "nmr_preview": {
+    "available": false
+  }
+}

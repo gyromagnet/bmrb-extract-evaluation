@@ -1,0 +1,1 @@
+BMRB_EXTRACT_ALLOW_REMOTE=1 uv run bmrb-evaluate --file chemical_shifts:nm-shi-pip=analysis/pdbj-coworker-20261105/packets/nm-shi-pip/inputs/hpr_3dn.shifts --target bmrbdep --remote --skip-local --instances pdbj_hosted --out analysis/pdbj-coworker-20261105/private-runs/nm-shi-pip --progress-json --timeout 600
