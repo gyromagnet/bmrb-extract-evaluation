@@ -19,8 +19,26 @@ from bmrb_extract_evaluation.protocol_effective import compare_effective
 if TYPE_CHECKING:
     from collections.abc import Callable
 
-VOLATILE = {"token", "session", "session_id", "conversion_id", "csrf", "csrf_token",
-            "cookie", "authorization", "set-cookie", "timestamp", "created_at", "updated_at", "secret", "secret_key", "password", "api_key", "access_key", "refresh_token"}
+VOLATILE = {
+    "token",
+    "session",
+    "session_id",
+    "conversion_id",
+    "csrf",
+    "csrf_token",
+    "cookie",
+    "authorization",
+    "set-cookie",
+    "timestamp",
+    "created_at",
+    "updated_at",
+    "secret",
+    "secret_key",
+    "password",
+    "api_key",
+    "access_key",
+    "refresh_token",
+}
 IGNORED_ENDPOINTS = {"/api/progress", "/api/download", "/api/versions"}
 PROCESS_ENDPOINTS = {"/api/new_consent", "/api/session", "/api/upload", "/api/upload_files", "/api/process"}
 HEX = re.compile(r"^[a-fA-F0-9]{64}$")
@@ -163,9 +181,7 @@ def _inventory(raw: object) -> list[dict] | None:
     for item in raw["files"]:
         if not isinstance(item, dict):
             continue
-        entries.append({key: item[key] for key in (
-            "ordinal", "file_type", "name", "size", "sha256"
-        ) if key in item})
+        entries.append({key: item[key] for key in ("ordinal", "file_type", "name", "size", "sha256") if key in item})
     return entries
 
 
@@ -243,9 +259,7 @@ def read_trace(path: Path) -> list[dict]:
             pending.append(item)
         elif raw.get("kind") == "response":
             match = next(
-                (item for item in pending
-                 if item["method"] == raw.get("method")
-                 and item["path"] == raw.get("path")),
+                (item for item in pending if item["method"] == raw.get("method") and item["path"] == raw.get("path")),
                 None,
             )
             if match is not None:
@@ -278,4 +292,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
