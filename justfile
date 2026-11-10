@@ -74,6 +74,14 @@ corpus-build out="analysis/official-packets":
 corpus-stress-build out="analysis/stress-packets":
     uv run bmrb-packets build --suite stress --out "{{out}}"
 
+# Verify and stage five source-authentic 6NOM shift candidates; no Docker or hosted submissions.
+shift-preflight *args:
+    uv run python -m bmrb_extract_evaluation.review_shift_trials {{args}}
+
+# Explicit opt-in to the existing local backend's bmrb_local profile only.
+shift-local-run *args:
+    DOCKER_DEFAULT_PLATFORM=linux/amd64 uv run python -m bmrb_extract_evaluation.review_shift_trials --run {{args}}
+
 # Read-only readiness report; missing scientific evidence never counts as pass.
 corpus-audit *args:
     uv run bmrb-corpus-audit {{args}}
