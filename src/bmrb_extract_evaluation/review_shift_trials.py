@@ -27,9 +27,12 @@ SHIFT_CASES = {
 }
 NMRVIEW_DERIVATIVE = CAMPAIGN / "prepared/6nom-nmrview-residue-blocks/6nom-nmrview-residue-blocks.out"
 NMRVIEW_ORIGINAL = CAMPAIGN / "blocked-attempts/6nom-nmrview-shifts/inputs/6nom-ppm.out"
-NMRVIEW_ROW = re.compile(r"(?P<seq>\d+)\.(?P<atom>[A-Za-z0-9]+)\s+(?P<value>-?\d+(?:\.\d+)?)\s+(?P<flag>\S+)$")
+NMRVIEW_ROW = re.compile(
+    r"(?P<seq>\d+)\.(?P<atom>[A-Za-z0-9]+)\s+(?P<value>-?\d+(?:\.\d+)?)\s+(?P<flag>\S+)$"
+)
 DERIVED_ROW = re.compile(r"(?P<atom>[A-Za-z0-9]+)\s+(?P<value>-?\d+(?:\.\d+)?)$")
 DEFAULT_OUT = Path("analysis/assigned-shift-local-preflight")
+EXPECTED_SOURCE_FILES = 3
 
 
 def sha256(path: Path) -> str:
@@ -104,7 +107,7 @@ def prepare_case(campaign: Path, out: Path, label: str) -> dict:
 
     expected_types = {"co-cif", shift_code, "nm-res-xpl"}
     actual_types = {row["file_type"] for row in submission["files"]}
-    if actual_types != expected_types or len(submission["files"]) != 3:
+    if actual_types != expected_types or len(submission["files"]) != EXPECTED_SOURCE_FILES:
         msg = f"{case}: unexpected upload code inventory {actual_types!r}"
         raise ValueError(msg)
 
@@ -181,7 +184,9 @@ def main() -> int:
     parser.add_argument("--repo", type=Path, default=Path.cwd())
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--only", choices=tuple(SHIFT_CASES), nargs="+", default=list(SHIFT_CASES))
-    parser.add_argument("--run", action="store_true", help="Execute using bmrb_local only; requires local Docker image")
+    parser.add_argument(
+        "--run", action="store_true", help="Execute using bmrb_local only; requires local Docker image"
+    )
     args = parser.parse_args()
     repo = args.repo.resolve()
     campaign = repo / CAMPAIGN
@@ -196,7 +201,9 @@ def main() -> int:
         if args.run:
             log = out / case["case"] / "local-conversion.log"
             with log.open("w", encoding="utf-8") as output:
-                result = subprocess.run(command, cwd=repo, check=False, stdout=output, stderr=subprocess.STDOUT)
+                result = subprocess.run(
+                    command, cwd=repo, check=False, stdout=output, stderr=subprocess.STDOUT
+                )
             case["exit_code"] = result.returncode
             case["log"] = str(log)
             case["status"] = "local_run_finished"
@@ -212,7 +219,12 @@ def main() -> int:
         "scientific_verdict": "not_reviewed",
     }
     (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"out": str(out), "cases": [c["case"] for c in records], "failed_local_runs": failed}, indent=2))
+    print(
+        json.dumps(
+            {"out": str(out), "cases": [case["case"] for case in records], "failed_local_runs": failed},
+            indent=2,
+        )
+    )
     return 1 if failed else 0
 
 
