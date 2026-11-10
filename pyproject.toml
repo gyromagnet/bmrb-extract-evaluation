@@ -62,4 +62,5 @@ target-version = "py313"
 
 # Local-only probes invoke this interpreter and a fixed evaluation module via argv, never a shell.
 "src/bmrb_extract_evaluation/fixture_trials.py" = ["S404", "S603"]
+"src/bmrb_extract_evaluation/review_shift_trials.py" = ["S404", "S603"]
 "src/bmrb_extract_evaluation/negative_regressions.py" = ["S404", "S603"]
