@@ -27,9 +27,7 @@ SHIFT_CASES = {
 }
 NMRVIEW_DERIVATIVE = CAMPAIGN / "prepared/6nom-nmrview-residue-blocks/6nom-nmrview-residue-blocks.out"
 NMRVIEW_ORIGINAL = CAMPAIGN / "blocked-attempts/6nom-nmrview-shifts/inputs/6nom-ppm.out"
-NMRVIEW_ROW = re.compile(
-    r"(?P<seq>\d+)\.(?P<atom>[A-Za-z0-9]+)\s+(?P<value>-?\d+(?:\.\d+)?)\s+(?P<flag>\S+)$"
-)
+NMRVIEW_ROW = re.compile(r"(?P<seq>\d+)\.(?P<atom>[A-Za-z0-9]+)\s+(?P<value>-?\d+(?:\.\d+)?)\s+(?P<flag>\S+)$")
 DERIVED_ROW = re.compile(r"(?P<atom>[A-Za-z0-9]+)\s+(?P<value>-?\d+(?:\.\d+)?)$")
 DEFAULT_OUT = Path("analysis/assigned-shift-local-preflight")
 EXPECTED_SOURCE_FILES = 3
@@ -128,18 +126,16 @@ def prepare_case(campaign: Path, out: Path, label: str) -> dict:
             verify_nmrview_triplets(campaign)
         destination = staged / selected.name
         shutil.copyfile(selected, destination)
-        records.append(
-            {
-                "file_type": row["file_type"],
-                "purpose": row["purpose"],
-                "original": str(original),
-                "selected": str(selected),
-                "staged": str(destination),
-                "original_sha256": actual_hash,
-                "staged_sha256": sha256(destination),
-                "derived": selected != original,
-            }
-        )
+        records.append({
+            "file_type": row["file_type"],
+            "purpose": row["purpose"],
+            "original": str(original),
+            "selected": str(selected),
+            "staged": str(destination),
+            "original_sha256": actual_hash,
+            "staged_sha256": sha256(destination),
+            "derived": selected != original,
+        })
 
     result = {
         "case": case,
@@ -164,17 +160,15 @@ def command_for_case(case: dict, root: Path) -> list[str]:
     ]
     for row in case["inputs"]:
         command.extend(["--file", f"{row['purpose']}:{row['file_type']}={row['staged']}"])
-    command.extend(
-        [
-            "--target",
-            "onedep",
-            "--instances",
-            "bmrb_local",
-            "--out",
-            str(root / case["case"] / "local-evidence"),
-            "--progress-json",
-        ]
-    )
+    command.extend([
+        "--target",
+        "onedep",
+        "--instances",
+        "bmrb_local",
+        "--out",
+        str(root / case["case"] / "local-evidence"),
+        "--progress-json",
+    ])
     return command
 
 
@@ -184,9 +178,7 @@ def main() -> int:
     parser.add_argument("--repo", type=Path, default=Path.cwd())
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--only", choices=tuple(SHIFT_CASES), nargs="+", default=list(SHIFT_CASES))
-    parser.add_argument(
-        "--run", action="store_true", help="Execute using bmrb_local only; requires local Docker image"
-    )
+    parser.add_argument("--run", action="store_true", help="Execute using bmrb_local only; requires local Docker image")
     args = parser.parse_args()
     repo = args.repo.resolve()
     campaign = repo / CAMPAIGN
@@ -201,9 +193,7 @@ def main() -> int:
         if args.run:
             log = out / case["case"] / "local-conversion.log"
             with log.open("w", encoding="utf-8") as output:
-                result = subprocess.run(
-                    command, cwd=repo, check=False, stdout=output, stderr=subprocess.STDOUT
-                )
+                result = subprocess.run(command, cwd=repo, check=False, stdout=output, stderr=subprocess.STDOUT)
             case["exit_code"] = result.returncode
             case["log"] = str(log)
             case["status"] = "local_run_finished"
