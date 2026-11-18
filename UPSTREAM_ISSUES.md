@@ -51,6 +51,7 @@ item appears here.
 | YOKO-0008 | PDBj conversions 8000230/8000231 | **Scientific-review candidate** — detailed diagnostics | Completed cases report missing/unusual/torsion findings | not_reported |
 | YOKO-0009 | BMRB production conversions 8900010/8900011 | **Hosted workflow discrepancy**, component unassigned | Localized conversion failure during shift-only/A01 controls | not_reported |
 | YOKO-0010 | `py-wwpdb_utils_nmr` — local 6R28 consistency report | **Validation behavior difference**, not proven defect | Upstream 5.4.7 reports `Chem_shift_ref.Atom_group='0'` enumeration mismatch | not_reported |
+| YOKO-0011 | BMRB development — MAXIT coordinate conversion; `maxit-ccd` image candidate | **Confirmed hosted execution failure**; deployment/package root cause not proven | 2BUG model conversion fails with missing/inaccessible `/opt/maxit/data/binary/*.odb`; NMR task aborted | not_reported |
 
 ## Evidence and next investigation for each item
 
@@ -193,6 +194,97 @@ item appears here.
   and corresponding result/report and STAR files.
 - **Next:** assess dictionary rules and actual values during scientific review.
 - **Scientific verdict:** `not_reviewed`.
+
+### YOKO-0011 — BMRB development MAXIT cannot read required binary dictionaries
+
+- **Observed:** 2026-11-18, BMRB development
+  `https://dev.extract.bmrb.io`, OneDep separated submission `2bug-aria`.
+  The server reported `convert_model=failed` at 2026-11-18 21:21:59 UTC;
+  `convert_nmr_data=aborted`, `execution_status=failed`,
+  `validation_status=unknown`, and `status=rejected`. The official download
+  returned `ConversionNotCompleted`. The original attempt's private recovery
+  checkpoint is retained locally; **do not commit or share the session token**.
+  The remote conversion ID is not established in this register.
+- **Input identity / exact selected upload types:** `target_depsys=onedep`;
+  `coordinates:co-cif` = `2BUG.cif`, SHA-256
+  `cffdd340a2accbd4610a1042bd41f508b7f6c4471ee71446c042f434b5cff279`;
+  `chemical_shifts:nm-shi` = `bmr6696_3.str`, SHA-256
+  `60f4e3f1418bc258c421379239396469c34d22fdef8f83934b7116ff994d6085`;
+  `restraints:nm-res-ari` = `2bug-aria-native.mr`, SHA-256
+  `ead709d534a4b9b164f801977ab2958dba4ead101414c012b738e991fc98a94e`.
+  These were checked against the frozen historical PDBj input manifest before
+  submission.
+- **Read-only recovery:** a query to `GET /api/log` with
+  `task=convert_model` for the **existing** BMRB development session returned
+  four log lines, verbatim:
+
+  ```text
+  NdbToken::Read: Can't find /opt/maxit/data/binary/ndb_tokens.odb
+  SpaceGroup::Read: Can't find /opt/maxit/data/binary/space_group.odb
+  CategoryMapping::Read: Can't find /opt/maxit/data/binary/ndb_cif.odb
+  ++ERROR - Read chemical component dictionary failed.
+  ```
+
+- **Observed comparison:** historical PDBj production conversion `8000240`
+  completed on 2026-11-05 with this same input bundle and downloaded model and
+  NMR outputs (18 NMR validation warnings; no scientific verdict). PDBj reported
+  MAXIT `11.400`, utils-nmr `5.4.5`, coordinate/NMR CCD `2026-10-31`, and
+  PDBx dictionary `5.418`. BMRB development reported MAXIT `11.400`,
+  utils-nmr `5.4.7`, coordinate/NMR CCD `2026-11-14`, and PDBx dictionary
+  `5.419`. Matching MAXIT version strings do **not** establish identical image
+  digests, filesystem contents, or runtime permissions. utils-nmr did not
+  execute after the model task failed.
+- **Plausible source-level cause, NOT confirmed on the deployment:**
+  `yokochi47/maxit-ccd/Dockerfile` runs `make binary` and then
+  `chmod -R 644 data/binary`. Applying mode `0644` recursively to directories
+  removes their traversal/execute bit. The image later uses `cp -a data /opt/`,
+  preserving permissions, and places the result under
+  `/opt/maxit/data`. In
+  `yokochi47/bmrb-extract/prefect/flows/core/process_session.py`, the MAXIT
+  conversion is executed with Docker `-u <worker UID>:<worker GID>`.
+  If that effective user cannot bypass directory permissions, binary dictionary
+  files may be present but unreadable, producing "Can't find" diagnostics.
+  Alternatively, the actual deployed image may omit the files, mount a
+  different directory, or differ from the inspected source. Neither the
+  effective deployed UID/GID nor the image digest and on-disk permissions have
+  been observed. Attribute the confirmed failure to **BMRB development** until
+  the operator verifies the origin.
+- **Suggested maintainer/operator checks:** capture the deployed
+  `MAXIT_CCD_IMAGE` reference and immutable digest; inspect
+  `/opt/maxit/data/binary` and each named `.odb` file **inside that image**;
+  check directory traversal and file readability under the exact Docker
+  `-u` identity used by the Prefect worker; compare against the working PDBj
+  deployment. If the inspected Dockerfile is used, preserve execute/search
+  permissions for directories while keeping data files readable (e.g.,
+  `find data/binary -type d -exec chmod 755 {} +` and
+  `find data/binary -type f -exec chmod 644 {} +`). Verify that
+  `make binary` actually generated all required resources, and run a
+  non-root image smoke test before rebuilding/redeploying. Do **not** change
+  original packet bytes or silently substitute images in this evaluation.
+- **Evidence:**
+  `analysis/bmrb-dev-stage6-2bug-20261118/2bug-aria/hosted-run/runs.jsonl`
+  and its per-attempt progress ledger (failure states, version snapshot,
+  recorded input bundle);
+  `analysis/bmrb-dev-2bug-model-log-20261118/model-log-summary.json`
+  and `model-log-redacted.txt` (server log);
+  `analysis/bmrb-dev-2bug-diagnostic-redacted.json` (filtered first-pass
+  diagnosis);
+  `review-packets/pdbj-2026-11-05/2bug-aria/work/manifest.json`
+  (successful PDBj reference and SHA-256s).
+  Upstream source inspected: `yokochi47/maxit-ccd/Dockerfile` and
+  `yokochi47/bmrb-extract/prefect/flows/core/process_session.py`.
+  These source inspections are hypotheses about the deployment, **not**
+  proof of its currently deployed code or image.
+- **Reproduction:** use the exact archived inputs and upload types shown
+  above. The 2026-11-18 attempt is already recorded, and the server can be
+  inspected with read-only `/api/log`. Do not rerun unchanged while the
+  environment remains defective. After operator confirmation/repair, execute
+  a **new, explicitly authorized** BMRB development submission, preserve
+  both attempts, and compare model output, NMR conversion, validation and
+  release artifacts against the historical PDBj baseline.
+- **Reporting:** `not_reported`. **Scientific verdict:** `not_reviewed`.
+  Missing MAXIT runtime resources are a conversion infrastructure failure,
+  not evidence that the 2BUG deposition is scientifically incorrect.
 
 ## Unattributed historical fork findings
 
