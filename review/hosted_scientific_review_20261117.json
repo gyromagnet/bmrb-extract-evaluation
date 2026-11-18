@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "campaign": "Hosted PDBj/BMRB manual scientific review, 2026-11-17",
+  "cases": [
+    {
+      "case_id": "PDBJ-8000226-1PQX",
+      "deployment": "PDBj",
+      "conversion_id": "8000226",
+      "issue_ids": [
+        "YOKO-0004"
+      ],
+      "required_roles": [
+        "source_nef",
+        "source_coordinate",
+        "hosted_star",
+        "hosted_report"
+      ],
+      "source_documents": [
+        "docs/REAL_PACKET_ACQUISITION.md",
+        "UPSTREAM_ISSUES.md"
+      ],
+      "questions": [
+        {
+          "question_id": "1PQX-01",
+          "category": "admissibility",
+          "question": "Confirm authentic original NEF/coordinate identities, workflow, residue and assembly mapping, and that the original source is admissible for the selected upload.",
+          "historical_source_observation": "Previously documented as official NEF corpus with original 1PQX coordinates.",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "1PQX-02",
+          "category": "chemical_shifts",
+          "question": "Identify every source chemical-shift loop and determine, using the actual output and report, whether its observations were preserved, transformed, rejected, or omitted.",
+          "historical_source_observation": "Previously reported: 954 NEF chemical-shift rows.",
+          "historical_output_observation": "Previously reported: no corresponding experimental shift loop in the retrieved STAR."
+        },
+        {
+          "question_id": "1PQX-03",
+          "category": "distance_restraints",
+          "question": "Check all source distance restraint definitions and their target, lower/upper limits, ambiguity and atom identities against the converted STAR or explicit rejection.",
+          "historical_source_observation": "Previously reported: 1,544 source NEF distance restraint rows.",
+          "historical_output_observation": "Previously reported: no corresponding distance restraint loop in the retrieved STAR."
+        },
+        {
+          "question_id": "1PQX-04",
+          "category": "dihedral_restraints",
+          "question": "Check all dihedral restraint definitions, units, limits and atom mappings against STAR or reported rejections.",
+          "historical_source_observation": "Previously reported: 178 source dihedral restraint rows.",
+          "historical_output_observation": "Previously reported: no corresponding dihedral restraint loop in the retrieved STAR."
+        },
+        {
+          "question_id": "1PQX-05",
+          "category": "sequence",
+          "question": "Check polymer sequence identity, 91-residue output, source residue numbering and correspondence with the supplied coordinate model.",
+          "historical_source_observation": "",
+          "historical_output_observation": "Previously documented: 91 residues present in the retrieved STAR."
+        },
+        {
+          "question_id": "1PQX-06",
+          "category": "diagnostics",
+          "question": "Distinguish valid rejection, explicit partial output and silent omission; identify earliest documented failure stage. Do not infer code root cause from final output alone.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        }
+      ]
+    },
+    {
+      "case_id": "PDBJ-8000222-SHIFTS",
+      "deployment": "PDBj",
+      "conversion_id": "8000222",
+      "issue_ids": [
+        "YOKO-0007"
+      ],
+      "required_roles": [
+        "source_star",
+        "hosted_star",
+        "hosted_report"
+      ],
+      "known_sha256": {
+        "source_star": "9642ce58f4712ca507caf519d953d881aa388378e67ee881de56752ff92f7b60",
+        "hosted_star": "758885046faad5ab04cfee7587e3f69d99f3f6fa3810d1e26d62a97d55336de7"
+      },
+      "source_documents": [
+        "docs/HOSTED_DOWNLOAD_FINDINGS_20261105.md",
+        "UPSTREAM_ISSUES.md"
+      ],
+      "questions": [
+        {
+          "question_id": "PDBJ-SHIFT-01",
+          "category": "input_context",
+          "question": "Determine if the source STAR constitutes a complete and consistent chemical-shift deposition in this workflow, including entity/assembly identifiers and required references.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "PDBJ-SHIFT-02",
+          "category": "observation_accounting",
+          "question": "Reconcile six input atom-shift observations with all output shifts: exact atom/residue identities, values, uncertainty, ambiguity and multiplicity.",
+          "historical_source_observation": "Previously reported: six input shift rows.",
+          "historical_output_observation": "Previously reported: six output shift rows, same shift values and assignments."
+        },
+        {
+          "question_id": "PDBJ-SHIFT-03",
+          "category": "entity_id",
+          "question": "Determine whether rewriting _Atom_chem_shift.Entity_ID from 1 to . is scientifically justified normalization or a loss of required molecular identity.",
+          "historical_source_observation": "Previously reported: all six source Entity_ID values are 1.",
+          "historical_output_observation": "Previously reported: all six output Entity_ID values are ."
+        },
+        {
+          "question_id": "PDBJ-SHIFT-04",
+          "category": "native_vs_science",
+          "question": "Explain the significance, if any, of native OK/zero warnings alongside an unresolved Entity_ID mapping discrepancy.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        }
+      ]
+    },
+    {
+      "case_id": "BMRBDEV-8900013-SHIFTS",
+      "deployment": "BMRB development",
+      "conversion_id": "8900013",
+      "issue_ids": [
+        "YOKO-0007"
+      ],
+      "required_roles": [
+        "source_star",
+        "hosted_star",
+        "hosted_report"
+      ],
+      "known_sha256": {
+        "source_star": "9642ce58f4712ca507caf519d953d881aa388378e67ee881de56752ff92f7b60",
+        "hosted_star": "45d6733eb16d60f25c8a3c91244fad224aeec8380fad03feb6df18b2fe734601"
+      },
+      "source_documents": [
+        "docs/HOSTED_DOWNLOAD_FINDINGS_20261105.md",
+        "UPSTREAM_ISSUES.md"
+      ],
+      "questions": [
+        {
+          "question_id": "BMRB-SHIFT-01",
+          "category": "input_context",
+          "question": "Check whether the exact source and upload context are comparable to PDBj 8000222 and scientifically admissible.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "BMRB-SHIFT-02",
+          "category": "observation_accounting",
+          "question": "Account for all six shift observations including values, uncertainty and ambiguity.",
+          "historical_source_observation": "Previously reported: six input shift rows.",
+          "historical_output_observation": "Previously reported: six output shift rows with preserved observed values."
+        },
+        {
+          "question_id": "BMRB-SHIFT-03",
+          "category": "entity_id",
+          "question": "Determine whether change in _Atom_chem_shift.Entity_ID from 1 to . is scientifically defensible in this deposition context.",
+          "historical_source_observation": "Previously reported: all six source Entity_ID values are 1.",
+          "historical_output_observation": "Previously reported: all six output Entity_ID values are ."
+        },
+        {
+          "question_id": "BMRB-SHIFT-04",
+          "category": "cross_instance",
+          "question": "Compare this output semantically with PDBj 8000222 without treating different conversion IDs, signatures or hostnames as scientific differences.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        }
+      ]
+    },
+    {
+      "case_id": "PDBJ-8000230-7UV4-NMRVIEW",
+      "deployment": "PDBj",
+      "conversion_id": "8000230",
+      "issue_ids": [
+        "YOKO-0008"
+      ],
+      "required_roles": [
+        "source_star",
+        "source_peak_list",
+        "source_restraints",
+        "source_coordinate",
+        "hosted_star",
+        "hosted_report"
+      ],
+      "source_documents": [
+        "docs/REAL_PACKET_ACQUISITION.md",
+        "UPSTREAM_ISSUES.md"
+      ],
+      "questions": [
+        {
+          "question_id": "NMRVIEW-01",
+          "category": "admissibility",
+          "question": "Verify authentic matched 7UV4/BMRB 31016 source files, coordinate sequence correspondence, exact uploaded file types and complete original STAR.",
+          "historical_source_observation": "Previously documented: BMRB 31016 STAR and 7UV4 coordinate model have a matching 60-residue canonical sequence.",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "NMRVIEW-02",
+          "category": "peak_identity",
+          "question": "Compare the NMRVIEW peak table to the original source STAR spectral peaks. Determine whether separate submission duplicated peaks already embedded in the full STAR.",
+          "historical_source_observation": "Previously documented: selected peak list decoded from source STAR, which still contains embedded peak tables.",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "NMRVIEW-03",
+          "category": "peak_preservation",
+          "question": "Independently compare peak positions, dimensional labels, intensities, assignments, ambiguities and spectral list identities across input/output.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "NMRVIEW-04",
+          "category": "restraints",
+          "question": "Verify that the original NOE subfile, torsions and other supplied restraint data are meaningfully accounted for. Assess compatibility of selection and units.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "NMRVIEW-05",
+          "category": "validation",
+          "question": "Review every reported missing-data, unusual-data and torsion finding against the source and matching coordinate model. Categorize true defect versus expected diagnostic, without using warning count as oracle.",
+          "historical_source_observation": "",
+          "historical_output_observation": "Previously documented: 30 missing-data, 16 unusual-data and 76 torsion findings in detailed reports for each case."
+        },
+        {
+          "question_id": "NMRVIEW-06",
+          "category": "disposition",
+          "question": "Check if output is complete, partial, rejected or scientifically altered; record any category not actually inspected as unchecked.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        }
+      ]
+    },
+    {
+      "case_id": "PDBJ-8000231-7UV4-PONDEROSA",
+      "deployment": "PDBj",
+      "conversion_id": "8000231",
+      "issue_ids": [
+        "YOKO-0008"
+      ],
+      "required_roles": [
+        "source_star",
+        "source_peak_list",
+        "source_restraints",
+        "source_coordinate",
+        "hosted_star",
+        "hosted_report"
+      ],
+      "source_documents": [
+        "docs/REAL_PACKET_ACQUISITION.md",
+        "UPSTREAM_ISSUES.md"
+      ],
+      "questions": [
+        {
+          "question_id": "PONDEROSA-01",
+          "category": "admissibility",
+          "question": "Verify authentic matched 7UV4/BMRB 31016 source files, coordinate sequence correspondence, exact uploaded file types and complete original STAR.",
+          "historical_source_observation": "Previously documented: BMRB 31016 STAR and 7UV4 coordinate model have a matching 60-residue canonical sequence.",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "PONDEROSA-02",
+          "category": "peak_identity",
+          "question": "Compare the PONDEROSA peak table to the original source STAR spectral peaks. Determine whether separate submission duplicated peaks already embedded in the full STAR.",
+          "historical_source_observation": "Previously documented: selected peak list decoded from source STAR, which still contains embedded peak tables.",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "PONDEROSA-03",
+          "category": "peak_preservation",
+          "question": "Independently compare peak positions, dimensional labels, intensities, assignments, ambiguities and spectral list identities across input/output.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "PONDEROSA-04",
+          "category": "restraints",
+          "question": "Verify that the original NOE subfile, torsions and other supplied restraint data are meaningfully accounted for. Assess compatibility of selection and units.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        },
+        {
+          "question_id": "PONDEROSA-05",
+          "category": "validation",
+          "question": "Review every reported missing-data, unusual-data and torsion finding against the source and matching coordinate model. Categorize true defect versus expected diagnostic, without using warning count as oracle.",
+          "historical_source_observation": "",
+          "historical_output_observation": "Previously documented: 30 missing-data, 16 unusual-data and 76 torsion findings in detailed reports for each case."
+        },
+        {
+          "question_id": "PONDEROSA-06",
+          "category": "disposition",
+          "question": "Check if output is complete, partial, rejected or scientifically altered; record any category not actually inspected as unchecked.",
+          "historical_source_observation": "",
+          "historical_output_observation": ""
+        }
+      ]
+    }
+  ]
+}
