@@ -4,6 +4,10 @@
 
 ### Added
 
+- Central `UPSTREAM_ISSUES.md` register with evidence, attribution,
+  scientific-review and reporting states; manual source/output review
+  protocol and hosted-evaluation scope clarified.
+
 - Explicit BMRB development and production deployment identities, preserving the
   historical development alias and existing execution defaults.
 
@@ -11,6 +15,13 @@
   originals, fact-checked RDC exclusions, all-model geometry and independent
   shift/restraint/coordinate preservation checks. Retain every raw violation and
   unresolved native warning; do not certify the complete deposition.
+
+### Changed
+
+- Default local converter image now uses the immutable upstream
+  `yokochi47/py-wwpdb_utils_nmr` local Docker image ID rather than the modified fork.
+  The ID is not a verified upstream registry digest; historical evidence
+  and explicit comparison profiles are unchanged.
 
 ### Fixed
 

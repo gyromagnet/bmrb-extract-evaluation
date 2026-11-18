@@ -1,5 +1,11 @@
 # P0 scientific-review Playwright runner — diagnostic revision
 
+**Evaluation scope:** test existing PDBj and BMRB.io instances without
+modifying upstream services. The local NMR converter reference is a
+pinned, unmodified [yokochi47/py-wwpdb_utils_nmr](https://github.com/yokochi47/py-wwpdb_utils_nmr) container image.
+Record all upstream/hosted findings in [`UPSTREAM_ISSUES.md`](UPSTREAM_ISSUES.md). Scientific verdicts require manual review under
+[the review protocol](docs/SCIENTIFIC_REVIEW_PROTOCOL.md).
+
 Replaces `run.py` and `review.py` from the earlier package. The packet suite
 is unchanged. Each case uses an isolated browser context.
 

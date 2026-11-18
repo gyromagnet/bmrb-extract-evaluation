@@ -2,13 +2,13 @@
 
 ## Mission and authority
 
-This evaluation repository's primary purpose is to **independently assess the scientific correctness, completeness, transparency, and reproducibility** of the NMR extraction and conversion ecosystem. It is not initially a replacement for the hosted services.
+This evaluation repository's purpose is to **independently test and document the existing PDBj and BMRB.io services**, including their scientific accuracy, completeness, transparency and reproducibility. It is **not** a replacement service, upstream converter development project, or forum for implementing vendor fixes. All actionable issues involving `yokochi47` software or the observed deployments are indexed in `UPSTREAM_ISSUES.md` for eventual reporting.
 
 The three systems under observation are:
 
 1. **PDBj (primary)** — the service at https://bmrb-extract.pdbj.org, whose upstream implementation is maintained across repositories under https://github.com/yokochi47.
 2. **BMRB (secondary)** — the hosted service at https://dev.extract.bmrb.io (the currently observed BMRB endpoint).
-3. **Local** — the independently controlled reference/test implementation in this repository, executing the same underlying conversion utilities where possible.
+3. **Local** — a controlled diagnostic comparator using **unmodified, pinned** `yokochi47/py-wwpdb_utils_nmr` container images and the existing `bmrb_extract` adapter. It is not a target system or a scientific authority.
 
 These terms are **PDBj**, **BMRB**, and **local** throughout user-facing material. A software version match does not imply identical deployments, and agreement among these systems does not constitute scientific proof of correctness.
 
@@ -27,7 +27,7 @@ These terms are **PDBj**, **BMRB**, and **local** throughout user-facing materia
 
 - Syntax acceptance, format identification, input scientific validity, conversion completion, output scientific validity, and cross-implementation equivalence are separate dimensions.
 - A converter's own `OK` report is an observation, **not a scientific oracle**.
-- Reference expectations must be established independently through source inspection, format definitions/dictionaries, known-good datasets, and cross-checked semantic extraction. Independent validation must not merely restate the converter's output.
+- Reference expectations must be established independently through source inspection, format definitions/dictionaries, known-good datasets, and cross-checked semantic extraction. **Manual expert inspection of original input and actual output is required for final scientific verdicts**; automated checks identify candidates and corroborate facts but never substitute for scientific review. See `docs/SCIENTIFIC_REVIEW_PROTOCOL.md`.
 - Test both false acceptance and false rejection. Outputs must not invent scientific observations or silently change units, assignments, or relationships.
 - If a property cannot be checked, record **unknown/not evaluated**, not `pass`.
 
@@ -40,7 +40,7 @@ These terms are **PDBj**, **BMRB**, and **local** throughout user-facing materia
 
 ### S4. Fair differential experiments
 
-- Run comparable fixtures against **local, PDBj, and BMRB** independently.
+- Run comparable fixtures against **PDBj and BMRB** as the primary targets. Use local upstream containers only for supplementary diagnostics, never as a substitute for hosted evidence.
 - Record all primary and supporting inputs, deposition/workflow mode, options, image IDs or digests, software/dictionary/resource versions, execution context, timestamps and timings, output file hashes, and observed errors.
 - Distinguish differences introduced by input bundles, runtime/deployment settings, converter versions, dictionaries/resources, or scientific processing.
 - Compare *semantic content* first using canonical, provenance-linked scientific observations; compare bytewise files separately. Different serialization does not imply scientific disagreement.
@@ -65,15 +65,15 @@ The project should evolve into separately testable components with clear interfa
 6. **Comparison engine** — normalized semantic comparison, discrepancy classification and reproduction packages across local/PDBj/BMRB.
 7. **Execution and service adapters** — Docker/runtime, hosted APIs, later UI and deployment integration, isolated from scientific logic.
 
-The frontend, HTTP session management, hosting, task queues, notifications and deployment remain **outside the scientific core**. Reuse vetted upstream scientific code where its license and provenance permit; modifications must be test-backed and traceable. Do not reimplement an upstream parser or converter solely for appearance of independence; validation oracles should nevertheless be independently justified.
+The frontend, HTTP sessions, hosting, task queues, notifications and deployment are **systems under observation**, not components to replace. The local adapter may invoke pinned, unmodified upstream software. Do **not** implement upstream parser, converter, frontend or deployment fixes here. Independent review and evidence-capture tooling may be improved without changing observed outputs.
 
 ## Scope and staged goals
 
-**Primary near-term goal:** diagnose defects in PDBj, document scientific correctness and data-fidelity problems, compare BMRB and local results, and produce reproducible, reviewable reports with clear uncertainty.
+**Primary goal:** acquire original scientific submission packets and record end-to-end outcomes at the existing PDBj and BMRB.io instances. Capture immutable evidence and obtain independent manual scientific review.
 
-**Intermediate goal:** suggest or implement fixes to conversion logic, input/output handling, diagnostics, interface and deployment, with regression tests and evidence that improvements preserve scientific meaning.
+**Intermediate goal:** classify and reproduce technical and scientific discrepancies, distinguish source defects from service defects, and maintain `UPSTREAM_ISSUES.md` with eventual report-ready records.
 
-**Long-term goal:** package extraction, conversion and validation into one or more separately installable Python distributions suitable for PyPI, with documented compatibility profiles and reproducible behavior approximating the hosted official services, without requiring hosted infrastructure. Pure-Python APIs should be separated from native/external utilities and Docker-dependent optional functionality.
+**Long-term goal:** maintain a reproducible, separately usable **evaluation harness**, review packets and evidence reports. Packaging the evaluation harness is in scope; shipping a replacement converter or hosting stack is not.
 
 Exact hosted equivalence depends on upstream versions, resource datasets, configuration and build provenance, and is an empirically measured goal rather than an unconditional promise.
 

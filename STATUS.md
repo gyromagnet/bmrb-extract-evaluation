@@ -1,5 +1,19 @@
 # Evaluation status
 
+## Current evaluation boundary (2026-11-17)
+
+Primary targets are the existing PDBj and BMRB.io deployments. The
+upstream `yokochi47/py-wwpdb_utils_nmr` image is the local default
+diagnostic reference; prior local fork revisions are historical only.
+The frozen upstream image has passed the 6R28 basic conversion control.
+The ARIA/CYANA local probes completed; XEASY raises an upstream parser
+exception; the NEF control contains malformed data and an internal
+validator exception. See `UPSTREAM_ISSUES.md`. Conversion outcomes and
+native reports are not scientific certification. Final scientific
+verdicts require original input/output manual review under
+`docs/SCIENTIFIC_REVIEW_PROTOCOL.md`.
+
+
 Current priority is real-source PDBj input/output pairs for coworker manual
 scientific review.
 The new source retrieval inventory is `source-packets/2026-11-05/README.md`: 12
@@ -33,7 +47,7 @@ The official scope still contains 137 requirements and 66 packet candidates;
 qualified positive depositions**. The [fixture review](docs/FIXTURE_QUALIFICATION.md)
 documents producer contracts, repaired inputs and unresolved consistency gaps.
 
-Local qualification repaired nine confirmed defects in the converter fork:
+Historical experiments with the locally modified converter fork addressed nine issues:
 missing experiment-method initialization, the standalone XEASY translator,
 empty parent list identities, self-alignment of the wrong sequence and nullable
 unknown content in diagnostic reports, discarded translation report paths,
@@ -60,7 +74,7 @@ and experimental assignment correctness remain open. Evaluation passes 297 tests
 74% coverage and the architecture/scope/build/isolated-wheel checks.
 The v16 fork repairs author-label loss and randomized extension-tag ordering;
 its full suite passes 137 tests without failures or skips and admits all 43 native
-accelerators. The tested v16 image is active as `local-fork`.
+accelerators. The `local-fork` image remains historical evidence and is no longer the evaluation default.
 
 The v10 fork repairs generated dangling shift metadata references and validation
 of NEF-derived molecular tables without redundant Seq_ID. Its full suite passes

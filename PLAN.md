@@ -1,5 +1,26 @@
 # Plan
 
+The plan is to **evaluate the existing hosted PDBj and BMRB.io instances**.
+The pinned local `yokochi47` image is a supplementary diagnostic control;
+fork repair, upstream source changes and replacement-service deployment
+are outside scope. See `DESIGN.md`, `UPSTREAM_ISSUES.md` and
+`docs/SCIENTIFIC_REVIEW_PROTOCOL.md`.
+
+## Hosted review campaign order
+
+1. Freeze each observed deployment and upstream image identity; record
+   unknown versions instead of asserting deployment equivalence.
+2. Assemble provenance-bound **original** packets with scientifically
+   appropriate matching companion files and exact upload selections.
+3. Run and retain authorized PDBj and BMRB attempts independently,
+   including failed sessions, validation reports and original outputs.
+4. Prepare redacted source/output review packages. Have a scientific
+   reviewer decide correspondence, correctness, losses and acceptable
+   transformations; record checked and unchecked properties.
+5. Enter each actionable observation into `UPSTREAM_ISSUES.md`, then
+   prepare consolidated evidence packages for eventual reporting.
+
+
 ## 1. Assemble initial test set
 
 1. [ ] Formats submitted to OneDep during the **past five years**, based on a list requested from Masashi
@@ -42,11 +63,11 @@ semantics. Separate a closed conversion-profile exit from archival deposition
 requirements that the source format or fixture does not provide.
 
 
-Order repairs by shared prerequisite and prove each stage before expanding the
-matrix. The 38 current source-audit failures all include coordinate/restraint
-consistency failures; one also includes deliberately malformed XML. Unsupported
-CNS/XPLOR constructs remain unverified. There are no input-integrity failures. Repairing the common scientific baseline therefore
-has priority over adding more format combinations.
+Order **fixture qualification and review** by shared prerequisite rather
+than expanding the matrix without supporting evidence. Historical source-audit
+failures include coordinate/restraint consistency conflicts and deliberately
+malformed controls. Resolve scientific input provenance and interpretation for
+review purposes; do not repair the third-party converter or hosted services.
 
 1. Establish one matched original-source OneDep bundle without peaks. Time-box
    the producer-semantics review of 2MTX/BMRB 25190, whose BIOSYM reader probe has zero native errors.

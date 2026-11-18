@@ -1,5 +1,19 @@
 # Immediate tasks — conformance qualification
 
+## Hosted-service evaluation and issue reporting
+
+- [ ] Review and reconcile historical findings against `UPSTREAM_ISSUES.md`;
+  create individual entries for verified upstream-origin fork findings.
+- [ ] Verify the shell/direnv local NMR image does **not** still point
+  to `local-fork`; preserve old image identities without retagging.
+- [ ] Recheck PDBj and BMRB.io site versions, endpoint capabilities
+  and authorization before selecting exact hosted test targets.
+- [ ] Prepare original-source/source-output review packets and schedule
+  manual scientific inspection; retain verdicts independently of native status.
+- [ ] Assemble reproducible, redacted issue reports for verified defects;
+  submit to maintainers only when approved. Do not patch upstream.
+
+
 Only incomplete short-horizon work appears here. Completed outcomes are in [STATUS.md](STATUS.md), [PDBJ-0001](docs/findings/PDBJ-0001-atom-chem-shift-missing.md), and Git history, per [POLICY.md](POLICY.md).
 
 ## Consolidation follow-up

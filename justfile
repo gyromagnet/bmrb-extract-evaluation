@@ -1,5 +1,7 @@
-# Local BMRB conversion image; override from the shell as needed.
-export BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE := env("BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE", "bmrb-extract/utils-nmr:local-fork")
+# Current local reference uses the pinned yokochi47 converter image.
+# Exact local Docker image ID (not a registry manifest digest); requires the cached image.
+# Historical fork/image comparisons remain available only via explicit profiles.
+export BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE := "sha256:062b2e4eb5c0e1eca84416174a75760d8dab5692f894203f0fb367420f3c8e8b"
 
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
