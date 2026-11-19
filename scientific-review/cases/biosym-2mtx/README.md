@@ -1,12 +1,8 @@
 # 2MTX/25190 · BIOSYM
 
-**Partial · native extract**
+Native BIOSYM distance restraints with pseudoatoms, limits and geometry or averaging semantics.
 
-BIOSYM distance limits, pseudoatoms and geometry rules.
-
-The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review.
-
-Resolve the one unmatched shift atom and inspect the per-restraint name map and declared ensemble averaging.
+**Evidence limits:** The model matches 133 of 134 shift atoms. One atom name and the per-restraint name mapping and averaging interpretation remain unresolved.
 
 ## Submitted inputs
 
@@ -16,18 +12,11 @@ Resolve the one unmatched shift atom and inspect the per-restraint name map and 
 | [`bmr25190_3.str`](inputs/bmr25190_3.str) | `nm-shi` | assigned_chemical_shifts |
 | [`2MTX_biosym.mr`](inputs/2MTX_biosym.mr) | `nm-res-bio` | restraints_or_prediction |
 
-## Source provenance
+## Hosted results
 
-[File origins, archive members, transformations and SHA-256 hashes](../../supporting-records/biosym-2mtx/provenance.json). The [source corpus](../../../source-packets/2026-11-19/) retains original acquisition evidence.
-
-## Hosted conversion results
-
-| Service | Conversion ID | Execution | Output capture | Record |
+| Service | Conversion ID | Execution | Retrieval | Record |
 | --- | --- | --- | --- | --- |
 | PDBj | 8000330 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900037 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-**BMRB server error:** `++ERROR - Read chemical component dictionary failed.` ([original log](outputs/bmrb/C_8900037/diagnostics/log-convert_model.json)).
-[Captured outputs](outputs/) · [Full server feedback and warnings](../../supporting-records/biosym-2mtx/feedback.json).
-
-Conversion completion is not a scientific equivalence verdict. No local validation results are included.
+[Source provenance](../../supporting-records/biosym-2mtx/provenance.json) · [Captured service feedback](../../supporting-records/biosym-2mtx/feedback.json) · [Hosted artifacts](outputs/)

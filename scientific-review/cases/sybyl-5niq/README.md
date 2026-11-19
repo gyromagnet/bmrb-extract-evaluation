@@ -1,12 +1,8 @@
 # 5NIQ/34119 · SYBYL
 
-**Blocked · native subset**
+Native SYBYL restraint subset illustrating atom naming, modified residues and selection loss.
 
-SYBYL atom naming, modified residues and selection loss.
-
-Only 311 of 455 parent records were selected by literal atom matching. The archived selection lists all 144 omitted lines. Resolve GLU1 prime names and other unmatched source names, two STAR shift atoms and the entity sequence mismatch before a complete upload.
-
-Compare all excluded source records and distinguish prime-marked atom names from stereospecific aliases.
+**Evidence limits:** Literal atom matching retained 311 of 455 source lines; the archived selection identifies all 144 omitted records. Prime-marked names, two unmatched STAR shift atoms and an entity-sequence mismatch remain unresolved. This is not a complete native restraint submission.
 
 ## Submitted inputs
 
@@ -16,18 +12,11 @@ Compare all excluded source records and distinguish prime-marked atom names from
 | [`bmr34119_3.str`](inputs/bmr34119_3.str) | `nm-shi` | assigned_chemical_shifts |
 | [`Peptide14_exact_atoms_subset.txt`](inputs/Peptide14_exact_atoms_subset.txt) | `nm-res-syb` | restraints_or_prediction |
 
-## Source provenance
+## Hosted results
 
-[File origins, archive members, transformations and SHA-256 hashes](../../supporting-records/sybyl-5niq/provenance.json). The [source corpus](../../../source-packets/2026-11-19/) retains original acquisition evidence.
-
-## Hosted conversion results
-
-| Service | Conversion ID | Execution | Output capture | Record |
+| Service | Conversion ID | Execution | Retrieval | Record |
 | --- | --- | --- | --- | --- |
 | PDBj | 8000336 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900041 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-**BMRB server error:** `++ERROR - Read chemical component dictionary failed.` ([original log](outputs/bmrb/C_8900041/diagnostics/log-convert_model.json)).
-[Captured outputs](outputs/) · [Full server feedback and warnings](../../supporting-records/sybyl-5niq/feedback.json).
-
-Conversion completion is not a scientific equivalence verdict. No local validation results are included.
+[Source provenance](../../supporting-records/sybyl-5niq/provenance.json) · [Captured service feedback](../../supporting-records/sybyl-5niq/feedback.json) · [Hosted artifacts](outputs/)

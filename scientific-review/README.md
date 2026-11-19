@@ -11,7 +11,7 @@ This dossier contains 26 source-file bundles submitted to the PDBj and BMRB prod
 | [`hosted-results.csv`](hosted-results.csv) | Recorded conversion and output-retrieval outcomes for both services |
 | [`cases/`](cases/) | Submitted inputs, captured hosted outputs, conversion records, and a description of each case |
 | [`supporting-records/`](supporting-records/) | Machine-readable provenance, submission details, and captured service feedback |
-| [`ACQUISITION.md`](ACQUISITION.md) | Source acquisition history, limitations, and unresolved scientific questions |
+| [`SOURCES.md`](SOURCES.md) | Source acquisition evidence and unresolved provenance limitations |
 | [`source-packets/2026-11-19/`](../source-packets/2026-11-19/) | Original source acquisitions and associated evidence |
 
 Each case has the following principal files and directories:

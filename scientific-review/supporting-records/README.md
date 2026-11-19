@@ -1,9 +1,11 @@
 # Supporting machine records
 
-These are **source provenance and captured hosted-service bookkeeping records**, not locally generated scientific validation results. Each case has:
+Each case has three records retained separately from its reviewer-facing README:
 
-- `provenance.json`: source URLs, file origins, archive members, transformations, and hashes
-- `submission.json`: file-to-selector mapping and exact executed submission commands
-- `feedback.json`: captured service statuses, warnings, errors, version responses, and raw-response references
+| File | Captured information |
+| --- | --- |
+| `provenance.json` | Source locations, original files, transformations and hashes |
+| `submission.json` | Upload selectors and executed submission commands |
+| `feedback.json` | Hosted-service statuses, warnings, errors and response references |
 
-The reviewer-facing presentation is in [cases/](../cases/). Original hosted output bytes, diagnostics, and attempt manifests remain inside each case's `outputs/` directory. The conversion JSONL files expose the relevant observations without duplicating these detailed records.
+Original server diagnostics, manifests and downloaded artifacts remain in the case's `outputs/` directory. These records are not local scientific validation results.
