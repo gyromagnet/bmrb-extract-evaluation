@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "nef-1pqx",
+  "evidence_class": "PDBStat regression",
+  "scientific_qualification": "not_established",
+  "limitations": "Ready to reproduce the negative regression with the pinned source fixture. PDBStat NEF is a derivative exchange fixture. Review any ambiguous names against the NEF specification.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000317",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900020",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

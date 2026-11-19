@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "pipp-30091",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000338",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900042",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

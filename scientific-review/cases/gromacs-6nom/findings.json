@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "gromacs-6nom",
+  "evidence_class": "derivative control",
+  "scientific_qualification": "not_established",
+  "limitations": "Original topol.top, all ITP includes and producer atom mapping are unavailable. Historical output rounded Å bounds. The generated map is a derivative.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000323",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900031",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

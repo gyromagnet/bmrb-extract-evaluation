@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "xplor-7uv4",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "Document wildcard and pseudoatom expansion before submission. The current bounded CNS parser cannot interpret the native wildcard dialect.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000320",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900024",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

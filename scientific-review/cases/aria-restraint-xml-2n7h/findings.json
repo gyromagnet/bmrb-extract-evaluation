@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "aria-restraint-xml-2n7h",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "Coordinate-to-STAR sequence and shift atom identities agree. Resolve the missing reverse PDB reference and audit native contribution identities and source context.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000332",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900032",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

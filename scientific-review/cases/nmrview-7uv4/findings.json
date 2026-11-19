@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "nmrview-7uv4",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "Separate peak ingest is isolated by removing embedded peak frames from the shift companion. Review XPLOR companion wildcard names and bounds.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000322",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900025",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

@@ -1,0 +1,220 @@
+{
+  "schema": "bmrb-extract-evaluation/case-evidence-v1",
+  "case": "sparky-save-6svc",
+  "archive": {
+    "commit": "3840fd7bac8489d31f57210ee8022080c179ca2f",
+    "url": "https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f"
+  },
+  "inputs": [
+    {
+      "path": "scientific-review/cases/sparky-save-6svc/inputs/4_bundleShort.upl",
+      "bytes": 69460,
+      "git_blob_sha1": "cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/sparky-save-6svc/inputs/6SVC.cif",
+      "bytes": 2040680,
+      "git_blob_sha1": "cb98965833756214254c74ea79454c3b4c2ca153",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/sparky-save-6svc/inputs/6svc-C13NOESY-position-only.save",
+      "bytes": 57086,
+      "git_blob_sha1": "ff492da2b76af7a5095503c03683bd1248497294",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/sparky-save-6svc/inputs/bmr34432_3.str",
+      "bytes": 86280,
+      "git_blob_sha1": "82c0e49993e0223159fc3d029d2f04187278afb5",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    }
+  ],
+  "attempts": [
+    {
+      "service": "bmrb",
+      "conversion_id": "C_8900036",
+      "manifest": "records/attempts/bmrb/C_8900036.json",
+      "original_path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/manifest.json",
+      "objects": [
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/diagnostics/coordinate_validation.json",
+          "bytes": 33,
+          "git_blob_sha1": "73606622af889e584ad7b6b3d8b7e0d728d2d027",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900036.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/diagnostics/http-redacted.jsonl",
+          "bytes": 3481,
+          "git_blob_sha1": "f2e16e65d62e912ec5ae0a59cf27a9e290bc17f6",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900036.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/diagnostics/log-convert_model.json",
+          "bytes": 271,
+          "git_blob_sha1": "2f03357311029f20399221668053c5d154970299",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900036.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/diagnostics/nmr_validation.json",
+          "bytes": 20,
+          "git_blob_sha1": "a5b47ad0ef269b581d3e511c96a1ea1f119353b2",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900036.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/diagnostics/observation.json",
+          "bytes": 10793,
+          "git_blob_sha1": "4d47fc36c40d93ce596038c8173dc0444d9c0f9f",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900036.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/bmrb/C_8900036/diagnostics/output_files.json",
+          "bytes": 59,
+          "git_blob_sha1": "56f682580c79a14fafa074046fd565420203406c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900036.json"
+        }
+      ]
+    },
+    {
+      "service": "pdbj",
+      "conversion_id": "C_8000328",
+      "manifest": "records/attempts/pdbj/C_8000328.json",
+      "original_path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/manifest.json",
+      "objects": [
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/C_8000328_model.cif",
+          "bytes": 2040966,
+          "git_blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/coordinate_validation.json",
+          "bytes": 5853,
+          "git_blob_sha1": "81db67219cfdfda333a00bebe76d487f45ff19a1",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/http-redacted.jsonl",
+          "bytes": 2197,
+          "git_blob_sha1": "dc3d736a038beb88f8fc021e784e4e76cf772db9",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/log-convert_model.json",
+          "bytes": 23,
+          "git_blob_sha1": "5c597e0d5213eeffc464d1e22e5d043d52a7da43",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/log-convert_nmr_data.json",
+          "bytes": 22027,
+          "git_blob_sha1": "d8521bdfd57d28bc7d0432f30649375e2a874ecd",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/nmr_validation.json",
+          "bytes": 4714,
+          "git_blob_sha1": "e1faceb4cd8ece32686c51f80f3c970c2c727b4a",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/observation.json",
+          "bytes": 6655,
+          "git_blob_sha1": "b912f70ad7d3240c51d782ab0f1d67ae621d999c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/output_files.json",
+          "bytes": 429,
+          "git_blob_sha1": "59a71bcd454fabc49433d2cadf96d0cdbb6a0fd8",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/progress.json",
+          "bytes": 437,
+          "git_blob_sha1": "cd5e7329e983a3866d11621d4935d9b2e5abe555",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/diagnostics/recovered-observation.json",
+          "bytes": 7128,
+          "git_blob_sha1": "281c2a9562f4ded6804bf6c1ff3061b4b6398ac5",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328.zip",
+          "bytes": 774762,
+          "git_blob_sha1": "a7395806ae80f44070662e7220980762e1c506b9",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328_model.cif",
+          "bytes": 2040966,
+          "git_blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328_nmr-data.nef",
+          "bytes": 94624,
+          "git_blob_sha1": "8aeedffe41443adf76ffec2e922580aab882d212",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328_nmr-data.str",
+          "bytes": 289383,
+          "git_blob_sha1": "96623b84b7bb753ce8311be2a6a3b513b1d311e0",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328_report.json",
+          "bytes": 2366165,
+          "git_blob_sha1": "84e25c21c7f346f2f11f9a8c2f2c7d60414cbc3f",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        },
+        {
+          "path": "scientific-review/cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328_report.pdf",
+          "bytes": 297555,
+          "git_blob_sha1": "8385b6253ae4c1f5caf5efcae7dbd4fc819b234e",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000328.json"
+        }
+      ]
+    }
+  ],
+  "conversion_logs": [
+    "pdbj-conversion.jsonl",
+    "bmrb-conversion.jsonl"
+  ],
+  "records": [
+    "records/provenance.json",
+    "records/submission.json",
+    "records/feedback.json"
+  ],
+  "note": "The sha256 of original inputs is recorded in records/submission.json and records/provenance.json; output artifact sha256 hashes are in each records/attempts/<service>/<conversion>.json. Raw paths resolve against archive.commit unless location is retained-for-issue."
+}

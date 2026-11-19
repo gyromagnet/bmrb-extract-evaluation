@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "aria-restraints-2bug",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "Full native payload was extracted from the archive, excluding the separate hydrogen mapping. Establish explicit STAR chain mapping and use the archive nomenclature map for the contribution check.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000329",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900030",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "xeasy-6svc",
+  "evidence_class": "native producer",
+  "scientific_qualification": "not_established",
+  "limitations": "Pending exact atom/assignment and restraint checks.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000318",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900022",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

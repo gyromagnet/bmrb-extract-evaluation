@@ -1,0 +1,199 @@
+{
+  "schema": "bmrb-extract-evaluation/case-evidence-v1",
+  "case": "ponderosa-7uv4",
+  "archive": {
+    "commit": "3840fd7bac8489d31f57210ee8022080c179ca2f",
+    "url": "https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f"
+  },
+  "inputs": [
+    {
+      "path": "scientific-review/cases/ponderosa-7uv4/inputs/7uv4.cif",
+      "bytes": 1765292,
+      "git_blob_sha1": "3a85a14b064ef6d56f4b77449a67396cae594c7c",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/ponderosa-7uv4/inputs/bmr31016_3-without-peaks.str",
+      "bytes": 114949,
+      "git_blob_sha1": "283d2b9aeccd184462f73830f87b6f0617944eca",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/ponderosa-7uv4/inputs/noe.tbl",
+      "bytes": 8632,
+      "git_blob_sha1": "cc495786e4991acaf0ed0f0680f6aa55d3da7431",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/ponderosa-7uv4/inputs/spectral_peak_list_8.txt",
+      "bytes": 903,
+      "git_blob_sha1": "1a4074788e1e3e718871ec2df02d0d91e1722867",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    }
+  ],
+  "attempts": [
+    {
+      "service": "bmrb",
+      "conversion_id": "C_8900026",
+      "manifest": "records/attempts/bmrb/C_8900026.json",
+      "original_path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/manifest.json",
+      "objects": [
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/diagnostics/coordinate_validation.json",
+          "bytes": 33,
+          "git_blob_sha1": "73606622af889e584ad7b6b3d8b7e0d728d2d027",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900026.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/diagnostics/http-redacted.jsonl",
+          "bytes": 3307,
+          "git_blob_sha1": "4c33d2ee61b3fc00b2170f80c702c678fed336e1",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900026.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/diagnostics/log-convert_model.json",
+          "bytes": 271,
+          "git_blob_sha1": "2f03357311029f20399221668053c5d154970299",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900026.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/diagnostics/nmr_validation.json",
+          "bytes": 20,
+          "git_blob_sha1": "a5b47ad0ef269b581d3e511c96a1ea1f119353b2",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900026.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/diagnostics/observation.json",
+          "bytes": 11503,
+          "git_blob_sha1": "ed9ef984310a1a5a5fabc628d9aaabca05cbbdd1",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900026.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/bmrb/C_8900026/diagnostics/output_files.json",
+          "bytes": 59,
+          "git_blob_sha1": "56f682580c79a14fafa074046fd565420203406c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900026.json"
+        }
+      ]
+    },
+    {
+      "service": "pdbj",
+      "conversion_id": "C_8000324",
+      "manifest": "records/attempts/pdbj/C_8000324.json",
+      "original_path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/manifest.json",
+      "objects": [
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/coordinate_validation.json",
+          "bytes": 3067,
+          "git_blob_sha1": "a0bb84a5ff5106deb451e13b605f7ff875147a91",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/http-redacted.jsonl",
+          "bytes": 4147,
+          "git_blob_sha1": "edbf9820aabe20e95b98be2db3dd72a49eac1381",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/log-convert_model.json",
+          "bytes": 23,
+          "git_blob_sha1": "5c597e0d5213eeffc464d1e22e5d043d52a7da43",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/log-convert_nmr_data.json",
+          "bytes": 30495,
+          "git_blob_sha1": "44efad1a34a0b30399875c78b0a0a6ef849d1c68",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/nmr_validation.json",
+          "bytes": 15347,
+          "git_blob_sha1": "55cac2c569303e47e52eb54519aebb2f9b9baa0c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/observation.json",
+          "bytes": 216613,
+          "git_blob_sha1": "1e4253bf8d0e9f0bddf81485b22c02bddf047614",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/diagnostics/output_files.json",
+          "bytes": 428,
+          "git_blob_sha1": "d9fb8598aae3ff24beb2f2878d3409433d82daac",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/download/C_8000324.zip",
+          "bytes": 607258,
+          "git_blob_sha1": "e527abe18ffa1e1d87ec68da95ef625e964e13fc",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/download/C_8000324_model.cif",
+          "bytes": 1765178,
+          "git_blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/download/C_8000324_nmr-data.nef",
+          "bytes": 57737,
+          "git_blob_sha1": "8fa73f5ae445ada06809c9419277b82d7f34c27c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/download/C_8000324_nmr-data.str",
+          "bytes": 178286,
+          "git_blob_sha1": "f3ff54d6cee6bbf2fc736983e27944abada750e5",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/download/C_8000324_report.json",
+          "bytes": 217516,
+          "git_blob_sha1": "cb69ac164407ca4ec93bcc98a3876b19b18b037c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        },
+        {
+          "path": "scientific-review/cases/ponderosa-7uv4/outputs/pdbj/C_8000324/download/C_8000324_report.pdf",
+          "bytes": 223333,
+          "git_blob_sha1": "fa46638d1cda5054a4878bcde4ce9881a6b1bd7e",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000324.json"
+        }
+      ]
+    }
+  ],
+  "conversion_logs": [
+    "pdbj-conversion.jsonl",
+    "bmrb-conversion.jsonl"
+  ],
+  "records": [
+    "records/provenance.json",
+    "records/submission.json",
+    "records/feedback.json"
+  ],
+  "note": "The sha256 of original inputs is recorded in records/submission.json and records/provenance.json; output artifact sha256 hashes are in each records/attempts/<service>/<conversion>.json. Raw paths resolve against archive.commit unless location is retained-for-issue."
+}

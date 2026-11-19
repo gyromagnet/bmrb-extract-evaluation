@@ -1,0 +1,192 @@
+{
+  "schema": "bmrb-extract-evaluation/case-evidence-v1",
+  "case": "biosym-2mtx",
+  "archive": {
+    "commit": "3840fd7bac8489d31f57210ee8022080c179ca2f",
+    "url": "https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f"
+  },
+  "inputs": [
+    {
+      "path": "scientific-review/cases/biosym-2mtx/inputs/2MTX.cif",
+      "bytes": 64429,
+      "git_blob_sha1": "f7a5c7362fdbb239ee462bc193bf58533f04822a",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/biosym-2mtx/inputs/2MTX_biosym.mr",
+      "bytes": 12398,
+      "git_blob_sha1": "3bc33df863e9027a61bfacb585f1249c673e0a57",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    },
+    {
+      "path": "scientific-review/cases/biosym-2mtx/inputs/bmr25190_3.str",
+      "bytes": 55727,
+      "git_blob_sha1": "87f9afa1cac8caef3eef8ba4010627bbde1d27d6",
+      "location": "archive",
+      "sha256_manifest": "records/submission.json"
+    }
+  ],
+  "attempts": [
+    {
+      "service": "bmrb",
+      "conversion_id": "C_8900037",
+      "manifest": "records/attempts/bmrb/C_8900037.json",
+      "original_path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/manifest.json",
+      "objects": [
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/diagnostics/coordinate_validation.json",
+          "bytes": 33,
+          "git_blob_sha1": "73606622af889e584ad7b6b3d8b7e0d728d2d027",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900037.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/diagnostics/http-redacted.jsonl",
+          "bytes": 2948,
+          "git_blob_sha1": "053d71310a9d014c7bb6a0945fafc8120638a1d1",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900037.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/diagnostics/log-convert_model.json",
+          "bytes": 271,
+          "git_blob_sha1": "2f03357311029f20399221668053c5d154970299",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900037.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/diagnostics/nmr_validation.json",
+          "bytes": 20,
+          "git_blob_sha1": "a5b47ad0ef269b581d3e511c96a1ea1f119353b2",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900037.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/diagnostics/observation.json",
+          "bytes": 9949,
+          "git_blob_sha1": "8679be73f6671670c5761413fcfdd78bdd6121de",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900037.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/bmrb/C_8900037/diagnostics/output_files.json",
+          "bytes": 59,
+          "git_blob_sha1": "56f682580c79a14fafa074046fd565420203406c",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/bmrb/C_8900037.json"
+        }
+      ]
+    },
+    {
+      "service": "pdbj",
+      "conversion_id": "C_8000330",
+      "manifest": "records/attempts/pdbj/C_8000330.json",
+      "original_path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/manifest.json",
+      "objects": [
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/coordinate_validation.json",
+          "bytes": 730,
+          "git_blob_sha1": "71f31904c1a36099638da20467fd55266e767dd2",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/http-redacted.jsonl",
+          "bytes": 3284,
+          "git_blob_sha1": "a8d5302e8d85b919bbe9b2c729be1a72ab6a0a79",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/log-convert_model.json",
+          "bytes": 23,
+          "git_blob_sha1": "5c597e0d5213eeffc464d1e22e5d043d52a7da43",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/log-convert_nmr_data.json",
+          "bytes": 18650,
+          "git_blob_sha1": "861ba34b8db17c092a255a638422cc1c01552bdd",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/nmr_validation.json",
+          "bytes": 2149,
+          "git_blob_sha1": "8817a17eabbc819622888b5177139a3f1ea429b8",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/observation.json",
+          "bytes": 41349,
+          "git_blob_sha1": "98a13ef1a061e89d0aea8ed5da3b68c19f3eebab",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/diagnostics/output_files.json",
+          "bytes": 425,
+          "git_blob_sha1": "8ece238facf416580f51f2485665b0b961b21f4f",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330.zip",
+          "bytes": 150562,
+          "git_blob_sha1": "d01f62ca42513149d9112ff520dabfc9680cc25a",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330_model.cif",
+          "bytes": 64713,
+          "git_blob_sha1": "b57217dbaedd3203c6c395a10b2ed23889ca5e4f",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330_nmr-data.nef",
+          "bytes": 26150,
+          "git_blob_sha1": "ed7df64a7b4a319b074c81b7f3c18579399e76b1",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330_nmr-data.str",
+          "bytes": 105904,
+          "git_blob_sha1": "95320442c0efe8cd31cf4648cb8bf7ae848ba8f0",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330_report.json",
+          "bytes": 81810,
+          "git_blob_sha1": "268efdeadd9880e7825396dbca188ccb94242c20",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        },
+        {
+          "path": "scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330_report.pdf",
+          "bytes": 133992,
+          "git_blob_sha1": "5b375b109202ea3e16022411c8fb3fcfa4adb097",
+          "location": "archive",
+          "sha256_manifest": "records/attempts/pdbj/C_8000330.json"
+        }
+      ]
+    }
+  ],
+  "conversion_logs": [
+    "pdbj-conversion.jsonl",
+    "bmrb-conversion.jsonl"
+  ],
+  "records": [
+    "records/provenance.json",
+    "records/submission.json",
+    "records/feedback.json"
+  ],
+  "note": "The sha256 of original inputs is recorded in records/submission.json and records/provenance.json; output artifact sha256 hashes are in each records/attempts/<service>/<conversion>.json. Raw paths resolve against archive.commit unless location is retained-for-issue."
+}

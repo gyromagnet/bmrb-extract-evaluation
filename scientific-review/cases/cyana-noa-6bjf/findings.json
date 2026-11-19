@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "cyana-noa-6bjf",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "One shift atom remains unresolved. Check the NOA numbering and producer semantics against the complete refinement archive.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000331",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900038",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "aria-peaks-5lg9",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000337",
+      "execution": "completed",
+      "retrieval": "partially_downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900034",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

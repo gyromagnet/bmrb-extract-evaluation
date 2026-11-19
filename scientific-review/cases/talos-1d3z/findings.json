@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "talos-1d3z",
+  "evidence_class": "prediction with unknown precursor",
+  "scientific_qualification": "not_established",
+  "limitations": "The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000335",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900040",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

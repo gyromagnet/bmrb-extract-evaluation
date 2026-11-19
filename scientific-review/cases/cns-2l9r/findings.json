@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "cns-2l9r",
+  "evidence_class": "archival subset",
+  "scientific_qualification": "not_established",
+  "limitations": "Scope is the 38-line hydrogen-bond excerpt. The shifts-only view excludes 91 RDCs. Full refinement and deposition are outside this case.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000315",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900019",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

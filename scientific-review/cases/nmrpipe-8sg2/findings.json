@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "nmrpipe-8sg2",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000326",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900027",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

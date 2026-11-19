@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "biosym-2mtx",
+  "evidence_class": "native extract",
+  "scientific_qualification": "not_established",
+  "limitations": "The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000330",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900037",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

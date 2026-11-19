@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "dynamo-1d3z",
+  "evidence_class": "native producer",
+  "scientific_qualification": "not_established",
+  "limitations": "The 76-residue sequence is consistent. The STAR lacks explicit reciprocal links and chain identifiers for the strict check. Reconcile historical atom-name findings before upload.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000333",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900039",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

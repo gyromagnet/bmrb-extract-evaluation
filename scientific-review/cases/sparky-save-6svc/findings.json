@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "sparky-save-6svc",
+  "evidence_class": "derivative control",
+  "scientific_qualification": "not_established",
+  "limitations": "The save file was generated from 6SVC data for the ornament reader. Native saved-project evidence is missing.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000328",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900036",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

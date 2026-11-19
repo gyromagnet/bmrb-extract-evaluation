@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "sybyl-5niq",
+  "evidence_class": "native subset",
+  "scientific_qualification": "not_established",
+  "limitations": "Only 311 of 455 parent records were selected by literal atom matching. The archived selection lists all 144 omitted lines. Resolve GLU1 prime names and other unmatched source names, two STAR shift atoms and the entity sequence mismatch before a complete upload.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000336",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900041",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}

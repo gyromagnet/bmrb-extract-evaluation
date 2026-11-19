@@ -1,0 +1,20 @@
+{
+  "schema": "bmrb-extract-evaluation/case-findings-v1",
+  "case": "rosetta-6nom",
+  "evidence_class": "derivative control",
+  "scientific_qualification": "not_established",
+  "limitations": "No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM.",
+  "hosted": {
+    "pdbj": {
+      "conversion_id": "8000325",
+      "execution": "completed",
+      "retrieval": "downloaded"
+    },
+    "bmrb": {
+      "conversion_id": "8900033",
+      "execution": "failed",
+      "retrieval": "unavailable"
+    }
+  },
+  "notes": "Hosted execution and retrieval status are not independent scientific correctness verdicts."
+}
