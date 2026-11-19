@@ -4,7 +4,7 @@ Bulk hosted captures and superseded review/acquisition campaigns are stored in G
 
 | Collection | Pinned commit | Preserved contents |
 | --- | --- | --- |
-| Current 26-case hosted dossier, before lean cleanup | `3840fd7bac8489d31f57210ee8022080c179ca2f` | Every submitted input, 53 hosted attempt manifests, downloaded ZIPs, extracted model/STAR/NEF output, reports, diagnostics, partial captures, and P0 runner files |
+| Current 26-case hosted dossier, before lean cleanup | `3840fd7bac8489d31f57210ee8022080c179ca2f` | Every submitted input, 53 hosted attempt manifests, downloaded ZIPs, extracted model/STAR/NEF output, reports, diagnostics, partial captures, P0 runner files, and superseded standalone examples |
 | Earlier acquisition and manual-review packet trees | `46ba5d14245dd686fc7b67e2f81b53d4763b7e96` | 185 source-packet originals and 777 manual-review originals, all ordinary files |
 
 The first snapshot has the branch [`archive/pre-lean-corpus-20261119`](https://github.com/gyromagnet/bmrb-extract-evaluation/tree/archive/pre-lean-corpus-20261119). The earlier collection is at [`archive/packet-evidence-originals-20261119`](https://github.com/gyromagnet/bmrb-extract-evaluation/tree/archive/packet-evidence-originals-20261119). Pinned commit hashes are authoritative even if branch names subsequently move.

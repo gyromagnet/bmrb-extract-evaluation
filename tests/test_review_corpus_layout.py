@@ -100,5 +100,6 @@ def test_retired_legacy_runners_are_absent() -> None:
     """No P0 distribution or independent historical packet tree in active checkout."""
     for name in ("p0_suite", "run.py", "review.py", "test_run.py",
                  "p0_scientific_review_runner.zip", "source-packets", "review-packets",
+                 "examples",
                  "supporting-records"):
         assert not (ROOT / name).exists(), name
