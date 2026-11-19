@@ -4,8 +4,6 @@ Derivative control from 6SVC/34432. See the [source case](../../../source-packet
 
 SPARKY list is a transformed representation. Native SPARKY producer evidence is missing.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [C13NOESY_assigned.list](../../../source-packets/2026-11-19/sparky-6svc/parents/sources/C13NOESY_assigned.list)

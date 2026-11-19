@@ -2,7 +2,7 @@
 
 **Pending.** Compare all excluded source records and distinguish prime-marked atom names from stereospecific aliases.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

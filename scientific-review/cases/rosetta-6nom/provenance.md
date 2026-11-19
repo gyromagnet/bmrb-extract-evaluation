@@ -4,8 +4,6 @@ Derivative control from 6NOM/30561. See the [source case](../../../source-packet
 
 No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [6nom-unambig.tbl](../../../source-packets/2026-11-19/rosetta-6nom/parents/sources/6nom-unambig.tbl)

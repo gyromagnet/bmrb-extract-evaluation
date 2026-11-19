@@ -4,8 +4,6 @@ Native extract from 5JYV/30093. See the [source case](../../../source-packets/20
 
 All eight native tables and original STAR, CIF and MR are retained. Confirm actual PIPP grammar support and resolve spectrum-specific chain and atom notation before choosing upload files.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [5JYV.cif](../../../source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/5JYV.cif)

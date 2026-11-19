@@ -2,7 +2,7 @@
 
 **Pending.** Compare only ordered ppm axes and positions. Preserve missing assignments, heights and volumes as missing.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

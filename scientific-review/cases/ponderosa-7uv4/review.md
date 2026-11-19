@@ -2,7 +2,7 @@
 
 **Pending.** Verify CHh axis order and atom identities. This spectrum differs from the aromatic NMRView spectrum.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

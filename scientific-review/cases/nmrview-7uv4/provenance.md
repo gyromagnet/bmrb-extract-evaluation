@@ -4,8 +4,6 @@ Native extract from 7UV4/31016. See the [source case](../../../source-packets/20
 
 Separate peak ingest is isolated by removing embedded peak frames from the shift companion. Review XPLOR companion wildcard names and bounds.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [7uv4.mr.gz](../../../source-packets/2026-11-19/nmrview-7uv4/parents/7uv4.mr.gz)

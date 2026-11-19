@@ -4,8 +4,6 @@ Native extract from 8SG2/31080. See the [source case](../../../source-packets/20
 
 Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [8sg2.mr.gz](../../../source-packets/2026-11-19/nmrpipe-8sg2/parents/sources/8sg2.mr.gz)

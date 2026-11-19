@@ -2,7 +2,7 @@
 
 **Pending.** Trace each generated pair and function to the XPLOR source and distinguish a parameterization choice from a source experimental fact.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

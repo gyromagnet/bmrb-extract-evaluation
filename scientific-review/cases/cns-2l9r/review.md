@@ -2,7 +2,7 @@
 
 **Pending.** Preserve every pair, target and asymmetric interval in Å, HN→H identity, methyl author labels and negative shifts. Review raw geometry violations against the source ensemble.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

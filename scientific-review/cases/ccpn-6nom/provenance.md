@@ -4,8 +4,6 @@ Native extract from 6NOM/30561. See the [source case](../../../source-packets/20
 
 Separate peak ingest is isolated. Review CCPN stereochemical aliases and weighted XPLOR companion semantics.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [6nom.mr.gz](../../../source-packets/2026-11-19/ccpn-6nom/parents/sources/6nom.mr.gz)

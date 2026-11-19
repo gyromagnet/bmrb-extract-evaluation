@@ -4,8 +4,6 @@ Derivative control from 6NOM/30561. See the [source case](../../../source-packet
 
 Native AMBER restraint and exact prmtop or depositor atom-order map are unavailable. The generated topology and restraint subset only support a derivative control.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [6nom-unambig.tbl](../../../source-packets/2026-11-19/amber-6nom/parents/sources/6nom-unambig.tbl)

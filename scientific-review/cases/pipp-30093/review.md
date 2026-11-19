@@ -2,7 +2,7 @@
 
 **Pending.** Assign each spectrum to its documented sample and isotope scheme. Validate intra- and intermolecular assignments with per-frame numbering; a single global offset is invalid.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

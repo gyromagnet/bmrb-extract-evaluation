@@ -2,7 +2,7 @@
 
 **Pending.** Resolve the one unmatched shift atom and inspect the per-restraint name map and declared ensemble averaging.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

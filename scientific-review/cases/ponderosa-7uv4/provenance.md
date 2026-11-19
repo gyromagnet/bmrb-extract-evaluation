@@ -4,8 +4,6 @@ Native extract from 7UV4/31016. See the [source case](../../../source-packets/20
 
 Separate peak ingest is isolated. Review assignments and XPLOR companion wildcard names and bounds.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [7uv4.mr.gz](../../../source-packets/2026-11-19/ponderosa-7uv4/parents/7uv4.mr.gz)

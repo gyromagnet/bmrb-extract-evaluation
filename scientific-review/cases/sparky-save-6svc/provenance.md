@@ -4,8 +4,6 @@ Derivative control from 6SVC/34432. See the [source case](../../../source-packet
 
 The save file was generated from 6SVC data for the ornament reader. Native saved-project evidence is missing.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [original-C13NOESY-assigned.list](../../../source-packets/2026-11-19/sparky-save-control/parents/reference-only/original-C13NOESY-assigned.list)

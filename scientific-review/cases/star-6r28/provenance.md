@@ -4,8 +4,6 @@ Original unified exchange from 6R28. See the [source case](../../../source-packe
 
 Original wwPDB unified example. Same PDB data identifier replaces the reciprocal cross-reference pattern expected for a BMRB accession.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [6R28.mr](../../../source-packets/2026-11-19/star-6r28/parents/6R28.mr)

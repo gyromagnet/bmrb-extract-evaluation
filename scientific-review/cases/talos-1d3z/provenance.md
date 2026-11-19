@@ -4,8 +4,6 @@ Prediction with unknown precursor from 1D3Z/5387. See the [source case](../../..
 
 The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Prior staged inputs
 
 - [review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/1D3Z.cif](../../../review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/1D3Z.cif)

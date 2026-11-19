@@ -2,7 +2,7 @@
 
 **Pending.** Compare the restraint without peaks to the XEASY workflow with the same restraint bytes. Check bound precision and endpoint identity.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

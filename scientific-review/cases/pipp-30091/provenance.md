@@ -4,8 +4,6 @@ Native extract from 5JYT/30091. See the [source case](../../../source-packets/20
 
 Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [5JYT.cif](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/5JYT.cif)

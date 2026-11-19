@@ -2,7 +2,7 @@
 
 **Pending.** Relate peak IDs and accepted or rejected contributions to the restraint summary; preserve probabilities or weights if defined.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

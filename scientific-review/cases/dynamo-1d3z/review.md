@@ -2,7 +2,7 @@
 
 **Pending.** Reconcile atom names and group counts, and distinguish same-residue anchor selections from repeated restraints.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

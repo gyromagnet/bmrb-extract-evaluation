@@ -4,8 +4,6 @@ Native extract from 2MTX/25190. See the [source case](../../../source-packets/20
 
 The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Prior staged inputs
 
 - [review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX.cif](../../../review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX.cif)

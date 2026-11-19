@@ -4,8 +4,6 @@ Native extract from 2N7H/25334. See the [source case](../../../source-packets/20
 
 Coordinate-to-STAR sequence and shift atom identities agree. Resolve the missing reverse PDB reference and audit native contribution identities and source context.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [extraction-provenance.json](../../../source-packets/2026-11-19/aria-restraint-xml-2n7h/parents/sources/extraction-provenance.json)

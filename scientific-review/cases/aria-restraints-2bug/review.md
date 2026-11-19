@@ -2,7 +2,7 @@
 
 **Pending.** Map group IDs and author hydrogen names against the model. Check whether every native contribution survives.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

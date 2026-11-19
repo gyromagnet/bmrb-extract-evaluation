@@ -2,7 +2,7 @@
 
 **Pending.** Compare signed volumes and position tuples to XEASY. Record fields absent from the SPARKY derivative and reject any new loss beyond the known projection.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

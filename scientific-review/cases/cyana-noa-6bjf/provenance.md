@@ -4,8 +4,6 @@ Native extract from 6BJF/30371. See the [source case](../../../source-packets/20
 
 One shift atom remains unresolved. Check the NOA numbering and producer semantics against the complete refinement archive.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Prior staged inputs
 
 - [review-packets/pdbj-2026-11-05/6bjf-cyana-noa/inputs/1_cycle7.noa](../../../review-packets/pdbj-2026-11-05/6bjf-cyana-noa/inputs/1_cycle7.noa)

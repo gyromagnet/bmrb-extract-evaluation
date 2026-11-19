@@ -2,7 +2,7 @@
 
 **Pending.** Map PIPP assignment residue names and atom combinations to 5JYT, retaining author numbers and native spectrum metadata.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results

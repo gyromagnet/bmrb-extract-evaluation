@@ -4,8 +4,6 @@ Archival subset from 2L9R/17484. See the [source case](../../../source-packets/2
 
 Scope is the 38-line hydrogen-bond excerpt. The shifts-only view excludes 91 RDCs. Full refinement and deposition are outside this case.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [2l9r.mr.gz](../../../source-packets/2026-11-19/cns-2l9r/parents/complete-originals/2l9r.mr.gz)

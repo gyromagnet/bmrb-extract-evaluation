@@ -4,8 +4,6 @@ Native producer from 6SVC/34432. See the [source case](../../../source-packets/2
 
 Pending exact atom and group review.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Prior staged inputs
 
 - [review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/4_bundleShort.upl](../../../review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/4_bundleShort.upl)

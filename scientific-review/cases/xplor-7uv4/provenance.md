@@ -4,8 +4,6 @@ Native extract from 7UV4/31016. See the [source case](../../../source-packets/20
 
 Document wildcard and pseudoatom expansion before submission. The current bounded CNS parser cannot interpret the native wildcard dialect.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [7uv4.mr.gz](../../../source-packets/2026-11-19/xplor-7uv4/parents/7uv4.mr.gz)

@@ -13,7 +13,7 @@
     "original_source_url": "https://files.rcsb.org/download/7UV4.cif",
     "path": "inputs/7uv4.cif",
     "producer": "See original entry and archive for companion file producer",
-    "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+    "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
     "removed_saveframes": [],
     "role": "coordinates",
     "selector": "co-cif",
@@ -37,7 +37,7 @@
     "original_source_url": "https://bmrb.io/rest/bmrb/31016/nmr-star3",
     "path": "inputs/bmr31016_3-without-peaks.str",
     "producer": "See original entry and archive for companion file producer",
-    "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+    "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
     "removed_saveframes": [
       {
         "inclusive_lines": [
@@ -125,7 +125,7 @@
     "original_source_url": null,
     "path": "inputs/noe.tbl",
     "producer": "NMRView peak",
-    "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+    "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
     "removed_saveframes": [],
     "role": "restraints_or_prediction",
     "selector": "nm-res-xpl",
@@ -149,7 +149,7 @@
     "original_source_url": null,
     "path": "inputs/spectral_peak_list_1.txt",
     "producer": "NMRView peak",
-    "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+    "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
     "removed_saveframes": [],
     "role": "spectral_peak_list",
     "selector": "nm-pea-vie",

@@ -4,8 +4,6 @@ Derivative control from 6NOM/30561. See the [source case](../../../source-packet
 
 Original topol.top, all ITP includes and producer atom mapping are unavailable. Historical output rounded Å bounds. The generated map is a derivative.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [6nom-amber14.top](../../../source-packets/2026-11-19/gromacs-6nom/parents/sources/6nom-amber14.top)

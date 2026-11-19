@@ -4,8 +4,6 @@ Native producer from 1D3Z/5387. See the [source case](../../../source-packets/20
 
 The 76-residue sequence is consistent. The STAR lacks explicit reciprocal links and chain identifiers for the strict check. Reconcile historical atom-name findings before upload.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [provenance.json](../../../source-packets/2026-11-19/dynamo-1d3z/parents/sources/provenance.json)

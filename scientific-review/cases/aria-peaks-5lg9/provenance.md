@@ -4,8 +4,6 @@ Native extract from 5LG9/34022. See the [source case](../../../source-packets/20
 
 The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [extraction-provenance.json](../../../source-packets/2026-11-19/aria-peaks-5lg9/parents/sources/extraction-provenance.json)

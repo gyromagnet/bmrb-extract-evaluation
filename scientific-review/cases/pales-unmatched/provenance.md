@@ -4,8 +4,6 @@ Unmatched diagnostic from unmatched. See the [source case](../../../source-packe
 
 The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. Retrieved 1P7F corrects the experimental lead to GB3 in five media, but its archive is not native PALES and lacks a verified same-study shift/PALES bundle.
 
-[Measured correspondence](validation/correspondence.json)
-
 ## Reference files
 
 - [asyn_PALES.in](../../../source-packets/2026-11-19/pales-unmatched/diagnostics/asyn_PALES.in)

@@ -2,7 +2,7 @@
 
 **Pending.** Distinguish predictions from measurements. Verify which classes and ranges were applied in refinement before comparing angle intervals in degrees.
 
-Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
+Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
 
 ## Hosted results
