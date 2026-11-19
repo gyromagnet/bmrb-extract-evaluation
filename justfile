@@ -79,6 +79,9 @@ corpus-audit *args:
     uv run bmrb-corpus-audit {{args}}
 
 # Validate the official contract without generated packets or network access.
+archive-verify:
+    uv run python tools/verify_scientific_archive.py
+
 scope-check:
     uv run bmrb-corpus-audit --validate-contract
 
