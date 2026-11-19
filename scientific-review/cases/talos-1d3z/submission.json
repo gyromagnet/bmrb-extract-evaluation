@@ -1,0 +1,44 @@
+{
+  "status": "not_submitted",
+  "format": "TALOS",
+  "study": "1D3Z/5387",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/1D3Z.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "df110f0df71b8d4bbce49afe47609837c5a94775",
+      "historical_sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/1D3Z.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/1D3Z.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr5387_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "90548b8cc2e09644bd4a1d627bc70c04ddd96395",
+      "historical_sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/bmr5387_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/5387/nmr-star3",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/1d3z_pred.tab",
+      "selector": "nm-res-dyn",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "a9fd9f616d95e5600ce452e654d53f0e4ee4c195",
+      "historical_sha256": null,
+      "source_repository_path": "test_files/scraped/restraints/talos/1d3z_pred.tab",
+      "original_depositor_url": null,
+      "archive_member": "TALOS+ pred.tab generated from ../1d3z.talos (source input missing)"
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

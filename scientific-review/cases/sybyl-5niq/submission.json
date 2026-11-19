@@ -1,0 +1,44 @@
+{
+  "status": "not_submitted",
+  "format": "SYBYL",
+  "study": "5NIQ/34119",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/5NIQ.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "bb015136d6278f40756c859ec825e8386e20b4da",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/5niq-sybyl-exact-atom-subset/inputs/5NIQ.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/5NIQ.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/Peptide14_exact_atoms_subset.txt",
+      "selector": "nm-res-syb",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "cc6667d1b51849f6a8a07ecf43c89a45dc4f6784",
+      "historical_sha256": "c903dcaa075bafd23a775a0444fa113001da2c13a54ae7fe4d9c07b8133679b9",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/5niq-sybyl-exact-atom-subset/inputs/Peptide14_exact_atoms_subset.txt",
+      "original_depositor_url": null,
+      "archive_member": "311 of 455 numbered source lines; original in sybyl-5niq/parents/sources"
+    },
+    {
+      "path": "inputs/bmr34119_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "ca80952cac4c1cbe1204e1852acb9351a2156f9a",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/5niq-sybyl-exact-atom-subset/inputs/bmr34119_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/34119/nmr-star3",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

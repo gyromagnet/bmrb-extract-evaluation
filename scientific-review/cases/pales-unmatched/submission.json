@@ -1,0 +1,13 @@
+{
+  "status": "not_submitted",
+  "format": "PALES diagnostic",
+  "study": "unmatched",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

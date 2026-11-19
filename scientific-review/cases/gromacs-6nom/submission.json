@@ -1,0 +1,54 @@
+{
+  "status": "not_submitted",
+  "format": "GROMACS",
+  "study": "6NOM/30561",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/6NOM.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d",
+      "historical_sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-gromacs-atom-map/inputs/6NOM.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/6NOM.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/6nom-atom-map.top",
+      "selector": "nm-aux-gro",
+      "role": "gromacs_topology",
+      "git_blob_sha1": "cc8adf0f7f10af67a5ddba2971b6b5f854f2930d",
+      "historical_sha256": "098a2d3c2cc4203b5e61a8c9dcd85054383f2271e6549f419d7638965664392c",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-gromacs-atom-map/inputs/6nom-atom-map.top",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/6nom-study-distance-subset.itp",
+      "selector": "nm-res-gro",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "0c104df538be54b0462ed5c50204d3162d4b894e",
+      "historical_sha256": "2f40702a0b3b92744cc2567b3ff3b5a75fb0984251c2b084ada3a67ee7aaf99f",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-gromacs-atom-map/inputs/6nom-study-distance-subset.itp",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr30561_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "6a2d4e69f6bcff7fa4fb2b7fa50c2182aa95a2ab",
+      "historical_sha256": "b8e9d8399b73141ae4fa80bf249c060d5f0afdf01cf50c3f406af501bd2ce2e0",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-gromacs-atom-map/inputs/bmr30561_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/30561/nmr-star3",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

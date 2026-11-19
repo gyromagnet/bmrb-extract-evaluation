@@ -1,0 +1,44 @@
+{
+  "status": "not_submitted",
+  "format": "ARIA peak XML",
+  "study": "5LG9/34022",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/1_nnoesy_xpk.xml",
+      "selector": "nm-pea-ari",
+      "role": "spectral_peak_list",
+      "git_blob_sha1": "9c06f0dbf65fc76f463b4127b6eb1ffa5e038fcc",
+      "historical_sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/1_nnoesy_xpk.xml",
+      "original_depositor_url": null,
+      "archive_member": "5lg9.mr.gz / nnoesy_xpk.xml; decompressed offset [1922,730936), unchanged"
+    },
+    {
+      "path": "inputs/5LG9.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "a6def006eacf28a026bdf386794e66ac0d47a7e4",
+      "historical_sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/5LG9.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/5LG9.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr34022_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "0c4aa532d1ecee9d8abae395c6ba88a93bcda7f0",
+      "historical_sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/bmr34022_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/34022/nmr-star3",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

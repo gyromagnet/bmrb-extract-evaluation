@@ -1,0 +1,44 @@
+{
+  "status": "not_submitted",
+  "format": "CNS",
+  "study": "2L9R/17484",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/00_2l9r.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "5bb079b3ccfab5a69870b3a12f91ad897f4687f1",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/00_2l9r.cif",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/01_shift-view.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "20f368bafb43edefe04def25796536e01750e871",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/01_shift-view.str",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/02_hbonds.tbl",
+      "selector": "nm-res-cns",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "18063950af1fc20c8236c12272879646499d5afc",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/02_hbonds.tbl",
+      "original_depositor_url": null,
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

@@ -1,0 +1,34 @@
+{
+  "status": "not_submitted",
+  "format": "Unified NEF",
+  "study": "1PQX",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/1pqx.nef",
+      "selector": "nm-uni-nef",
+      "role": "unified_nef",
+      "git_blob_sha1": "d89374457abf3df5ef568209d9a4465b407b37cd",
+      "historical_sha256": "b6e22bfb1d0bb5d274c32baf83e9290d6be88df4d7e981fe44ebbf383157b16c",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.nef",
+      "original_depositor_url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/data_1_1/PDBStats_it3/1pqx/1pqx.nef",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/1pqx.pdb",
+      "selector": "co-pdb",
+      "role": "coordinates",
+      "git_blob_sha1": "8ed5081962dc177851311faf73c441ea30dda61d",
+      "historical_sha256": "85c76c5a87620e22d865bd9d255ebe47807b1d356af750229f1723cdb48b88c1",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.pdb",
+      "original_depositor_url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/data_1_1/PDBStats_it3/1pqx/source/1pqx.pdb",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

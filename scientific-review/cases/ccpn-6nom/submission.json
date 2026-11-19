@@ -1,0 +1,54 @@
+{
+  "status": "not_submitted",
+  "format": "CCPN peak",
+  "study": "6NOM/30561",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/6NOM.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d",
+      "historical_sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-native-ccpn/inputs/6NOM.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/6NOM.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/6nom-ccpn.txt",
+      "selector": "nm-pea-ccp",
+      "role": "spectral_peak_list",
+      "git_blob_sha1": "f1c01782b00c072a8f6c38672db29119e997753e",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-native-ccpn/inputs/6nom-ccpn.txt",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/6nom-unambig.tbl",
+      "selector": "nm-pea-ccp",
+      "role": "spectral_peak_list",
+      "git_blob_sha1": "2e1938fa6fc0b4af9e19d651e61e3a526a4b9575",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-native-ccpn/inputs/6nom-unambig.tbl",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr30561_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "6a2d4e69f6bcff7fa4fb2b7fa50c2182aa95a2ab",
+      "historical_sha256": "b8e9d8399b73141ae4fa80bf249c060d5f0afdf01cf50c3f406af501bd2ce2e0",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-native-ccpn/inputs/bmr30561_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/30561/nmr-star3",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

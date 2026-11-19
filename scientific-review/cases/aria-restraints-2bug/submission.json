@@ -1,0 +1,44 @@
+{
+  "status": "not_submitted",
+  "format": "ARIA restraint text",
+  "study": "2BUG/6696",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/2BUG.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "514fab934f614a60ef8b793f5d32a963ae286c31",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2bug-aria/inputs/2BUG.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/2BUG.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/2bug-aria-native.mr",
+      "selector": "nm-res-ari",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "30bd19b3dce6c5f678ca979db96bb69ab2595989",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2bug-aria/inputs/2bug-aria-native.mr",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr6696_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "6eb796ff0128815bb5166c90a66bcc2f25ecc23c",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2bug-aria/inputs/bmr6696_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/6696/nmr-star3",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

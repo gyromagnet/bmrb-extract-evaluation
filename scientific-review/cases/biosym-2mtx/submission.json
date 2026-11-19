@@ -1,0 +1,44 @@
+{
+  "status": "not_submitted",
+  "format": "BIOSYM",
+  "study": "2MTX/25190",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/2MTX.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "f7a5c7362fdbb239ee462bc193bf58533f04822a",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/2MTX.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/2MTX_biosym.mr",
+      "selector": "nm-res-bio",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "3bc33df863e9027a61bfacb585f1249c673e0a57",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX_biosym.mr",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr25190_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "87f9afa1cac8caef3eef8ba4010627bbde1d27d6",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/bmr25190_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/25190/nmr-star3",
+      "archive_member": null
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}

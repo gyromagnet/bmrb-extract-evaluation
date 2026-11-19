@@ -1,0 +1,54 @@
+{
+  "status": "not_submitted",
+  "format": "PONDEROSA peak",
+  "study": "7UV4/31016",
+  "targets": [
+    "https://bmrb-extract.pdbj.org/",
+    "https://extract.bmrb.io/"
+  ],
+  "upload_plan": [
+    {
+      "path": "inputs/7uv4.cif",
+      "selector": "co-cif",
+      "role": "coordinates",
+      "git_blob_sha1": "3a85a14b064ef6d56f4b77449a67396cae594c7c",
+      "historical_sha256": "179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-ponderosa/inputs/7uv4.cif",
+      "original_depositor_url": "https://files.rcsb.org/download/7UV4.cif",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/bmr31016_3.str",
+      "selector": "nm-shi",
+      "role": "assigned_chemical_shifts",
+      "git_blob_sha1": "a644983bc08f64e16296860c4b589352bbcbb867",
+      "historical_sha256": "6bd546c3fcecaf03c163e6fb617268507bc34cbdb1a08d143104fce278fd4982",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-ponderosa/inputs/bmr31016_3.str",
+      "original_depositor_url": "https://bmrb.io/rest/bmrb/31016/nmr-star3",
+      "archive_member": null
+    },
+    {
+      "path": "inputs/noe.tbl",
+      "selector": "nm-res-xpl",
+      "role": "restraints_or_prediction",
+      "git_blob_sha1": "cc495786e4991acaf0ed0f0680f6aa55d3da7431",
+      "historical_sha256": null,
+      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-ponderosa/inputs/noe.tbl",
+      "original_depositor_url": null,
+      "archive_member": null
+    },
+    {
+      "path": "inputs/spectral_peak_list_8.txt",
+      "selector": "nm-pea-pon",
+      "role": "spectral_peak_list",
+      "git_blob_sha1": "1a4074788e1e3e718871ec2df02d0d91e1722867",
+      "historical_sha256": "84e07b0f6ecf775418934381437f09b91ab8188572834ce566eb9685e0dcf64c",
+      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-ponderosa/inputs/spectral_peak_list_8.txt",
+      "original_depositor_url": null,
+      "archive_member": "BMRB31016 spectral_peak_list_8.Text_data"
+    }
+  ],
+  "executed_commands": [],
+  "verified_cli_command": null,
+  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+}
