@@ -8,8 +8,8 @@ Original wwPDB unified NMR-STAR example with sequence, 112 shifts, three distanc
 
 | Input | Selector | Role |
 | --- | --- | --- |
-| [`6R28.cif`](inputs/6R28.cif) | `co-cif` | coordinates |
-| [`6R28_nmr-data.str`](inputs/6R28_nmr-data.str) | `nm-uni-str` | unified_data |
+| [`6R28.cif`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/star-6r28/inputs/6R28.cif) | `co-cif` | coordinates |
+| [`6R28_nmr-data.str`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/star-6r28/inputs/6R28_nmr-data.str) | `nm-uni-str` | unified_data |
 
 ## Hosted results
 
@@ -18,4 +18,6 @@ Original wwPDB unified NMR-STAR example with sequence, 112 shifts, three distanc
 | PDBj | 8000319 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900023 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../../supporting-records/star-6r28/provenance.json) · [Captured service feedback](../../../supporting-records/star-6r28/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](records/provenance.json) · [Captured service feedback](records/feedback.json) · [Hosted artifacts](https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/star-6r28/outputs)
+
+[Evidence manifest](manifest.json) · [Scientific findings](findings.json) · [Captured attempt SHA-256 manifests](records/attempts/)
