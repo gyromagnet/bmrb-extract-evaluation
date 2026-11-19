@@ -1,0 +1,37 @@
+{"kind":"scope","case":"star-6r28","service":"bmrb","service_url":"https://extract.bmrb.io/","limitations":"Redacted HTTP metadata and status codes; full HTTP bodies and per-exchange timestamps not captured. Raw service responses linked; no local scientific validation."}
+{"kind":"submission","started_at":"2026-11-19T17:17:42.324520+00:00","instance":"bmrb_production","exit_code":1,"argv":["python","-m","bmrb_extract_evaluation.corpus_evidence","--target","onedep","--remote","--instances","bmrb_production","--timeout","600","--capture-http","--progress-json","--out","analysis/dossier-hosted-20261119/star-6r28/bmrb_production/run","--file","coordinates:co-cif=scientific-review/cases/star-6r28/inputs/6R28.cif","--file","nmr_star:nm-uni-str=scientific-review/cases/star-6r28/inputs/6R28_nmr-data.str"],"environment":{"BMRB_EXTRACT_ALLOW_REMOTE":"1"},"upload_plan":[{"path":"inputs/6R28.cif","role":"coordinates","selector":"co-cif","sha256":"982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee"},{"path":"inputs/6R28_nmr-data.str","role":"unified_data","selector":"nm-uni-str","sha256":"43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795"}],"target":"onedep"}
+{"kind":"request","sequence":1,"method":"POST","path":"/api/new_consent","payload":{},"query":{}}
+{"kind":"response","sequence":2,"method":"POST","path":"/api/new_consent","status":200}
+{"kind":"request","sequence":3,"method":"GET","path":"/api/session","payload":{},"query":{}}
+{"kind":"response","sequence":4,"method":"GET","path":"/api/session","status":200}
+{"kind":"request","sequence":5,"method":"PATCH","path":"/api/session","payload":{"related_bmrb_id":null,"target_depsys":"onedep"},"query":{}}
+{"kind":"response","sequence":6,"method":"PATCH","path":"/api/session","status":200}
+{"kind":"request","sequence":7,"method":"POST","path":"/api/upload","payload":{"file_type":"co-cif","uploads":[{"field":"file","name":"6R28.cif","sha256":"982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee","size":854725}]},"query":{}}
+{"kind":"response","sequence":8,"method":"POST","path":"/api/upload","status":201}
+{"kind":"request","sequence":9,"method":"POST","path":"/api/upload","payload":{"file_type":"nm-uni-str","uploads":[{"field":"file","name":"6R28_nmr-data.str","sha256":"43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795","size":109044}]},"query":{}}
+{"kind":"response","sequence":10,"method":"POST","path":"/api/upload","status":201}
+{"kind":"request","sequence":11,"method":"POST","path":"/api/process","payload":{},"query":{}}
+{"kind":"response","sequence":12,"method":"POST","path":"/api/process","status":202}
+{"kind":"request","sequence":13,"method":"GET","path":"/api/progress","payload":{},"query":{}}
+{"kind":"response","sequence":14,"method":"GET","path":"/api/progress","status":200}
+{"kind":"request","sequence":15,"method":"GET","path":"/api/progress","payload":{},"query":{}}
+{"kind":"response","sequence":16,"method":"GET","path":"/api/progress","status":200}
+{"kind":"request","sequence":17,"method":"GET","path":"/api/progress","payload":{},"query":{}}
+{"kind":"response","sequence":18,"method":"GET","path":"/api/progress","status":200}
+{"kind":"request","sequence":19,"method":"GET","path":"/api/output_statistics","payload":{},"query":{}}
+{"kind":"response","sequence":20,"method":"GET","path":"/api/output_statistics","status":200}
+{"kind":"request","sequence":21,"method":"GET","path":"/api/nmr_preview","payload":{},"query":{}}
+{"kind":"response","sequence":22,"method":"GET","path":"/api/nmr_preview","status":200}
+{"kind":"request","sequence":23,"method":"GET","path":"/api/output_files","payload":{},"query":{}}
+{"kind":"response","sequence":24,"method":"GET","path":"/api/output_files","status":200}
+{"kind":"request","sequence":25,"method":"GET","path":"/api/session","payload":{},"query":{}}
+{"kind":"response","sequence":26,"method":"GET","path":"/api/session","status":200}
+{"kind":"service_result","conversion_id":"8900023","execution":"conversion_failed","retrieval":"unavailable","timestamp":"2026-11-19T17:20:08.314127+00:00","software_version":{"data":{"resource":{"ccd_co":"2026-11-14","ccd_nmr":"2026-11-14","cs_stat":"2026-11-18","pdbx_dict":"5.419"},"software":{"maxit":"11.400","utils_nmr":"5.4.7"}},"endpoint":"https://extract.bmrb.io/api/versions","observed_at":"2026-11-19T17:17:42.621728+00:00","status":"reported"},"conversion_messages":[],"errors":[],"omitted_records":[],"warnings":[],"full_feedback":"../../supporting-records/star-6r28/feedback.json","other_attempts":[]}
+{"kind":"server_log","path":"outputs/bmrb/C_8900023/diagnostics/log-convert_model.json","text":"NdbToken::Read: Can't find /opt/maxit/data/binary/ndb_tokens.odb\nSpaceGroup::Read: Can't find /opt/maxit/data/binary/space_group.odb\nCategoryMapping::Read: Can't find /opt/maxit/data/binary/ndb_cif.odb\n++ERROR - Read chemical component dictionary failed.\n"}
+{"kind":"raw_service_response","path":"outputs/bmrb/C_8900023/diagnostics/coordinate_validation.json"}
+{"kind":"raw_service_response","path":"outputs/bmrb/C_8900023/diagnostics/http-redacted.jsonl"}
+{"kind":"raw_service_response","path":"outputs/bmrb/C_8900023/diagnostics/log-convert_model.json"}
+{"kind":"raw_service_response","path":"outputs/bmrb/C_8900023/diagnostics/nmr_validation.json"}
+{"kind":"raw_service_response","path":"outputs/bmrb/C_8900023/diagnostics/observation.json"}
+{"kind":"raw_service_response","path":"outputs/bmrb/C_8900023/diagnostics/output_files.json"}
+{"kind":"attempt_manifest","path":"outputs/bmrb/C_8900023/manifest.json"}

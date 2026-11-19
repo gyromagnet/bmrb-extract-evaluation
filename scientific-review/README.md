@@ -1,33 +1,37 @@
 # BMRB-Extract scientific review
 
-| File                     | What it contains                                                                                                                                                                               |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ACQUISITION.md`         | A narrative record of where inputs came from, which original archives were recovered, and what source or matching gaps remain. It mixes provenance with local findings and proposed follow-up. |
-| `coverage-matrix.csv`    | A map from formats and scientific features to cases, with coverage status, selector codes, and known gaps.                                                                                     |
-| `hosted-results.csv`     | A bookkeeping ledger with one row per case and columns for each service’s conversion ID, execution status, retrieval status, and comparison disposition.                                       |
-| `README.md`              | The dossier landing page. It summarizes the campaign and links to the major sections.                                                                                                          |
-| `review-index.csv`       | A case inventory with study, format, staged file count, evidence class, readiness, and limitations. It describes the packets, while `hosted-results.csv` records what happened when they ran.  |
-| `service-selectors.json` | A locally assembled catalog of upload selector codes and labels observed in the deployed web interfaces. Individual case upload mappings live in `submission.json`.                            |
-| `SERVICES.md`            | Browser and CLI instructions for submitting and retrieving results, plus a record of the frontend builds and software versions observed during the audit.                                      |
+This dossier presents **26 source-file bundles** and captured results from the PDBj and BMRB production BMRB-Extract services. The case directories contain the submitted source files, the hosted outputs, and a conversion log for each service. **No local scientific validation results or inferred scientific equivalence verdicts are included.**
 
-## Case folders
+## Review workflow
 
-Paths in this table are relative to `cases/<case-id>/`. Each service attempt has its own directory under `outputs/pdbj/` or `outputs/bmrb/`.
+1. Choose a case from the [case index](review-index.csv), with format scope in the [coverage matrix](coverage-matrix.csv).
+2. Read its `README.md` for the source study, format, provenance, input mapping, limitations, and scientific review questions.
+3. Examine the exact files under `inputs/` and the hosted files under `outputs/pdbj/` and `outputs/bmrb/`.
+4. Use `pdbj-conversion.jsonl` and `bmrb-conversion.jsonl` to inspect executed submission commands, ordered HTTP metadata, service-reported statuses, warnings, errors, and links to raw diagnostic responses.
 
-| File or path | What it contains |
-| --- | --- |
-| `README.md` | Study, format, test purpose, source limitations, and links to case records. |
-| `inputs/*` | The exact coordinate, shift, restraint, peak, topology, or unified files staged for upload. |
-| `provenance.md`, `provenance.json` | Source accessions, archive and extraction details, transformations, and file hashes. |
-| `submission.md`, `submission.json` | File-to-selector mapping and test scope. The JSON also records the executed commands. |
-| `feedback.md`, `feedback.json` | Locally assembled summaries of conversion IDs, service outcomes, warnings, errors, and artifact retrieval. |
-| `expected-science.md`, `validation/expected-invariants.json` | Scientific properties the conversion is expected to preserve. |
-| `review.md` | Case-specific review questions and links to the recorded outcomes. |
-| `validation/input-inventory.json` | Machine-readable inventory of staged files, roles, source paths, and hashes. |
-| `validation/hosted-comparison.json` | Locally generated comparison of hosted outcomes and, where available, selected scientific properties of the outputs. |
-| `outputs/README.md`, `outputs/<service>/README.md` | Indexes of the captured results and responses. |
-| `outputs/<service>/<attempt>/manifest.json` | Local capture ledger with artifact names, sizes, hashes, and retrieval status. |
-| `outputs/<service>/<attempt>/download/*` | Server-provided ZIP and its extracted coordinate, NMR data, and report files, where available. |
-| `outputs/<service>/<attempt>/diagnostics/coordinate_validation.json`, `nmr_validation.json`, `output_files.json`, `progress.json` | Direct service responses for validation, output availability, and processing progress. |
-| `outputs/<service>/<attempt>/diagnostics/log-*.json`, `C_*_model.cif` | Direct service responses containing task logs and coordinate previews, where available. |
-| `outputs/<service>/<attempt>/diagnostics/http-redacted.jsonl`, `observation.json`, `recovered-observation.json` | Local bookkeeping for HTTP activity, server-reported outcomes, and recovered attempt state. |
+The [hosted-results ledger](hosted-results.csv) records conversion and retrieval outcomes. **Conversion completed** means the service reported completion, not that scientific information was preserved. **Downloaded** means hosted files were captured. **Partially downloaded** means the capture is incomplete.
+
+## Case layout
+
+```text
+cases/<case-id>/
+├── README.md
+├── inputs/
+├── outputs/
+│   ├── pdbj/
+│   └── bmrb/
+├── pdbj-conversion.jsonl
+└── bmrb-conversion.jsonl
+```
+
+Each JSONL line is an independently parseable record. HTTP entries contain **redacted request metadata and response status codes**, not full HTTP bodies or per-request timestamps. Available server response bodies are retained under `outputs/<service>/<attempt>/diagnostics/`; downloaded ZIPs and extracted hosted artifacts are retained under `download/`. Each attempt's `manifest.json` identifies the captured artifacts and hashes. Missing HTTP data and missing outputs have not been reconstructed.
+
+Full machine-readable file provenance, original submission records, and detailed captured service feedback are retained separately in [supporting-records/](supporting-records/). Original source acquisitions are retained in [source-packets](../source-packets/2026-11-19/), with [acquisition notes](ACQUISITION.md).
+
+## Observed service outcomes
+
+- **PDBj:** All 26 attempts were reported as completed; 25 have downloaded output bundles. The ARIA 5LG9 attempt has only partially captured outputs, so it must not be counted as fully retrieved.
+- **BMRB production:** All 26 attempts failed. The captured model-conversion logs report `++ERROR - Read chemical component dictionary failed.` with missing dictionary paths. These are observed hosted-service errors; they do not establish defects in the submitted scientific data.
+- The corpus includes derivative controls, intentionally unmatched diagnostics, and incomplete same-study companions. Consult the case README and [review index](review-index.csv) before treating any case as a scientifically qualified positive control.
+
+No hosted submissions or local scientific tests were performed while restructuring this dossier.

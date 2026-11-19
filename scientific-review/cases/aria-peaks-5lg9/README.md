@@ -8,4 +8,26 @@ The XML extraction and original archive are verified, and 1,925 shift atoms map 
 
 Trace parsed peaks to XML peak IDs and verify assignment alternatives, undefined values and errors.
 
-[Provenance](provenance.md) · [Upload plan](submission.md) · [Feedback](feedback.md) · [Outputs](outputs/README.md) · [Scientific invariants](expected-science.md) · [Review](review.md)
+## Submitted inputs
+
+| Input | Selector | Role |
+| --- | --- | --- |
+| [`5LG9.cif`](inputs/5LG9.cif) | `co-cif` | coordinates |
+| [`bmr34022_3.str`](inputs/bmr34022_3.str) | `nm-shi` | assigned_chemical_shifts |
+| [`1_nnoesy_xpk.xml`](inputs/1_nnoesy_xpk.xml) | `nm-pea-ari` | spectral_peak_list |
+
+## Source provenance
+
+[File origins, archive members, transformations and SHA-256 hashes](../../supporting-records/aria-peaks-5lg9/provenance.json). The [source corpus](../../../source-packets/2026-11-19/) retains original acquisition evidence.
+
+## Hosted conversion results
+
+| Service | Conversion ID | Execution | Output capture | Record |
+| --- | --- | --- | --- | --- |
+| PDBj | 8000337 | conversion_completed | partially_downloaded | [log](pdbj-conversion.jsonl) |
+| BMRB | 8900034 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
+
+**BMRB server error:** `++ERROR - Read chemical component dictionary failed.` ([original log](outputs/bmrb/C_8900034/diagnostics/log-convert_model.json)).
+[Captured outputs](outputs/) · [Full server feedback and warnings](../../supporting-records/aria-peaks-5lg9/feedback.json).
+
+Conversion completion is not a scientific equivalence verdict. No local validation results are included.

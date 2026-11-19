@@ -7,7 +7,7 @@ gromacs-6nom,8000323,completed,downloaded,8900031,failed,unavailable
 rosetta-6nom,8000325,completed,downloaded,8900033,failed,unavailable
 aria-restraints-2bug,8000329,completed,downloaded,8900030,failed,unavailable
 aria-restraint-xml-2n7h,8000332,completed,downloaded,8900032,failed,unavailable
-aria-peaks-5lg9,8000337,completed,downloaded,8900034,failed,unavailable
+aria-peaks-5lg9,8000337,completed,partially_downloaded,8900034,failed,unavailable
 biosym-2mtx,8000330,completed,downloaded,8900037,failed,unavailable
 cyana-noa-6bjf,8000331,completed,downloaded,8900038,failed,unavailable
 dynamo-1d3z,8000333,completed,downloaded,8900039,failed,unavailable

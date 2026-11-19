@@ -1,0 +1,31 @@
+{"kind":"scope","case":"sparky-save-6svc","service":"pdbj","service_url":"https://bmrb-extract.pdbj.org/","limitations":"Redacted HTTP metadata and status codes; full HTTP bodies and per-exchange timestamps not captured. Raw service responses linked; no local scientific validation."}
+{"kind":"submission","started_at":"2026-11-19T17:22:54.733674+00:00","instance":"pdbj_hosted","exit_code":1,"argv":["python","-m","bmrb_extract_evaluation.corpus_evidence","--target","onedep","--remote","--instances","pdbj_hosted","--timeout","600","--capture-http","--progress-json","--out","analysis/dossier-hosted-20261119/sparky-save-6svc/pdbj_hosted/run","--file","coordinates:co-cif=scientific-review/cases/sparky-save-6svc/inputs/6SVC.cif","--file","chemical_shifts:nm-shi=scientific-review/cases/sparky-save-6svc/inputs/bmr34432_3.str","--file","restraints:nm-res-cya=scientific-review/cases/sparky-save-6svc/inputs/4_bundleShort.upl","--file","peaks:nm-pea-sps=scientific-review/cases/sparky-save-6svc/inputs/6svc-C13NOESY-position-only.save"],"environment":{"BMRB_EXTRACT_ALLOW_REMOTE":"1"},"upload_plan":[{"path":"inputs/6SVC.cif","role":"coordinates","selector":"co-cif","sha256":"3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb"},{"path":"inputs/bmr34432_3.str","role":"assigned_chemical_shifts","selector":"nm-shi","sha256":"288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791"},{"path":"inputs/4_bundleShort.upl","role":"restraints_or_prediction","selector":"nm-res-cya","sha256":"5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c"},{"path":"inputs/6svc-C13NOESY-position-only.save","role":"spectral_peak_list","selector":"nm-pea-sps","sha256":"88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099"}],"target":"onedep"}
+{"kind":"request","sequence":1,"method":"POST","path":"/api/new_consent","payload":{},"query":{}}
+{"kind":"response","sequence":2,"method":"POST","path":"/api/new_consent","status":200}
+{"kind":"request","sequence":3,"method":"GET","path":"/api/session","payload":{},"query":{}}
+{"kind":"response","sequence":4,"method":"GET","path":"/api/session","status":200}
+{"kind":"request","sequence":5,"method":"PATCH","path":"/api/session","payload":{"related_bmrb_id":null,"target_depsys":"onedep"},"query":{}}
+{"kind":"response","sequence":6,"method":"PATCH","path":"/api/session","status":200}
+{"kind":"request","sequence":7,"method":"POST","path":"/api/upload","payload":{"file_type":"co-cif","uploads":[{"field":"file","name":"6SVC.cif","sha256":"3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb","size":2040680}]},"query":{}}
+{"kind":"response","sequence":8,"method":"POST","path":"/api/upload","status":201}
+{"kind":"request","sequence":9,"method":"POST","path":"/api/upload","payload":{"file_type":"nm-shi","uploads":[{"field":"file","name":"bmr34432_3.str","sha256":"288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791","size":86280}]},"query":{}}
+{"kind":"response","sequence":10,"method":"POST","path":"/api/upload","status":201}
+{"kind":"request","sequence":11,"method":"POST","path":"/api/upload","payload":{"file_type":"nm-res-cya","uploads":[{"field":"file","name":"4_bundleShort.upl","sha256":"5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c","size":69460}]},"query":{}}
+{"kind":"response","sequence":12,"method":"POST","path":"/api/upload","status":201}
+{"kind":"request","sequence":13,"method":"POST","path":"/api/upload","payload":{"file_type":"nm-pea-sps","uploads":[{"field":"file","name":"6svc-C13NOESY-position-only.save","sha256":"88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099","size":57086}]},"query":{}}
+{"kind":"response","sequence":14,"method":"POST","path":"/api/upload","status":201}
+{"kind":"request","sequence":15,"method":"POST","path":"/api/process","payload":{},"query":{}}
+{"kind":"response","sequence":16,"method":"POST","path":"/api/process","status":202}
+{"kind":"request","sequence":17,"method":"GET","path":"/api/progress","payload":{},"query":{}}
+{"kind":"service_result","conversion_id":"8000328","execution":"conversion_completed","retrieval":"downloaded","timestamp":"2026-11-19T17:29:08.555509+00:00","software_version":{"data":{"resource":{"ccd_co":"2026-11-14","ccd_nmr":"2026-11-14","cs_stat":"2026-11-18","pdbx_dict":"5.419"},"software":{"maxit":"11.400","utils_nmr":"5.4.7"}},"endpoint":"https://bmrb-extract.pdbj.org/api/versions","observed_at":"2026-11-19T17:22:55.942823+00:00","status":"reported"},"conversion_messages":["Found total 9 warnings in NMR data<br /><ul><li>Total of 5 Unusual chemical shift found.</li><li>Total of 4 Unusual/rare data found.</li></ul>"],"errors":[],"omitted_records":[],"warnings":[{"title":"Unusual chemical shift","type":"unusual_chemical_shift","count":5,"level":1},{"title":"Unusual/rare data","type":"unusual/rare_data","count":4,"level":1}],"full_feedback":"../../supporting-records/sparky-save-6svc/feedback.json","other_attempts":[]}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/C_8000328_model.cif"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/coordinate_validation.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/http-redacted.jsonl"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/log-convert_model.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/log-convert_nmr_data.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/nmr_validation.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/observation.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/output_files.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/progress.json"}
+{"kind":"raw_service_response","path":"outputs/pdbj/C_8000328/diagnostics/recovered-observation.json"}
+{"kind":"attempt_manifest","path":"outputs/pdbj/C_8000328/manifest.json"}
