@@ -1,64 +1,30 @@
-# P0 scientific-review Playwright runner — diagnostic revision
+# BMRB Extract evaluation
 
-Replaces `run.py` and `review.py` from the earlier package. The packet suite
-is unchanged. Each case uses an isolated browser context.
+This repository records reproducible evaluations of BMRB Extract conversion behavior, including scientific input/output preservation, converter diagnostics, and comparisons of local and hosted services. A reported successful conversion is not evidence of scientific correctness.
 
-## Install
+## Repository map
 
-```sh
-unzip -o ~/Downloads/p0_runner_diagnostics.zip -d .
-uv run --with playwright python -m playwright install chromium
-uv run python -m unittest -v test_run.py
-```
+| Location | Purpose |
+| --- | --- |
+| [scientific-review/](scientific-review/README.md) | Current 26-case hosted-service review corpus: submitted inputs, captured outputs, conversion records, and provenance |
+| [issues/](issues/README.md) | Classified observations, suspected defects, historical fixes, and offline evidence replays |
+| [test_files/](test_files/README.md) | Independently collected and synthetic qualification fixtures |
+| [review-packets/](review-packets/README.md) | Historical manually curated review packets and distinct execution evidence |
+| [source-packets/](source-packets/) | Historical source acquisition bundles and inventories |
+| [supporting-records/](supporting-records/) | Historical acquisition and service feedback records |
+| [src/bmrb_extract_evaluation/](src/bmrb_extract_evaluation/) | Evaluation, corpus construction, and qualification implementation |
+| [tests/](tests/) | Automated tests |
+| [docs/](docs/) | Methodology, findings, and historical qualification reports |
+| [p0_suite/](p0_suite/) | Historical P0 submission and browser-runner materials |
 
-## Execute
+The current review corpus is authoritative for its **captured hosted submissions**. Historical corpora remain retained because they may contain distinct attempts, diagnostics, source material, and scientific findings. Their presence does not imply that every historical candidate is a qualified positive deposition.
 
-**Visible browser is the default** (use `--headless` to omit the window):
+## Project records
 
-```sh
-uv run --with playwright python run.py \
-  --packets analysis/p0-packets-v7 \
-  --output analysis/p0-review-diagnostics \
-  --site bmrb-dev --cases A01 A02 --submit
+[DESIGN.md](DESIGN.md) describes scope and ownership; [PLAN.md](PLAN.md) describes development strategy; [STATUS.md](STATUS.md) records current state; [TODO.md](TODO.md) contains immediate tasks. [POLICY.md](POLICY.md) defines documentation responsibilities, and [AGENTS.md](AGENTS.md) describes local development checks. [ISSUES.md](ISSUES.md) points to the issue catalog.
 
-uv run --with playwright python run.py \
-  --packets analysis/p0-packets-v7 \
-  --output analysis/p0-review-headless \
-  --site bmrb-dev --cases A01 A02 --submit --headless
-```
+## Tooling and boundaries
 
-Do not use `--allow-blocked` for scientific acceptance runs unless the case's
-unresolved compatibility is explicitly part of the experiment.
+The Python package and its dependencies are declared in [pyproject.toml](pyproject.toml); available local recipes are in [justfile](justfile). The evaluation package includes local conversion and independent qualification tools as well as hosted-service evidence handling. Historical runners and generated artifacts are not the canonical scientific review dossier.
 
-## What changed
-
-* `/info` is treated as the instructions/consent page. The runner checks
-  consent, proceeds to upload, then attempts deposition target selection.
-  It verifies the actual server session target before uploading and fails
-  closed if the target cannot be established.
-* Formats are verified by **persisted `/api/upload_files` `file_type`**, matched
-  by filename, not a dropdown's displayed text or list position.
-* Every case captures Playwright `trace.zip`, `network.har`, structured
-  `actions.jsonl`, API responses, console/page errors, request failures,
-  and step screenshots/DOM/control snapshots. On failure, `failure.*`
-  artifacts are captured. Server status changes and downloads are retained.
-* Headed is default; `--headless` is optional; `--headed` explicitly requests
-  headed. The flags are mutually exclusive.
-
-The script does **not** assert scientific validity from processing success.
-It has been syntax and unit tested, not run against the remote service.
-
-**Security:** HAR files, raw API responses, traces and HTML may include live
-session tokens, private URLs, or data. Treat ZIPs as sensitive, do not commit
-or publish them, and redact tokens before wider sharing.
-
-## Sidebar navigation fix (Nov 3)
-The instructions page displays a consent checkbox but **no** "Proceed to file upload"
-button. Once checked, the runner clicks the **Upload files** item in the left
-navigation sidebar. It searches exact-text controls in the left 320 pixels,
-checks for the file input after navigation, and records `upload_navigation_candidates`
-actions. If the sidebar remains blocked, it saves
-`consent_navigation_stalled.{json,html,png}` and the complete Playwright trace.
-
-Headed Chromium remains the default; `--headless` is optional. Avoid replacing
-`run.py` with an older version when testing this patch.
+Hosted submissions require explicit authorization. Conversion outputs, warnings, and service status must be interpreted separately from scientific validity. Credentials, private session records, and unredacted network traces are not part of the public evidence corpus.
