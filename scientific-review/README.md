@@ -39,3 +39,9 @@ The service-specific JSONL files contain executed submission commands, ordered r
 A reported **completed conversion** denotes service-reported execution status, not preservation of scientific information. **Downloaded** denotes captured hosted files; **partially downloaded** denotes incomplete capture. The BMRB production failures are observed service errors and do not, by themselves, establish defects in the submitted scientific data.
 
 The collection includes native source extracts, derivative controls, intentionally unmatched diagnostics, and cases with incomplete same-study companions. These distinctions are documented in the case descriptions and index. No local scientific tests or new hosted submissions were performed during the dossier restructuring.
+
+## Relationship to retained historical corpora
+
+The case directories are authoritative for the **submitted bytes and captured hosted attempts** in this 26-case review, not for every earlier acquisition or trial. The historical `source-packets/2026-11-19/` acquisition dossier retains candidate sources, parents, diagnostic leads, source URLs, hash provenance, and explicit negative findings. The earlier `review-packets/pdbj-2026-11-05/` collection retains additional cases, attempts, blocked controls, and distinct output evidence. The root `supporting-records/` directory retains per-case provenance, submission and feedback JSON, which are not byte-identical with the review's conversion logs.
+
+The machine-readable [cross-corpus blob inventory](../docs/corpus-identity-inventory.csv) identifies identical Git blobs. It is **not** a claim of semantic or attempt-level equivalence. Do not delete source acquisition, historical review, or supporting records on the basis of matching bytes alone. In particular, retain their unique files until their scientific provenance and consumers have been reconciled.
