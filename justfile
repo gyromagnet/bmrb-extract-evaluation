@@ -22,6 +22,10 @@ check:
     just test
     just architecture
     just scope-check
+    just corpus-link-check
+
+corpus-link-check:
+    uv run python -m bmrb_extract_evaluation.corpus_storage --root .
 
 typecheck:
     uv run ty check src tests
