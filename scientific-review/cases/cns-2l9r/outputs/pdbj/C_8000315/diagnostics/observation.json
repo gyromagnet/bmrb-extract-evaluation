@@ -1,0 +1,3565 @@
+{
+  "artifacts": {
+    "reason": "ApprovalRequired",
+    "status": "unavailable"
+  },
+  "collection_status": "observed",
+  "conversion_id": 8000315,
+  "conversion_status": "completed",
+  "diagnostics": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Warning",
+      "report_summary": "Found total 3 warnings in NMR data<br /><ul><li>Total of 1 Missing content found.</li><li>Total of 2 Unusual chemical shift found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-11-14",
+        "ccd_nmr": "2026-11-14",
+        "cs_stat": "2026-11-18",
+        "pdbx_dict": "5.419"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.7"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-19T17:17:05.398188+00:00",
+    "status": "reported"
+  },
+  "execution_status": "completed",
+  "input_bundle": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "00_2l9r.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "4e13d378fe02448f751009b9e9ea1a4193c872e50169f7b2b3ac6e0597e43c02",
+        "size": 2138902
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "01_shift-view.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "e613b0b90b8408738eb2309c8f10f5af4dfb44d0abc283d63c52f4bf1c13012f",
+        "size": 131329
+      },
+      {
+        "file_type": "nm-res-cns",
+        "name": "02_hbonds.tbl",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "3b742481f2e4b0ce4269856c15632c5c81b60d29701f389eef435067f4674fd2",
+        "size": 3420
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "nmr_preview": {
+    "alignments": [
+      {
+        "category": "Model sequence vs NMR sequence",
+        "rows": [
+          {
+            "chain": "Auth_asym_ID: A (model) \u2194 Entity_assembly_ID: 1 (NMR_DATA)",
+            "conflict": 0,
+            "coverage": 100.0,
+            "length": 69,
+            "matched": 69,
+            "mid": "|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||",
+            "ref": "MGHHHHHHSHMSHTQVIELERKFSHQKYLSAPERAHLAKNLKLTETQVKIWFQNRRYKTKRKQLSSELG",
+            "ref_gauge": "--------10--------20--------30--------40--------50--------60---------",
+            "test": "MGHHHHHHSHMSHTQVIELERKFSHQKYLSAPERAHLAKNLKLTETQVKIWFQNRRYKTKRKQLSSELG",
+            "test_gauge": "",
+            "unmapped": 0
+          }
+        ]
+      }
+    ],
+    "assembly": {
+      "cyclic_polymer": false,
+      "diamagnetic": true,
+      "disulfide_bond": false,
+      "disulfide_bonds": [],
+      "non_standard_residues": [],
+      "other_bond": false,
+      "other_bonds": []
+    },
+    "available": true,
+    "bookkeeping": {
+      "CNS_distance_restraints_1": [
+        {
+          "label": "Number of parsed distance restraints",
+          "value": 38
+        },
+        {
+          "label": "Number of distance restraints mapped to model",
+          "value": 38
+        },
+        {
+          "label": "Number of distance restraints mapped with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of unparsed distance restraints with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of parsed distance restraints with warnings",
+          "value": 0
+        }
+      ],
+      "assigned_chem_shift_list_1": [
+        {
+          "label": "Number of parsed shifts",
+          "value": 806
+        },
+        {
+          "label": "Number of shifts mapped to model",
+          "value": 806
+        },
+        {
+          "label": "Number of shifts mapped with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of unparsed shifts with errors",
+          "value": 0
+        },
+        {
+          "label": "Number of parsed shifts with warnings",
+          "value": 0
+        },
+        {
+          "label": "Number of shifts mapped with warnings",
+          "value": 0
+        },
+        {
+          "label": "Number of chemical shift outliers",
+          "value": 4
+        }
+      ]
+    },
+    "chem_shift_saveframes": [
+      {
+        "assignments": [
+          {
+            "count": 456,
+            "label": "\u00b9H"
+          },
+          {
+            "count": 285,
+            "label": "\u00b9\u00b3C"
+          },
+          {
+            "count": 65,
+            "label": "\u00b9\u2075N"
+          }
+        ],
+        "atom_name_mapping": [],
+        "completeness": [
+          {
+            "categories": [
+              {
+                "groups": [
+                  {
+                    "assigned": 398,
+                    "group": "\u00b9H",
+                    "pct": 86.5,
+                    "target": 460
+                  },
+                  {
+                    "assigned": 285,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 85.6,
+                    "target": 333
+                  },
+                  {
+                    "assigned": 65,
+                    "group": "\u00b9\u2075N",
+                    "pct": 85.5,
+                    "target": 76
+                  }
+                ],
+                "label": "All atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 118,
+                    "group": "\u00b9H",
+                    "pct": 84.9,
+                    "target": 139
+                  },
+                  {
+                    "assigned": 117,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 84.8,
+                    "target": 138
+                  },
+                  {
+                    "assigned": 57,
+                    "group": "\u00b9\u2075N",
+                    "pct": 83.8,
+                    "target": 68
+                  }
+                ],
+                "label": "Backbone atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 280,
+                    "group": "\u00b9H",
+                    "pct": 87.2,
+                    "target": 321
+                  },
+                  {
+                    "assigned": 168,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 86.2,
+                    "target": 195
+                  },
+                  {
+                    "assigned": 8,
+                    "group": "\u00b9\u2075N",
+                    "pct": 100.0,
+                    "target": 8
+                  }
+                ],
+                "label": "Side chain atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 29,
+                    "group": "\u00b9H",
+                    "pct": 93.5,
+                    "target": 31
+                  },
+                  {
+                    "assigned": 29,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 93.5,
+                    "target": 31
+                  }
+                ],
+                "label": "Methyl group atoms"
+              },
+              {
+                "groups": [
+                  {
+                    "assigned": 28,
+                    "group": "\u00b9H",
+                    "pct": 63.6,
+                    "target": 44
+                  },
+                  {
+                    "assigned": 27,
+                    "group": "\u00b9\u00b3C",
+                    "pct": 62.8,
+                    "target": 43
+                  },
+                  {
+                    "assigned": 1,
+                    "group": "\u00b9\u2075N",
+                    "pct": 100.0,
+                    "target": 1
+                  }
+                ],
+                "label": "Aromatic group atoms"
+              }
+            ],
+            "chain": "1",
+            "coverage_pct": 87.0,
+            "excluded_atom_id": [],
+            "excluded_comp_id": []
+          }
+        ],
+        "error_descriptions": [],
+        "histogram": [
+          {
+            "annotations": [],
+            "categories": [
+              "(-7.5, -8.0]",
+              "(-7.0, -7.5]",
+              "(-6.5, -7.0]",
+              "(-6.0, -6.5]",
+              "(-5.5, -6.0]",
+              "(-5.0, -5.5]",
+              "(-4.5, -5.0]",
+              "(-4.0, -4.5]",
+              "(-3.5, -4.0]",
+              "(-3.0, -3.5]",
+              "(-2.5, -3.0]",
+              "(-2.0, -2.5]",
+              "(-1.5, -2.0]",
+              "(-1.0, -1.5]",
+              "(-0.5, -1.0]",
+              "(0.0, -0.5]",
+              "(0.5, 0.0]",
+              "(1.0, 0.5]",
+              "(1.5, 1.0]",
+              "(2.0, 1.5]",
+              "(2.5, 2.0]",
+              "(3.0, 2.5]",
+              "(3.5, 3.0]"
+            ],
+            "label": "assigned_chem_shift_list_1",
+            "series": [
+              {
+                "data": [
+                  1,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  2,
+                  3,
+                  2,
+                  2,
+                  4,
+                  9,
+                  17,
+                  46,
+                  84,
+                  158,
+                  90,
+                  19,
+                  10,
+                  6,
+                  0,
+                  0
+                ],
+                "name": "\u00b9H"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  7,
+                  29,
+                  88,
+                  63,
+                  35,
+                  30,
+                  21,
+                  4,
+                  1,
+                  1
+                ],
+                "name": "\u00b9\u00b3C"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  4,
+                  13,
+                  18,
+                  21,
+                  6,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "\u00b9\u2075N"
+              }
+            ]
+          }
+        ],
+        "predictions": {
+          "cys_redox": [],
+          "his_tautomer": [
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:3:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:4:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:5:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:6:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:7:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "unknown",
+              "residue": "1:8:HIS",
+              "shifts": ""
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "biprotonated 72.1%, tau-tautomer 26.9%, pi-tautomer 1.0%",
+              "residue": "1:10:HIS",
+              "shifts": "CD2 119.58"
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "biprotonated 70.7%, tau-tautomer 28.4%, pi-tautomer 0.9%",
+              "residue": "1:13:HIS",
+              "shifts": "CD2 119.52"
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "biprotonated 86.5%, tau-tautomer 9.2%, pi-tautomer 4.3%",
+              "residue": "1:25:HIS",
+              "shifts": "CD2 120.87"
+            },
+            {
+              "consistent": null,
+              "observed": "unknown",
+              "predicted": "biprotonated 75.4%, tau-tautomer 23.4%, pi-tautomer 1.2%",
+              "residue": "1:36:HIS",
+              "shifts": "CD2 119.73"
+            }
+          ],
+          "ilv_rotamer": [
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 28.0%, trans 61.4%, gauche- 10.6%",
+              "residue": "1:16:VAL",
+              "shifts": "CG1 21.88, CG2 23.28"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 2.6%, trans 52.3%, gauche- 45.1%",
+              "residue": "1:17:ILE",
+              "shifts": "CD1 12.32"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 39.1%, trans 60.9%, gauche- 0.0%",
+              "residue": "1:19:LEU",
+              "shifts": "CD1 24.6, CD2 23.51"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 18.6%, trans 81.4%, gauche- 0.0%",
+              "residue": "1:29:LEU",
+              "shifts": "CD1 26.45, CD2 23.31"
+            },
+            {
+              "consistent": true,
+              "observed": "gauche+",
+              "predicted": "gauche+ 80.8%, trans 19.2%, gauche- 0.0%",
+              "residue": "1:37:LEU",
+              "shifts": "CD1 24.23, CD2 27.31"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 16.0%, trans 84.0%, gauche- 0.0%",
+              "residue": "1:41:LEU",
+              "shifts": "CD1 26.1, CD2 22.71"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 17.1%, trans 82.9%, gauche- 0.0%",
+              "residue": "1:43:LEU",
+              "shifts": "CD1 27.6, CD2 24.31"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 13.2%, trans 75.2%, gauche- 11.7%",
+              "residue": "1:48:VAL",
+              "shifts": "CG1 23.57, CG2 23.79"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 2.8%, trans 56.3%, gauche- 41.0%",
+              "residue": "1:50:ILE",
+              "shifts": "CD1 12.55"
+            },
+            {
+              "consistent": false,
+              "observed": "gauche+",
+              "predicted": "gauche+ 29.3%, trans 70.7%, gauche- 0.0%",
+              "residue": "1:64:LEU",
+              "shifts": "CD1 25.32, CD2 23.25"
+            },
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "gauche+ 49.5%, trans 50.5%, gauche- 0.0%",
+              "residue": "1:68:LEU",
+              "shifts": "CD1 23.2, CD2 23.15"
+            }
+          ],
+          "pro_cis_trans": [
+            {
+              "consistent": true,
+              "observed": "trans",
+              "predicted": "trans",
+              "residue": "1:32:PRO",
+              "shifts": "CB 30.88, CG 28.38"
+            }
+          ]
+        },
+        "rci": [
+          {
+            "bands": [
+              {
+                "end": 25,
+                "label": "HELX_P:AA1",
+                "start": 11,
+                "type": "helix"
+              },
+              {
+                "end": 40,
+                "label": "HELX_P:AA2",
+                "start": 29,
+                "type": "helix"
+              },
+              {
+                "end": 58,
+                "label": "HELX_P:AA3",
+                "start": 43,
+                "type": "helix"
+              }
+            ],
+            "categories": [
+              "MET 1",
+              "GLY 2",
+              "HIS 3",
+              "HIS 4",
+              "HIS 5",
+              "HIS 6",
+              "HIS 7",
+              "HIS 8",
+              "SER 9",
+              "HIS 10",
+              "MET 11",
+              "SER 12",
+              "HIS 13",
+              "THR 14",
+              "GLN 15",
+              "VAL 16",
+              "ILE 17",
+              "GLU 18",
+              "LEU 19",
+              "GLU 20",
+              "ARG 21",
+              "LYS 22",
+              "PHE 23",
+              "SER 24",
+              "HIS 25",
+              "GLN 26",
+              "LYS 27",
+              "TYR 28",
+              "LEU 29",
+              "SER 30",
+              "ALA 31",
+              "PRO 32",
+              "GLU 33",
+              "ARG 34",
+              "ALA 35",
+              "HIS 36",
+              "LEU 37",
+              "ALA 38",
+              "LYS 39",
+              "ASN 40",
+              "LEU 41",
+              "LYS 42",
+              "LEU 43",
+              "THR 44",
+              "GLU 45",
+              "THR 46",
+              "GLN 47",
+              "VAL 48",
+              "LYS 49",
+              "ILE 50",
+              "TRP 51",
+              "PHE 52",
+              "GLN 53",
+              "ASN 54",
+              "ARG 55",
+              "ARG 56",
+              "TYR 57",
+              "LYS 58",
+              "THR 59",
+              "LYS 60",
+              "ARG 61",
+              "LYS 62",
+              "GLN 63",
+              "LEU 64",
+              "SER 65",
+              "SER 66",
+              "GLU 67",
+              "LEU 68",
+              "GLY 69"
+            ],
+            "chain": "1",
+            "label": "RCI / S\u00b2",
+            "series": [
+              {
+                "data": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  0.095,
+                  0.073,
+                  0.038,
+                  0.021,
+                  0.016,
+                  0.014,
+                  0.014,
+                  0.015,
+                  0.016,
+                  0.017,
+                  0.02,
+                  0.024,
+                  0.031,
+                  0.039,
+                  0.041,
+                  0.042,
+                  0.037,
+                  0.035,
+                  0.031,
+                  0.028,
+                  0.024,
+                  0.019,
+                  0.018,
+                  0.017,
+                  0.018,
+                  0.018,
+                  0.018,
+                  0.019,
+                  0.018,
+                  0.021,
+                  0.024,
+                  0.027,
+                  0.027,
+                  0.022,
+                  0.019,
+                  0.015,
+                  0.015,
+                  0.015,
+                  0.017,
+                  0.016,
+                  0.015,
+                  0.013,
+                  0.013,
+                  0.016,
+                  0.02,
+                  0.022,
+                  0.028,
+                  0.048,
+                  0.079,
+                  0.147,
+                  0.232,
+                  0.326,
+                  0.394,
+                  0.43,
+                  0.44,
+                  0.447,
+                  0.477,
+                  0.511,
+                  0.533,
+                  0.533
+                ],
+                "name": "RCI"
+              },
+              {
+                "data": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  0.606,
+                  0.669,
+                  0.796,
+                  0.876,
+                  0.902,
+                  0.909,
+                  0.912,
+                  0.908,
+                  0.901,
+                  0.893,
+                  0.881,
+                  0.858,
+                  0.825,
+                  0.791,
+                  0.782,
+                  0.776,
+                  0.798,
+                  0.806,
+                  0.826,
+                  0.839,
+                  0.857,
+                  0.884,
+                  0.89,
+                  0.894,
+                  0.89,
+                  0.888,
+                  0.887,
+                  0.884,
+                  0.887,
+                  0.874,
+                  0.858,
+                  0.843,
+                  0.845,
+                  0.866,
+                  0.884,
+                  0.904,
+                  0.905,
+                  0.907,
+                  0.896,
+                  0.898,
+                  0.904,
+                  0.918,
+                  0.914,
+                  0.898,
+                  0.881,
+                  0.867,
+                  0.841,
+                  0.755,
+                  0.651,
+                  0.488,
+                  0.348,
+                  0.235,
+                  0.169,
+                  0.139,
+                  0.131,
+                  0.125,
+                  0.102,
+                  0.077,
+                  0.062,
+                  0.062
+                ],
+                "name": "S\u00b2"
+              }
+            ],
+            "sf": "assigned_chem_shift_list_1",
+            "threshold": null,
+            "ymax": 1,
+            "ymin": 0
+          },
+          {
+            "bands": [
+              {
+                "end": 59,
+                "label": "well-defined core 1",
+                "start": 8,
+                "type": "core"
+              }
+            ],
+            "categories": [
+              "MET 1",
+              "GLY 2",
+              "HIS 3",
+              "HIS 4",
+              "HIS 5",
+              "HIS 6",
+              "HIS 7",
+              "HIS 8",
+              "SER 9",
+              "HIS 10",
+              "MET 11",
+              "SER 12",
+              "HIS 13",
+              "THR 14",
+              "GLN 15",
+              "VAL 16",
+              "ILE 17",
+              "GLU 18",
+              "LEU 19",
+              "GLU 20",
+              "ARG 21",
+              "LYS 22",
+              "PHE 23",
+              "SER 24",
+              "HIS 25",
+              "GLN 26",
+              "LYS 27",
+              "TYR 28",
+              "LEU 29",
+              "SER 30",
+              "ALA 31",
+              "PRO 32",
+              "GLU 33",
+              "ARG 34",
+              "ALA 35",
+              "HIS 36",
+              "LEU 37",
+              "ALA 38",
+              "LYS 39",
+              "ASN 40",
+              "LEU 41",
+              "LYS 42",
+              "LEU 43",
+              "THR 44",
+              "GLU 45",
+              "THR 46",
+              "GLN 47",
+              "VAL 48",
+              "LYS 49",
+              "ILE 50",
+              "TRP 51",
+              "PHE 52",
+              "GLN 53",
+              "ASN 54",
+              "ARG 55",
+              "ARG 56",
+              "TYR 57",
+              "LYS 58",
+              "THR 59",
+              "LYS 60",
+              "ARG 61",
+              "LYS 62",
+              "GLN 63",
+              "LEU 64",
+              "SER 65",
+              "SER 66",
+              "GLU 67",
+              "LEU 68",
+              "GLY 69"
+            ],
+            "chain": "1",
+            "label": "NMR RMSD (\u00c5)",
+            "series": [
+              {
+                "data": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  1.556,
+                  1.195,
+                  0.619,
+                  0.339,
+                  0.259,
+                  0.237,
+                  0.229,
+                  0.239,
+                  0.26,
+                  0.286,
+                  0.321,
+                  0.395,
+                  0.511,
+                  0.639,
+                  0.673,
+                  0.696,
+                  0.612,
+                  0.579,
+                  0.507,
+                  0.461,
+                  0.4,
+                  0.314,
+                  0.294,
+                  0.28,
+                  0.294,
+                  0.301,
+                  0.302,
+                  0.313,
+                  0.302,
+                  0.342,
+                  0.397,
+                  0.445,
+                  0.439,
+                  0.368,
+                  0.312,
+                  0.253,
+                  0.249,
+                  0.244,
+                  0.277,
+                  0.27,
+                  0.251,
+                  0.21,
+                  0.221,
+                  0.271,
+                  0.321,
+                  0.367,
+                  0.453,
+                  0.784,
+                  1.296,
+                  2.41,
+                  3.811,
+                  5.366,
+                  6.484,
+                  7.074,
+                  7.232,
+                  7.357,
+                  7.844,
+                  8.406,
+                  8.768,
+                  8.768
+                ],
+                "name": "NMR RMSD"
+              }
+            ],
+            "sf": "assigned_chem_shift_list_1",
+            "threshold": 0.67,
+            "ymax": 8.768,
+            "ymin": 0
+          }
+        ],
+        "sequence_coverage": [
+          {
+            "chain": "1",
+            "coverage_pct": 87.0,
+            "length": 69,
+            "mid": "         ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||",
+            "ref": "MGHHHHHHSHMSHTQVIELERKFSHQKYLSAPERAHLAKNLKLTETQVKIWFQNRRYKTKRKQLSSELG",
+            "ref_gauge": "--------10--------20--------30--------40--------50--------60---------",
+            "test": ".........HMSHTQVIELERKFSHQKYLSAPERAHLAKNLKLTETQVKIWFQNRRYKTKRKQLSSELG"
+          }
+        ],
+        "sf_framecode": "assigned_chem_shift_list_1",
+        "status": "Warning",
+        "warning_descriptions": [
+          "unusual_chemical_shift: Rotameric state gauche+ of 1:64:LEU can not be verified with the assigned chemical shift values (CD1 25.325 ppm, CD2 23.254 ppm, rotameric_state_pred gauche+ 29.3%, trans 70.7%, gauche- 0.0%).",
+          "unusual_data: _Atom_chem_shift.Val -0.28 (1:19:LEU:HD13) should be verified (avg 0.754, std 0.274, min -1.76, max 3.434, Z_score -3.77). The nearest aromatic ring (1:51:TRP:['CD1', 'CG', 'CD2', 'CE2', 'NE1']) is located at a distance of 4.3\u00c5, and has an elevation angle of 12.5\u00b0 with the ring plane."
+        ]
+      }
+    ],
+    "dihed_restraint_saveframes": [],
+    "dist_restraint_saveframes": [
+      {
+        "asym_contact_maps": [],
+        "atom_name_mapping": [
+          {
+            "comp_id": "ALA",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "ARG",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "ASN",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "GLN",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "GLU",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "HIS",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "ILE",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "LEU",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "LYS",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "PHE",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "SER",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "TRP",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          },
+          {
+            "comp_id": "VAL",
+            "history": [
+              {
+                "atoms": "H",
+                "name": "HN",
+                "unusual": false
+              }
+            ]
+          }
+        ],
+        "constraint_lists": [
+          {
+            "html": "<ul><li>Total number of unique restraints: 38<ul><li>Total hydrogen bond restraints: 38<ul><li>O...H-x: 19</li><li>O...h-N: 19</li></ul></li></ul></li></ul>",
+            "key": "number",
+            "title": "Number of unique restraints"
+          },
+          {
+            "html": "<ul><li>Weight of restraints: 1.0 (38)</li></ul>",
+            "key": "weight",
+            "title": "Weight of restraints"
+          },
+          {
+            "html": "<ul><li>Potential type of restraints: square-well-parabolic (38)</li></ul>",
+            "key": "potential",
+            "title": "Potential type of restraints"
+          }
+        ],
+        "contact_maps": [
+          {
+            "bands": [
+              {
+                "end": 26,
+                "label": "HELX_P:AA1",
+                "start": 12,
+                "type": "helix"
+              },
+              {
+                "end": 41,
+                "label": "HELX_P:AA2",
+                "start": 30,
+                "type": "helix"
+              },
+              {
+                "end": 59,
+                "label": "HELX_P:AA3",
+                "start": 44,
+                "type": "helix"
+              }
+            ],
+            "chain": "1",
+            "label": "CNS_distance_restraints_1",
+            "max": 69,
+            "min": 1,
+            "series": [
+              {
+                "name": "Hydrogen bonds O...H-x",
+                "points": [
+                  {
+                    "c1": "SER",
+                    "c2": "VAL",
+                    "value": [
+                      12,
+                      16,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "VAL",
+                    "c2": "GLU",
+                    "value": [
+                      16,
+                      20,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ILE",
+                    "c2": "ARG",
+                    "value": [
+                      17,
+                      21,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "LEU",
+                    "c2": "PHE",
+                    "value": [
+                      19,
+                      23,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "GLU",
+                    "c2": "SER",
+                    "value": [
+                      20,
+                      24,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "LYS",
+                    "c2": "GLN",
+                    "value": [
+                      22,
+                      26,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "SER",
+                    "c2": "ARG",
+                    "value": [
+                      30,
+                      34,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "PRO",
+                    "c2": "HIS",
+                    "value": [
+                      32,
+                      36,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "GLU",
+                    "c2": "LEU",
+                    "value": [
+                      33,
+                      37,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ARG",
+                    "c2": "ALA",
+                    "value": [
+                      34,
+                      38,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ALA",
+                    "c2": "LYS",
+                    "value": [
+                      35,
+                      39,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "THR",
+                    "c2": "VAL",
+                    "value": [
+                      44,
+                      48,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "THR",
+                    "c2": "ILE",
+                    "value": [
+                      46,
+                      50,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "GLN",
+                    "c2": "TRP",
+                    "value": [
+                      47,
+                      51,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "VAL",
+                    "c2": "PHE",
+                    "value": [
+                      48,
+                      52,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "LYS",
+                    "c2": "GLN",
+                    "value": [
+                      49,
+                      53,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ILE",
+                    "c2": "ASN",
+                    "value": [
+                      50,
+                      54,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "TRP",
+                    "c2": "ARG",
+                    "value": [
+                      51,
+                      55,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ASN",
+                    "c2": "LYS",
+                    "value": [
+                      54,
+                      58,
+                      1
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Hydrogen bonds O...h-N",
+                "points": [
+                  {
+                    "c1": "SER",
+                    "c2": "VAL",
+                    "value": [
+                      12,
+                      16,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "VAL",
+                    "c2": "GLU",
+                    "value": [
+                      16,
+                      20,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ILE",
+                    "c2": "ARG",
+                    "value": [
+                      17,
+                      21,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "LEU",
+                    "c2": "PHE",
+                    "value": [
+                      19,
+                      23,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "GLU",
+                    "c2": "SER",
+                    "value": [
+                      20,
+                      24,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "LYS",
+                    "c2": "GLN",
+                    "value": [
+                      22,
+                      26,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "SER",
+                    "c2": "ARG",
+                    "value": [
+                      30,
+                      34,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "PRO",
+                    "c2": "HIS",
+                    "value": [
+                      32,
+                      36,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "GLU",
+                    "c2": "LEU",
+                    "value": [
+                      33,
+                      37,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ARG",
+                    "c2": "ALA",
+                    "value": [
+                      34,
+                      38,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ALA",
+                    "c2": "LYS",
+                    "value": [
+                      35,
+                      39,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "THR",
+                    "c2": "VAL",
+                    "value": [
+                      44,
+                      48,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "THR",
+                    "c2": "ILE",
+                    "value": [
+                      46,
+                      50,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "GLN",
+                    "c2": "TRP",
+                    "value": [
+                      47,
+                      51,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "VAL",
+                    "c2": "PHE",
+                    "value": [
+                      48,
+                      52,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "LYS",
+                    "c2": "GLN",
+                    "value": [
+                      49,
+                      53,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ILE",
+                    "c2": "ASN",
+                    "value": [
+                      50,
+                      54,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "TRP",
+                    "c2": "ARG",
+                    "value": [
+                      51,
+                      55,
+                      1
+                    ]
+                  },
+                  {
+                    "c1": "ASN",
+                    "c2": "LYS",
+                    "value": [
+                      54,
+                      58,
+                      1
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "discrepancy": [],
+        "error_descriptions": [],
+        "exp_type": "hydrogen bond",
+        "histogram": [
+          {
+            "annotations": [],
+            "categories": [
+              "[1.875, 1.9375)",
+              "[1.9375, 2.0)",
+              "[2.0, 2.0625)",
+              "[2.0625, 2.125)",
+              "[2.125, 2.1875)",
+              "[2.1875, 2.25)",
+              "[2.25, 2.3125)",
+              "[2.3125, 2.375)",
+              "[2.375, 2.4375)",
+              "[2.4375, 2.5)",
+              "[2.5, 2.5625)",
+              "[2.5625, 2.625)",
+              "[2.625, 2.6875)",
+              "[2.6875, 2.75)",
+              "[2.75, 2.8125)",
+              "[2.8125, 2.875)"
+            ],
+            "label": "CNS_distance_restraints_1",
+            "series": [
+              {
+                "data": [
+                  19,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "Hydrogen bonds O...H-x"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  19
+                ],
+                "name": "Hydrogen bonds O...h-N"
+              }
+            ]
+          }
+        ],
+        "per_residue": [
+          {
+            "bands": [
+              {
+                "end": 25,
+                "label": "HELX_P:AA1",
+                "start": 11,
+                "type": "helix"
+              },
+              {
+                "end": 40,
+                "label": "HELX_P:AA2",
+                "start": 29,
+                "type": "helix"
+              },
+              {
+                "end": 58,
+                "label": "HELX_P:AA3",
+                "start": 43,
+                "type": "helix"
+              }
+            ],
+            "categories": [
+              "MET 1",
+              "GLY 2",
+              "HIS 3",
+              "HIS 4",
+              "HIS 5",
+              "HIS 6",
+              "HIS 7",
+              "HIS 8",
+              "SER 9",
+              "HIS 10",
+              "MET 11",
+              "SER 12",
+              "HIS 13",
+              "THR 14",
+              "GLN 15",
+              "VAL 16",
+              "ILE 17",
+              "GLU 18",
+              "LEU 19",
+              "GLU 20",
+              "ARG 21",
+              "LYS 22",
+              "PHE 23",
+              "SER 24",
+              "HIS 25",
+              "GLN 26",
+              "LYS 27",
+              "TYR 28",
+              "LEU 29",
+              "SER 30",
+              "ALA 31",
+              "PRO 32",
+              "GLU 33",
+              "ARG 34",
+              "ALA 35",
+              "HIS 36",
+              "LEU 37",
+              "ALA 38",
+              "LYS 39",
+              "ASN 40",
+              "LEU 41",
+              "LYS 42",
+              "LEU 43",
+              "THR 44",
+              "GLU 45",
+              "THR 46",
+              "GLN 47",
+              "VAL 48",
+              "LYS 49",
+              "ILE 50",
+              "TRP 51",
+              "PHE 52",
+              "GLN 53",
+              "ASN 54",
+              "ARG 55",
+              "ARG 56",
+              "TYR 57",
+              "LYS 58",
+              "THR 59",
+              "LYS 60",
+              "ARG 61",
+              "LYS 62",
+              "GLN 63",
+              "LEU 64",
+              "SER 65",
+              "SER 66",
+              "GLU 67",
+              "LEU 68",
+              "GLY 69"
+            ],
+            "chain": "1",
+            "label": "CNS_distance_restraints_1",
+            "series": [
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  2,
+                  1,
+                  2,
+                  2,
+                  1,
+                  1,
+                  2,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "Hydrogen bonds O...H-x"
+              },
+              {
+                "data": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  2,
+                  1,
+                  2,
+                  2,
+                  1,
+                  1,
+                  2,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "name": "Hydrogen bonds O...h-N"
+              }
+            ]
+          }
+        ],
+        "range": "1.9\u20132.85 \u00c5",
+        "sequence_coverage": [
+          {
+            "chain": "1",
+            "coverage_pct": 44.9,
+            "length": 69,
+            "mid": "           |   || |||||| |   | ||||||||    | ||||||||||  |           ",
+            "ref": "MGHHHHHHSHMSHTQVIELERKFSHQKYLSAPERAHLAKNLKLTETQVKIWFQNRRYKTKRKQLSSELG",
+            "ref_gauge": "--------10--------20--------30--------40--------50--------60---------",
+            "test": "...........S...VI.LERKFS.Q...S.PERAHLAK....T.TQVKIWFQNR..K"
+          }
+        ],
+        "sf_framecode": "CNS_distance_restraints_1",
+        "status": "OK",
+        "warning_descriptions": []
+      }
+    ],
+    "ensemble_composition": {
+      "cluster_analysis": [
+        {
+          "centroid_model_id": 3,
+          "cluster_id": 1,
+          "mean_rmsd": 0.7653,
+          "model_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19
+          ],
+          "principal_components": [
+            {
+              "model_id": 1,
+              "pc1": 0.2716,
+              "pc2": 0.4368
+            },
+            {
+              "model_id": 2,
+              "pc1": 0.3681,
+              "pc2": 0.4219
+            },
+            {
+              "model_id": 3,
+              "pc1": 0.1333,
+              "pc2": 0.6028
+            },
+            {
+              "model_id": 4,
+              "pc1": 0.1062,
+              "pc2": 0.4193
+            },
+            {
+              "model_id": 5,
+              "pc1": -0.0307,
+              "pc2": 0.2164
+            },
+            {
+              "model_id": 7,
+              "pc1": 0.0592,
+              "pc2": 0.1852
+            },
+            {
+              "model_id": 8,
+              "pc1": 0.2797,
+              "pc2": 0.4032
+            },
+            {
+              "model_id": 10,
+              "pc1": 0.0161,
+              "pc2": -0.0074
+            },
+            {
+              "model_id": 11,
+              "pc1": -0.0743,
+              "pc2": 0.3986
+            },
+            {
+              "model_id": 12,
+              "pc1": 0.1003,
+              "pc2": 0.4945
+            },
+            {
+              "model_id": 13,
+              "pc1": 0.042,
+              "pc2": 0.5593
+            },
+            {
+              "model_id": 14,
+              "pc1": 0.2087,
+              "pc2": 0.4301
+            },
+            {
+              "model_id": 15,
+              "pc1": 0.0704,
+              "pc2": 0.0382
+            },
+            {
+              "model_id": 16,
+              "pc1": 0.361,
+              "pc2": -0.0893
+            },
+            {
+              "model_id": 18,
+              "pc1": -0.2271,
+              "pc2": 0.443
+            },
+            {
+              "model_id": 19,
+              "pc1": -0.2809,
+              "pc2": 0.3141
+            }
+          ]
+        },
+        {
+          "cluster_id": -1,
+          "model_ids": [
+            6,
+            9,
+            17,
+            20
+          ],
+          "principal_components": [
+            {
+              "model_id": 6,
+              "pc1": 0.1464,
+              "pc2": -0.1029
+            },
+            {
+              "model_id": 9,
+              "pc1": -0.0169,
+              "pc2": 0.1606
+            },
+            {
+              "model_id": 17,
+              "pc1": -0.455,
+              "pc2": 0.0172
+            },
+            {
+              "model_id": 20,
+              "pc1": 0.0257,
+              "pc2": 0.0684
+            }
+          ]
+        }
+      ],
+      "representative_model_id": 1,
+      "selection_criteria": "lowest energy",
+      "total_models": 20,
+      "well_defined_region": [
+        {
+          "domain_id": 1,
+          "medoid_model_id": 3,
+          "medoid_rmsd": 0.6729,
+          "number_of_monomers": 52,
+          "percent_of_core": 75.4,
+          "range_of_seq_id": "A:9-A:60"
+        }
+      ]
+    },
+    "inventory": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "file_name": "C_8000315_nmr-data.str",
+        "has_sets": false,
+        "rows": [
+          {
+            "coverage": "87.0% (chain 1, length 69)",
+            "coverage_low": false,
+            "coverage_missing": false,
+            "coverage_required": true,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": true,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "806",
+            "rows_zero": false,
+            "sf_framecode": "assigned_chem_shift_list_1",
+            "status": "Warning",
+            "subtype": "Assigned chemical shifts",
+            "subtype_unknown": false
+          },
+          {
+            "coverage": "",
+            "coverage_low": false,
+            "coverage_missing": true,
+            "coverage_required": false,
+            "exp_type": "",
+            "exp_unknown": false,
+            "has_issue": false,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "3",
+            "rows_zero": false,
+            "sf_framecode": "chemical_shift_reference_1",
+            "status": "OK",
+            "subtype": "Chemical shift reference",
+            "subtype_unknown": false
+          },
+          {
+            "coverage": "44.9% (chain 1, length 69)",
+            "coverage_low": false,
+            "coverage_missing": false,
+            "coverage_required": true,
+            "exp_type": "hydrogen bond",
+            "exp_unknown": false,
+            "has_issue": false,
+            "is_error": false,
+            "list_id": 1,
+            "n_rows": "38",
+            "rows_zero": false,
+            "sf_framecode": "CNS_distance_restraints_1",
+            "status": "OK",
+            "subtype": "Distance restraints",
+            "subtype_unknown": false
+          }
+        ]
+      }
+    ],
+    "rdc_restraint_saveframes": [],
+    "sources": [
+      {
+        "content_name": "NMR data (NMR-STAR)",
+        "name": "C_8000315_nmr-data.str",
+        "subtypes": [
+          "Covalent bonds",
+          "Molecular entities",
+          "Assigned chemical shifts",
+          "Chemical shift reference",
+          "Distance restraints"
+        ]
+      },
+      {
+        "content_name": "Coordinates",
+        "name": "C_8000315_model.cif",
+        "subtypes": [
+          "Covalent bonds",
+          "Coordinates"
+        ]
+      }
+    ],
+    "spectral_peak_saveframes": []
+  },
+  "output_files": {
+    "files": [
+      {
+        "file_size": 2139191,
+        "file_type": "pdbx",
+        "name": "C_8000315_model.cif"
+      },
+      {
+        "file_size": 204323,
+        "file_type": "nmr-star",
+        "name": "C_8000315_nmr-data.str"
+      },
+      {
+        "file_size": 93859,
+        "file_type": "json_report",
+        "name": "C_8000315_report.json"
+      }
+    ],
+    "nef_generating": true,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": true,
+    "ensemble_composition": {
+      "cluster_analysis": [
+        {
+          "centroid_model_id": 3,
+          "cluster_id": 1,
+          "mean_rmsd": 0.7653,
+          "model_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19
+          ],
+          "principal_components": [
+            {
+              "model_id": 1,
+              "pc1": 0.2716,
+              "pc2": 0.4368
+            },
+            {
+              "model_id": 2,
+              "pc1": 0.3681,
+              "pc2": 0.4219
+            },
+            {
+              "model_id": 3,
+              "pc1": 0.1333,
+              "pc2": 0.6028
+            },
+            {
+              "model_id": 4,
+              "pc1": 0.1062,
+              "pc2": 0.4193
+            },
+            {
+              "model_id": 5,
+              "pc1": -0.0307,
+              "pc2": 0.2164
+            },
+            {
+              "model_id": 7,
+              "pc1": 0.0592,
+              "pc2": 0.1852
+            },
+            {
+              "model_id": 8,
+              "pc1": 0.2797,
+              "pc2": 0.4032
+            },
+            {
+              "model_id": 10,
+              "pc1": 0.0161,
+              "pc2": -0.0074
+            },
+            {
+              "model_id": 11,
+              "pc1": -0.0743,
+              "pc2": 0.3986
+            },
+            {
+              "model_id": 12,
+              "pc1": 0.1003,
+              "pc2": 0.4945
+            },
+            {
+              "model_id": 13,
+              "pc1": 0.042,
+              "pc2": 0.5593
+            },
+            {
+              "model_id": 14,
+              "pc1": 0.2087,
+              "pc2": 0.4301
+            },
+            {
+              "model_id": 15,
+              "pc1": 0.0704,
+              "pc2": 0.0382
+            },
+            {
+              "model_id": 16,
+              "pc1": 0.361,
+              "pc2": -0.0893
+            },
+            {
+              "model_id": 18,
+              "pc1": -0.2271,
+              "pc2": 0.443
+            },
+            {
+              "model_id": 19,
+              "pc1": -0.2809,
+              "pc2": 0.3141
+            }
+          ]
+        },
+        {
+          "cluster_id": -1,
+          "model_ids": [
+            6,
+            9,
+            17,
+            20
+          ],
+          "principal_components": [
+            {
+              "model_id": 6,
+              "pc1": 0.1464,
+              "pc2": -0.1029
+            },
+            {
+              "model_id": 9,
+              "pc1": -0.0169,
+              "pc2": 0.1606
+            },
+            {
+              "model_id": 17,
+              "pc1": -0.455,
+              "pc2": 0.0172
+            },
+            {
+              "model_id": 20,
+              "pc1": 0.0257,
+              "pc2": 0.0684
+            }
+          ]
+        }
+      ],
+      "representative_model_id": 1,
+      "selection_criteria": "lowest energy",
+      "total_models": 20,
+      "well_defined_region": [
+        {
+          "domain_id": 1,
+          "medoid_model_id": 3,
+          "medoid_rmsd": 0.6729,
+          "number_of_monomers": 52,
+          "percent_of_core": 75.4,
+          "range_of_seq_id": "A:9-A:60"
+        }
+      ]
+    },
+    "report_timestamp": "2026-11-19 17:17:40",
+    "restraint_bookkeeping": {
+      "dihed_restraint": [],
+      "dist_restraint": [
+        {
+          "list_id": 1,
+          "number_of_mapped_to_model": 38,
+          "number_of_parsed": 38,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 0,
+          "original_file_name": "02_hbonds.tbl",
+          "sf_framecode": "CNS_distance_restraints_1"
+        }
+      ],
+      "rdc_restraint": [],
+      "spectral_peak": []
+    },
+    "statistics": {
+      "assembly": {
+        "entity_assembly": [
+          {
+            "auth_chain_id": "A",
+            "chain_id": "A",
+            "entity_assembly_id": 1,
+            "entity_assembly_name": "entity_1",
+            "entity_id": 1,
+            "entity_label": "entity_1",
+            "experimental_data_reported": true,
+            "role": "Homeobox protein NK-3 homolog A"
+          }
+        ],
+        "molecular_mass": 8370.62,
+        "name": "HR6470A",
+        "non_standard_bonds": false,
+        "number_of_components": 1,
+        "paramagnetic": false,
+        "thiol_state": "not present"
+      },
+      "chem_shift": [
+        {
+          "chemical_shift_outlier": [
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 19,
+              "comp_id": "LEU",
+              "details": "The nearest aromatic ring (A:51:TRP:['CE3', 'CD2', 'CE2', 'CZ2', 'CH2', 'CZ3']) is located at a distance of 2.5\u00c5, and has an elevation angle of 11.7\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 3.32,
+                "min_value": -0.27
+              },
+              "ins_code": null,
+              "value": -0.755,
+              "z_score": -6.36
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HB3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 55,
+              "comp_id": "ARG",
+              "details": "The nearest aromatic ring (A:23:PHE:['CZ', 'CE1', 'CD1', 'CG', 'CD2', 'CE2']) is located at a distance of 3.2\u00c5, and has an elevation angle of 30.1\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 3.1,
+                "min_value": 0.42
+              },
+              "ins_code": null,
+              "value": -0.278,
+              "z_score": -7.62
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 55,
+              "comp_id": "ARG",
+              "details": "The nearest aromatic ring (A:51:TRP:['CD2', 'CE2', 'CZ2', 'CH2', 'CZ3', 'CE3']) is located at a distance of 3.6\u00c5, and has an elevation angle of 16.9\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 2.87,
+                "min_value": 0.27
+              },
+              "ins_code": null,
+              "value": -0.283,
+              "z_score": -7.11
+            },
+            {
+              "ambig_code": 2,
+              "atom_id": "HG3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 55,
+              "comp_id": "ARG",
+              "details": "The nearest aromatic ring (A:51:TRP:['CH2', 'CZ2', 'CE2', 'CD2', 'CE3', 'CZ3']) is located at a distance of 2.7\u00c5, and has an elevation angle of 15.8\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 2.94,
+                "min_value": 0.16
+              },
+              "ins_code": null,
+              "value": -0.438,
+              "z_score": -7.14
+            }
+          ],
+          "completeness_in_full_length_region": {
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "completeness": 0.381,
+                "number_of_assigned_shifts": 56,
+                "number_of_target_shifts": 147
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "completeness": 0.438,
+                "number_of_assigned_shifts": 28,
+                "number_of_target_shifts": 64
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "completeness": 0.435,
+                "number_of_assigned_shifts": 27,
+                "number_of_target_shifts": 62
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "completeness": 0.048,
+                "number_of_assigned_shifts": 1,
+                "number_of_target_shifts": 21
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "completeness": 0.268,
+                "number_of_assigned_shifts": 406,
+                "number_of_target_shifts": 1517
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "completeness": 0.141,
+                "number_of_assigned_shifts": 175,
+                "number_of_target_shifts": 1241
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "completeness": 0.841,
+                "number_of_assigned_shifts": 174,
+                "number_of_target_shifts": 207
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "completeness": 0.826,
+                "number_of_assigned_shifts": 57,
+                "number_of_target_shifts": 69
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "completeness": 0.405,
+                "number_of_assigned_shifts": 916,
+                "number_of_target_shifts": 2263
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "completeness": 0.299,
+                "number_of_assigned_shifts": 509,
+                "number_of_target_shifts": 1705
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "completeness": 0.781,
+                "number_of_assigned_shifts": 342,
+                "number_of_target_shifts": 438
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "completeness": 0.542,
+                "number_of_assigned_shifts": 65,
+                "number_of_target_shifts": 120
+              }
+            ],
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "completeness": 0.407,
+                "number_of_assigned_shifts": 920,
+                "number_of_target_shifts": 2263
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "completeness": 0.301,
+                "number_of_assigned_shifts": 513,
+                "number_of_target_shifts": 1705
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "completeness": 0.781,
+                "number_of_assigned_shifts": 342,
+                "number_of_target_shifts": 438
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "completeness": 0.542,
+                "number_of_assigned_shifts": 65,
+                "number_of_target_shifts": 120
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "completeness": 0.765,
+                "number_of_assigned_shifts": 458,
+                "number_of_target_shifts": 599
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "completeness": 0.775,
+                "number_of_assigned_shifts": 310,
+                "number_of_target_shifts": 400
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "completeness": 0.834,
+                "number_of_assigned_shifts": 141,
+                "number_of_target_shifts": 169
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "completeness": 0.233,
+                "number_of_assigned_shifts": 7,
+                "number_of_target_shifts": 30
+              }
+            ],
+            "completeness_of_stereomethyl_assignments": [
+              {
+                "atom_group": "stereomethyl_13c_chemical_shifts",
+                "completeness": 1.0,
+                "number_of_assigned_shifts": 9,
+                "number_of_target_shifts": 9
+              }
+            ]
+          },
+          "completeness_in_well_defined_region": {
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "completeness": 0.602,
+                "number_of_assigned_shifts": 56,
+                "number_of_target_shifts": 93
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "completeness": 0.7,
+                "number_of_assigned_shifts": 28,
+                "number_of_target_shifts": 40
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "completeness": 0.614,
+                "number_of_assigned_shifts": 27,
+                "number_of_target_shifts": 44
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "completeness": 0.111,
+                "number_of_assigned_shifts": 1,
+                "number_of_target_shifts": 9
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "completeness": 0.301,
+                "number_of_assigned_shifts": 344,
+                "number_of_target_shifts": 1143
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "completeness": 0.157,
+                "number_of_assigned_shifts": 147,
+                "number_of_target_shifts": 935
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "completeness": 0.955,
+                "number_of_assigned_shifts": 149,
+                "number_of_target_shifts": 156
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "completeness": 0.923,
+                "number_of_assigned_shifts": 48,
+                "number_of_target_shifts": 52
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "completeness": 0.457,
+                "number_of_assigned_shifts": 786,
+                "number_of_target_shifts": 1721
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "completeness": 0.335,
+                "number_of_assigned_shifts": 435,
+                "number_of_target_shifts": 1299
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "completeness": 0.881,
+                "number_of_assigned_shifts": 296,
+                "number_of_target_shifts": 336
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "completeness": 0.64,
+                "number_of_assigned_shifts": 55,
+                "number_of_target_shifts": 86
+              }
+            ],
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "completeness": 0.459,
+                "number_of_assigned_shifts": 790,
+                "number_of_target_shifts": 1721
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "completeness": 0.338,
+                "number_of_assigned_shifts": 439,
+                "number_of_target_shifts": 1299
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "completeness": 0.881,
+                "number_of_assigned_shifts": 296,
+                "number_of_target_shifts": 336
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "completeness": 0.64,
+                "number_of_assigned_shifts": 55,
+                "number_of_target_shifts": 86
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "completeness": 0.804,
+                "number_of_assigned_shifts": 390,
+                "number_of_target_shifts": 485
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "completeness": 0.815,
+                "number_of_assigned_shifts": 264,
+                "number_of_target_shifts": 324
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "completeness": 0.882,
+                "number_of_assigned_shifts": 120,
+                "number_of_target_shifts": 136
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "completeness": 0.24,
+                "number_of_assigned_shifts": 6,
+                "number_of_target_shifts": 25
+              }
+            ],
+            "completeness_of_stereomethyl_assignments": [
+              {
+                "atom_group": "stereomethyl_13c_chemical_shifts",
+                "completeness": 1.0,
+                "number_of_assigned_shifts": 7,
+                "number_of_target_shifts": 7
+              }
+            ]
+          },
+          "list_id": 1,
+          "number_of_mapped_to_model": 806,
+          "number_of_mapped_to_unmodel": 0,
+          "number_of_outliers": 4,
+          "number_of_parsed": 806,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 0,
+          "original_file_name": "01_shift-view.str",
+          "rci": [
+            {
+              "bands": [
+                {
+                  "end": 25,
+                  "label": "HELX_P:AA1",
+                  "start": 11,
+                  "type": "helix"
+                },
+                {
+                  "end": 40,
+                  "label": "HELX_P:AA2",
+                  "start": 29,
+                  "type": "helix"
+                },
+                {
+                  "end": 58,
+                  "label": "HELX_P:AA3",
+                  "start": 43,
+                  "type": "helix"
+                }
+              ],
+              "categories": [
+                "MET 1",
+                "GLY 2",
+                "HIS 3",
+                "HIS 4",
+                "HIS 5",
+                "HIS 6",
+                "HIS 7",
+                "HIS 8",
+                "SER 9",
+                "HIS 10",
+                "MET 11",
+                "SER 12",
+                "HIS 13",
+                "THR 14",
+                "GLN 15",
+                "VAL 16",
+                "ILE 17",
+                "GLU 18",
+                "LEU 19",
+                "GLU 20",
+                "ARG 21",
+                "LYS 22",
+                "PHE 23",
+                "SER 24",
+                "HIS 25",
+                "GLN 26",
+                "LYS 27",
+                "TYR 28",
+                "LEU 29",
+                "SER 30",
+                "ALA 31",
+                "PRO 32",
+                "GLU 33",
+                "ARG 34",
+                "ALA 35",
+                "HIS 36",
+                "LEU 37",
+                "ALA 38",
+                "LYS 39",
+                "ASN 40",
+                "LEU 41",
+                "LYS 42",
+                "LEU 43",
+                "THR 44",
+                "GLU 45",
+                "THR 46",
+                "GLN 47",
+                "VAL 48",
+                "LYS 49",
+                "ILE 50",
+                "TRP 51",
+                "PHE 52",
+                "GLN 53",
+                "ASN 54",
+                "ARG 55",
+                "ARG 56",
+                "TYR 57",
+                "LYS 58",
+                "THR 59",
+                "LYS 60",
+                "ARG 61",
+                "LYS 62",
+                "GLN 63",
+                "LEU 64",
+                "SER 65",
+                "SER 66",
+                "GLU 67",
+                "LEU 68",
+                "GLY 69"
+              ],
+              "chain": "A",
+              "label": "RCI / S\u00b2",
+              "series": [
+                {
+                  "data": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    0.095,
+                    0.073,
+                    0.038,
+                    0.021,
+                    0.016,
+                    0.014,
+                    0.014,
+                    0.015,
+                    0.016,
+                    0.017,
+                    0.02,
+                    0.024,
+                    0.031,
+                    0.039,
+                    0.041,
+                    0.042,
+                    0.037,
+                    0.035,
+                    0.031,
+                    0.028,
+                    0.024,
+                    0.019,
+                    0.018,
+                    0.017,
+                    0.018,
+                    0.018,
+                    0.018,
+                    0.019,
+                    0.018,
+                    0.021,
+                    0.024,
+                    0.027,
+                    0.027,
+                    0.022,
+                    0.019,
+                    0.015,
+                    0.015,
+                    0.015,
+                    0.017,
+                    0.016,
+                    0.015,
+                    0.013,
+                    0.013,
+                    0.016,
+                    0.02,
+                    0.022,
+                    0.028,
+                    0.048,
+                    0.079,
+                    0.147,
+                    0.232,
+                    0.326,
+                    0.394,
+                    0.43,
+                    0.44,
+                    0.447,
+                    0.477,
+                    0.511,
+                    0.533,
+                    0.533
+                  ],
+                  "name": "RCI"
+                },
+                {
+                  "data": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    0.606,
+                    0.669,
+                    0.796,
+                    0.876,
+                    0.902,
+                    0.909,
+                    0.912,
+                    0.908,
+                    0.901,
+                    0.893,
+                    0.881,
+                    0.858,
+                    0.825,
+                    0.791,
+                    0.782,
+                    0.776,
+                    0.798,
+                    0.806,
+                    0.826,
+                    0.839,
+                    0.857,
+                    0.884,
+                    0.89,
+                    0.894,
+                    0.89,
+                    0.888,
+                    0.887,
+                    0.884,
+                    0.887,
+                    0.874,
+                    0.858,
+                    0.843,
+                    0.845,
+                    0.866,
+                    0.884,
+                    0.904,
+                    0.905,
+                    0.907,
+                    0.896,
+                    0.898,
+                    0.904,
+                    0.918,
+                    0.914,
+                    0.898,
+                    0.881,
+                    0.867,
+                    0.841,
+                    0.755,
+                    0.651,
+                    0.488,
+                    0.348,
+                    0.235,
+                    0.169,
+                    0.139,
+                    0.131,
+                    0.125,
+                    0.102,
+                    0.077,
+                    0.062,
+                    0.062
+                  ],
+                  "name": "S\u00b2"
+                }
+              ],
+              "sf": "assigned_chem_shift_list_1",
+              "threshold": null,
+              "ymax": 1,
+              "ymin": 0
+            },
+            {
+              "bands": [
+                {
+                  "end": 59,
+                  "label": "well-defined core 1",
+                  "start": 8,
+                  "type": "core"
+                }
+              ],
+              "categories": [
+                "MET 1",
+                "GLY 2",
+                "HIS 3",
+                "HIS 4",
+                "HIS 5",
+                "HIS 6",
+                "HIS 7",
+                "HIS 8",
+                "SER 9",
+                "HIS 10",
+                "MET 11",
+                "SER 12",
+                "HIS 13",
+                "THR 14",
+                "GLN 15",
+                "VAL 16",
+                "ILE 17",
+                "GLU 18",
+                "LEU 19",
+                "GLU 20",
+                "ARG 21",
+                "LYS 22",
+                "PHE 23",
+                "SER 24",
+                "HIS 25",
+                "GLN 26",
+                "LYS 27",
+                "TYR 28",
+                "LEU 29",
+                "SER 30",
+                "ALA 31",
+                "PRO 32",
+                "GLU 33",
+                "ARG 34",
+                "ALA 35",
+                "HIS 36",
+                "LEU 37",
+                "ALA 38",
+                "LYS 39",
+                "ASN 40",
+                "LEU 41",
+                "LYS 42",
+                "LEU 43",
+                "THR 44",
+                "GLU 45",
+                "THR 46",
+                "GLN 47",
+                "VAL 48",
+                "LYS 49",
+                "ILE 50",
+                "TRP 51",
+                "PHE 52",
+                "GLN 53",
+                "ASN 54",
+                "ARG 55",
+                "ARG 56",
+                "TYR 57",
+                "LYS 58",
+                "THR 59",
+                "LYS 60",
+                "ARG 61",
+                "LYS 62",
+                "GLN 63",
+                "LEU 64",
+                "SER 65",
+                "SER 66",
+                "GLU 67",
+                "LEU 68",
+                "GLY 69"
+              ],
+              "chain": "A",
+              "label": "NMR RMSD (\u00c5)",
+              "series": [
+                {
+                  "data": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    1.556,
+                    1.195,
+                    0.619,
+                    0.339,
+                    0.259,
+                    0.237,
+                    0.229,
+                    0.239,
+                    0.26,
+                    0.286,
+                    0.321,
+                    0.395,
+                    0.511,
+                    0.639,
+                    0.673,
+                    0.696,
+                    0.612,
+                    0.579,
+                    0.507,
+                    0.461,
+                    0.4,
+                    0.314,
+                    0.294,
+                    0.28,
+                    0.294,
+                    0.301,
+                    0.302,
+                    0.313,
+                    0.302,
+                    0.342,
+                    0.397,
+                    0.445,
+                    0.439,
+                    0.368,
+                    0.312,
+                    0.253,
+                    0.249,
+                    0.244,
+                    0.277,
+                    0.27,
+                    0.251,
+                    0.21,
+                    0.221,
+                    0.271,
+                    0.321,
+                    0.367,
+                    0.453,
+                    0.784,
+                    1.296,
+                    2.41,
+                    3.811,
+                    5.366,
+                    6.484,
+                    7.074,
+                    7.232,
+                    7.357,
+                    7.844,
+                    8.406,
+                    8.768,
+                    8.768
+                  ],
+                  "name": "NMR RMSD"
+                }
+              ],
+              "sf": "assigned_chem_shift_list_1",
+              "threshold": 0.67,
+              "ymax": 8.768,
+              "ymin": 0
+            }
+          ],
+          "sf_framecode": "assigned_chem_shift_list_1"
+        }
+      ],
+      "chem_shift_summary": {
+        "completeness_in_full_length_region": 0.407,
+        "completeness_in_full_length_region_with_favorable_shift": 0.405,
+        "completeness_in_well_defined_region": 0.459,
+        "completeness_in_well_defined_region_with_favorable_shift": 0.457,
+        "number_of_assigned_shifts_in_full_length_region": 920,
+        "number_of_assigned_shifts_in_well_defined_region": 790,
+        "number_of_favorable_assigned_shifts_in_full_length_region": 916,
+        "number_of_favorable_assigned_shifts_in_well_defined_region": 786,
+        "number_of_target_shifts_in_full_length_region": 2263,
+        "number_of_target_shifts_in_well_defined_region": 1721
+      },
+      "entity": [
+        {
+          "auth_chain_id": [
+            "A"
+          ],
+          "entity_id": 1,
+          "fragment": "DNA binding Homeobox residues 132-189",
+          "label": "entity_1",
+          "name": "Homeobox protein Nkx-3.1",
+          "nstd_linkage": false,
+          "nstd_monomer": false,
+          "number_of_monomers": 69,
+          "paramagnetic": false,
+          "polymer_common_type": "protein",
+          "polymer_seq_one_letter_code": "MGHHHHHHSHMSHTQVIELERKFSHQKYLSAPERAHLAKNLKLTETQVKIWFQNRRYKTKRKQLSSELG",
+          "polymer_type": "polypeptide(L)",
+          "thiol_state": "not present",
+          "type": "polymer"
+        }
+      ],
+      "entry_authors": "Gaohua, 1., Rong, 2., Hsiau-Wei, 3., Keith, 4., Collen, 5., Huang, 6., Thomas, 7., John, 8., Yuanpeng, 9., Gaetano, 10.",
+      "entry_id": "C_8000315",
+      "entry_title": "\n\nSolution NMR Structure of Homeobox domain of Homeobox protein Nkx-3.1 from homo sapiens, Northeast Structural Genomics Consortium Target HR6470A\n",
+      "file_name": "C_8000315_nmr-data.str",
+      "file_size": 204323,
+      "file_type": "nmr-star",
+      "md5_checksum": "5a17e57b995b5608eff5686235d6258d",
+      "model": {
+        "file_name": "C_8000315_model.cif",
+        "file_size": 2139191,
+        "file_type": "pdbx",
+        "md5_checksum": "7e8a8251af44bd253aab246fdf7a05de",
+        "struct_title": "Solution NMR Structure of Homeobox domain of Homeobox protein Nkx-3.1 from homo sapiens, Northeast Structural Genomics Consortium Target HR6470A"
+      },
+      "processed_date": "2026-11-19",
+      "processed_site": "bmrb-extract.pdbj.org",
+      "restraint_summary": {
+        "average_number_of_dist_violations_per_model": [
+          {
+            "average_number_of_violations_per_model": 0.1,
+            "bin_type": "0.1-0.2 (Small)",
+            "max_violation_in_bin": 0.12
+          },
+          {
+            "average_number_of_violations_per_model": null,
+            "bin_type": "0.2-0.5 (Medium)",
+            "max_violation_in_bin": null
+          },
+          {
+            "average_number_of_violations_per_model": null,
+            "bin_type": ">0.5 (Large)",
+            "max_violation_in_bin": null
+          }
+        ],
+        "hydrogen_bond_dist_types": "mr",
+        "hydrogen_bond_restraints": 38,
+        "inter-chain": 0,
+        "intra-residue": 0,
+        "long_range": 0,
+        "medium_range": 0,
+        "number_of_long_range_restraints_per_residue": 0.0,
+        "number_of_restraints_per_residue": 0.0,
+        "number_of_unmapped_restraints": 0,
+        "sequential": 0,
+        "total_distance_restraints": 0
+      },
+      "software": [
+        {
+          "classification": "workflow that performs file conversion, integrity checks, and data validation",
+          "name": "wwpdb.utils.nmr.NmrDpUtility",
+          "version": "5.4.7"
+        },
+        {
+          "classification": "workflow that performs chemical shift and restraint validations",
+          "name": "wwpdb.utils.nmr.NmrVrptUtility",
+          "version": "v1.3.3"
+        },
+        {
+          "classification": "PDBx/mmCIF parser, domain recognition, and clustering analysis of the ensemble structure",
+          "name": "wwpdb.utils.io.CifReader",
+          "version": "1.2.1"
+        },
+        {
+          "classification": "random coil index (RCI) calculation",
+          "name": "wwpdb.utils.nmr.rci.RCI",
+          "version": "v_1n_10_6_12_A"
+        }
+      ],
+      "submission_date": "2011-02-22"
+    }
+  },
+  "server_done": true,
+  "stage_events": [
+    {
+      "at": "2026-11-19T17:17:05.444537+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:06.119630+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:06.121079+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:06.121423+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:06.121703+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:06.361877+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:06.362367+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:06.362659+00:00",
+      "detail": "onedep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:06.601518+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:06.602277+00:00",
+      "detail": "00_2l9r.cif (co-cif)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:08.509354+00:00",
+      "detail": "00_2l9r.cif",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:08.509651+00:00",
+      "detail": "01_shift-view.str (nm-shi)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:08.767608+00:00",
+      "detail": "01_shift-view.str",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:08.767990+00:00",
+      "detail": "02_hbonds.tbl (nm-res-cns)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:09.020264+00:00",
+      "detail": "02_hbonds.tbl",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:09.020582+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:09.408146+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:09.408542+00:00",
+      "detail": "conversion_id=8000315",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:09.408805+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:09.654205+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:17:09.654620+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:17:21.004201+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:17:21.004679+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:17:32.383435+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:32.383954+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:17:43.869167+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:43.869632+00:00",
+      "detail": "server=completed, validation=warning; Found total 3 warnings in NMR data Total of 1 Missing content found. Total of 2 Unusual chemical shift found.",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-19T17:17:43.870341+00:00",
+      "detail": "7 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:43.870556+00:00",
+      "detail": "completed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:43.870741+00:00",
+      "detail": "warning; errors=None, warnings=3",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-19T17:17:43.870961+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:44.436478+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:44.437014+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:44.768977+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:44.769554+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:45.105994+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:17:45.107758+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:17:45.407382+00:00",
+      "detail": "ApprovalRequired",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ],
+  "status": "accepted",
+  "timing": {
+    "conversion_observed_seconds": 34.461,
+    "poll_count": 7,
+    "polling_seconds": 4.434,
+    "retrieval_seconds": {
+      "artifact_download": 0.3,
+      "nmr_preview": 0.332,
+      "output_files": 0.337,
+      "output_statistics": 0.566
+    },
+    "setup_seconds": {
+      "configuration": 0.24,
+      "process_submit": 0.388,
+      "session_check": 0.241,
+      "uploads": [
+        {
+          "name": "00_2l9r.cif",
+          "seconds": 1.907
+        },
+        {
+          "name": "01_shift-view.str",
+          "seconds": 0.258
+        },
+        {
+          "name": "02_hbonds.tbl",
+          "seconds": 0.252
+        }
+      ]
+    },
+    "task_transitions": [
+      {
+        "elapsed_seconds": 0,
+        "states": [
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 11,
+        "states": [
+          {
+            "report_status": null,
+            "status": "processing",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 22,
+        "states": [
+          {
+            "report_status": null,
+            "status": "completed",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "processing",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 34,
+        "states": [
+          {
+            "report_status": null,
+            "status": "completed",
+            "task": "convert_model"
+          },
+          {
+            "report_status": "Warning",
+            "status": "completed",
+            "task": "convert_nmr_data"
+          }
+        ]
+      }
+    ]
+  },
+  "validation_errors": null,
+  "validation_status": "warning",
+  "validation_warnings": 3
+}

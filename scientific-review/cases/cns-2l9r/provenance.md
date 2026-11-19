@@ -1,15 +1,17 @@
-# Provenance: cns-2l9r
+# Provenance
 
-Study: 2L9R/17484. Format: CNS. Historical case: 2l9r-hbond-subset.
+Archival subset from 2L9R/17484. See the [source case](../../../source-packets/2026-11-19/cns-2l9r/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+Scope is the 38-line hydrogen-bond excerpt. The shifts-only view excludes 91 RDCs. Full refinement and deposition are outside this case.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| `00_2l9r.cif` | `co-cif` | `review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/00_2l9r.cif` | unverified |
-| `01_shift-view.str` | `nm-shi` | `review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/01_shift-view.str` | unverified |
-| `02_hbonds.tbl` | `nm-res-cns` | `review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/02_hbonds.tbl` | unverified |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: parents/complete-originals/2l9r.mr.gz.
+## Reference files
 
-**Scientific caveats:** Acquire complete native CNS table if full producer coverage required. Files may be derivatives or incomplete rather than original native producer outputs.
+- [2l9r.mr.gz](../../../source-packets/2026-11-19/cns-2l9r/parents/complete-originals/2l9r.mr.gz)
+
+## Prior staged inputs
+
+- [review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/00_2l9r.cif](../../../review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/00_2l9r.cif)
+- [review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/01_shift-view.str](../../../review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/01_shift-view.str)
+- [review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/02_hbonds.tbl](../../../review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/02_hbonds.tbl)

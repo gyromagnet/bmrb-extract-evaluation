@@ -1,54 +1,97 @@
 {
-  "status": "not_submitted",
-  "format": "XPLOR-NIH",
-  "study": "7UV4/31016",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Document wildcard and pseudoatom expansion before submission. The current bounded CNS parser cannot interpret the native wildcard dialect."
   ],
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/xplor-7uv4/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/xplor-7uv4/inputs/7uv4.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/xplor-7uv4/inputs/bmr31016_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/xplor-7uv4/inputs/noe.tbl"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:17:58.078562+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/xplor-7uv4/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/xplor-7uv4/inputs/7uv4.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/xplor-7uv4/inputs/bmr31016_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/xplor-7uv4/inputs/noe.tbl"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:19:06.789704+00:00"
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Document wildcard and pseudoatom expansion before submission. The current bounded CNS parser cannot interpret the native wildcard dialect.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
   "upload_plan": [
     {
       "path": "inputs/7uv4.cif",
-      "selector": "co-cif",
       "role": "coordinates",
-      "git_blob_sha1": "3a85a14b064ef6d56f4b77449a67396cae594c7c",
-      "historical_sha256": "179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/7uv4.cif",
-      "original_depositor_url": "https://files.rcsb.org/download/7UV4.cif",
-      "archive_member": null
+      "selector": "co-cif",
+      "sha256": "179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac"
     },
     {
-      "path": "inputs/bmr31016_3.str",
-      "selector": "nm-shi",
+      "path": "inputs/bmr31016_3-without-peaks.str",
       "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "a644983bc08f64e16296860c4b589352bbcbb867",
-      "historical_sha256": "6bd546c3fcecaf03c163e6fb617268507bc34cbdb1a08d143104fce278fd4982",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/bmr31016_3.str",
-      "original_depositor_url": "https://bmrb.io/rest/bmrb/31016/nmr-star3",
-      "archive_member": null
+      "selector": "nm-shi",
+      "sha256": "d1a9bf447530b3e4e18785122bd7a51a0c81d6d60aa2ef75f39cdd490c20bb1a"
     },
     {
       "path": "inputs/noe.tbl",
-      "selector": "nm-res-xpl",
       "role": "restraints_or_prediction",
-      "git_blob_sha1": "cc495786e4991acaf0ed0f0680f6aa55d3da7431",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/noe.tbl",
-      "original_depositor_url": null,
-      "archive_member": null
-    },
-    {
-      "path": "inputs/spectral_peak_list_1.txt",
       "selector": "nm-res-xpl",
-      "role": "restraints_or_prediction",
-      "git_blob_sha1": "7c3b3b305869309a305e172b6997bc6929a087ff",
-      "historical_sha256": "1eaa9e8d6f777e6dff188a7fd4f4ca063c958c75b22202e4daeecab41c9c968e",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/spectral_peak_list_1.txt",
-      "original_depositor_url": null,
-      "archive_member": "BMRB31016 spectral_peak_list_1.Text_data"
+      "sha256": "0076d409bceea5668bc26e7b4bc0b43a8b5b9d7b83420a16bddb1fbd7e7a4226"
     }
-  ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  ]
 }

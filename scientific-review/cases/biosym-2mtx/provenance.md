@@ -1,15 +1,13 @@
-# Provenance: biosym-2mtx
+# Provenance
 
-Study: 2MTX/25190. Format: BIOSYM. Historical case: 2mtx-biosym.
+Native extract from 2MTX/25190. See the [source case](../../../source-packets/2026-11-19/biosym-2mtx/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| `2MTX.cif` | `co-cif` | `review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX.cif` | unverified |
-| `2MTX_biosym.mr` | `nm-res-bio` | `review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX_biosym.mr` | unverified |
-| `bmr25190_3.str` | `nm-shi` | `review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/bmr25190_3.str` | unverified |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: none.
+## Prior staged inputs
 
-**Scientific caveats:** Review scientific correspondence and source provenance. Files may be derivatives or incomplete rather than original native producer outputs.
+- [review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX.cif](../../../review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX.cif)
+- [review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX_biosym.mr](../../../review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/2MTX_biosym.mr)
+- [review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/bmr25190_3.str](../../../review-packets/pdbj-2026-11-05/2mtx-biosym/inputs/bmr25190_3.str)

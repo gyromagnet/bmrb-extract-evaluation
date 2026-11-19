@@ -1,0 +1,2401 @@
+data_nef_c_8000336
+
+save_deposited_data_files
+   _Deposited_data_files.Sf_category                    deposited_data_files
+   _Deposited_data_files.Sf_framecode                   deposited_data_files
+   _Deposited_data_files.Entry_ID                       C_8000336
+   _Deposited_data_files.ID                             1
+   _Deposited_data_files.Atomic_coordinate_file_name    .
+   _Deposited_data_files.Atomic_coordinate_file_syntax  .
+   _Deposited_data_files.Constraint_file_name           .
+   _Deposited_data_files.Constraint_file_syntax         .
+   _Deposited_data_files.Precheck_flag                  .
+   _Deposited_data_files.Validate_flag                  .
+
+   loop_
+      _Upload_data.Data_file_ID
+      _Upload_data.Data_file_name
+      _Upload_data.Data_file_content_type
+      _Upload_data.Data_file_Sf_category
+      _Upload_data.Data_file_syntax
+      _Upload_data.Entry_ID
+      _Upload_data.Deposoted_data_files_ID
+
+     1   bmr34119_3.str                                    nmr-chemical-shifts   entity,assigned_chemical_shifts,chem_shift_reference   'NMR-STAR V3'   C_8000336   1   
+     2   Peptide14_exact_atoms_subset.txt                  nmr-restraints        general_distance_constraints                           SYBYL           C_8000336   1   
+     3   /workspace/8000336/1/output/C_8000336_model.cif   model                 conformer_family_coord_set                             PDBx/mmCIF      C_8000336   1   
+
+   stop_
+
+save_
+
+save_entry_information
+   _Entry.Sf_category                   entry_information
+   _Entry.Sf_framecode                  entry_information
+   _Entry.ID                            C_8000336
+   _Entry.Title
+;
+
+
+exendin-4 variant with dual GLP-1 / glucagon receptor activity
+;
+   _Entry.Type                          macromolecule
+   _Entry.Version_type                  original
+   _Entry.Submission_date               2017-03-24
+   _Entry.Accession_date                2017-03-24
+   _Entry.Last_release_date             2018-02-20
+   _Entry.Original_release_date         2018-02-20
+   _Entry.Origination                   author
+   _Entry.Format_name                   .
+   _Entry.NMR_STAR_version              3.2.14.0
+   _Entry.Original_NMR_STAR_version     3.1
+   _Entry.Experimental_method           NMR
+   _Entry.Experimental_method_subtype   SOLUTION
+   _Entry.Source_data_format            .
+   _Entry.Source_data_format_version    .
+   _Entry.Generated_software_name       .
+   _Entry.Generated_software_version    .
+   _Entry.Generated_software_ID         .
+   _Entry.Generated_software_label      .
+   _Entry.Generated_date                .
+   _Entry.DOI                           .
+   _Entry.UUID                          .
+   _Entry.Related_coordinate_file_name  .
+   _Entry.Details                       .
+   _Entry.BMRB_internal_directory_name  .
+   _Entry.Signature                     eyJjb252ZXJpb25faWQiOiJDXzgwMDAzMzYiLCJkZXBfc3lzX25hbWUiOiJvbmVkZXAifQ.tdM4IAC8sTg1gLRoVpmyD0XM558
+   _Entry.NMR_STAR_dict_location        .
+   _Entry.Signed_by                     bmrb-extract.pdbj.org
+
+   loop_
+      _Entry_experimental_methods.ID
+      _Entry_experimental_methods.Method
+      _Entry_experimental_methods.Subtype
+      _Entry_experimental_methods.Entry_ID
+
+     1   'SOLUTION NMR'   'SOLUTION NMR'   C_8000336   
+
+   stop_
+
+   loop_
+      _Entry_author.Ordinal
+      _Entry_author.Given_name
+      _Entry_author.Family_name
+      _Entry_author.First_initial
+      _Entry_author.Middle_initials
+      _Entry_author.Family_title
+      _Entry_author.ORCID
+      _Entry_author.Entry_ID
+
+     1   A.   Evers   A.   .   .   .   C_8000336   
+     2   M.   Kurz    M.   .   .   .   C_8000336   
+
+   stop_
+
+   loop_
+      _Struct_keywords.Keywords
+      _Struct_keywords.Text
+      _Struct_keywords.Entry_ID
+
+     'dual GLP-1 / glucagon agonist'   .   C_8000336   
+     'exendin-4 analogue'              .   C_8000336   
+     hormone                           .   C_8000336   
+
+   stop_
+
+   loop_
+      _Data_set.Type
+      _Data_set.Count
+      _Data_set.Entry_ID
+
+     assigned_chemical_shifts   1   C_8000336   
+
+   stop_
+
+   loop_
+      _Datum.Type
+      _Datum.Count
+      _Datum.Entry_ID
+
+     '1H chemical shifts'     252   C_8000336   
+     'distance constraints'   311   C_8000336   
+
+   stop_
+
+   loop_
+      _Release.Release_number
+      _Release.Format_type
+      _Release.Format_version
+      _Release.Date
+      _Release.Submission_date
+      _Release.Type
+      _Release.Author
+      _Release.Detail
+      _Release.Entry_ID
+
+     2   .   .   2021-09-16   2017-03-24   update     BMRB     'update entry citation'   C_8000336   
+     1   .   .   2018-02-23   2017-03-24   original   author   'original release'        C_8000336   
+
+   stop_
+
+   loop_
+      _Related_entries.Database_name
+      _Related_entries.Database_accession_code
+      _Related_entries.Relationship
+      _Related_entries.Entry_ID
+
+     BMRB   34119   
+;
+
+
+exendin-4 variant with dual GLP-1 / glucagon receptor activity
+;
+C_8000336   
+     PDB    5NIQ    .   C_8000336   
+
+   stop_
+
+save_
+
+save_citation_1
+   _Citation.Sf_category                 citations
+   _Citation.Sf_framecode                citation_1
+   _Citation.Entry_ID                    C_8000336
+   _Citation.ID                          1
+   _Citation.Name                        .
+   _Citation.Class                       'entry citation'
+   _Citation.CAS_abstract_code           .
+   _Citation.MEDLINE_UI_code             .
+   _Citation.DOI                         .
+   _Citation.PubMed_ID                   28448133
+   _Citation.Full_citation               .
+   _Citation.Title
+;
+
+
+Design of Novel Exendin-Based Dual Glucagon-like Peptide 1 (GLP-1)/Glucagon Receptor Agonists
+;
+   _Citation.Status                      published
+   _Citation.Type                        journal
+   _Citation.Journal_abbrev              'J. Med. Chem.'
+   _Citation.Journal_name_full           'Journal of medicinal chemistry'
+   _Citation.Journal_volume              60
+   _Citation.Journal_issue               10
+   _Citation.Journal_ASTM                .
+   _Citation.Journal_ISSN                1520-4804
+   _Citation.Journal_CSD                 0353
+   _Citation.Book_title                  .
+   _Citation.Book_chapter_title          .
+   _Citation.Book_volume                 .
+   _Citation.Book_series                 .
+   _Citation.Book_publisher              .
+   _Citation.Book_publisher_city         .
+   _Citation.Book_ISBN                   .
+   _Citation.Conference_title            .
+   _Citation.Conference_site             .
+   _Citation.Conference_state_province   .
+   _Citation.Conference_country          .
+   _Citation.Conference_start_date       .
+   _Citation.Conference_end_date         .
+   _Citation.Conference_abstract_number  .
+   _Citation.Thesis_institution          .
+   _Citation.Thesis_institution_city     .
+   _Citation.Thesis_institution_country  .
+   _Citation.WWW_URL                     .
+   _Citation.Page_first                  4293
+   _Citation.Page_last                   4303
+   _Citation.Year                        2017
+   _Citation.Details                     .
+
+   loop_
+      _Citation_author.Ordinal
+      _Citation_author.Given_name
+      _Citation_author.Family_name
+      _Citation_author.First_initial
+      _Citation_author.Middle_initials
+      _Citation_author.Family_title
+      _Citation_author.ORCID
+      _Citation_author.Entry_ID
+      _Citation_author.Citation_ID
+
+     1    Andreas     Evers       A.   .   .   .   C_8000336   1   
+     2    Torsten     Haack       T.   .   .   .   C_8000336   1   
+     3    Martin      Lorenz      M.   .   .   .   C_8000336   1   
+     4    Martin      Bossart     M.   .   .   .   C_8000336   1   
+     5    Ralf        Elvert      R.   .   .   .   C_8000336   1   
+     6    Bernd       Henkel      B.   .   .   .   C_8000336   1   
+     7    Siegfried   Stengelin   S.   .   .   .   C_8000336   1   
+     8    Michael     Kurz        M.   .   .   .   C_8000336   1   
+     9    Maike       Glien       M.   .   .   .   C_8000336   1   
+     10   Angela      Dudda       A.   .   .   .   C_8000336   1   
+     11   Katrin      Lorenz      K.   .   .   .   C_8000336   1   
+     12   Dieter      Kadereit    D.   .   .   .   C_8000336   1   
+     13   Michael     Wagner      M.   .   .   .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_assembly
+   _Assembly.Sf_category                      assembly
+   _Assembly.Sf_framecode                     assembly
+   _Assembly.Entry_ID                         C_8000336
+   _Assembly.ID                               1
+   _Assembly.Name                             Exendin-4
+   _Assembly.BMRB_code                        .
+   _Assembly.Number_of_components             2
+   _Assembly.Organic_ligands                  1
+   _Assembly.Metal_ions                       .
+   _Assembly.Non_standard_bonds               yes
+   _Assembly.Ambiguous_conformational_states  .
+   _Assembly.Ambiguous_chem_comp_sites        .
+   _Assembly.Molecules_in_chemical_exchange   .
+   _Assembly.Paramagnetic                     no
+   _Assembly.Thiol_state                      'not present'
+   _Assembly.Molecular_mass                   4605.105
+   _Assembly.Enzyme_commission_number         .
+   _Assembly.Details                          .
+   _Assembly.DB_query_date                    .
+   _Assembly.DB_query_revised_last_date       .
+
+   loop_
+      _Entity_assembly.ID
+      _Entity_assembly.Entity_assembly_name
+      _Entity_assembly.Entity_ID
+      _Entity_assembly.Entity_label
+      _Entity_assembly.Asym_ID
+      _Entity_assembly.PDB_chain_ID
+      _Entity_assembly.Experimental_data_reported
+      _Entity_assembly.Physical_state
+      _Entity_assembly.Conformational_isomer
+      _Entity_assembly.Chemical_exchange_state
+      _Entity_assembly.Magnetic_equivalence_group_code
+      _Entity_assembly.Role
+      _Entity_assembly.Details
+      _Entity_assembly.Entry_ID
+      _Entity_assembly.Assembly_ID
+
+     1   entity_1     1   $entity_1     A   A   yes   .   .   .   .   .   ?   C_8000336   1   
+     2   entity_D6M   2   $entity_D6M   B   A   .     .   .   .   .   .   ?   C_8000336   1   
+
+   stop_
+
+   loop_
+      _Bond.ID
+      _Bond.Type
+      _Bond.Value_order
+      _Bond.Entity_assembly_ID_1
+      _Bond.Entity_assembly_name_1
+      _Bond.Entity_ID_1
+      _Bond.Comp_ID_1
+      _Bond.Comp_index_ID_1
+      _Bond.Seq_ID_1
+      _Bond.Atom_ID_1
+      _Bond.Entity_assembly_ID_2
+      _Bond.Entity_assembly_name_2
+      _Bond.Entity_ID_2
+      _Bond.Comp_ID_2
+      _Bond.Comp_index_ID_2
+      _Bond.Seq_ID_2
+      _Bond.Atom_ID_2
+      _Bond.Auth_asym_ID_1
+      _Bond.Auth_seq_ID_1
+      _Bond.Auth_comp_ID_1
+      _Bond.Auth_atom_ID_1
+      _Bond.Auth_asym_ID_2
+      _Bond.Auth_seq_ID_2
+      _Bond.Auth_comp_ID_2
+      _Bond.Auth_atom_ID_2
+      _Bond.Entry_ID
+      _Bond.Assembly_ID
+
+     1   covalent   sing   1   entity_1   1   HIS   1    1    C    1   entity_1     1   DSN   2    2    N     A   1    HIS   C    A   2     DSN   N     C_8000336   1   
+     2   covalent   sing   1   entity_1   1   DSN   2    2    C    1   entity_1     1   GLN   3    3    N     A   2    DSN   C    A   3     GLN   N     C_8000336   1   
+     3   covalent   sing   1   entity_1   1   LYS   14   14   NZ   2   entity_D6M   2   D6M   1    1    C07   A   14   LYS   NZ   A   101   D6M   C07   C_8000336   1   
+     4   covalent   sing   1   entity_1   1   SER   39   39   C    1   entity_1     1   NH2   40   40   N     A   39   SER   C    A   40    NH2   N     C_8000336   1   
+
+   stop_
+
+   loop_
+      _Entity_deleted_atom.ID
+      _Entity_deleted_atom.Entity_assembly_ID
+      _Entity_deleted_atom.Comp_ID
+      _Entity_deleted_atom.Comp_index_ID
+      _Entity_deleted_atom.Seq_ID
+      _Entity_deleted_atom.Atom_ID
+      _Entity_deleted_atom.Auth_entity_assembly_ID
+      _Entity_deleted_atom.Auth_seq_ID
+      _Entity_deleted_atom.Auth_comp_ID
+      _Entity_deleted_atom.Auth_atom_ID
+      _Entity_deleted_atom.Entry_ID
+      _Entity_deleted_atom.Assembly_ID
+
+     1   1   HIS   1    1    OXT   A   1     HIS   OXT   C_8000336   1   
+     2   1   DSN   2    2    H2    A   2     DSN   H2    C_8000336   1   
+     3   1   DSN   2    2    OXT   A   2     DSN   OXT   C_8000336   1   
+     4   1   GLN   3    3    H2    A   3     GLN   H2    C_8000336   1   
+     5   2   D6M   1    1    OXT   A   101   D6M   OXT   C_8000336   1   
+     6   1   SER   39   39   OXT   A   39    SER   OXT   C_8000336   1   
+
+   stop_
+
+   loop_
+      _Chem_comp_assembly.Entity_assembly_ID
+      _Chem_comp_assembly.Entity_ID
+      _Chem_comp_assembly.Comp_index_ID
+      _Chem_comp_assembly.Comp_ID
+      _Chem_comp_assembly.Seq_ID
+      _Chem_comp_assembly.Auth_asym_ID
+      _Chem_comp_assembly.Auth_seq_ID
+      _Chem_comp_assembly.Auth_comp_ID
+      _Chem_comp_assembly.Auth_variant_ID
+      _Chem_comp_assembly.Sequence_linking
+      _Chem_comp_assembly.Cis_residue
+      _Chem_comp_assembly.Entry_ID
+      _Chem_comp_assembly.Assembly_ID
+
+     1   1   1    HIS   1    A   1     HIS   .   start    .    C_8000336   1   
+     1   1   2    DSN   2    A   2     DSN   .   middle   .    C_8000336   1   
+     1   1   3    GLN   3    A   3     GLN   .   middle   .    C_8000336   1   
+     1   1   4    GLY   4    A   4     GLY   .   middle   no   C_8000336   1   
+     1   1   5    THR   5    A   5     THR   .   middle   .    C_8000336   1   
+     1   1   6    PHE   6    A   6     PHE   .   middle   .    C_8000336   1   
+     1   1   7    THR   7    A   7     THR   .   middle   .    C_8000336   1   
+     1   1   8    SER   8    A   8     SER   .   middle   .    C_8000336   1   
+     1   1   9    ASP   9    A   9     ASP   .   middle   .    C_8000336   1   
+     1   1   10   LEU   10   A   10    LEU   .   middle   .    C_8000336   1   
+     1   1   11   SER   11   A   11    SER   .   middle   .    C_8000336   1   
+     1   1   12   LYS   12   A   12    LYS   .   middle   .    C_8000336   1   
+     1   1   13   GLN   13   A   13    GLN   .   middle   .    C_8000336   1   
+     1   1   14   LYS   14   A   14    LYS   .   middle   .    C_8000336   1   
+     1   1   15   ASP   15   A   15    ASP   .   middle   .    C_8000336   1   
+     1   1   16   SER   16   A   16    SER   .   middle   .    C_8000336   1   
+     1   1   17   ARG   17   A   17    ARG   .   middle   .    C_8000336   1   
+     1   1   18   ARG   18   A   18    ARG   .   middle   .    C_8000336   1   
+     1   1   19   ALA   19   A   19    ALA   .   middle   .    C_8000336   1   
+     1   1   20   GLN   20   A   20    GLN   .   middle   .    C_8000336   1   
+     1   1   21   ASP   21   A   21    ASP   .   middle   .    C_8000336   1   
+     1   1   22   PHE   22   A   22    PHE   .   middle   .    C_8000336   1   
+     1   1   23   ILE   23   A   23    ILE   .   middle   .    C_8000336   1   
+     1   1   24   GLU   24   A   24    GLU   .   middle   .    C_8000336   1   
+     1   1   25   TRP   25   A   25    TRP   .   middle   .    C_8000336   1   
+     1   1   26   LEU   26   A   26    LEU   .   middle   .    C_8000336   1   
+     1   1   27   LYS   27   A   27    LYS   .   middle   .    C_8000336   1   
+     1   1   28   ASN   28   A   28    ASN   .   middle   .    C_8000336   1   
+     1   1   29   GLY   29   A   29    GLY   .   middle   no   C_8000336   1   
+     1   1   30   GLY   30   A   30    GLY   .   middle   no   C_8000336   1   
+     1   1   31   PRO   31   A   31    PRO   .   middle   no   C_8000336   1   
+     1   1   32   SER   32   A   32    SER   .   middle   .    C_8000336   1   
+     1   1   33   SER   33   A   33    SER   .   middle   .    C_8000336   1   
+     1   1   34   GLY   34   A   34    GLY   .   middle   no   C_8000336   1   
+     1   1   35   ALA   35   A   35    ALA   .   middle   .    C_8000336   1   
+     1   1   36   PRO   36   A   36    PRO   .   middle   no   C_8000336   1   
+     1   1   37   PRO   37   A   37    PRO   .   middle   no   C_8000336   1   
+     1   1   38   PRO   38   A   38    PRO   .   middle   no   C_8000336   1   
+     1   1   39   SER   39   A   39    SER   .   middle   .    C_8000336   1   
+     1   1   40   NH2   40   A   40    NH2   .   end      .    C_8000336   1   
+     2   2   1    D6M   1    A   101   D6M   .   .        .    C_8000336   1   
+
+   stop_
+
+save_
+
+save_entity_1
+   _Entity.Sf_category                      entity
+   _Entity.Sf_framecode                     entity_1
+   _Entity.Entry_ID                         C_8000336
+   _Entity.ID                               1
+   _Entity.BMRB_code                        .
+   _Entity.Name                             Exendin-4
+   _Entity.Type                             polymer
+   _Entity.Polymer_common_type              protein
+   _Entity.Polymer_type                     polypeptide(L)
+   _Entity.Polymer_type_details             .
+   _Entity.Polymer_strand_ID                A
+   _Entity.Polymer_seq_one_letter_code_can  HSQGTFTSDLSKQKDSRRAQDFIEWLKNGGPSSGAPPPSX
+   _Entity.Polymer_seq_one_letter_code      H(DSN)QGTFTSDLSKQKDSRRAQDFIEWLKNGGPSSGAPPPS(NH2)
+   _Entity.Target_identifier                .
+   _Entity.Polymer_author_defined_seq       .
+   _Entity.Polymer_author_seq_details       .
+   _Entity.Ambiguous_conformational_states  .
+   _Entity.Ambiguous_chem_comp_sites        .
+   _Entity.Nstd_monomer                     yes
+   _Entity.Nstd_chirality                   .
+   _Entity.Nstd_linkage                     no
+   _Entity.Nonpolymer_comp_ID               .
+   _Entity.Nonpolymer_comp_label            .
+   _Entity.Number_of_monomers               40
+   _Entity.Number_of_nonpolymer_components  .
+   _Entity.Paramagnetic                     no
+   _Entity.Thiol_state                      'not present'
+   _Entity.Src_method                       syn
+   _Entity.Parent_entity_ID                 .
+   _Entity.Fragment                         ?
+   _Entity.Mutation                         ?
+   _Entity.EC_number                        ?
+   _Entity.Calc_isoelectric_point           .
+   _Entity.Formula_weight                   4219.567
+   _Entity.Formula_weight_exptl             .
+   _Entity.Formula_weight_exptl_meth        .
+   _Entity.Details                          ?
+   _Entity.DB_query_date                    .
+   _Entity.DB_query_revised_last_date       .
+
+   loop_
+      _Entity_comp_index.ID
+      _Entity_comp_index.Auth_seq_ID
+      _Entity_comp_index.Comp_ID
+      _Entity_comp_index.Comp_label
+      _Entity_comp_index.Entry_ID
+      _Entity_comp_index.Entity_ID
+
+     1    1    HIS   .                C_8000336   1   
+     2    2    DSN   $chem_comp_DSN   C_8000336   1   
+     3    3    GLN   .                C_8000336   1   
+     4    4    GLY   .                C_8000336   1   
+     5    5    THR   .                C_8000336   1   
+     6    6    PHE   .                C_8000336   1   
+     7    7    THR   .                C_8000336   1   
+     8    8    SER   .                C_8000336   1   
+     9    9    ASP   .                C_8000336   1   
+     10   10   LEU   .                C_8000336   1   
+     11   11   SER   .                C_8000336   1   
+     12   12   LYS   .                C_8000336   1   
+     13   13   GLN   .                C_8000336   1   
+     14   14   LYS   .                C_8000336   1   
+     15   15   ASP   .                C_8000336   1   
+     16   16   SER   .                C_8000336   1   
+     17   17   ARG   .                C_8000336   1   
+     18   18   ARG   .                C_8000336   1   
+     19   19   ALA   .                C_8000336   1   
+     20   20   GLN   .                C_8000336   1   
+     21   21   ASP   .                C_8000336   1   
+     22   22   PHE   .                C_8000336   1   
+     23   23   ILE   .                C_8000336   1   
+     24   24   GLU   .                C_8000336   1   
+     25   25   TRP   .                C_8000336   1   
+     26   26   LEU   .                C_8000336   1   
+     27   27   LYS   .                C_8000336   1   
+     28   28   ASN   .                C_8000336   1   
+     29   29   GLY   .                C_8000336   1   
+     30   30   GLY   .                C_8000336   1   
+     31   31   PRO   .                C_8000336   1   
+     32   32   SER   .                C_8000336   1   
+     33   33   SER   .                C_8000336   1   
+     34   34   GLY   .                C_8000336   1   
+     35   35   ALA   .                C_8000336   1   
+     36   36   PRO   .                C_8000336   1   
+     37   37   PRO   .                C_8000336   1   
+     38   38   PRO   .                C_8000336   1   
+     39   39   SER   .                C_8000336   1   
+     40   40   NH2   $chem_comp_NH2   C_8000336   1   
+
+   stop_
+
+   loop_
+      _Entity_poly_seq.Hetero
+      _Entity_poly_seq.Mon_ID
+      _Entity_poly_seq.Num
+      _Entity_poly_seq.Comp_index_ID
+      _Entity_poly_seq.Entry_ID
+      _Entity_poly_seq.Entity_ID
+
+     .   HIS   1    1    C_8000336   1   
+     .   DSN   2    2    C_8000336   1   
+     .   GLN   3    3    C_8000336   1   
+     .   GLY   4    4    C_8000336   1   
+     .   THR   5    5    C_8000336   1   
+     .   PHE   6    6    C_8000336   1   
+     .   THR   7    7    C_8000336   1   
+     .   SER   8    8    C_8000336   1   
+     .   ASP   9    9    C_8000336   1   
+     .   LEU   10   10   C_8000336   1   
+     .   SER   11   11   C_8000336   1   
+     .   LYS   12   12   C_8000336   1   
+     .   GLN   13   13   C_8000336   1   
+     .   LYS   14   14   C_8000336   1   
+     .   ASP   15   15   C_8000336   1   
+     .   SER   16   16   C_8000336   1   
+     .   ARG   17   17   C_8000336   1   
+     .   ARG   18   18   C_8000336   1   
+     .   ALA   19   19   C_8000336   1   
+     .   GLN   20   20   C_8000336   1   
+     .   ASP   21   21   C_8000336   1   
+     .   PHE   22   22   C_8000336   1   
+     .   ILE   23   23   C_8000336   1   
+     .   GLU   24   24   C_8000336   1   
+     .   TRP   25   25   C_8000336   1   
+     .   LEU   26   26   C_8000336   1   
+     .   LYS   27   27   C_8000336   1   
+     .   ASN   28   28   C_8000336   1   
+     .   GLY   29   29   C_8000336   1   
+     .   GLY   30   30   C_8000336   1   
+     .   PRO   31   31   C_8000336   1   
+     .   SER   32   32   C_8000336   1   
+     .   SER   33   33   C_8000336   1   
+     .   GLY   34   34   C_8000336   1   
+     .   ALA   35   35   C_8000336   1   
+     .   PRO   36   36   C_8000336   1   
+     .   PRO   37   37   C_8000336   1   
+     .   PRO   38   38   C_8000336   1   
+     .   SER   39   39   C_8000336   1   
+     .   NH2   40   40   C_8000336   1   
+
+   stop_
+
+save_
+
+save_entity_D6M
+   _Entity.Sf_category                      entity
+   _Entity.Sf_framecode                     entity_D6M
+   _Entity.Entry_ID                         C_8000336
+   _Entity.ID                               2
+   _Entity.BMRB_code                        D6M
+   _Entity.Name                             'N-hexadecanoyl-L-glutamic acid'
+   _Entity.Type                             non-polymer
+   _Entity.Polymer_common_type              .
+   _Entity.Polymer_type                     .
+   _Entity.Polymer_type_details             .
+   _Entity.Polymer_strand_ID                A
+   _Entity.Polymer_seq_one_letter_code_can  .
+   _Entity.Polymer_seq_one_letter_code      .
+   _Entity.Target_identifier                .
+   _Entity.Polymer_author_defined_seq       .
+   _Entity.Polymer_author_seq_details       .
+   _Entity.Ambiguous_conformational_states  .
+   _Entity.Ambiguous_chem_comp_sites        .
+   _Entity.Nstd_monomer                     .
+   _Entity.Nstd_chirality                   .
+   _Entity.Nstd_linkage                     .
+   _Entity.Nonpolymer_comp_ID               D6M
+   _Entity.Nonpolymer_comp_label            $chem_comp_D6M
+   _Entity.Number_of_monomers               .
+   _Entity.Number_of_nonpolymer_components  1
+   _Entity.Paramagnetic                     no
+   _Entity.Thiol_state                      'not present'
+   _Entity.Src_method                       syn
+   _Entity.Parent_entity_ID                 .
+   _Entity.Fragment                         .
+   _Entity.Mutation                         .
+   _Entity.EC_number                        .
+   _Entity.Calc_isoelectric_point           .
+   _Entity.Formula_weight                   385.538
+   _Entity.Formula_weight_exptl             .
+   _Entity.Formula_weight_exptl_meth        .
+   _Entity.Details                          ?
+   _Entity.DB_query_date                    .
+   _Entity.DB_query_revised_last_date       .
+
+   loop_
+      _Entity_comp_index.ID
+      _Entity_comp_index.Auth_seq_ID
+      _Entity_comp_index.Comp_ID
+      _Entity_comp_index.Comp_label
+      _Entity_comp_index.Entry_ID
+      _Entity_comp_index.Entity_ID
+
+     1   101   D6M   $chem_comp_D6M   C_8000336   2   
+
+   stop_
+
+save_
+
+save_natural_source
+   _Entity_natural_src_list.Sf_category   natural_source
+   _Entity_natural_src_list.Sf_framecode  natural_source
+   _Entity_natural_src_list.Entry_ID      C_8000336
+   _Entity_natural_src_list.ID            1
+
+   loop_
+      _Entity_natural_src.ID
+      _Entity_natural_src.Entity_ID
+      _Entity_natural_src.Entity_label
+      _Entity_natural_src.Entity_chimera_segment_ID
+      _Entity_natural_src.NCBI_taxonomy_ID
+      _Entity_natural_src.Type
+      _Entity_natural_src.Common
+      _Entity_natural_src.Organism_name_scientific
+      _Entity_natural_src.Organism_name_common
+      _Entity_natural_src.Organism_acronym
+      _Entity_natural_src.ICTVdb_decimal_code
+      _Entity_natural_src.Superkingdom
+      _Entity_natural_src.Kingdom
+      _Entity_natural_src.Genus
+      _Entity_natural_src.Species
+      _Entity_natural_src.Strain
+      _Entity_natural_src.Variant
+      _Entity_natural_src.Organ
+      _Entity_natural_src.Tissue
+      _Entity_natural_src.Tissue_fraction
+      _Entity_natural_src.Cell_line
+      _Entity_natural_src.Cell_type
+      _Entity_natural_src.ATCC_number
+      _Entity_natural_src.Organelle
+      _Entity_natural_src.Secretion
+      _Entity_natural_src.Plasmid
+      _Entity_natural_src.Gene_mnemonic
+      _Entity_natural_src.Details
+      _Entity_natural_src.Entry_ID
+      _Entity_natural_src.Entity_natural_src_list_ID
+
+     1   1   $entity_1   .   8554   organism   .   'Heloderma suspectum'   'Gila monster'   .   .   Eukaryota   Metazoa   Heloderma   suspectum   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_experimental_source
+   _Entity_experimental_src_list.Sf_category   experimental_source
+   _Entity_experimental_src_list.Sf_framecode  experimental_source
+   _Entity_experimental_src_list.Entry_ID      C_8000336
+   _Entity_experimental_src_list.ID            1
+
+   loop_
+      _Entity_experimental_src.ID
+      _Entity_experimental_src.Entity_ID
+      _Entity_experimental_src.Entity_label
+      _Entity_experimental_src.Entity_chimera_segment_ID
+      _Entity_experimental_src.Production_method
+      _Entity_experimental_src.Host_org_scientific_name
+      _Entity_experimental_src.Host_org_name_common
+      _Entity_experimental_src.Host_org_details
+      _Entity_experimental_src.Host_org_NCBI_taxonomy_ID
+      _Entity_experimental_src.Host_org_genus
+      _Entity_experimental_src.Host_org_species
+      _Entity_experimental_src.Host_org_strain
+      _Entity_experimental_src.Host_org_variant
+      _Entity_experimental_src.Host_org_ATCC_number
+      _Entity_experimental_src.Vector_type
+      _Entity_experimental_src.PDBview_host_org_vector_name
+      _Entity_experimental_src.PDBview_plasmid_name
+      _Entity_experimental_src.Vector_name
+      _Entity_experimental_src.Vector_details
+      _Entity_experimental_src.Vendor_name
+      _Entity_experimental_src.Details
+      _Entity_experimental_src.Entry_ID
+      _Entity_experimental_src.Entity_experimental_src_list_ID
+
+     1   1   $entity_1   .   'chemical synthesis'   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_chem_comp_D6M
+   _Chem_comp.Sf_category                      chem_comp
+   _Chem_comp.Sf_framecode                     chem_comp_D6M
+   _Chem_comp.Entry_ID                         C_8000336
+   _Chem_comp.ID                               D6M
+   _Chem_comp.Provenance                       PDB
+   _Chem_comp.Name                             'N-hexadecanoyl-L-glutamic acid'
+   _Chem_comp.Type                             NON-POLYMER
+   _Chem_comp.BMRB_code                        D6M
+   _Chem_comp.PDB_code                         D6M
+   _Chem_comp.Ambiguous_flag                   no
+   _Chem_comp.Initial_date                     2014-09-06
+   _Chem_comp.Modified_date                    2014-09-06
+   _Chem_comp.Release_status                   REL
+   _Chem_comp.Replaced_by                      .
+   _Chem_comp.Replaces                         .
+   _Chem_comp.One_letter_code                  .
+   _Chem_comp.Three_letter_code                D6M
+   _Chem_comp.Number_atoms_all                 66
+   _Chem_comp.Number_atoms_nh                  27
+   _Chem_comp.Atom_nomenclature_source         .
+   _Chem_comp.PubChem_code                     .
+   _Chem_comp.Subcomponent_list                .
+   _Chem_comp.InChI_code
+;
+
+
+InChI=1S/C21H39NO5/c1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-19(23)22-18(21(26)27)16-17-20(24)25/h18H,2-17H2,1H3,(H,22,23)(H,24,25)(H,26,27)/t18-/m0/s1
+;
+   _Chem_comp.Mon_nstd_flag                    .
+   _Chem_comp.Mon_nstd_class                   .
+   _Chem_comp.Mon_nstd_details                 .
+   _Chem_comp.Mon_nstd_parent                  .
+   _Chem_comp.Mon_nstd_parent_comp_ID          .
+   _Chem_comp.Std_deriv_one_letter_code        .
+   _Chem_comp.Std_deriv_three_letter_code      .
+   _Chem_comp.Std_deriv_BMRB_code              .
+   _Chem_comp.Std_deriv_PDB_code               .
+   _Chem_comp.Std_deriv_chem_comp_name         .
+   _Chem_comp.Synonyms                         .
+   _Chem_comp.Formal_charge                    0
+   _Chem_comp.Paramagnetic                     .
+   _Chem_comp.Aromatic                         no
+   _Chem_comp.Formula                          'C21 H39 N O5'
+   _Chem_comp.Formula_weight                   385.538
+   _Chem_comp.Formula_mono_iso_wt_nat          .
+   _Chem_comp.Formula_mono_iso_wt_13C          .
+   _Chem_comp.Formula_mono_iso_wt_15N          .
+   _Chem_comp.Formula_mono_iso_wt_13C_15N      .
+   _Chem_comp.Image_file_name                  .
+   _Chem_comp.Image_file_format                .
+   _Chem_comp.Topo_file_name                   .
+   _Chem_comp.Topo_file_format                 .
+   _Chem_comp.Struct_file_name                 .
+   _Chem_comp.Struct_file_format               .
+   _Chem_comp.Stereochem_param_file_name       .
+   _Chem_comp.Stereochem_param_file_format     .
+   _Chem_comp.Model_details                    .
+   _Chem_comp.Model_erf                        .
+   _Chem_comp.Model_source                     .
+   _Chem_comp.Model_coordinates_details        .
+   _Chem_comp.Model_coordinates_missing_flag   no
+   _Chem_comp.Ideal_coordinates_details        Corina
+   _Chem_comp.Ideal_coordinates_missing_flag   no
+   _Chem_comp.Model_coordinates_db_code        4APD
+   _Chem_comp.Processing_site                  EBI
+   _Chem_comp.Vendor                           .
+   _Chem_comp.Vendor_product_code              .
+   _Chem_comp.Details                          .
+   _Chem_comp.DB_query_date                    .
+   _Chem_comp.DB_last_query_revised_last_date  .
+
+   loop_
+      _Chem_comp_descriptor.Descriptor
+      _Chem_comp_descriptor.Type
+      _Chem_comp_descriptor.Program
+      _Chem_comp_descriptor.Program_version
+      _Chem_comp_descriptor.Entry_ID
+      _Chem_comp_descriptor.Comp_ID
+
+     CCCCCCCCCCCCCCCC(=O)NC(CCC(=O)O)C(=O)O        SMILES             'OpenEye OEToolkits'   1.9.2   C_8000336   D6M   
+     CCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)O   SMILES_CANONICAL   'OpenEye OEToolkits'   1.9.2   C_8000336   D6M   
+     CCCCCCCCCCCCCCCC(=O)N[C@@H](CCC(O)=O)C(O)=O   SMILES_CANONICAL   CACTVS                 3.385   C_8000336   D6M   
+     CCCCCCCCCCCCCCCC(=O)N[CH](CCC(O)=O)C(O)=O     SMILES             CACTVS                 3.385   C_8000336   D6M   
+     
+;
+
+
+InChI=1S/C21H39NO5/c1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-19(23)22-18(21(26)27)16-17-20(24)25/h18H,2-17H2,1H3,(H,22,23)(H,24,25)(H,26,27)/t18-/m0/s1
+;
+InChI              InChI                  1.03    C_8000336   D6M   
+     KMAOMYOPEIRFLB-SFHVURJKSA-N                   InChIKey           InChI                  1.03    C_8000336   D6M   
+     O=C(NC(C(=O)O)CCC(=O)O)CCCCCCCCCCCCCCC        SMILES             ACDLabs                12.01   C_8000336   D6M   
+
+   stop_
+
+   loop_
+      _Chem_comp_identifier.Identifier
+      _Chem_comp_identifier.Type
+      _Chem_comp_identifier.Program
+      _Chem_comp_identifier.Program_version
+      _Chem_comp_identifier.Entry_ID
+      _Chem_comp_identifier.Comp_ID
+
+     '(2S)-2-(hexadecanoylamino)pentanedioic acid'   'SYSTEMATIC NAME'   'OpenEye OEToolkits'   1.9.2   C_8000336   D6M   
+     'N-hexadecanoyl-L-glutamic acid'                'SYSTEMATIC NAME'   ACDLabs                12.01   C_8000336   D6M   
+
+   stop_
+
+   loop_
+      _Chem_comp_atom.Atom_ID
+      _Chem_comp_atom.BMRB_code
+      _Chem_comp_atom.PDB_atom_ID
+      _Chem_comp_atom.Alt_atom_ID
+      _Chem_comp_atom.Auth_atom_ID
+      _Chem_comp_atom.Type_symbol
+      _Chem_comp_atom.Isotope_number
+      _Chem_comp_atom.Chirality
+      _Chem_comp_atom.Stereo_config
+      _Chem_comp_atom.Charge
+      _Chem_comp_atom.Partial_charge
+      _Chem_comp_atom.Oxidation_number
+      _Chem_comp_atom.Unpaired_electron_number
+      _Chem_comp_atom.Align
+      _Chem_comp_atom.Aromatic_flag
+      _Chem_comp_atom.Leaving_atom_flag
+      _Chem_comp_atom.Substruct_code
+      _Chem_comp_atom.Ionizable
+      _Chem_comp_atom.Drawing_2D_coord_x
+      _Chem_comp_atom.Drawing_2D_coord_y
+      _Chem_comp_atom.Model_Cartn_x
+      _Chem_comp_atom.Model_Cartn_x_esd
+      _Chem_comp_atom.Model_Cartn_y
+      _Chem_comp_atom.Model_Cartn_y_esd
+      _Chem_comp_atom.Model_Cartn_z
+      _Chem_comp_atom.Model_Cartn_z_esd
+      _Chem_comp_atom.Model_Cartn_x_ideal
+      _Chem_comp_atom.Model_Cartn_y_ideal
+      _Chem_comp_atom.Model_Cartn_z_ideal
+      _Chem_comp_atom.PDBX_ordinal
+      _Chem_comp_atom.Details
+      _Chem_comp_atom.Entry_ID
+      _Chem_comp_atom.Comp_ID
+
+     O01    O01    O01    O01    .   O   .   .   N   0   .   .   .   1   no   no    .   .   .   .   8.786    .   -5.384   .   -4.119   .   4.098     1.148    1.151    1    .   C_8000336   D6M   
+     C02    C02    C02    C02    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   8.110    .   -5.841   .   -3.197   .   4.207     0.535    0.110    2    .   C_8000336   D6M   
+     N03    N03    N03    N03    .   N   .   .   N   0   .   .   .   1   no   no    .   .   .   .   6.816    .   -6.109   .   -3.374   .   5.429     0.285    -0.400   3    .   C_8000336   D6M   
+     C04    C04    C04    C04    .   C   .   .   S   0   .   .   .   1   no   no    .   .   .   .   6.144    .   -5.881   .   -4.652   .   6.626     0.752    0.304    4    .   C_8000336   D6M   
+     C05    C05    C05    C05    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   5.791    .   -4.400   .   -4.812   .   7.817     -0.131   -0.073   5    .   C_8000336   D6M   
+     C06    C06    C06    C06    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   4.309    .   -4.115   .   -4.626   .   7.579     -1.554   0.435    6    .   C_8000336   D6M   
+     C07    C07    C07    C07    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   4.044    .   -2.864   .   -3.812   .   8.752     -2.424   0.063    7    .   C_8000336   D6M   
+     O08    O08    O08    O08    .   O   .   .   N   0   .   .   .   1   no   no    .   .   .   .   4.597    .   -2.749   .   -2.718   .   9.684     -1.953   -0.546   8    .   C_8000336   D6M   
+     C09    C09    C09    C09    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   6.999    .   -6.349   .   -5.829   .   6.914     2.179    -0.087   9    .   C_8000336   D6M   
+     O10    O10    O10    O10    .   O   .   .   N   0   .   .   .   1   no   no    .   .   .   .   7.898    .   -7.188   .   -5.610   .   6.194     2.747    -0.873   10   .   C_8000336   D6M   
+     O11    O11    O11    O11    .   O   .   .   N   0   .   .   .   1   no   no    .   .   .   .   6.762    .   -5.872   .   -6.959   .   7.971     2.818    0.438    11   .   C_8000336   D6M   
+     C12    C12    C12    C12    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   8.799    .   -6.129   .   -1.877   .   2.976     0.049    -0.611   12   .   C_8000336   D6M   
+     C13    C13    C13    C13    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   10.091   .   -5.342   .   -1.703   .   1.729     0.457    0.176    13   .   C_8000336   D6M   
+     C14    C14    C14    C14    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   11.300   .   -6.261   .   -1.584   .   0.480     -0.037   -0.556   14   .   C_8000336   D6M   
+     C15    C15    C15    C15    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   12.280   .   -6.051   .   -2.729   .   -0.767    0.371    0.232    15   .   C_8000336   D6M   
+     C16    C16    C16    C16    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   13.539   .   -5.337   .   -2.264   .   -2.017    -0.123   -0.500   16   .   C_8000336   D6M   
+     C17    C17    C17    C17    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   13.272   .   -3.869   .   -1.972   .   -3.263    0.285    0.287    17   .   C_8000336   D6M   
+     C18    C18    C18    C18    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   13.317   .   -3.030   .   -3.240   .   -4.513    -0.208   -0.445   18   .   C_8000336   D6M   
+     C19    C19    C19    C19    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   12.110   .   -2.113   .   -3.343   .   -5.760    0.200    0.343    19   .   C_8000336   D6M   
+     C20    C20    C20    C20    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   12.446   .   -0.826   .   -4.078   .   -7.009    -0.294   -0.389   20   .   C_8000336   D6M   
+     C21    C21    C21    C21    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   11.223   .   -0.245   .   -4.768   .   -8.256    0.114    0.398    21   .   C_8000336   D6M   
+     C22    C22    C22    C22    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   11.294   .   1.271    .   -4.841   .   -9.506    -0.380   -0.333   22   .   C_8000336   D6M   
+     C23    C23    C23    C23    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   11.059   .   1.908    .   -3.480   .   -10.752   0.028    0.454    23   .   C_8000336   D6M   
+     C24    C24    C24    C24    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   12.030   .   3.051    .   -3.223   .   -12.002   -0.466   -0.278   24   .   C_8000336   D6M   
+     C25    C25    C25    C25    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   11.315   .   4.284    .   -2.697   .   -13.249   -0.058   0.510    25   .   C_8000336   D6M   
+     C26    C26    C26    C26    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   12.260   .   5.455    .   -2.540   .   -14.498   -0.551   -0.222   26   .   C_8000336   D6M   
+     OXT    OXT    OXT    OXT    .   O   .   .   N   0   .   .   .   1   no   yes   .   .   .   .   3.233    .   -1.912   .   -4.259   .   8.762     -3.720   0.408    27   .   C_8000336   D6M   
+     H03    H03    H03    H03    .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   6.289    .   -6.478   .   -2.608   .   5.517     -0.205   -1.232   28   .   C_8000336   D6M   
+     H121   H121   H121   H121   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   8.114    .   -5.866   .   -1.058   .   2.939     0.493    -1.606   29   .   C_8000336   D6M   
+     H122   H122   H122   H122   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   9.032    .   -7.203   .   -1.829   .   3.011     -1.037   -0.699   30   .   C_8000336   D6M   
+     H04    H04    H04    H04    .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   5.206    .   -6.455   .   -4.666   .   6.460     0.697    1.380    31   .   C_8000336   D6M   
+     H051   H051   H051   H051   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   6.355    .   -3.823   .   -4.064   .   7.929     -0.146   -1.158   32   .   C_8000336   D6M   
+     H052   H052   H052   H052   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   6.085    .   -4.077   .   -5.822   .   8.724     0.270    0.380    33   .   C_8000336   D6M   
+     H061   H061   H061   H061   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   3.849    .   -3.992   .   -5.617   .   7.467     -1.539   1.519    34   .   C_8000336   D6M   
+     H062   H062   H062   H062   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   3.849    .   -4.972   .   -4.112   .   6.672     -1.954   -0.018   35   .   C_8000336   D6M   
+     HX0    HX0    HX0    HX0    .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   3.185    .   -1.211   .   -3.620   .   9.536     -4.238   0.148    36   .   C_8000336   D6M   
+     H11    H11    H11    H11    .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   7.362    .   -6.246   .   -7.593   .   8.115     3.732    0.157    37   .   C_8000336   D6M   
+     H131   H131   H131   H131   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.228   .   -4.684   .   -2.574   .   1.767     0.013    1.171    38   .   C_8000336   D6M   
+     H132   H132   H132   H132   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.016   .   -4.732   .   -0.791   .   1.694     1.543    0.264    39   .   C_8000336   D6M   
+     H141   H141   H141   H141   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.813   .   -6.054   .   -0.633   .   0.442     0.407    -1.551   40   .   C_8000336   D6M   
+     H142   H142   H142   H142   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.956   .   -7.306   .   -1.596   .   0.515     -1.123   -0.643   41   .   C_8000336   D6M   
+     H151   H151   H151   H151   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.558   .   -7.031   .   -3.145   .   -0.730    -0.073   1.227    42   .   C_8000336   D6M   
+     H152   H152   H152   H152   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.794   .   -5.446   .   -3.509   .   -0.802    1.457    0.319    43   .   C_8000336   D6M   
+     H161   H161   H161   H161   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   13.907   .   -5.822   .   -1.348   .   -2.054    0.321    -1.495   44   .   C_8000336   D6M   
+     H162   H162   H162   H162   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   14.304   .   -5.411   .   -3.051   .   -1.981    -1.208   -0.588   45   .   C_8000336   D6M   
+     H171   H171   H171   H171   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.277   .   -3.771   .   -1.514   .   -3.226    -0.158   1.282    46   .   C_8000336   D6M   
+     H172   H172   H172   H172   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   14.036   .   -3.499   .   -1.272   .   -3.299    1.371    0.375    47   .   C_8000336   D6M   
+     H181   H181   H181   H181   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   14.231   .   -2.418   .   -3.232   .   -4.550    0.235    -1.439   48   .   C_8000336   D6M   
+     H182   H182   H182   H182   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   13.332   .   -3.700   .   -4.112   .   -4.478    -1.294   -0.532   49   .   C_8000336   D6M   
+     H191   H191   H191   H191   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.310   .   -2.636   .   -3.887   .   -5.722    -0.244   1.338    50   .   C_8000336   D6M   
+     H192   H192   H192   H192   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.763   .   -1.865   .   -2.329   .   -5.795    1.286    0.431    51   .   C_8000336   D6M   
+     H201   H201   H201   H201   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.832   .   -0.092   .   -3.356   .   -7.047    0.150    -1.384   52   .   C_8000336   D6M   
+     H202   H202   H202   H202   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   13.217   .   -1.037   .   -4.834   .   -6.974    -1.380   -0.477   53   .   C_8000336   D6M   
+     H211   H211   H211   H211   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.162   .   -0.650   .   -5.789   .   -8.219    -0.330   1.393    54   .   C_8000336   D6M   
+     H212   H212   H212   H212   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.323   .   -0.534   .   -4.205   .   -8.292    1.200    0.486    55   .   C_8000336   D6M   
+     H221   H221   H221   H221   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.289   .   1.565    .   -5.206   .   -9.543    0.064    -1.328   56   .   C_8000336   D6M   
+     H222   H222   H222   H222   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.526   .   1.631    .   -5.541   .   -9.470    -1.466   -0.421   57   .   C_8000336   D6M   
+     H231   H231   H231   H231   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.031   .   2.297    .   -3.440   .   -10.715   -0.416   1.449    58   .   C_8000336   D6M   
+     H232   H232   H232   H232   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.192   .   1.144    .   -2.700   .   -10.788   1.114    0.542    59   .   C_8000336   D6M   
+     H241   H241   H241   H241   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.775   .   2.727    .   -2.482   .   -12.040   -0.022   -1.273   60   .   C_8000336   D6M   
+     H242   H242   H242   H242   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.537   .   3.307    .   -4.165   .   -11.967   -1.551   -0.366   61   .   C_8000336   D6M   
+     H251   H251   H251   H251   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.518   .   4.562    .   -3.402   .   -13.212   -0.501   1.505    62   .   C_8000336   D6M   
+     H252   H252   H252   H252   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   10.873   .   4.049    .   -1.718   .   -13.284   1.028    0.597    63   .   C_8000336   D6M   
+     H261   H261   H261   H261   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   11.706   .   6.325    .   -2.158   .   -14.463   -1.637   -0.310   64   .   C_8000336   D6M   
+     H262   H262   H262   H262   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   13.058   .   5.189    .   -1.832   .   -15.387   -0.261   0.339    65   .   C_8000336   D6M   
+     H263   H263   H263   H263   .   H   .   .   N   0   .   .   .   0   no   no    .   .   .   .   12.703   .   5.702    .   -3.516   .   -14.536   -0.108   -1.217   66   .   C_8000336   D6M   
+
+   stop_
+
+   loop_
+      _Chem_comp_bond.ID
+      _Chem_comp_bond.Type
+      _Chem_comp_bond.Value_order
+      _Chem_comp_bond.Atom_ID_1
+      _Chem_comp_bond.Atom_ID_2
+      _Chem_comp_bond.Aromatic_flag
+      _Chem_comp_bond.Stereo_config
+      _Chem_comp_bond.Ordinal
+      _Chem_comp_bond.Details
+      _Chem_comp_bond.Entry_ID
+      _Chem_comp_bond.Comp_ID
+
+     1    .   DOUB   O01   C02    no   N   1    .   C_8000336   D6M   
+     2    .   SING   C02   N03    no   N   2    .   C_8000336   D6M   
+     3    .   SING   C02   C12    no   N   3    .   C_8000336   D6M   
+     4    .   SING   N03   C04    no   N   4    .   C_8000336   D6M   
+     5    .   SING   C04   C05    no   N   5    .   C_8000336   D6M   
+     6    .   SING   C04   C09    no   N   6    .   C_8000336   D6M   
+     7    .   SING   C05   C06    no   N   7    .   C_8000336   D6M   
+     8    .   SING   C06   C07    no   N   8    .   C_8000336   D6M   
+     9    .   DOUB   C07   O08    no   N   9    .   C_8000336   D6M   
+     10   .   SING   C07   OXT    no   N   10   .   C_8000336   D6M   
+     11   .   DOUB   C09   O10    no   N   11   .   C_8000336   D6M   
+     12   .   SING   C09   O11    no   N   12   .   C_8000336   D6M   
+     13   .   SING   C12   C13    no   N   13   .   C_8000336   D6M   
+     14   .   SING   C13   C14    no   N   14   .   C_8000336   D6M   
+     15   .   SING   C14   C15    no   N   15   .   C_8000336   D6M   
+     16   .   SING   C15   C16    no   N   16   .   C_8000336   D6M   
+     17   .   SING   C16   C17    no   N   17   .   C_8000336   D6M   
+     18   .   SING   C17   C18    no   N   18   .   C_8000336   D6M   
+     19   .   SING   C18   C19    no   N   19   .   C_8000336   D6M   
+     20   .   SING   C19   C20    no   N   20   .   C_8000336   D6M   
+     21   .   SING   C20   C21    no   N   21   .   C_8000336   D6M   
+     22   .   SING   C21   C22    no   N   22   .   C_8000336   D6M   
+     23   .   SING   C22   C23    no   N   23   .   C_8000336   D6M   
+     24   .   SING   C23   C24    no   N   24   .   C_8000336   D6M   
+     25   .   SING   C24   C25    no   N   25   .   C_8000336   D6M   
+     26   .   SING   C25   C26    no   N   26   .   C_8000336   D6M   
+     27   .   SING   N03   H03    no   N   27   .   C_8000336   D6M   
+     28   .   SING   C12   H121   no   N   28   .   C_8000336   D6M   
+     29   .   SING   C12   H122   no   N   29   .   C_8000336   D6M   
+     30   .   SING   C04   H04    no   N   30   .   C_8000336   D6M   
+     31   .   SING   C05   H051   no   N   31   .   C_8000336   D6M   
+     32   .   SING   C05   H052   no   N   32   .   C_8000336   D6M   
+     33   .   SING   C06   H061   no   N   33   .   C_8000336   D6M   
+     34   .   SING   C06   H062   no   N   34   .   C_8000336   D6M   
+     35   .   SING   OXT   HX0    no   N   35   .   C_8000336   D6M   
+     36   .   SING   O11   H11    no   N   36   .   C_8000336   D6M   
+     37   .   SING   C13   H131   no   N   37   .   C_8000336   D6M   
+     38   .   SING   C13   H132   no   N   38   .   C_8000336   D6M   
+     39   .   SING   C14   H141   no   N   39   .   C_8000336   D6M   
+     40   .   SING   C14   H142   no   N   40   .   C_8000336   D6M   
+     41   .   SING   C15   H151   no   N   41   .   C_8000336   D6M   
+     42   .   SING   C15   H152   no   N   42   .   C_8000336   D6M   
+     43   .   SING   C16   H161   no   N   43   .   C_8000336   D6M   
+     44   .   SING   C16   H162   no   N   44   .   C_8000336   D6M   
+     45   .   SING   C17   H171   no   N   45   .   C_8000336   D6M   
+     46   .   SING   C17   H172   no   N   46   .   C_8000336   D6M   
+     47   .   SING   C18   H181   no   N   47   .   C_8000336   D6M   
+     48   .   SING   C18   H182   no   N   48   .   C_8000336   D6M   
+     49   .   SING   C19   H191   no   N   49   .   C_8000336   D6M   
+     50   .   SING   C19   H192   no   N   50   .   C_8000336   D6M   
+     51   .   SING   C20   H201   no   N   51   .   C_8000336   D6M   
+     52   .   SING   C20   H202   no   N   52   .   C_8000336   D6M   
+     53   .   SING   C21   H211   no   N   53   .   C_8000336   D6M   
+     54   .   SING   C21   H212   no   N   54   .   C_8000336   D6M   
+     55   .   SING   C22   H221   no   N   55   .   C_8000336   D6M   
+     56   .   SING   C22   H222   no   N   56   .   C_8000336   D6M   
+     57   .   SING   C23   H231   no   N   57   .   C_8000336   D6M   
+     58   .   SING   C23   H232   no   N   58   .   C_8000336   D6M   
+     59   .   SING   C24   H241   no   N   59   .   C_8000336   D6M   
+     60   .   SING   C24   H242   no   N   60   .   C_8000336   D6M   
+     61   .   SING   C25   H251   no   N   61   .   C_8000336   D6M   
+     62   .   SING   C25   H252   no   N   62   .   C_8000336   D6M   
+     63   .   SING   C26   H261   no   N   63   .   C_8000336   D6M   
+     64   .   SING   C26   H262   no   N   64   .   C_8000336   D6M   
+     65   .   SING   C26   H263   no   N   65   .   C_8000336   D6M   
+
+   stop_
+
+save_
+
+save_chem_comp_DSN
+   _Chem_comp.Sf_category                      chem_comp
+   _Chem_comp.Sf_framecode                     chem_comp_DSN
+   _Chem_comp.Entry_ID                         C_8000336
+   _Chem_comp.ID                               DSN
+   _Chem_comp.Provenance                       PDB
+   _Chem_comp.Name                             D-SERINE
+   _Chem_comp.Type                             'D-PEPTIDE LINKING'
+   _Chem_comp.BMRB_code                        DSN
+   _Chem_comp.PDB_code                         DSN
+   _Chem_comp.Ambiguous_flag                   no
+   _Chem_comp.Initial_date                     2012-11-20
+   _Chem_comp.Modified_date                    2012-11-20
+   _Chem_comp.Release_status                   REL
+   _Chem_comp.Replaced_by                      .
+   _Chem_comp.Replaces                         .
+   _Chem_comp.One_letter_code                  S
+   _Chem_comp.Three_letter_code                DSN
+   _Chem_comp.Number_atoms_all                 14
+   _Chem_comp.Number_atoms_nh                  7
+   _Chem_comp.Atom_nomenclature_source         .
+   _Chem_comp.PubChem_code                     .
+   _Chem_comp.Subcomponent_list                .
+   _Chem_comp.InChI_code                       InChI=1S/C3H7NO3/c4-2(1-5)3(6)7/h2,5H,1,4H2,(H,6,7)/t2-/m1/s1
+   _Chem_comp.Mon_nstd_flag                    .
+   _Chem_comp.Mon_nstd_class                   .
+   _Chem_comp.Mon_nstd_details                 .
+   _Chem_comp.Mon_nstd_parent                  .
+   _Chem_comp.Mon_nstd_parent_comp_ID          .
+   _Chem_comp.Std_deriv_one_letter_code        .
+   _Chem_comp.Std_deriv_three_letter_code      .
+   _Chem_comp.Std_deriv_BMRB_code              .
+   _Chem_comp.Std_deriv_PDB_code               .
+   _Chem_comp.Std_deriv_chem_comp_name         .
+   _Chem_comp.Synonyms                         .
+   _Chem_comp.Formal_charge                    0
+   _Chem_comp.Paramagnetic                     .
+   _Chem_comp.Aromatic                         no
+   _Chem_comp.Formula                          'C3 H7 N O3'
+   _Chem_comp.Formula_weight                   105.093
+   _Chem_comp.Formula_mono_iso_wt_nat          .
+   _Chem_comp.Formula_mono_iso_wt_13C          .
+   _Chem_comp.Formula_mono_iso_wt_15N          .
+   _Chem_comp.Formula_mono_iso_wt_13C_15N      .
+   _Chem_comp.Image_file_name                  .
+   _Chem_comp.Image_file_format                .
+   _Chem_comp.Topo_file_name                   .
+   _Chem_comp.Topo_file_format                 .
+   _Chem_comp.Struct_file_name                 .
+   _Chem_comp.Struct_file_format               .
+   _Chem_comp.Stereochem_param_file_name       .
+   _Chem_comp.Stereochem_param_file_format     .
+   _Chem_comp.Model_details                    .
+   _Chem_comp.Model_erf                        .
+   _Chem_comp.Model_source                     .
+   _Chem_comp.Model_coordinates_details        .
+   _Chem_comp.Model_coordinates_missing_flag   yes
+   _Chem_comp.Ideal_coordinates_details        .
+   _Chem_comp.Ideal_coordinates_missing_flag   no
+   _Chem_comp.Model_coordinates_db_code        1BFW
+   _Chem_comp.Processing_site                  RCSB
+   _Chem_comp.Vendor                           .
+   _Chem_comp.Vendor_product_code              .
+   _Chem_comp.Details                          .
+   _Chem_comp.DB_query_date                    .
+   _Chem_comp.DB_last_query_revised_last_date  .
+
+   loop_
+      _Chem_comp_descriptor.Descriptor
+      _Chem_comp_descriptor.Type
+      _Chem_comp_descriptor.Program
+      _Chem_comp_descriptor.Program_version
+      _Chem_comp_descriptor.Entry_ID
+      _Chem_comp_descriptor.Comp_ID
+
+     C(C(C(=O)O)N)O                                                  SMILES             'OpenEye OEToolkits'   1.5.0   C_8000336   DSN   
+     C([C@H](C(=O)O)N)O                                              SMILES_CANONICAL   'OpenEye OEToolkits'   1.5.0   C_8000336   DSN   
+     InChI=1S/C3H7NO3/c4-2(1-5)3(6)7/h2,5H,1,4H2,(H,6,7)/t2-/m1/s1   InChI              InChI                  1.03    C_8000336   DSN   
+     MTCFGRXMJLQNBG-UWTATZPHSA-N                                     InChIKey           InChI                  1.03    C_8000336   DSN   
+     N[C@H](CO)C(O)=O                                                SMILES_CANONICAL   CACTVS                 3.341   C_8000336   DSN   
+     N[CH](CO)C(O)=O                                                 SMILES             CACTVS                 3.341   C_8000336   DSN   
+     O=C(O)C(N)CO                                                    SMILES             ACDLabs                10.04   C_8000336   DSN   
+
+   stop_
+
+   loop_
+      _Chem_comp_identifier.Identifier
+      _Chem_comp_identifier.Type
+      _Chem_comp_identifier.Program
+      _Chem_comp_identifier.Program_version
+      _Chem_comp_identifier.Entry_ID
+      _Chem_comp_identifier.Comp_ID
+
+     '(2R)-2-amino-3-hydroxy-propanoic acid'   'SYSTEMATIC NAME'   'OpenEye OEToolkits'   1.5.0   C_8000336   DSN   
+     D-serine                                  'SYSTEMATIC NAME'   ACDLabs                10.04   C_8000336   DSN   
+
+   stop_
+
+   loop_
+      _Chem_comp_atom.Atom_ID
+      _Chem_comp_atom.BMRB_code
+      _Chem_comp_atom.PDB_atom_ID
+      _Chem_comp_atom.Alt_atom_ID
+      _Chem_comp_atom.Auth_atom_ID
+      _Chem_comp_atom.Type_symbol
+      _Chem_comp_atom.Isotope_number
+      _Chem_comp_atom.Chirality
+      _Chem_comp_atom.Stereo_config
+      _Chem_comp_atom.Charge
+      _Chem_comp_atom.Partial_charge
+      _Chem_comp_atom.Oxidation_number
+      _Chem_comp_atom.Unpaired_electron_number
+      _Chem_comp_atom.Align
+      _Chem_comp_atom.Aromatic_flag
+      _Chem_comp_atom.Leaving_atom_flag
+      _Chem_comp_atom.Substruct_code
+      _Chem_comp_atom.Ionizable
+      _Chem_comp_atom.Drawing_2D_coord_x
+      _Chem_comp_atom.Drawing_2D_coord_y
+      _Chem_comp_atom.Model_Cartn_x
+      _Chem_comp_atom.Model_Cartn_x_esd
+      _Chem_comp_atom.Model_Cartn_y
+      _Chem_comp_atom.Model_Cartn_y_esd
+      _Chem_comp_atom.Model_Cartn_z
+      _Chem_comp_atom.Model_Cartn_z_esd
+      _Chem_comp_atom.Model_Cartn_x_ideal
+      _Chem_comp_atom.Model_Cartn_y_ideal
+      _Chem_comp_atom.Model_Cartn_z_ideal
+      _Chem_comp_atom.PDBX_ordinal
+      _Chem_comp_atom.Details
+      _Chem_comp_atom.Entry_ID
+      _Chem_comp_atom.Comp_ID
+
+     N     N     N     N     .   N   .   .   N   0   .   .   .   1   no   no    .   .   .   .   2.939    .   10.455   .   -1.900   .   -0.787   -0.923   0.538    1    .   C_8000336   DSN   
+     CA    CA    CA    CA    .   C   .   .   R   0   .   .   .   1   no   no    .   .   .   .   2.468    .   11.798   .   -2.190   .   -0.469   -2.117   -0.207   2    .   C_8000336   DSN   
+     C     C     C     C     .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   1.876    .   11.853   .   -3.600   .   -1.299   -2.093   -1.474   3    .   C_8000336   DSN   
+     O     O     O     O     .   O   .   .   N   0   .   .   .   1   no   no    .   .   .   .   0.872    .   11.200   .   -3.881   .   -1.583   -1.087   -2.112   4    .   C_8000336   DSN   
+     OXT   OXT   OXT   OXT   .   O   .   .   N   0   .   .   .   1   no   yes   .   .   .   .   .        .   .        .   .        .   -1.749   -3.331   -1.808   5    .   C_8000336   DSN   
+     CB    CB    CB    CB    .   C   .   .   N   0   .   .   .   1   no   no    .   .   .   .   1.430    .   12.251   .   -1.161   .   1.014    -2.190   -0.542   6    .   C_8000336   DSN   
+     OG    OG    OG    OG    .   O   .   .   N   0   .   .   .   1   no   no    .   .   .   .   1.463    .   11.453   .   0.019    .   1.271    -3.390   -1.262   7    .   C_8000336   DSN   
+     H     H     H     H     .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   3.333    .   10.418   .   -0.960   .   -1.409   -0.247   0.132    8    .   C_8000336   DSN   
+     H2    H2    H2    HN2   .   H   .   .   N   0   .   .   .   1   no   yes   .   .   .   .   3.597    .   10.120   .   -2.604   .   -0.233   -0.692   1.345    9    .   C_8000336   DSN   
+     HA    HA    HA    HA    .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   3.337    .   12.493   .   -2.132   .   -0.782   -2.950   0.431    10   .   C_8000336   DSN   
+     HXT   HXT   HXT   HXT   .   H   .   .   N   0   .   .   .   1   no   yes   .   .   .   .   -0.367   .   0.034    .   -0.875   .   -2.322   -3.366   -2.604   11   .   C_8000336   DSN   
+     HB2   HB2   HB2   1HB   .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   1.545    .   13.333   .   -0.920   .   1.622    -2.208   0.368    12   .   C_8000336   DSN   
+     HB3   HB3   HB3   2HB   .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   0.406    .   12.276   .   -1.603   .   1.331    -1.339   -1.154   13   .   C_8000336   DSN   
+     HG    HG    HG    HOG   .   H   .   .   N   0   .   .   .   1   no   no    .   .   .   .   0.818    .   11.734   .   0.657    .   1.917    -3.168   -1.952   14   .   C_8000336   DSN   
+
+   stop_
+
+   loop_
+      _Chem_comp_bond.ID
+      _Chem_comp_bond.Type
+      _Chem_comp_bond.Value_order
+      _Chem_comp_bond.Atom_ID_1
+      _Chem_comp_bond.Atom_ID_2
+      _Chem_comp_bond.Aromatic_flag
+      _Chem_comp_bond.Stereo_config
+      _Chem_comp_bond.Ordinal
+      _Chem_comp_bond.Details
+      _Chem_comp_bond.Entry_ID
+      _Chem_comp_bond.Comp_ID
+
+     1    .   SING   N     CA    no   N   1    .   C_8000336   DSN   
+     2    .   SING   N     H     no   N   2    .   C_8000336   DSN   
+     3    .   SING   N     H2    no   N   3    .   C_8000336   DSN   
+     4    .   SING   CA    C     no   N   4    .   C_8000336   DSN   
+     5    .   SING   CA    CB    no   N   5    .   C_8000336   DSN   
+     6    .   SING   CA    HA    no   N   6    .   C_8000336   DSN   
+     7    .   DOUB   C     O     no   N   7    .   C_8000336   DSN   
+     8    .   SING   C     OXT   no   N   8    .   C_8000336   DSN   
+     9    .   SING   OXT   HXT   no   N   9    .   C_8000336   DSN   
+     10   .   SING   CB    OG    no   N   10   .   C_8000336   DSN   
+     11   .   SING   CB    HB2   no   N   11   .   C_8000336   DSN   
+     12   .   SING   CB    HB3   no   N   12   .   C_8000336   DSN   
+     13   .   SING   OG    HG    no   N   13   .   C_8000336   DSN   
+
+   stop_
+
+save_
+
+save_chem_comp_NH2
+   _Chem_comp.Sf_category                      chem_comp
+   _Chem_comp.Sf_framecode                     chem_comp_NH2
+   _Chem_comp.Entry_ID                         C_8000336
+   _Chem_comp.ID                               NH2
+   _Chem_comp.Provenance                       PDB
+   _Chem_comp.Name                             'AMINO GROUP'
+   _Chem_comp.Type                             NON-POLYMER
+   _Chem_comp.BMRB_code                        NH2
+   _Chem_comp.PDB_code                         NH2
+   _Chem_comp.Ambiguous_flag                   yes
+   _Chem_comp.Initial_date                     2012-11-20
+   _Chem_comp.Modified_date                    2012-11-20
+   _Chem_comp.Release_status                   REL
+   _Chem_comp.Replaced_by                      .
+   _Chem_comp.Replaces                         .
+   _Chem_comp.One_letter_code                  .
+   _Chem_comp.Three_letter_code                NH2
+   _Chem_comp.Number_atoms_all                 3
+   _Chem_comp.Number_atoms_nh                  1
+   _Chem_comp.Atom_nomenclature_source         .
+   _Chem_comp.PubChem_code                     .
+   _Chem_comp.Subcomponent_list                .
+   _Chem_comp.InChI_code                       InChI=1/H3N/h1H3
+   _Chem_comp.Mon_nstd_flag                    .
+   _Chem_comp.Mon_nstd_class                   .
+   _Chem_comp.Mon_nstd_details                 .
+   _Chem_comp.Mon_nstd_parent                  .
+   _Chem_comp.Mon_nstd_parent_comp_ID          .
+   _Chem_comp.Std_deriv_one_letter_code        .
+   _Chem_comp.Std_deriv_three_letter_code      .
+   _Chem_comp.Std_deriv_BMRB_code              .
+   _Chem_comp.Std_deriv_PDB_code               .
+   _Chem_comp.Std_deriv_chem_comp_name         .
+   _Chem_comp.Synonyms                         .
+   _Chem_comp.Formal_charge                    0
+   _Chem_comp.Paramagnetic                     .
+   _Chem_comp.Aromatic                         no
+   _Chem_comp.Formula                          'H2 N'
+   _Chem_comp.Formula_weight                   16.023
+   _Chem_comp.Formula_mono_iso_wt_nat          .
+   _Chem_comp.Formula_mono_iso_wt_13C          .
+   _Chem_comp.Formula_mono_iso_wt_15N          .
+   _Chem_comp.Formula_mono_iso_wt_13C_15N      .
+   _Chem_comp.Image_file_name                  .
+   _Chem_comp.Image_file_format                .
+   _Chem_comp.Topo_file_name                   .
+   _Chem_comp.Topo_file_format                 .
+   _Chem_comp.Struct_file_name                 .
+   _Chem_comp.Struct_file_format               .
+   _Chem_comp.Stereochem_param_file_name       .
+   _Chem_comp.Stereochem_param_file_format     .
+   _Chem_comp.Model_details                    .
+   _Chem_comp.Model_erf                        .
+   _Chem_comp.Model_source                     .
+   _Chem_comp.Model_coordinates_details        .
+   _Chem_comp.Model_coordinates_missing_flag   no
+   _Chem_comp.Ideal_coordinates_details        'OpenEye OEToolkits'
+   _Chem_comp.Ideal_coordinates_missing_flag   no
+   _Chem_comp.Model_coordinates_db_code        2FLY
+   _Chem_comp.Processing_site                  RCSB
+   _Chem_comp.Vendor                           .
+   _Chem_comp.Vendor_product_code              .
+   _Chem_comp.Details                          .
+   _Chem_comp.DB_query_date                    .
+   _Chem_comp.DB_last_query_revised_last_date  .
+
+   loop_
+      _Chem_comp_descriptor.Descriptor
+      _Chem_comp_descriptor.Type
+      _Chem_comp_descriptor.Program
+      _Chem_comp_descriptor.Program_version
+      _Chem_comp_descriptor.Entry_ID
+      _Chem_comp_descriptor.Comp_ID
+
+     InChI=1/H3N/h1H3            InChI              InChI                  1.02b   C_8000336   NH2   
+     N                           SMILES             ACDLabs                10.04   C_8000336   NH2   
+     QGZKDVFQNNGYKY-UHFFFAOYAF   InChIKey           InChI                  1.02b   C_8000336   NH2   
+     [NH2]                       SMILES             CACTVS                 3.341   C_8000336   NH2   
+     [NH2]                       SMILES             'OpenEye OEToolkits'   1.5.0   C_8000336   NH2   
+     [NH2]                       SMILES_CANONICAL   CACTVS                 3.341   C_8000336   NH2   
+     [NH2]                       SMILES_CANONICAL   'OpenEye OEToolkits'   1.5.0   C_8000336   NH2   
+
+   stop_
+
+   loop_
+      _Chem_comp_identifier.Identifier
+      _Chem_comp_identifier.Type
+      _Chem_comp_identifier.Program
+      _Chem_comp_identifier.Program_version
+      _Chem_comp_identifier.Entry_ID
+      _Chem_comp_identifier.Comp_ID
+
+     ammonia       'SYSTEMATIC NAME'   ACDLabs                10.04   C_8000336   NH2   
+     l^{2}-azane   'SYSTEMATIC NAME'   'OpenEye OEToolkits'   1.5.0   C_8000336   NH2   
+
+   stop_
+
+   loop_
+      _Chem_comp_atom.Atom_ID
+      _Chem_comp_atom.BMRB_code
+      _Chem_comp_atom.PDB_atom_ID
+      _Chem_comp_atom.Alt_atom_ID
+      _Chem_comp_atom.Auth_atom_ID
+      _Chem_comp_atom.Type_symbol
+      _Chem_comp_atom.Isotope_number
+      _Chem_comp_atom.Chirality
+      _Chem_comp_atom.Stereo_config
+      _Chem_comp_atom.Charge
+      _Chem_comp_atom.Partial_charge
+      _Chem_comp_atom.Oxidation_number
+      _Chem_comp_atom.Unpaired_electron_number
+      _Chem_comp_atom.Align
+      _Chem_comp_atom.Aromatic_flag
+      _Chem_comp_atom.Leaving_atom_flag
+      _Chem_comp_atom.Substruct_code
+      _Chem_comp_atom.Ionizable
+      _Chem_comp_atom.Drawing_2D_coord_x
+      _Chem_comp_atom.Drawing_2D_coord_y
+      _Chem_comp_atom.Model_Cartn_x
+      _Chem_comp_atom.Model_Cartn_x_esd
+      _Chem_comp_atom.Model_Cartn_y
+      _Chem_comp_atom.Model_Cartn_y_esd
+      _Chem_comp_atom.Model_Cartn_z
+      _Chem_comp_atom.Model_Cartn_z_esd
+      _Chem_comp_atom.Model_Cartn_x_ideal
+      _Chem_comp_atom.Model_Cartn_y_ideal
+      _Chem_comp_atom.Model_Cartn_z_ideal
+      _Chem_comp_atom.PDBX_ordinal
+      _Chem_comp_atom.Details
+      _Chem_comp_atom.Entry_ID
+      _Chem_comp_atom.Comp_ID
+
+     N     N     N     N     .   N   .   .   N   0   .   .   .   1   no   no   .   .   .   .   10.091   .   8.978   .   -7.810   .   0.000    0.000    0.000    1   .   C_8000336   NH2   
+     HN1   HN1   HN1   1HN   .   H   .   .   N   0   .   .   .   1   no   no   .   .   .   .   9.517    .   8.769   .   -7.044   .   -0.385   -0.545   -0.771   2   .   C_8000336   NH2   
+     HN2   HN2   HN2   2HN   .   H   .   .   N   0   .   .   .   1   no   no   .   .   .   .   10.323   .   9.890   .   -8.082   .   1.020    0.000    0.000    3   .   C_8000336   NH2   
+
+   stop_
+
+   loop_
+      _Chem_comp_bond.ID
+      _Chem_comp_bond.Type
+      _Chem_comp_bond.Value_order
+      _Chem_comp_bond.Atom_ID_1
+      _Chem_comp_bond.Atom_ID_2
+      _Chem_comp_bond.Aromatic_flag
+      _Chem_comp_bond.Stereo_config
+      _Chem_comp_bond.Ordinal
+      _Chem_comp_bond.Details
+      _Chem_comp_bond.Entry_ID
+      _Chem_comp_bond.Comp_ID
+
+     1   .   SING   N   HN1   no   N   1   .   C_8000336   NH2   
+     2   .   SING   N   HN2   no   N   2   .   C_8000336   NH2   
+
+   stop_
+
+save_
+
+save_sample_1
+   _Sample.Sf_category                     sample
+   _Sample.Sf_framecode                    sample_1
+   _Sample.Entry_ID                        C_8000336
+   _Sample.ID                              1
+   _Sample.Name                            .
+   _Sample.Type                            solution
+   _Sample.Sub_type                        .
+   _Sample.Details                         '5 mg/mL Peptid 14, trifluoroethanol/water'
+   _Sample.Aggregate_sample_number         .
+   _Sample.Solvent_system                  trifluoroethanol/water
+   _Sample.Preparation_date                .
+   _Sample.Preparation_expiration_date     .
+   _Sample.Polycrystallization_protocol    .
+   _Sample.Single_crystal_protocol         .
+   _Sample.Crystal_grow_apparatus          .
+   _Sample.Crystal_grow_atmosphere         .
+   _Sample.Crystal_grow_details            .
+   _Sample.Crystal_grow_method             .
+   _Sample.Crystal_grow_method_cit_ID      .
+   _Sample.Crystal_grow_pH                 .
+   _Sample.Crystal_grow_pH_range           .
+   _Sample.Crystal_grow_pressure           .
+   _Sample.Crystal_grow_pressure_esd       .
+   _Sample.Crystal_grow_seeding            .
+   _Sample.Crystal_grow_seeding_cit_ID     .
+   _Sample.Crystal_grow_temp               .
+   _Sample.Crystal_grow_temp_details       .
+   _Sample.Crystal_grow_temp_esd           .
+   _Sample.Crystal_grow_time               .
+   _Sample.Oriented_sample_prep_protocol   .
+   _Sample.Lyophilization_cryo_protectant  .
+   _Sample.Storage_protocol                .
+
+   loop_
+      _Sample_component.ID
+      _Sample_component.Mol_common_name
+      _Sample_component.Isotopic_labeling
+      _Sample_component.Assembly_ID
+      _Sample_component.Assembly_label
+      _Sample_component.Entity_ID
+      _Sample_component.Entity_label
+      _Sample_component.Product_ID
+      _Sample_component.Type
+      _Sample_component.Concentration_val
+      _Sample_component.Concentration_val_min
+      _Sample_component.Concentration_val_max
+      _Sample_component.Concentration_val_units
+      _Sample_component.Concentration_val_err
+      _Sample_component.Vendor
+      _Sample_component.Vendor_product_name
+      _Sample_component.Vendor_product_code
+      _Sample_component.Entry_ID
+      _Sample_component.Sample_ID
+
+     1   'Peptid 14'          'natural abundance'   1   $assembly   1   $entity_1   .   protein   5    .   .   mg/mL   .   .   .   .   C_8000336   1   
+     2   'sodium phosphate'   'natural abundance'   .   .           .   .           .   buffer    35   .   .   mM      .   .   .   .   C_8000336   1   
+     3   trifluoroethanol     'natural abundance'   .   .           .   .           .   solvent   50   .   .   %       .   .   .   .   C_8000336   1   
+     4   H2O                  'natural abundance'   .   .           .   .           .   solvent   50   .   .   %       .   .   .   .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_sample_conditions_1
+   _Sample_condition_list.Sf_category   sample_conditions
+   _Sample_condition_list.Sf_framecode  sample_conditions_1
+   _Sample_condition_list.Entry_ID      C_8000336
+   _Sample_condition_list.ID            1
+   _Sample_condition_list.Name          .
+   _Sample_condition_list.Details       .
+
+   loop_
+      _Sample_condition_variable.Type
+      _Sample_condition_variable.Val
+      _Sample_condition_variable.Val_err
+      _Sample_condition_variable.Val_units
+      _Sample_condition_variable.Entry_ID
+      _Sample_condition_variable.Sample_condition_list_ID
+
+     'ionic strength'   35    0.2    mM   C_8000336   1   
+     pH                 5.0   0.05   pH   C_8000336   1   
+     pressure           1     0.01   Pa   C_8000336   1   
+     temperature        310   0.2    K    C_8000336   1   
+
+   stop_
+
+save_
+
+save_software_1
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_1
+   _Software.Entry_ID      C_8000336
+   _Software.ID            1
+   _Software.Type          .
+   _Software.Name          Topsin
+   _Software.Version       3.2
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     'Bruker Biospin'   .   .   C_8000336   1   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     'chemical shift assignment'   C_8000336   1   .   
+
+   stop_
+
+save_
+
+save_software_2
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_2
+   _Software.Entry_ID      C_8000336
+   _Software.ID            2
+   _Software.Type          .
+   _Software.Name          SYBYL
+   _Software.Version       2.1.1
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     Tripos   .   .   C_8000336   2   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     'structure calculation'   C_8000336   2   .   
+
+   stop_
+
+save_
+
+save_software_3
+   _Software.Sf_category   software
+   _Software.Sf_framecode  software_3
+   _Software.Entry_ID      C_8000336
+   _Software.ID            3
+   _Software.Type          .
+   _Software.Name          CARA
+   _Software.Version       'Release: 1.8.4.2'
+   _Software.DOI           .
+   _Software.Details       .
+
+   loop_
+      _Vendor.Name
+      _Vendor.Address
+      _Vendor.Electronic_address
+      _Vendor.Entry_ID
+      _Vendor.Software_ID
+
+     'Keller and Wuthrich'   .   .   C_8000336   3   
+
+   stop_
+
+   loop_
+      _Task.Task
+      _Task.Entry_ID
+      _Task.Software_ID
+      _Task.Software_module
+
+     'chemical shift assignment'   C_8000336   3   .   
+
+   stop_
+
+save_
+
+save_NMR_spectrometer_1
+   _NMR_spectrometer.Sf_category     NMR_spectrometer
+   _NMR_spectrometer.Sf_framecode    NMR_spectrometer_1
+   _NMR_spectrometer.Entry_ID        C_8000336
+   _NMR_spectrometer.ID              1
+   _NMR_spectrometer.Name            .
+   _NMR_spectrometer.Details         'AVANCE I'
+   _NMR_spectrometer.Manufacturer    Bruker
+   _NMR_spectrometer.Model           1
+   _NMR_spectrometer.Serial_number   .
+   _NMR_spectrometer.Field_strength  700
+
+save_
+
+save_NMR_spectrometer_2
+   _NMR_spectrometer.Sf_category     NMR_spectrometer
+   _NMR_spectrometer.Sf_framecode    NMR_spectrometer_2
+   _NMR_spectrometer.Entry_ID        C_8000336
+   _NMR_spectrometer.ID              2
+   _NMR_spectrometer.Name            .
+   _NMR_spectrometer.Details         'AVANCE II'
+   _NMR_spectrometer.Manufacturer    Bruker
+   _NMR_spectrometer.Model           2
+   _NMR_spectrometer.Serial_number   .
+   _NMR_spectrometer.Field_strength  500
+
+save_
+
+save_NMR_spectrometer_list
+   _NMR_spectrometer_list.Sf_category   NMR_spectrometer_list
+   _NMR_spectrometer_list.Sf_framecode  NMR_spectrometer_list
+   _NMR_spectrometer_list.Entry_ID      C_8000336
+   _NMR_spectrometer_list.ID            1
+   _NMR_spectrometer_list.Name          .
+
+   loop_
+      _NMR_spectrometer_view.ID
+      _NMR_spectrometer_view.Name
+      _NMR_spectrometer_view.Manufacturer
+      _NMR_spectrometer_view.Model
+      _NMR_spectrometer_view.Serial_number
+      _NMR_spectrometer_view.Field_strength
+      _NMR_spectrometer_view.Details
+      _NMR_spectrometer_view.Citation_ID
+      _NMR_spectrometer_view.Citation_label
+      _NMR_spectrometer_view.Entry_ID
+      _NMR_spectrometer_view.NMR_spectrometer_list_ID
+
+     1   NMR_spectrometer_1   Bruker   1   .   700   .   .   .   C_8000336   1   
+     2   NMR_spectrometer_2   Bruker   2   .   500   .   .   .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_experiment_list
+   _Experiment_list.Sf_category   experiment_list
+   _Experiment_list.Sf_framecode  experiment_list
+   _Experiment_list.Entry_ID      C_8000336
+   _Experiment_list.ID            1
+   _Experiment_list.Details       .
+
+   loop_
+      _Experiment.ID
+      _Experiment.Name
+      _Experiment.Raw_data_flag
+      _Experiment.NUS_flag
+      _Experiment.Interleaved_flag
+      _Experiment.NMR_spec_expt_ID
+      _Experiment.NMR_spec_expt_label
+      _Experiment.MS_expt_ID
+      _Experiment.MS_expt_label
+      _Experiment.SAXS_expt_ID
+      _Experiment.SAXS_expt_label
+      _Experiment.FRET_expt_ID
+      _Experiment.FRET_expt_label
+      _Experiment.EMR_expt_ID
+      _Experiment.EMR_expt_label
+      _Experiment.Sample_ID
+      _Experiment.Sample_label
+      _Experiment.Sample_state
+      _Experiment.Sample_volume
+      _Experiment.Sample_volume_units
+      _Experiment.Sample_condition_list_ID
+      _Experiment.Sample_condition_list_label
+      _Experiment.Sample_spinning_rate
+      _Experiment.Sample_angle
+      _Experiment.NMR_tube_type
+      _Experiment.NMR_spectrometer_ID
+      _Experiment.NMR_spectrometer_label
+      _Experiment.NMR_spectrometer_probe_ID
+      _Experiment.NMR_spectrometer_probe_label
+      _Experiment.NMR_spectral_processing_ID
+      _Experiment.NMR_spectral_processing_label
+      _Experiment.Mass_spectrometer_ID
+      _Experiment.Mass_spectrometer_label
+      _Experiment.Xray_instrument_ID
+      _Experiment.Xray_instrument_label
+      _Experiment.Fluorescence_instrument_ID
+      _Experiment.Fluorescence_instrument_label
+      _Experiment.EMR_instrument_ID
+      _Experiment.EMR_instrument_label
+      _Experiment.Chromatographic_system_ID
+      _Experiment.Chromatographic_system_label
+      _Experiment.Chromatographic_column_ID
+      _Experiment.Chromatographic_column_label
+      _Experiment.Entry_ID
+      _Experiment.Experiment_list_ID
+      _Experiment.Details
+
+     1   '2D 1H-1H COSY'    no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000336   1   .   
+     2   '2D 1H-1H TOCSY'   no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000336   1   .   
+     3   '2D 1H-1H NOESY'   no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   1   $NMR_spectrometer_1   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000336   1   .   
+     4   '2D 1H-13C HSQC'   no   .   .   .   .   .   .   .   .   .   .   .   .   1   $sample_1   isotropic   .   .   1   $sample_conditions_1   .   .   .   2   $NMR_spectrometer_2   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C_8000336   1   .   
+
+   stop_
+
+save_
+
+save_chem_shift_reference_1
+   _Chem_shift_reference.Sf_category             chem_shift_reference
+   _Chem_shift_reference.Sf_framecode            chem_shift_reference_1
+   _Chem_shift_reference.Entry_ID                C_8000336
+   _Chem_shift_reference.ID                      1
+   _Chem_shift_reference.Name                    .
+   _Chem_shift_reference.Proton_shifts_flag      yes
+   _Chem_shift_reference.Carbon_shifts_flag      no
+   _Chem_shift_reference.Nitrogen_shifts_flag    no
+   _Chem_shift_reference.Phosphorus_shifts_flag  no
+   _Chem_shift_reference.Other_shifts_flag       no
+   _Chem_shift_reference.Details                 .
+
+   loop_
+      _Chem_shift_ref.Atom_type
+      _Chem_shift_ref.Atom_isotope_number
+      _Chem_shift_ref.Mol_common_name
+      _Chem_shift_ref.Atom_group
+      _Chem_shift_ref.Concentration_val
+      _Chem_shift_ref.Concentration_units
+      _Chem_shift_ref.Solvent
+      _Chem_shift_ref.Rank
+      _Chem_shift_ref.Chem_shift_units
+      _Chem_shift_ref.Chem_shift_val
+      _Chem_shift_ref.Ref_method
+      _Chem_shift_ref.Ref_type
+      _Chem_shift_ref.Indirect_shift_ratio
+      _Chem_shift_ref.External_ref_loc
+      _Chem_shift_ref.External_ref_sample_geometry
+      _Chem_shift_ref.External_ref_axis
+      _Chem_shift_ref.Ref_correction_type
+      _Chem_shift_ref.Correction_val
+      _Chem_shift_ref.Entry_ID
+      _Chem_shift_ref.Chem_shift_reference_ID
+
+     H   1   TSP   'methyl protons'   .   .   .   .   ppm   0   internal   indirect   1.0   .   .   .   .   .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_assigned_chemical_shifts_1
+   _Assigned_chem_shift_list.Sf_category                  assigned_chemical_shifts
+   _Assigned_chem_shift_list.Sf_framecode                 assigned_chemical_shifts_1
+   _Assigned_chem_shift_list.Entry_ID                     C_8000336
+   _Assigned_chem_shift_list.ID                           1
+   _Assigned_chem_shift_list.Name                         .
+   _Assigned_chem_shift_list.Data_file_name               bmr34119_3.str
+   _Assigned_chem_shift_list.Sample_condition_list_ID     1
+   _Assigned_chem_shift_list.Sample_condition_list_label  $sample_conditions_1
+   _Assigned_chem_shift_list.Chem_shift_reference_ID      1
+   _Assigned_chem_shift_list.Chem_shift_reference_label   $chem_shift_reference_1
+   _Assigned_chem_shift_list.Chem_shift_1H_err            0.01
+   _Assigned_chem_shift_list.Chem_shift_13C_err           .
+   _Assigned_chem_shift_list.Chem_shift_15N_err           .
+   _Assigned_chem_shift_list.Chem_shift_31P_err           .
+   _Assigned_chem_shift_list.Chem_shift_2H_err            .
+   _Assigned_chem_shift_list.Chem_shift_19F_err           .
+   _Assigned_chem_shift_list.Error_derivation_method      .
+   _Assigned_chem_shift_list.Details                      .
+   _Assigned_chem_shift_list.Text_data_format             .
+   _Assigned_chem_shift_list.Text_data                    .
+
+   loop_
+      _Chem_shift_experiment.Experiment_ID
+      _Chem_shift_experiment.Experiment_name
+      _Chem_shift_experiment.Sample_ID
+      _Chem_shift_experiment.Sample_label
+      _Chem_shift_experiment.Sample_state
+      _Chem_shift_experiment.Entry_ID
+      _Chem_shift_experiment.Assigned_chem_shift_list_ID
+
+     1   '2D 1H-1H COSY'    1   $sample_1   isotropic   C_8000336   1   
+     2   '2D 1H-1H TOCSY'   1   $sample_1   isotropic   C_8000336   1   
+     3   '2D 1H-1H NOESY'   1   $sample_1   isotropic   C_8000336   1   
+     4   '2D 1H-13C HSQC'   1   $sample_1   isotropic   C_8000336   1   
+
+   stop_
+
+   loop_
+      _Atom_chem_shift.ID
+      _Atom_chem_shift.Entity_assembly_ID
+      _Atom_chem_shift.Entity_ID
+      _Atom_chem_shift.Comp_index_ID
+      _Atom_chem_shift.Seq_ID
+      _Atom_chem_shift.Comp_ID
+      _Atom_chem_shift.Atom_ID
+      _Atom_chem_shift.Atom_type
+      _Atom_chem_shift.Atom_isotope_number
+      _Atom_chem_shift.Val
+      _Atom_chem_shift.Val_err
+      _Atom_chem_shift.Assign_fig_of_merit
+      _Atom_chem_shift.Ambiguity_code
+      _Atom_chem_shift.Ambiguity_set_ID
+      _Atom_chem_shift.Occupancy
+      _Atom_chem_shift.Resonance_ID
+      _Atom_chem_shift.Auth_asym_ID
+      _Atom_chem_shift.Auth_seq_ID
+      _Atom_chem_shift.Auth_comp_ID
+      _Atom_chem_shift.Auth_atom_ID
+      _Atom_chem_shift.Original_PDB_strand_ID
+      _Atom_chem_shift.Original_PDB_residue_no
+      _Atom_chem_shift.Original_PDB_residue_name
+      _Atom_chem_shift.Original_PDB_atom_name
+      _Atom_chem_shift.Details
+      _Atom_chem_shift.Entry_ID
+      _Atom_chem_shift.Assigned_chem_shift_list_ID
+
+     1     1   1   1    1    HIS   HA     H   1   4.300   0.020   .   1   .   .   .   A   1    HIS   HA     A   1    HIS   HA     .   C_8000336   1   
+     2     1   1   1    1    HIS   HB2    H   1   3.300   0.020   .   1   .   .   .   A   1    HIS   HB2    A   1    HIS   HB2    .   C_8000336   1   
+     3     1   1   1    1    HIS   HB3    H   1   3.300   0.020   .   1   .   .   .   A   1    HIS   HB3    A   1    HIS   HB3    .   C_8000336   1   
+     4     1   1   1    1    HIS   HD2    H   1   7.270   0.020   .   1   .   .   .   A   1    HIS   HD2    A   1    HIS   HD2    .   C_8000336   1   
+     5     1   1   1    1    HIS   HE1    H   1   8.250   0.020   .   1   .   .   .   A   1    HIS   HE1    A   1    HIS   HE1    .   C_8000336   1   
+     6     1   1   2    2    DSN   HA     H   1   4.507   0.020   .   1   .   .   .   A   2    DSN   HA     A   2    DSN   HA     .   C_8000336   1   
+     7     1   1   2    2    DSN   HB2    H   1   3.891   0.020   .   2   .   .   .   A   2    DSN   HB2    A   2    DSN   HB2    .   C_8000336   1   
+     8     1   1   2    2    DSN   HB3    H   1   3.809   0.020   .   2   .   .   .   A   2    DSN   HB3    A   2    DSN   HB3    .   C_8000336   1   
+     9     1   1   3    3    GLN   H      H   1   8.623   0.020   .   1   .   .   .   A   3    GLN   H      A   3    GLN   H      .   C_8000336   1   
+     10    1   1   3    3    GLN   HA     H   1   4.403   0.020   .   1   .   .   .   A   3    GLN   HA     A   3    GLN   HA     .   C_8000336   1   
+     11    1   1   3    3    GLN   HB2    H   1   2.197   0.020   .   2   .   .   .   A   3    GLN   HB2    A   3    GLN   HB2    .   C_8000336   1   
+     12    1   1   3    3    GLN   HB3    H   1   2.074   0.020   .   2   .   .   .   A   3    GLN   HB3    A   3    GLN   HB3    .   C_8000336   1   
+     13    1   1   3    3    GLN   HE21   H   1   7.452   0.020   .   1   .   .   .   A   3    GLN   HE21   A   3    GLN   HE21   .   C_8000336   1   
+     14    1   1   3    3    GLN   HE22   H   1   6.752   0.020   .   1   .   .   .   A   3    GLN   HE22   A   3    GLN   HE22   .   C_8000336   1   
+     15    1   1   3    3    GLN   HG2    H   1   2.429   0.020   .   1   .   .   .   A   3    GLN   HG2    A   3    GLN   HG2    .   C_8000336   1   
+     16    1   1   3    3    GLN   HG3    H   1   2.429   0.020   .   1   .   .   .   A   3    GLN   HG3    A   3    GLN   HG3    .   C_8000336   1   
+     17    1   1   4    4    GLY   H      H   1   8.454   0.020   .   1   .   .   .   A   4    GLY   H      A   4    GLY   H      .   C_8000336   1   
+     18    1   1   4    4    GLY   HA2    H   1   4.016   0.020   .   1   .   .   .   A   4    GLY   HA2    A   4    GLY   HA2    .   C_8000336   1   
+     19    1   1   4    4    GLY   HA3    H   1   4.016   0.020   .   1   .   .   .   A   4    GLY   HA3    A   4    GLY   HA3    .   C_8000336   1   
+     20    1   1   5    5    THR   H      H   1   7.905   0.020   .   1   .   .   .   A   5    THR   H      A   5    THR   H      .   C_8000336   1   
+     21    1   1   5    5    THR   HA     H   1   4.362   0.020   .   1   .   .   .   A   5    THR   HA     A   5    THR   HA     .   C_8000336   1   
+     22    1   1   5    5    THR   HB     H   1   4.214   0.020   .   1   .   .   .   A   5    THR   HB     A   5    THR   HB     .   C_8000336   1   
+     23    1   1   5    5    THR   HG21   H   1   1.160   0.020   .   1   .   .   .   A   5    THR   HG21   A   5    THR   HG21   .   C_8000336   1   
+     24    1   1   5    5    THR   HG22   H   1   1.160   0.020   .   1   .   .   .   A   5    THR   HG22   A   5    THR   HG22   .   C_8000336   1   
+     25    1   1   5    5    THR   HG23   H   1   1.160   0.020   .   1   .   .   .   A   5    THR   HG23   A   5    THR   HG23   .   C_8000336   1   
+     26    1   1   6    6    PHE   H      H   1   8.190   0.020   .   1   .   .   .   A   6    PHE   H      A   6    PHE   H      .   C_8000336   1   
+     27    1   1   6    6    PHE   HA     H   1   4.695   0.020   .   1   .   .   .   A   6    PHE   HA     A   6    PHE   HA     .   C_8000336   1   
+     28    1   1   6    6    PHE   HB2    H   1   3.218   0.020   .   2   .   .   .   A   6    PHE   HB2    A   6    PHE   HB2    .   C_8000336   1   
+     29    1   1   6    6    PHE   HB3    H   1   3.154   0.020   .   2   .   .   .   A   6    PHE   HB3    A   6    PHE   HB3    .   C_8000336   1   
+     30    1   1   6    6    PHE   HD1    H   1   7.290   0.020   .   1   .   .   .   A   6    PHE   HD1    A   6    PHE   HD1    .   C_8000336   1   
+     31    1   1   6    6    PHE   HD2    H   1   7.290   0.020   .   1   .   .   .   A   6    PHE   HD2    A   6    PHE   HD2    .   C_8000336   1   
+     32    1   1   6    6    PHE   HE1    H   1   7.340   0.020   .   1   .   .   .   A   6    PHE   HE1    A   6    PHE   HE1    .   C_8000336   1   
+     33    1   1   6    6    PHE   HE2    H   1   7.340   0.020   .   1   .   .   .   A   6    PHE   HE2    A   6    PHE   HE2    .   C_8000336   1   
+     34    1   1   6    6    PHE   HZ     H   1   7.300   0.020   .   1   .   .   .   A   6    PHE   HZ     A   6    PHE   HZ     .   C_8000336   1   
+     35    1   1   7    7    THR   H      H   1   7.874   0.020   .   1   .   .   .   A   7    THR   H      A   7    THR   H      .   C_8000336   1   
+     36    1   1   7    7    THR   HA     H   1   4.273   0.020   .   1   .   .   .   A   7    THR   HA     A   7    THR   HA     .   C_8000336   1   
+     37    1   1   7    7    THR   HB     H   1   4.278   0.020   .   1   .   .   .   A   7    THR   HB     A   7    THR   HB     .   C_8000336   1   
+     38    1   1   7    7    THR   HG21   H   1   1.225   0.020   .   1   .   .   .   A   7    THR   HG21   A   7    THR   HG21   .   C_8000336   1   
+     39    1   1   7    7    THR   HG22   H   1   1.225   0.020   .   1   .   .   .   A   7    THR   HG22   A   7    THR   HG22   .   C_8000336   1   
+     40    1   1   7    7    THR   HG23   H   1   1.225   0.020   .   1   .   .   .   A   7    THR   HG23   A   7    THR   HG23   .   C_8000336   1   
+     41    1   1   8    8    SER   H      H   1   8.080   0.020   .   1   .   .   .   A   8    SER   H      A   8    SER   H      .   C_8000336   1   
+     42    1   1   8    8    SER   HA     H   1   4.423   0.020   .   1   .   .   .   A   8    SER   HA     A   8    SER   HA     .   C_8000336   1   
+     43    1   1   8    8    SER   HB2    H   1   3.996   0.020   .   2   .   .   .   A   8    SER   HB2    A   8    SER   HB2    .   C_8000336   1   
+     44    1   1   8    8    SER   HB3    H   1   3.921   0.020   .   2   .   .   .   A   8    SER   HB3    A   8    SER   HB3    .   C_8000336   1   
+     45    1   1   9    9    ASP   H      H   1   8.299   0.020   .   1   .   .   .   A   9    ASP   H      A   9    ASP   H      .   C_8000336   1   
+     46    1   1   9    9    ASP   HA     H   1   4.621   0.020   .   1   .   .   .   A   9    ASP   HA     A   9    ASP   HA     .   C_8000336   1   
+     47    1   1   9    9    ASP   HB2    H   1   2.777   0.020   .   2   .   .   .   A   9    ASP   HB2    A   9    ASP   HB2    .   C_8000336   1   
+     48    1   1   9    9    ASP   HB3    H   1   2.725   0.020   .   2   .   .   .   A   9    ASP   HB3    A   9    ASP   HB3    .   C_8000336   1   
+     49    1   1   10   10   LEU   H      H   1   8.114   0.020   .   1   .   .   .   A   10   LEU   H      A   10   LEU   H      .   C_8000336   1   
+     50    1   1   10   10   LEU   HA     H   1   4.207   0.020   .   1   .   .   .   A   10   LEU   HA     A   10   LEU   HA     .   C_8000336   1   
+     51    1   1   10   10   LEU   HB2    H   1   1.672   0.020   .   1   .   .   .   A   10   LEU   HB2    A   10   LEU   HB2    .   C_8000336   1   
+     52    1   1   10   10   LEU   HB3    H   1   1.672   0.020   .   1   .   .   .   A   10   LEU   HB3    A   10   LEU   HB3    .   C_8000336   1   
+     53    1   1   10   10   LEU   HD11   H   1   0.933   0.020   .   2   .   .   .   A   10   LEU   HD11   A   10   LEU   HD11   .   C_8000336   1   
+     54    1   1   10   10   LEU   HD12   H   1   0.933   0.020   .   2   .   .   .   A   10   LEU   HD12   A   10   LEU   HD12   .   C_8000336   1   
+     55    1   1   10   10   LEU   HD13   H   1   0.933   0.020   .   2   .   .   .   A   10   LEU   HD13   A   10   LEU   HD13   .   C_8000336   1   
+     56    1   1   10   10   LEU   HD21   H   1   0.884   0.020   .   2   .   .   .   A   10   LEU   HD21   A   10   LEU   HD21   .   C_8000336   1   
+     57    1   1   10   10   LEU   HD22   H   1   0.884   0.020   .   2   .   .   .   A   10   LEU   HD22   A   10   LEU   HD22   .   C_8000336   1   
+     58    1   1   10   10   LEU   HD23   H   1   0.884   0.020   .   2   .   .   .   A   10   LEU   HD23   A   10   LEU   HD23   .   C_8000336   1   
+     59    1   1   10   10   LEU   HG     H   1   1.670   0.020   .   1   .   .   .   A   10   LEU   HG     A   10   LEU   HG     .   C_8000336   1   
+     60    1   1   11   11   SER   H      H   1   8.142   0.020   .   1   .   .   .   A   11   SER   H      A   11   SER   H      .   C_8000336   1   
+     61    1   1   11   11   SER   HA     H   1   4.239   0.020   .   1   .   .   .   A   11   SER   HA     A   11   SER   HA     .   C_8000336   1   
+     62    1   1   11   11   SER   HB2    H   1   4.023   0.020   .   2   .   .   .   A   11   SER   HB2    A   11   SER   HB2    .   C_8000336   1   
+     63    1   1   11   11   SER   HB3    H   1   3.982   0.020   .   2   .   .   .   A   11   SER   HB3    A   11   SER   HB3    .   C_8000336   1   
+     64    1   1   12   12   LYS   H      H   1   7.775   0.020   .   1   .   .   .   A   12   LYS   H      A   12   LYS   H      .   C_8000336   1   
+     65    1   1   12   12   LYS   HA     H   1   4.306   0.020   .   1   .   .   .   A   12   LYS   HA     A   12   LYS   HA     .   C_8000336   1   
+     66    1   1   12   12   LYS   HB2    H   1   1.970   0.020   .   2   .   .   .   A   12   LYS   HB2    A   12   LYS   HB2    .   C_8000336   1   
+     67    1   1   12   12   LYS   HB3    H   1   1.916   0.020   .   2   .   .   .   A   12   LYS   HB3    A   12   LYS   HB3    .   C_8000336   1   
+     68    1   1   12   12   LYS   HD2    H   1   1.742   0.020   .   1   .   .   .   A   12   LYS   HD2    A   12   LYS   HD2    .   C_8000336   1   
+     69    1   1   12   12   LYS   HD3    H   1   1.742   0.020   .   1   .   .   .   A   12   LYS   HD3    A   12   LYS   HD3    .   C_8000336   1   
+     70    1   1   12   12   LYS   HE2    H   1   3.028   0.020   .   1   .   .   .   A   12   LYS   HE2    A   12   LYS   HE2    .   C_8000336   1   
+     71    1   1   12   12   LYS   HE3    H   1   3.028   0.020   .   1   .   .   .   A   12   LYS   HE3    A   12   LYS   HE3    .   C_8000336   1   
+     72    1   1   12   12   LYS   HG2    H   1   1.589   0.020   .   2   .   .   .   A   12   LYS   HG2    A   12   LYS   HG2    .   C_8000336   1   
+     73    1   1   12   12   LYS   HG3    H   1   1.485   0.020   .   2   .   .   .   A   12   LYS   HG3    A   12   LYS   HG3    .   C_8000336   1   
+     74    1   1   13   13   GLN   H      H   1   7.978   0.020   .   1   .   .   .   A   13   GLN   H      A   13   GLN   H      .   C_8000336   1   
+     75    1   1   13   13   GLN   HA     H   1   4.268   0.020   .   1   .   .   .   A   13   GLN   HA     A   13   GLN   HA     .   C_8000336   1   
+     76    1   1   13   13   GLN   HB2    H   1   2.211   0.020   .   2   .   .   .   A   13   GLN   HB2    A   13   GLN   HB2    .   C_8000336   1   
+     77    1   1   13   13   GLN   HB3    H   1   2.136   0.020   .   2   .   .   .   A   13   GLN   HB3    A   13   GLN   HB3    .   C_8000336   1   
+     78    1   1   13   13   GLN   HE21   H   1   7.328   0.020   .   1   .   .   .   A   13   GLN   HE21   A   13   GLN   HE21   .   C_8000336   1   
+     79    1   1   13   13   GLN   HE22   H   1   6.646   0.020   .   1   .   .   .   A   13   GLN   HE22   A   13   GLN   HE22   .   C_8000336   1   
+     80    1   1   13   13   GLN   HG2    H   1   2.439   0.020   .   1   .   .   .   A   13   GLN   HG2    A   13   GLN   HG2    .   C_8000336   1   
+     81    1   1   13   13   GLN   HG3    H   1   2.439   0.020   .   1   .   .   .   A   13   GLN   HG3    A   13   GLN   HG3    .   C_8000336   1   
+     82    1   1   14   14   LYS   H      H   1   8.120   0.020   .   1   .   .   .   A   14   LYS   H      A   14   LYS   H      .   C_8000336   1   
+     83    1   1   14   14   LYS   HA     H   1   4.169   0.020   .   1   .   .   .   A   14   LYS   HA     A   14   LYS   HA     .   C_8000336   1   
+     84    1   1   14   14   LYS   HB2    H   1   1.845   0.020   .   1   .   .   .   A   14   LYS   HB2    A   14   LYS   HB2    .   C_8000336   1   
+     85    1   1   14   14   LYS   HB3    H   1   1.845   0.020   .   1   .   .   .   A   14   LYS   HB3    A   14   LYS   HB3    .   C_8000336   1   
+     86    1   1   14   14   LYS   HD2    H   1   1.511   0.020   .   1   .   .   .   A   14   LYS   HD2    A   14   LYS   HD2    .   C_8000336   1   
+     87    1   1   14   14   LYS   HD3    H   1   1.511   0.020   .   1   .   .   .   A   14   LYS   HD3    A   14   LYS   HD3    .   C_8000336   1   
+     88    1   1   14   14   LYS   HE2    H   1   3.169   0.020   .   2   .   .   .   A   14   LYS   HE2    A   14   LYS   HE2    .   C_8000336   1   
+     89    1   1   14   14   LYS   HE3    H   1   3.126   0.020   .   2   .   .   .   A   14   LYS   HE3    A   14   LYS   HE3    .   C_8000336   1   
+     90    1   1   14   14   LYS   HG2    H   1   1.460   0.020   .   2   .   .   .   A   14   LYS   HG2    A   14   LYS   HG2    .   C_8000336   1   
+     91    1   1   14   14   LYS   HG3    H   1   1.374   0.020   .   2   .   .   .   A   14   LYS   HG3    A   14   LYS   HG3    .   C_8000336   1   
+     92    1   1   14   14   LYS   HZ1    H   1   7.544   0.020   .   1   .   .   .   A   14   LYS   HZ1    A   14   LYS   HZ1    .   C_8000336   1   
+     93    1   1   14   14   LYS   HZ2    H   1   7.544   0.020   .   1   .   .   .   A   14   LYS   HZ2    A   14   LYS   HZ2    .   C_8000336   1   
+     94    1   1   14   14   LYS   HZ3    H   1   7.544   0.020   .   1   .   .   .   A   14   LYS   HZ3    A   14   LYS   HZ3    .   C_8000336   1   
+     95    1   1   15   15   ASP   H      H   1   8.208   0.020   .   1   .   .   .   A   15   ASP   H      A   15   ASP   H      .   C_8000336   1   
+     96    1   1   15   15   ASP   HA     H   1   4.630   0.020   .   1   .   .   .   A   15   ASP   HA     A   15   ASP   HA     .   C_8000336   1   
+     97    1   1   15   15   ASP   HB2    H   1   2.808   0.020   .   2   .   .   .   A   15   ASP   HB2    A   15   ASP   HB2    .   C_8000336   1   
+     98    1   1   15   15   ASP   HB3    H   1   2.740   0.020   .   2   .   .   .   A   15   ASP   HB3    A   15   ASP   HB3    .   C_8000336   1   
+     99    1   1   16   16   SER   H      H   1   8.268   0.020   .   1   .   .   .   A   16   SER   H      A   16   SER   H      .   C_8000336   1   
+     100   1   1   16   16   SER   HA     H   1   4.304   0.020   .   1   .   .   .   A   16   SER   HA     A   16   SER   HA     .   C_8000336   1   
+     101   1   1   16   16   SER   HB2    H   1   4.074   0.020   .   2   .   .   .   A   16   SER   HB2    A   16   SER   HB2    .   C_8000336   1   
+     102   1   1   16   16   SER   HB3    H   1   4.003   0.020   .   2   .   .   .   A   16   SER   HB3    A   16   SER   HB3    .   C_8000336   1   
+     103   1   1   17   17   ARG   H      H   1   8.181   0.020   .   1   .   .   .   A   17   ARG   H      A   17   ARG   H      .   C_8000336   1   
+     104   1   1   17   17   ARG   HA     H   1   4.228   0.020   .   1   .   .   .   A   17   ARG   HA     A   17   ARG   HA     .   C_8000336   1   
+     105   1   1   17   17   ARG   HB2    H   1   2.042   0.020   .   2   .   .   .   A   17   ARG   HB2    A   17   ARG   HB2    .   C_8000336   1   
+     106   1   1   17   17   ARG   HB3    H   1   1.992   0.020   .   2   .   .   .   A   17   ARG   HB3    A   17   ARG   HB3    .   C_8000336   1   
+     107   1   1   17   17   ARG   HD2    H   1   3.268   0.020   .   1   .   .   .   A   17   ARG   HD2    A   17   ARG   HD2    .   C_8000336   1   
+     108   1   1   17   17   ARG   HD3    H   1   3.268   0.020   .   1   .   .   .   A   17   ARG   HD3    A   17   ARG   HD3    .   C_8000336   1   
+     109   1   1   17   17   ARG   HE     H   1   7.562   0.020   .   1   .   .   .   A   17   ARG   HE     A   17   ARG   HE     .   C_8000336   1   
+     110   1   1   17   17   ARG   HG2    H   1   1.791   0.020   .   2   .   .   .   A   17   ARG   HG2    A   17   ARG   HG2    .   C_8000336   1   
+     111   1   1   17   17   ARG   HG3    H   1   1.758   0.020   .   2   .   .   .   A   17   ARG   HG3    A   17   ARG   HG3    .   C_8000336   1   
+     112   1   1   18   18   ARG   H      H   1   8.096   0.020   .   1   .   .   .   A   18   ARG   H      A   18   ARG   H      .   C_8000336   1   
+     113   1   1   18   18   ARG   HA     H   1   4.263   0.020   .   1   .   .   .   A   18   ARG   HA     A   18   ARG   HA     .   C_8000336   1   
+     114   1   1   18   18   ARG   HB2    H   1   1.975   0.020   .   1   .   .   .   A   18   ARG   HB2    A   18   ARG   HB2    .   C_8000336   1   
+     115   1   1   18   18   ARG   HB3    H   1   1.975   0.020   .   1   .   .   .   A   18   ARG   HB3    A   18   ARG   HB3    .   C_8000336   1   
+     116   1   1   18   18   ARG   HE     H   1   7.305   0.020   .   1   .   .   .   A   18   ARG   HE     A   18   ARG   HE     .   C_8000336   1   
+     117   1   1   18   18   ARG   HG2    H   1   3.260   0.020   .   2   .   .   .   A   18   ARG   HG2    A   18   ARG   HG2    .   C_8000336   1   
+     118   1   1   18   18   ARG   HG3    H   1   3.260   0.020   .   2   .   .   .   A   18   ARG   HG3    A   18   ARG   HG3    .   C_8000336   1   
+     119   1   1   19   19   ALA   H      H   1   8.044   0.020   .   1   .   .   .   A   19   ALA   H      A   19   ALA   H      .   C_8000336   1   
+     120   1   1   19   19   ALA   HA     H   1   4.255   0.020   .   1   .   .   .   A   19   ALA   HA     A   19   ALA   HA     .   C_8000336   1   
+     121   1   1   19   19   ALA   HB1    H   1   1.570   0.020   .   1   .   .   .   A   19   ALA   HB1    A   19   ALA   HB1    .   C_8000336   1   
+     122   1   1   19   19   ALA   HB2    H   1   1.570   0.020   .   1   .   .   .   A   19   ALA   HB2    A   19   ALA   HB2    .   C_8000336   1   
+     123   1   1   19   19   ALA   HB3    H   1   1.570   0.020   .   1   .   .   .   A   19   ALA   HB3    A   19   ALA   HB3    .   C_8000336   1   
+     124   1   1   20   20   GLN   H      H   1   8.158   0.020   .   1   .   .   .   A   20   GLN   H      A   20   GLN   H      .   C_8000336   1   
+     125   1   1   20   20   GLN   HA     H   1   4.062   0.020   .   1   .   .   .   A   20   GLN   HA     A   20   GLN   HA     .   C_8000336   1   
+     126   1   1   20   20   GLN   HB2    H   1   2.300   0.020   .   2   .   .   .   A   20   GLN   HB2    A   20   GLN   HB2    .   C_8000336   1   
+     127   1   1   20   20   GLN   HB3    H   1   2.260   0.020   .   2   .   .   .   A   20   GLN   HB3    A   20   GLN   HB3    .   C_8000336   1   
+     128   1   1   20   20   GLN   HE21   H   1   7.414   0.020   .   1   .   .   .   A   20   GLN   HE21   A   20   GLN   HE21   .   C_8000336   1   
+     129   1   1   20   20   GLN   HE22   H   1   6.614   0.020   .   1   .   .   .   A   20   GLN   HE22   A   20   GLN   HE22   .   C_8000336   1   
+     130   1   1   20   20   GLN   HG2    H   1   2.583   0.020   .   2   .   .   .   A   20   GLN   HG2    A   20   GLN   HG2    .   C_8000336   1   
+     131   1   1   20   20   GLN   HG3    H   1   2.484   0.020   .   2   .   .   .   A   20   GLN   HG3    A   20   GLN   HG3    .   C_8000336   1   
+     132   1   1   21   21   ASP   H      H   1   8.302   0.020   .   1   .   .   .   A   21   ASP   H      A   21   ASP   H      .   C_8000336   1   
+     133   1   1   21   21   ASP   HA     H   1   4.535   0.020   .   1   .   .   .   A   21   ASP   HA     A   21   ASP   HA     .   C_8000336   1   
+     134   1   1   21   21   ASP   HB2    H   1   2.955   0.020   .   2   .   .   .   A   21   ASP   HB2    A   21   ASP   HB2    .   C_8000336   1   
+     135   1   1   21   21   ASP   HB3    H   1   2.664   0.020   .   2   .   .   .   A   21   ASP   HB3    A   21   ASP   HB3    .   C_8000336   1   
+     136   1   1   22   22   PHE   H      H   1   8.240   0.020   .   1   .   .   .   A   22   PHE   H      A   22   PHE   H      .   C_8000336   1   
+     137   1   1   22   22   PHE   HA     H   1   4.333   0.020   .   1   .   .   .   A   22   PHE   HA     A   22   PHE   HA     .   C_8000336   1   
+     138   1   1   22   22   PHE   HB2    H   1   3.392   0.020   .   2   .   .   .   A   22   PHE   HB2    A   22   PHE   HB2    .   C_8000336   1   
+     139   1   1   22   22   PHE   HB3    H   1   3.300   0.020   .   2   .   .   .   A   22   PHE   HB3    A   22   PHE   HB3    .   C_8000336   1   
+     140   1   1   22   22   PHE   HD1    H   1   7.220   0.020   .   1   .   .   .   A   22   PHE   HD1    A   22   PHE   HD1    .   C_8000336   1   
+     141   1   1   22   22   PHE   HD2    H   1   7.220   0.020   .   1   .   .   .   A   22   PHE   HD2    A   22   PHE   HD2    .   C_8000336   1   
+     142   1   1   22   22   PHE   HE1    H   1   7.320   0.020   .   1   .   .   .   A   22   PHE   HE1    A   22   PHE   HE1    .   C_8000336   1   
+     143   1   1   22   22   PHE   HE2    H   1   7.320   0.020   .   1   .   .   .   A   22   PHE   HE2    A   22   PHE   HE2    .   C_8000336   1   
+     144   1   1   22   22   PHE   HZ     H   1   7.350   0.020   .   1   .   .   .   A   22   PHE   HZ     A   22   PHE   HZ     .   C_8000336   1   
+     145   1   1   23   23   ILE   H      H   1   8.551   0.020   .   1   .   .   .   A   23   ILE   H      A   23   ILE   H      .   C_8000336   1   
+     146   1   1   23   23   ILE   HA     H   1   3.760   0.020   .   1   .   .   .   A   23   ILE   HA     A   23   ILE   HA     .   C_8000336   1   
+     147   1   1   23   23   ILE   HB     H   1   2.130   0.020   .   1   .   .   .   A   23   ILE   HB     A   23   ILE   HB     .   C_8000336   1   
+     148   1   1   23   23   ILE   HD11   H   1   0.959   0.020   .   1   .   .   .   A   23   ILE   HD11   A   23   ILE   HD11   .   C_8000336   1   
+     149   1   1   23   23   ILE   HD12   H   1   0.959   0.020   .   1   .   .   .   A   23   ILE   HD12   A   23   ILE   HD12   .   C_8000336   1   
+     150   1   1   23   23   ILE   HD13   H   1   0.959   0.020   .   1   .   .   .   A   23   ILE   HD13   A   23   ILE   HD13   .   C_8000336   1   
+     151   1   1   23   23   ILE   HG12   H   1   1.941   0.020   .   2   .   .   .   A   23   ILE   HG12   A   23   ILE   HG12   .   C_8000336   1   
+     152   1   1   23   23   ILE   HG13   H   1   1.409   0.020   .   2   .   .   .   A   23   ILE   HG13   A   23   ILE   HG13   .   C_8000336   1   
+     153   1   1   23   23   ILE   HG21   H   1   1.015   0.020   .   1   .   .   .   A   23   ILE   HG21   A   23   ILE   HG21   .   C_8000336   1   
+     154   1   1   23   23   ILE   HG22   H   1   1.015   0.020   .   1   .   .   .   A   23   ILE   HG22   A   23   ILE   HG22   .   C_8000336   1   
+     155   1   1   23   23   ILE   HG23   H   1   1.015   0.020   .   1   .   .   .   A   23   ILE   HG23   A   23   ILE   HG23   .   C_8000336   1   
+     156   1   1   24   24   GLU   H      H   1   8.340   0.020   .   1   .   .   .   A   24   GLU   H      A   24   GLU   H      .   C_8000336   1   
+     157   1   1   24   24   GLU   HA     H   1   4.034   0.020   .   1   .   .   .   A   24   GLU   HA     A   24   GLU   HA     .   C_8000336   1   
+     158   1   1   24   24   GLU   HB2    H   1   2.291   0.020   .   2   .   .   .   A   24   GLU   HB2    A   24   GLU   HB2    .   C_8000336   1   
+     159   1   1   24   24   GLU   HB3    H   1   2.226   0.020   .   2   .   .   .   A   24   GLU   HB3    A   24   GLU   HB3    .   C_8000336   1   
+     160   1   1   24   24   GLU   HG2    H   1   2.500   0.020   .   1   .   .   .   A   24   GLU   HG2    A   24   GLU   HG2    .   C_8000336   1   
+     161   1   1   24   24   GLU   HG3    H   1   2.500   0.020   .   1   .   .   .   A   24   GLU   HG3    A   24   GLU   HG3    .   C_8000336   1   
+     162   1   1   25   25   TRP   H      H   1   8.093   0.020   .   1   .   .   .   A   25   TRP   H      A   25   TRP   H      .   C_8000336   1   
+     163   1   1   25   25   TRP   HA     H   1   4.311   0.020   .   1   .   .   .   A   25   TRP   HA     A   25   TRP   HA     .   C_8000336   1   
+     164   1   1   25   25   TRP   HB2    H   1   3.776   0.020   .   2   .   .   .   A   25   TRP   HB2    A   25   TRP   HB2    .   C_8000336   1   
+     165   1   1   25   25   TRP   HB3    H   1   3.260   0.020   .   2   .   .   .   A   25   TRP   HB3    A   25   TRP   HB3    .   C_8000336   1   
+     166   1   1   25   25   TRP   HD1    H   1   7.182   0.020   .   1   .   .   .   A   25   TRP   HD1    A   25   TRP   HD1    .   C_8000336   1   
+     167   1   1   25   25   TRP   HE1    H   1   9.769   0.020   .   1   .   .   .   A   25   TRP   HE1    A   25   TRP   HE1    .   C_8000336   1   
+     168   1   1   25   25   TRP   HE3    H   1   7.294   0.020   .   1   .   .   .   A   25   TRP   HE3    A   25   TRP   HE3    .   C_8000336   1   
+     169   1   1   25   25   TRP   HH2    H   1   7.119   0.020   .   1   .   .   .   A   25   TRP   HH2    A   25   TRP   HH2    .   C_8000336   1   
+     170   1   1   25   25   TRP   HZ2    H   1   7.262   0.020   .   1   .   .   .   A   25   TRP   HZ2    A   25   TRP   HZ2    .   C_8000336   1   
+     171   1   1   25   25   TRP   HZ3    H   1   7.053   0.020   .   1   .   .   .   A   25   TRP   HZ3    A   25   TRP   HZ3    .   C_8000336   1   
+     172   1   1   26   26   LEU   H      H   1   8.573   0.020   .   1   .   .   .   A   26   LEU   H      A   26   LEU   H      .   C_8000336   1   
+     173   1   1   26   26   LEU   HA     H   1   3.405   0.020   .   1   .   .   .   A   26   LEU   HA     A   26   LEU   HA     .   C_8000336   1   
+     174   1   1   26   26   LEU   HB2    H   1   1.420   0.020   .   2   .   .   .   A   26   LEU   HB2    A   26   LEU   HB2    .   C_8000336   1   
+     175   1   1   26   26   LEU   HB3    H   1   1.975   0.020   .   2   .   .   .   A   26   LEU   HB3    A   26   LEU   HB3    .   C_8000336   1   
+     176   1   1   26   26   LEU   HD11   H   1   0.861   0.020   .   2   .   .   .   A   26   LEU   HD11   A   26   LEU   HD11   .   C_8000336   1   
+     177   1   1   26   26   LEU   HD12   H   1   0.861   0.020   .   2   .   .   .   A   26   LEU   HD12   A   26   LEU   HD12   .   C_8000336   1   
+     178   1   1   26   26   LEU   HD13   H   1   0.861   0.020   .   2   .   .   .   A   26   LEU   HD13   A   26   LEU   HD13   .   C_8000336   1   
+     179   1   1   26   26   LEU   HD21   H   1   0.806   0.020   .   2   .   .   .   A   26   LEU   HD21   A   26   LEU   HD21   .   C_8000336   1   
+     180   1   1   26   26   LEU   HD22   H   1   0.806   0.020   .   2   .   .   .   A   26   LEU   HD22   A   26   LEU   HD22   .   C_8000336   1   
+     181   1   1   26   26   LEU   HD23   H   1   0.806   0.020   .   2   .   .   .   A   26   LEU   HD23   A   26   LEU   HD23   .   C_8000336   1   
+     182   1   1   26   26   LEU   HG     H   1   1.677   0.020   .   1   .   .   .   A   26   LEU   HG     A   26   LEU   HG     .   C_8000336   1   
+     183   1   1   27   27   LYS   H      H   1   8.881   0.020   .   1   .   .   .   A   27   LYS   H      A   27   LYS   H      .   C_8000336   1   
+     184   1   1   27   27   LYS   HA     H   1   3.920   0.020   .   1   .   .   .   A   27   LYS   HA     A   27   LYS   HA     .   C_8000336   1   
+     185   1   1   27   27   LYS   HB2    H   1   1.971   0.020   .   2   .   .   .   A   27   LYS   HB2    A   27   LYS   HB2    .   C_8000336   1   
+     186   1   1   27   27   LYS   HB3    H   1   1.921   0.020   .   2   .   .   .   A   27   LYS   HB3    A   27   LYS   HB3    .   C_8000336   1   
+     187   1   1   27   27   LYS   HD2    H   1   1.683   0.020   .   1   .   .   .   A   27   LYS   HD2    A   27   LYS   HD2    .   C_8000336   1   
+     188   1   1   27   27   LYS   HD3    H   1   1.683   0.020   .   1   .   .   .   A   27   LYS   HD3    A   27   LYS   HD3    .   C_8000336   1   
+     189   1   1   27   27   LYS   HE2    H   1   2.954   0.020   .   1   .   .   .   A   27   LYS   HE2    A   27   LYS   HE2    .   C_8000336   1   
+     190   1   1   27   27   LYS   HE3    H   1   2.954   0.020   .   1   .   .   .   A   27   LYS   HE3    A   27   LYS   HE3    .   C_8000336   1   
+     191   1   1   27   27   LYS   HG2    H   1   1.466   0.020   .   1   .   .   .   A   27   LYS   HG2    A   27   LYS   HG2    .   C_8000336   1   
+     192   1   1   27   27   LYS   HG3    H   1   1.466   0.020   .   1   .   .   .   A   27   LYS   HG3    A   27   LYS   HG3    .   C_8000336   1   
+     193   1   1   28   28   ASN   H      H   1   7.572   0.020   .   1   .   .   .   A   28   ASN   H      A   28   ASN   H      .   C_8000336   1   
+     194   1   1   28   28   ASN   HA     H   1   4.757   0.020   .   1   .   .   .   A   28   ASN   HA     A   28   ASN   HA     .   C_8000336   1   
+     195   1   1   28   28   ASN   HB2    H   1   3.002   0.020   .   2   .   .   .   A   28   ASN   HB2    A   28   ASN   HB2    .   C_8000336   1   
+     196   1   1   28   28   ASN   HB3    H   1   2.778   0.020   .   2   .   .   .   A   28   ASN   HB3    A   28   ASN   HB3    .   C_8000336   1   
+     197   1   1   28   28   ASN   HD21   H   1   7.631   0.020   .   1   .   .   .   A   28   ASN   HD21   A   28   ASN   HD21   .   C_8000336   1   
+     198   1   1   28   28   ASN   HD22   H   1   6.916   0.020   .   1   .   .   .   A   28   ASN   HD22   A   28   ASN   HD22   .   C_8000336   1   
+     199   1   1   29   29   GLY   H      H   1   7.669   0.020   .   1   .   .   .   A   29   GLY   H      A   29   GLY   H      .   C_8000336   1   
+     200   1   1   29   29   GLY   HA2    H   1   4.198   0.020   .   2   .   .   .   A   29   GLY   HA2    A   29   GLY   HA2    .   C_8000336   1   
+     201   1   1   29   29   GLY   HA3    H   1   3.542   0.020   .   2   .   .   .   A   29   GLY   HA3    A   29   GLY   HA3    .   C_8000336   1   
+     202   1   1   30   30   GLY   H      H   1   8.263   0.020   .   1   .   .   .   A   30   GLY   H      A   30   GLY   H      .   C_8000336   1   
+     203   1   1   30   30   GLY   HA2    H   1   2.770   0.020   .   2   .   .   .   A   30   GLY   HA2    A   30   GLY   HA2    .   C_8000336   1   
+     204   1   1   30   30   GLY   HA3    H   1   1.388   0.020   .   2   .   .   .   A   30   GLY   HA3    A   30   GLY   HA3    .   C_8000336   1   
+     205   1   1   31   31   PRO   HA     H   1   4.529   0.020   .   1   .   .   .   A   31   PRO   HA     A   31   PRO   HA     .   C_8000336   1   
+     206   1   1   31   31   PRO   HB2    H   1   2.455   0.020   .   2   .   .   .   A   31   PRO   HB2    A   31   PRO   HB2    .   C_8000336   1   
+     207   1   1   31   31   PRO   HB3    H   1   2.022   0.020   .   2   .   .   .   A   31   PRO   HB3    A   31   PRO   HB3    .   C_8000336   1   
+     208   1   1   31   31   PRO   HD2    H   1   3.645   0.020   .   2   .   .   .   A   31   PRO   HD2    A   31   PRO   HD2    .   C_8000336   1   
+     209   1   1   31   31   PRO   HD3    H   1   3.029   0.020   .   2   .   .   .   A   31   PRO   HD3    A   31   PRO   HD3    .   C_8000336   1   
+     210   1   1   31   31   PRO   HG2    H   1   2.068   0.020   .   2   .   .   .   A   31   PRO   HG2    A   31   PRO   HG2    .   C_8000336   1   
+     211   1   1   31   31   PRO   HG3    H   1   1.996   0.020   .   2   .   .   .   A   31   PRO   HG3    A   31   PRO   HG3    .   C_8000336   1   
+     212   1   1   32   32   SER   H      H   1   7.670   0.020   .   1   .   .   .   A   32   SER   H      A   32   SER   H      .   C_8000336   1   
+     213   1   1   32   32   SER   HA     H   1   4.421   0.020   .   1   .   .   .   A   32   SER   HA     A   32   SER   HA     .   C_8000336   1   
+     214   1   1   32   32   SER   HB2    H   1   3.971   0.020   .   2   .   .   .   A   32   SER   HB2    A   32   SER   HB2    .   C_8000336   1   
+     215   1   1   32   32   SER   HB3    H   1   3.918   0.020   .   2   .   .   .   A   32   SER   HB3    A   32   SER   HB3    .   C_8000336   1   
+     216   1   1   33   33   SER   H      H   1   8.033   0.020   .   1   .   .   .   A   33   SER   H      A   33   SER   H      .   C_8000336   1   
+     217   1   1   33   33   SER   HA     H   1   4.327   0.020   .   1   .   .   .   A   33   SER   HA     A   33   SER   HA     .   C_8000336   1   
+     218   1   1   33   33   SER   HB2    H   1   3.995   0.020   .   2   .   .   .   A   33   SER   HB2    A   33   SER   HB2    .   C_8000336   1   
+     219   1   1   33   33   SER   HB3    H   1   3.772   0.020   .   2   .   .   .   A   33   SER   HB3    A   33   SER   HB3    .   C_8000336   1   
+     220   1   1   34   34   GLY   H      H   1   7.845   0.020   .   1   .   .   .   A   34   GLY   H      A   34   GLY   H      .   C_8000336   1   
+     221   1   1   34   34   GLY   HA2    H   1   4.285   0.020   .   2   .   .   .   A   34   GLY   HA2    A   34   GLY   HA2    .   C_8000336   1   
+     222   1   1   34   34   GLY   HA3    H   1   3.807   0.020   .   2   .   .   .   A   34   GLY   HA3    A   34   GLY   HA3    .   C_8000336   1   
+     223   1   1   35   35   ALA   H      H   1   8.072   0.020   .   1   .   .   .   A   35   ALA   H      A   35   ALA   H      .   C_8000336   1   
+     224   1   1   35   35   ALA   HA     H   1   4.891   0.020   .   1   .   .   .   A   35   ALA   HA     A   35   ALA   HA     .   C_8000336   1   
+     225   1   1   35   35   ALA   HB1    H   1   1.483   0.020   .   1   .   .   .   A   35   ALA   HB1    A   35   ALA   HB1    .   C_8000336   1   
+     226   1   1   35   35   ALA   HB2    H   1   1.483   0.020   .   1   .   .   .   A   35   ALA   HB2    A   35   ALA   HB2    .   C_8000336   1   
+     227   1   1   35   35   ALA   HB3    H   1   1.483   0.020   .   1   .   .   .   A   35   ALA   HB3    A   35   ALA   HB3    .   C_8000336   1   
+     228   1   1   36   36   PRO   HA     H   1   4.650   0.020   .   1   .   .   .   A   36   PRO   HA     A   36   PRO   HA     .   C_8000336   1   
+     229   1   1   36   36   PRO   HB2    H   1   2.204   0.020   .   2   .   .   .   A   36   PRO   HB2    A   36   PRO   HB2    .   C_8000336   1   
+     230   1   1   36   36   PRO   HB3    H   1   1.874   0.020   .   2   .   .   .   A   36   PRO   HB3    A   36   PRO   HB3    .   C_8000336   1   
+     231   1   1   36   36   PRO   HD2    H   1   3.841   0.020   .   2   .   .   .   A   36   PRO   HD2    A   36   PRO   HD2    .   C_8000336   1   
+     232   1   1   36   36   PRO   HD3    H   1   3.683   0.020   .   2   .   .   .   A   36   PRO   HD3    A   36   PRO   HD3    .   C_8000336   1   
+     233   1   1   36   36   PRO   HG2    H   1   2.008   0.020   .   1   .   .   .   A   36   PRO   HG2    A   36   PRO   HG2    .   C_8000336   1   
+     234   1   1   36   36   PRO   HG3    H   1   2.008   0.020   .   1   .   .   .   A   36   PRO   HG3    A   36   PRO   HG3    .   C_8000336   1   
+     235   1   1   37   37   PRO   HA     H   1   3.125   0.020   .   1   .   .   .   A   37   PRO   HA     A   37   PRO   HA     .   C_8000336   1   
+     236   1   1   37   37   PRO   HB2    H   1   1.461   0.020   .   2   .   .   .   A   37   PRO   HB2    A   37   PRO   HB2    .   C_8000336   1   
+     237   1   1   37   37   PRO   HB3    H   1   1.045   0.020   .   2   .   .   .   A   37   PRO   HB3    A   37   PRO   HB3    .   C_8000336   1   
+     238   1   1   37   37   PRO   HD2    H   1   3.439   0.020   .   1   .   .   .   A   37   PRO   HD2    A   37   PRO   HD2    .   C_8000336   1   
+     239   1   1   37   37   PRO   HD3    H   1   3.439   0.020   .   1   .   .   .   A   37   PRO   HD3    A   37   PRO   HD3    .   C_8000336   1   
+     240   1   1   37   37   PRO   HG2    H   1   1.796   0.020   .   2   .   .   .   A   37   PRO   HG2    A   37   PRO   HG2    .   C_8000336   1   
+     241   1   1   37   37   PRO   HG3    H   1   1.586   0.020   .   2   .   .   .   A   37   PRO   HG3    A   37   PRO   HG3    .   C_8000336   1   
+     242   1   1   38   38   PRO   HA     H   1   4.352   0.020   .   1   .   .   .   A   38   PRO   HA     A   38   PRO   HA     .   C_8000336   1   
+     243   1   1   38   38   PRO   HB2    H   1   2.228   0.020   .   2   .   .   .   A   38   PRO   HB2    A   38   PRO   HB2    .   C_8000336   1   
+     244   1   1   38   38   PRO   HB3    H   1   1.944   0.020   .   2   .   .   .   A   38   PRO   HB3    A   38   PRO   HB3    .   C_8000336   1   
+     245   1   1   38   38   PRO   HD2    H   1   3.150   0.020   .   2   .   .   .   A   38   PRO   HD2    A   38   PRO   HD2    .   C_8000336   1   
+     246   1   1   38   38   PRO   HD3    H   1   2.993   0.020   .   2   .   .   .   A   38   PRO   HD3    A   38   PRO   HD3    .   C_8000336   1   
+     247   1   1   38   38   PRO   HG2    H   1   1.864   0.020   .   1   .   .   .   A   38   PRO   HG2    A   38   PRO   HG2    .   C_8000336   1   
+     248   1   1   38   38   PRO   HG3    H   1   1.864   0.020   .   1   .   .   .   A   38   PRO   HG3    A   38   PRO   HG3    .   C_8000336   1   
+     249   1   1   39   39   SER   H      H   1   7.946   0.020   .   1   .   .   .   A   39   SER   H      A   39   SER   H      .   C_8000336   1   
+     250   1   1   39   39   SER   HA     H   1   4.339   0.020   .   1   .   .   .   A   39   SER   HA     A   39   SER   HA     .   C_8000336   1   
+     251   1   1   39   39   SER   HB2    H   1   3.882   0.020   .   2   .   .   .   A   39   SER   HB2    A   39   SER   HB2    .   C_8000336   1   
+     252   1   1   39   39   SER   HB3    H   1   3.800   0.020   .   2   .   .   .   A   39   SER   HB3    A   39   SER   HB3    .   C_8000336   1   
+
+   stop_
+
+save_
+
+save_constraint_statistics
+   _Constraint_stat_list.Sf_category                      constraint_statistics
+   _Constraint_stat_list.Sf_framecode                     constraint_statistics
+   _Constraint_stat_list.Entry_ID                         C_8000336
+   _Constraint_stat_list.ID                               1
+   _Constraint_stat_list.Data_file_name                   Peptide14_exact_atoms_subset.txt
+   _Constraint_stat_list.NOE_tot_num                      311
+   _Constraint_stat_list.NOE_intraresidue_tot_num         58
+   _Constraint_stat_list.NOE_sequential_tot_num           108
+   _Constraint_stat_list.NOE_medium_range_tot_num         88
+   _Constraint_stat_list.NOE_long_range_tot_num           57
+   _Constraint_stat_list.NOE_unique_tot_num               311
+   _Constraint_stat_list.NOE_intraresidue_unique_tot_num  58
+   _Constraint_stat_list.NOE_sequential_unique_tot_num    108
+   _Constraint_stat_list.NOE_medium_range_unique_tot_num  88
+   _Constraint_stat_list.NOE_long_range_unique_tot_num    57
+   _Constraint_stat_list.NOE_unamb_intramol_tot_num       311
+   _Constraint_stat_list.NOE_unamb_intermol_tot_num       0
+   _Constraint_stat_list.NOE_ambig_intramol_tot_num       0
+   _Constraint_stat_list.NOE_ambig_intermol_tot_num       0
+   _Constraint_stat_list.NOE_interentity_tot_num          0
+   _Constraint_stat_list.NOE_other_tot_num                0
+
+   loop_
+      _Constraint_file.ID
+      _Constraint_file.Constraint_filename
+      _Constraint_file.Software_ID
+      _Constraint_file.Software_label
+      _Constraint_file.Software_name
+      _Constraint_file.Block_ID
+      _Constraint_file.Constraint_type
+      _Constraint_file.Constraint_subtype
+      _Constraint_file.Constraint_subsubtype
+      _Constraint_file.Constraint_number
+      _Constraint_file.Entry_ID
+      _Constraint_file.Constraint_stat_list_ID
+
+     1   Peptide14_exact_atoms_subset.txt   2   $software_2   SYBYL   1   distance   NOE   simple   311   C_8000336   1   
+
+   stop_
+
+save_
+
+save_SYBYL_distance_restraints_1
+   _Gen_dist_constraint_list.Sf_category         general_distance_constraints
+   _Gen_dist_constraint_list.Sf_framecode        SYBYL_distance_restraints_1
+   _Gen_dist_constraint_list.Entry_ID            C_8000336
+   _Gen_dist_constraint_list.ID                  1
+   _Gen_dist_constraint_list.Data_file_name      Peptide14_exact_atoms_subset.txt
+   _Gen_dist_constraint_list.Constraint_type     NOE
+   _Gen_dist_constraint_list.Constraint_file_ID  1
+   _Gen_dist_constraint_list.Potential_type      square-well-parabolic
+   _Gen_dist_constraint_list.Block_ID            1
+   _Gen_dist_constraint_list.Details             .
+
+   loop_
+      _Gen_dist_constraint.Index_ID
+      _Gen_dist_constraint.ID
+      _Gen_dist_constraint.Combination_ID
+      _Gen_dist_constraint.Member_ID
+      _Gen_dist_constraint.Member_logic_code
+      _Gen_dist_constraint.Entity_assembly_ID_1
+      _Gen_dist_constraint.Entity_ID_1
+      _Gen_dist_constraint.Comp_index_ID_1
+      _Gen_dist_constraint.Comp_ID_1
+      _Gen_dist_constraint.Atom_ID_1
+      _Gen_dist_constraint.Entity_assembly_ID_2
+      _Gen_dist_constraint.Entity_ID_2
+      _Gen_dist_constraint.Comp_index_ID_2
+      _Gen_dist_constraint.Comp_ID_2
+      _Gen_dist_constraint.Atom_ID_2
+      _Gen_dist_constraint.Distance_val
+      _Gen_dist_constraint.Target_val
+      _Gen_dist_constraint.Target_val_uncertainty
+      _Gen_dist_constraint.Lower_linear_limit
+      _Gen_dist_constraint.Upper_linear_limit
+      _Gen_dist_constraint.Distance_lower_bound_val
+      _Gen_dist_constraint.Distance_upper_bound_val
+      _Gen_dist_constraint.Weight
+      _Gen_dist_constraint.Auth_asym_ID_1
+      _Gen_dist_constraint.Auth_seq_ID_1
+      _Gen_dist_constraint.Auth_comp_ID_1
+      _Gen_dist_constraint.Auth_atom_ID_1
+      _Gen_dist_constraint.Auth_atom_name_1
+      _Gen_dist_constraint.Auth_asym_ID_2
+      _Gen_dist_constraint.Auth_seq_ID_2
+      _Gen_dist_constraint.Auth_comp_ID_2
+      _Gen_dist_constraint.Auth_atom_ID_2
+      _Gen_dist_constraint.Auth_atom_name_2
+      _Gen_dist_constraint.Entry_ID
+      _Gen_dist_constraint.Gen_dist_constraint_list_ID
+
+     1     1     .   .   .   1   1   19   ALA   H     1   1   20   GLN   H      .   .   .   .   .   2.69   3.28   1.0   A   19   ALA   H     H     A   20   GLN   H      H      C_8000336   1   
+     2     2     .   .   .   1   1   19   ALA   H     1   1   22   PHE   HB3    .   .   .   .   .   4.30   5.26   1.0   A   19   ALA   H     H     A   22   PHE   HB3    HB3    C_8000336   1   
+     3     3     .   .   .   1   1   19   ALA   H     1   1   22   PHE   HB2    .   .   .   .   .   4.43   5.42   1.0   A   19   ALA   H     H     A   22   PHE   HB2    HB2    C_8000336   1   
+     4     4     .   .   .   1   1   19   ALA   HA    1   1   23   ILE   H      .   .   .   .   .   3.48   4.25   1.0   A   19   ALA   HA    HA    A   23   ILE   H      H      C_8000336   1   
+     5     5     .   .   .   1   1   19   ALA   HA    1   1   22   PHE   H      .   .   .   .   .   2.91   3.55   1.0   A   19   ALA   HA    HA    A   22   PHE   H      H      C_8000336   1   
+     6     6     .   .   .   1   1   19   ALA   HA    1   1   22   PHE   CG     .   .   .   .   .   3.31   6.05   1.0   A   19   ALA   HA    HA    A   22   PHE   CG     CG     C_8000336   1   
+     7     7     .   .   .   1   1   35   ALA   H     1   1   35   ALA   HA     .   .   .   .   .   2.76   3.38   1.0   A   35   ALA   H     H     A   35   ALA   HA     HA     C_8000336   1   
+     8     8     .   .   .   1   1   35   ALA   H     1   1   36   PRO   HD2    .   .   .   .   .   3.98   4.86   1.0   A   35   ALA   H     H     A   36   PRO   HD2    HD2    C_8000336   1   
+     9     9     .   .   .   1   1   35   ALA   HA    1   1   36   PRO   HD3    .   .   .   .   .   2.20   2.69   1.0   A   35   ALA   HA    HA    A   36   PRO   HD3    HD3    C_8000336   1   
+     10    10    .   .   .   1   1   35   ALA   HA    1   1   36   PRO   HD2    .   .   .   .   .   2.26   2.76   1.0   A   35   ALA   HA    HA    A   36   PRO   HD2    HD2    C_8000336   1   
+     11    11    .   .   .   1   1   17   ARG   H     1   1   18   ARG   H      .   .   .   .   .   2.78   3.40   1.0   A   17   ARG   H     H     A   18   ARG   H      H      C_8000336   1   
+     12    12    .   .   .   1   1   17   ARG   H     1   1   17   ARG   HG3    .   .   .   .   .   3.06   3.75   1.0   A   17   ARG   H     H     A   17   ARG   HG3    HG3    C_8000336   1   
+     13    13    .   .   .   1   1   17   ARG   H     1   1   17   ARG   HG2    .   .   .   .   .   3.06   3.75   1.0   A   17   ARG   H     H     A   17   ARG   HG2    HG2    C_8000336   1   
+     14    14    .   .   .   1   1   17   ARG   HA    1   1   21   ASP   H      .   .   .   .   .   3.30   4.03   1.0   A   17   ARG   HA    HA    A   21   ASP   H      H      C_8000336   1   
+     15    15    .   .   .   1   1   17   ARG   HA    1   1   17   ARG   H      .   .   .   .   .   2.47   3.02   1.0   A   17   ARG   HA    HA    A   17   ARG   H      H      C_8000336   1   
+     16    16    .   .   .   1   1   17   ARG   HA    1   1   20   GLN   HE22   .   .   .   .   .   4.72   6.13   1.0   A   17   ARG   HA    HA    A   20   GLN   HE22   HE22   C_8000336   1   
+     17    17    .   .   .   1   1   17   ARG   HA    1   1   20   GLN   HE21   .   .   .   .   .   4.72   6.13   1.0   A   17   ARG   HA    HA    A   20   GLN   HE21   HE21   C_8000336   1   
+     18    18    .   .   .   1   1   17   ARG   HB2   1   1   17   ARG   H      .   .   .   .   .   2.37   3.03   1.0   A   17   ARG   HB2   HB2   A   17   ARG   H      H      C_8000336   1   
+     19    19    .   .   .   1   1   17   ARG   HB3   1   1   17   ARG   H      .   .   .   .   .   2.37   3.03   1.0   A   17   ARG   HB3   HB3   A   17   ARG   H      H      C_8000336   1   
+     20    20    .   .   .   1   1   18   ARG   H     1   1   19   ALA   H      .   .   .   .   .   2.66   3.25   1.0   A   18   ARG   H     H     A   19   ALA   H      H      C_8000336   1   
+     21    21    .   .   .   1   1   18   ARG   H     1   1   21   ASP   HB3    .   .   .   .   .   3.95   5.30   1.0   A   18   ARG   H     H     A   21   ASP   HB3    HB3    C_8000336   1   
+     22    22    .   .   .   1   1   18   ARG   H     1   1   21   ASP   HB2    .   .   .   .   .   3.95   5.30   1.0   A   18   ARG   H     H     A   21   ASP   HB2    HB2    C_8000336   1   
+     23    23    .   .   .   1   1   18   ARG   HA    1   1   21   ASP   H      .   .   .   .   .   2.85   3.48   1.0   A   18   ARG   HA    HA    A   21   ASP   H      H      C_8000336   1   
+     24    24    .   .   .   1   1   28   ASN   H     1   1   30   GLY   H      .   .   .   .   .   3.51   4.29   1.0   A   28   ASN   H     H     A   30   GLY   H      H      C_8000336   1   
+     25    25    .   .   .   1   1   28   ASN   H     1   1   29   GLY   H      .   .   .   .   .   2.63   3.22   1.0   A   28   ASN   H     H     A   29   GLY   H      H      C_8000336   1   
+     26    26    .   .   .   1   1   28   ASN   H     1   1   28   ASN   HA     .   .   .   .   .   2.43   2.97   1.0   A   28   ASN   H     H     A   28   ASN   HA     HA     C_8000336   1   
+     27    27    .   .   .   1   1   28   ASN   H     1   1   28   ASN   HB3    .   .   .   .   .   2.44   2.98   1.0   A   28   ASN   H     H     A   28   ASN   HB3    HB3    C_8000336   1   
+     28    28    .   .   .   1   1   28   ASN   H     1   1   28   ASN   HB2    .   .   .   .   .   2.68   3.28   1.0   A   28   ASN   H     H     A   28   ASN   HB2    HB2    C_8000336   1   
+     29    29    .   .   .   1   1   28   ASN   HA    1   1   29   GLY   H      .   .   .   .   .   2.81   3.44   1.0   A   28   ASN   HA    HA    A   29   GLY   H      H      C_8000336   1   
+     30    30    .   .   .   1   1   28   ASN   HB2   1   1   29   GLY   H      .   .   .   .   .   3.61   4.41   1.0   A   28   ASN   HB2   HB2   A   29   GLY   H      H      C_8000336   1   
+     31    31    .   .   .   1   1   28   ASN   HB3   1   1   29   GLY   H      .   .   .   .   .   2.83   3.46   1.0   A   28   ASN   HB3   HB3   A   29   GLY   H      H      C_8000336   1   
+     32    32    .   .   .   1   1   15   ASP   H     1   1   16   SER   H      .   .   .   .   .   2.81   3.44   1.0   A   15   ASP   H     H     A   16   SER   H      H      C_8000336   1   
+     33    33    .   .   .   1   1   15   ASP   H     1   1   14   LYS   H      .   .   .   .   .   2.80   3.42   1.0   A   15   ASP   H     H     A   14   LYS   H      H      C_8000336   1   
+     34    34    .   .   .   1   1   15   ASP   H     1   1   14   LYS   HG2    .   .   .   .   .   3.43   4.45   1.0   A   15   ASP   H     H     A   14   LYS   HG2    HG2    C_8000336   1   
+     35    35    .   .   .   1   1   15   ASP   H     1   1   14   LYS   HG3    .   .   .   .   .   3.43   4.45   1.0   A   15   ASP   H     H     A   14   LYS   HG3    HG3    C_8000336   1   
+     36    36    .   .   .   1   1   15   ASP   HB2   1   1   19   ALA   H      .   .   .   .   .   4.05   5.78   1.0   A   15   ASP   HB2   HB2   A   19   ALA   H      H      C_8000336   1   
+     37    37    .   .   .   1   1   15   ASP   HB3   1   1   19   ALA   H      .   .   .   .   .   4.05   5.78   1.0   A   15   ASP   HB3   HB3   A   19   ALA   H      H      C_8000336   1   
+     38    38    .   .   .   1   1   21   ASP   H     1   1   23   ILE   H      .   .   .   .   .   3.53   4.32   1.0   A   21   ASP   H     H     A   23   ILE   H      H      C_8000336   1   
+     39    39    .   .   .   1   1   21   ASP   H     1   1   22   PHE   H      .   .   .   .   .   2.51   3.07   1.0   A   21   ASP   H     H     A   22   PHE   H      H      C_8000336   1   
+     40    40    .   .   .   1   1   21   ASP   H     1   1   22   PHE   HB3    .   .   .   .   .   3.87   4.73   1.0   A   21   ASP   H     H     A   22   PHE   HB3    HB3    C_8000336   1   
+     41    41    .   .   .   1   1   21   ASP   H     1   1   22   PHE   HB2    .   .   .   .   .   3.79   4.63   1.0   A   21   ASP   H     H     A   22   PHE   HB2    HB2    C_8000336   1   
+     42    42    .   .   .   1   1   21   ASP   HA    1   1   23   ILE   H      .   .   .   .   .   3.86   4.72   1.0   A   21   ASP   HA    HA    A   23   ILE   H      H      C_8000336   1   
+     43    43    .   .   .   1   1   21   ASP   HA    1   1   24   GLU   H      .   .   .   .   .   3.03   3.70   1.0   A   21   ASP   HA    HA    A   24   GLU   H      H      C_8000336   1   
+     44    44    .   .   .   1   1   21   ASP   HA    1   1   21   ASP   H      .   .   .   .   .   2.52   3.08   1.0   A   21   ASP   HA    HA    A   21   ASP   H      H      C_8000336   1   
+     45    45    .   .   .   1   1   21   ASP   HA    1   1   24   GLU   HB3    .   .   .   .   .   2.51   3.23   1.0   A   21   ASP   HA    HA    A   24   GLU   HB3    HB3    C_8000336   1   
+     46    46    .   .   .   1   1   21   ASP   HA    1   1   24   GLU   HB2    .   .   .   .   .   2.51   3.23   1.0   A   21   ASP   HA    HA    A   24   GLU   HB2    HB2    C_8000336   1   
+     47    47    .   .   .   1   1   21   ASP   HB2   1   1   23   ILE   H      .   .   .   .   .   4.24   5.66   1.0   A   21   ASP   HB2   HB2   A   23   ILE   H      H      C_8000336   1   
+     48    48    .   .   .   1   1   21   ASP   HB2   1   1   21   ASP   H      .   .   .   .   .   2.54   3.25   1.0   A   21   ASP   HB2   HB2   A   21   ASP   H      H      C_8000336   1   
+     49    49    .   .   .   1   1   21   ASP   HB2   1   1   22   PHE   H      .   .   .   .   .   2.80   3.81   1.0   A   21   ASP   HB2   HB2   A   22   PHE   H      H      C_8000336   1   
+     50    50    .   .   .   1   1   21   ASP   HB3   1   1   23   ILE   H      .   .   .   .   .   4.24   5.66   1.0   A   21   ASP   HB3   HB3   A   23   ILE   H      H      C_8000336   1   
+     51    51    .   .   .   1   1   21   ASP   HB3   1   1   21   ASP   H      .   .   .   .   .   2.54   3.25   1.0   A   21   ASP   HB3   HB3   A   21   ASP   H      H      C_8000336   1   
+     52    52    .   .   .   1   1   21   ASP   HB3   1   1   22   PHE   H      .   .   .   .   .   2.80   3.81   1.0   A   21   ASP   HB3   HB3   A   22   PHE   H      H      C_8000336   1   
+     53    53    .   .   .   1   1   9    ASP   H     1   1   10   LEU   H      .   .   .   .   .   2.85   3.49   1.0   A   9    ASP   H     H     A   10   LEU   H      H      C_8000336   1   
+     54    54    .   .   .   1   1   9    ASP   HB2   1   1   10   LEU   H      .   .   .   .   .   3.05   3.93   1.0   A   9    ASP   HB2   HB2   A   10   LEU   H      H      C_8000336   1   
+     55    55    .   .   .   1   1   9    ASP   HB3   1   1   10   LEU   H      .   .   .   .   .   3.05   3.93   1.0   A   9    ASP   HB3   HB3   A   10   LEU   H      H      C_8000336   1   
+     56    56    .   .   .   1   1   13   GLN   H     1   1   15   ASP   H      .   .   .   .   .   3.79   4.64   1.0   A   13   GLN   H     H     A   15   ASP   H      H      C_8000336   1   
+     57    57    .   .   .   1   1   13   GLN   H     1   1   14   LYS   H      .   .   .   .   .   2.60   3.18   1.0   A   13   GLN   H     H     A   14   LYS   H      H      C_8000336   1   
+     58    58    .   .   .   1   1   13   GLN   H     1   1   13   GLN   HA     .   .   .   .   .   2.60   3.18   1.0   A   13   GLN   H     H     A   13   GLN   HA     HA     C_8000336   1   
+     59    59    .   .   .   1   1   13   GLN   H     1   1   16   SER   HB3    .   .   .   .   .   4.29   5.43   1.0   A   13   GLN   H     H     A   16   SER   HB3    HB3    C_8000336   1   
+     60    60    .   .   .   1   1   13   GLN   H     1   1   16   SER   HB2    .   .   .   .   .   4.29   5.43   1.0   A   13   GLN   H     H     A   16   SER   HB2    HB2    C_8000336   1   
+     61    61    .   .   .   1   1   13   GLN   H     1   1   13   GLN   HB3    .   .   .   .   .   2.53   3.30   1.0   A   13   GLN   H     H     A   13   GLN   HB3    HB3    C_8000336   1   
+     62    62    .   .   .   1   1   13   GLN   H     1   1   13   GLN   HB2    .   .   .   .   .   2.53   3.30   1.0   A   13   GLN   H     H     A   13   GLN   HB2    HB2    C_8000336   1   
+     63    63    .   .   .   1   1   13   GLN   HA    1   1   16   SER   H      .   .   .   .   .   3.37   4.11   1.0   A   13   GLN   HA    HA    A   16   SER   H      H      C_8000336   1   
+     64    64    .   .   .   1   1   13   GLN   HB2   1   1   14   LYS   H      .   .   .   .   .   2.83   3.63   1.0   A   13   GLN   HB2   HB2   A   14   LYS   H      H      C_8000336   1   
+     65    65    .   .   .   1   1   13   GLN   HB3   1   1   14   LYS   H      .   .   .   .   .   2.83   3.63   1.0   A   13   GLN   HB3   HB3   A   14   LYS   H      H      C_8000336   1   
+     66    66    .   .   .   1   1   20   GLN   H     1   1   23   ILE   H      .   .   .   .   .   4.20   5.13   1.0   A   20   GLN   H     H     A   23   ILE   H      H      C_8000336   1   
+     67    67    .   .   .   1   1   20   GLN   H     1   1   21   ASP   H      .   .   .   .   .   2.65   3.24   1.0   A   20   GLN   H     H     A   21   ASP   H      H      C_8000336   1   
+     68    68    .   .   .   1   1   20   GLN   H     1   1   21   ASP   HB3    .   .   .   .   .   3.66   5.19   1.0   A   20   GLN   H     H     A   21   ASP   HB3    HB3    C_8000336   1   
+     69    69    .   .   .   1   1   20   GLN   H     1   1   21   ASP   HB2    .   .   .   .   .   3.66   5.19   1.0   A   20   GLN   H     H     A   21   ASP   HB2    HB2    C_8000336   1   
+     70    70    .   .   .   1   1   20   GLN   H     1   1   20   GLN   HG3    .   .   .   .   .   2.95   3.86   1.0   A   20   GLN   H     H     A   20   GLN   HG3    HG3    C_8000336   1   
+     71    71    .   .   .   1   1   20   GLN   H     1   1   20   GLN   HG2    .   .   .   .   .   2.95   3.86   1.0   A   20   GLN   H     H     A   20   GLN   HG2    HG2    C_8000336   1   
+     72    72    .   .   .   1   1   20   GLN   HA    1   1   23   ILE   H      .   .   .   .   .   2.99   3.65   1.0   A   20   GLN   HA    HA    A   23   ILE   H      H      C_8000336   1   
+     73    73    .   .   .   1   1   20   GLN   HA    1   1   21   ASP   H      .   .   .   .   .   3.01   3.68   1.0   A   20   GLN   HA    HA    A   21   ASP   H      H      C_8000336   1   
+     74    74    .   .   .   1   1   20   GLN   HA    1   1   22   PHE   H      .   .   .   .   .   3.43   4.19   1.0   A   20   GLN   HA    HA    A   22   PHE   H      H      C_8000336   1   
+     75    75    .   .   .   1   1   20   GLN   HA    1   1   23   ILE   HB     .   .   .   .   .   2.34   2.86   1.0   A   20   GLN   HA    HA    A   23   ILE   HB     HB     C_8000336   1   
+     76    76    .   .   .   1   1   20   GLN   HA    1   1   20   GLN   H      .   .   .   .   .   2.61   3.18   1.0   A   20   GLN   HA    HA    A   20   GLN   H      H      C_8000336   1   
+     77    77    .   .   .   1   1   20   GLN   HB2   1   1   20   GLN   H      .   .   .   .   .   2.43   3.21   1.0   A   20   GLN   HB2   HB2   A   20   GLN   H      H      C_8000336   1   
+     78    78    .   .   .   1   1   20   GLN   HB2   1   1   21   ASP   H      .   .   .   .   .   2.75   3.47   1.0   A   20   GLN   HB2   HB2   A   21   ASP   H      H      C_8000336   1   
+     79    79    .   .   .   1   1   20   GLN   HB3   1   1   20   GLN   H      .   .   .   .   .   2.43   3.21   1.0   A   20   GLN   HB3   HB3   A   20   GLN   H      H      C_8000336   1   
+     80    80    .   .   .   1   1   20   GLN   HB3   1   1   21   ASP   H      .   .   .   .   .   2.75   3.47   1.0   A   20   GLN   HB3   HB3   A   21   ASP   H      H      C_8000336   1   
+     81    81    .   .   .   1   1   20   GLN   HG2   1   1   21   ASP   H      .   .   .   .   .   3.61   4.81   1.0   A   20   GLN   HG2   HG2   A   21   ASP   H      H      C_8000336   1   
+     82    82    .   .   .   1   1   20   GLN   HG3   1   1   21   ASP   H      .   .   .   .   .   3.61   4.81   1.0   A   20   GLN   HG3   HG3   A   21   ASP   H      H      C_8000336   1   
+     83    83    .   .   .   1   1   3    GLN   H     1   1   4    GLY   H      .   .   .   .   .   3.54   4.32   1.0   A   3    GLN   H     H     A   4    GLY   H      H      C_8000336   1   
+     84    84    .   .   .   1   1   24   GLU   H     1   1   27   LYS   H      .   .   .   .   .   4.48   5.48   1.0   A   24   GLU   H     H     A   27   LYS   H      H      C_8000336   1   
+     85    85    .   .   .   1   1   24   GLU   H     1   1   25   TRP   H      .   .   .   .   .   2.73   3.33   1.0   A   24   GLU   H     H     A   25   TRP   H      H      C_8000336   1   
+     86    86    .   .   .   1   1   24   GLU   H     1   1   24   GLU   HA     .   .   .   .   .   2.48   3.03   1.0   A   24   GLU   H     H     A   24   GLU   HA     HA     C_8000336   1   
+     87    87    .   .   .   1   1   24   GLU   H     1   1   24   GLU   HB3    .   .   .   .   .   2.44   3.17   1.0   A   24   GLU   H     H     A   24   GLU   HB3    HB3    C_8000336   1   
+     88    88    .   .   .   1   1   24   GLU   H     1   1   24   GLU   HB2    .   .   .   .   .   2.44   3.17   1.0   A   24   GLU   H     H     A   24   GLU   HB2    HB2    C_8000336   1   
+     89    89    .   .   .   1   1   24   GLU   HA    1   1   27   LYS   H      .   .   .   .   .   3.00   3.67   1.0   A   24   GLU   HA    HA    A   27   LYS   H      H      C_8000336   1   
+     90    90    .   .   .   1   1   24   GLU   HA    1   1   26   LEU   H      .   .   .   .   .   3.92   4.79   1.0   A   24   GLU   HA    HA    A   26   LEU   H      H      C_8000336   1   
+     91    91    .   .   .   1   1   24   GLU   HA    1   1   25   TRP   H      .   .   .   .   .   3.24   3.96   1.0   A   24   GLU   HA    HA    A   25   TRP   H      H      C_8000336   1   
+     92    92    .   .   .   1   1   24   GLU   HA    1   1   28   ASN   H      .   .   .   .   .   3.52   4.30   1.0   A   24   GLU   HA    HA    A   28   ASN   H      H      C_8000336   1   
+     93    93    .   .   .   1   1   24   GLU   HA    1   1   28   ASN   HD21   .   .   .   .   .   3.82   4.91   1.0   A   24   GLU   HA    HA    A   28   ASN   HD21   HD21   C_8000336   1   
+     94    94    .   .   .   1   1   24   GLU   HB2   1   1   27   LYS   H      .   .   .   .   .   4.54   5.85   1.0   A   24   GLU   HB2   HB2   A   27   LYS   H      H      C_8000336   1   
+     95    95    .   .   .   1   1   24   GLU   HB2   1   1   25   TRP   H      .   .   .   .   .   2.80   3.43   1.0   A   24   GLU   HB2   HB2   A   25   TRP   H      H      C_8000336   1   
+     96    96    .   .   .   1   1   24   GLU   HB2   1   1   28   ASN   HD21   .   .   .   .   .   3.87   5.71   1.0   A   24   GLU   HB2   HB2   A   28   ASN   HD21   HD21   C_8000336   1   
+     97    97    .   .   .   1   1   24   GLU   HB3   1   1   27   LYS   H      .   .   .   .   .   4.54   5.85   1.0   A   24   GLU   HB3   HB3   A   27   LYS   H      H      C_8000336   1   
+     98    98    .   .   .   1   1   24   GLU   HB3   1   1   25   TRP   H      .   .   .   .   .   2.80   3.43   1.0   A   24   GLU   HB3   HB3   A   25   TRP   H      H      C_8000336   1   
+     99    99    .   .   .   1   1   24   GLU   HB3   1   1   28   ASN   HD22   .   .   .   .   .   3.87   5.71   1.0   A   24   GLU   HB3   HB3   A   28   ASN   HD22   HD22   C_8000336   1   
+     100   100   .   .   .   1   1   24   GLU   HB3   1   1   28   ASN   HD21   .   .   .   .   .   3.87   5.71   1.0   A   24   GLU   HB3   HB3   A   28   ASN   HD21   HD21   C_8000336   1   
+     101   101   .   .   .   1   1   29   GLY   H     1   1   30   GLY   H      .   .   .   .   .   2.53   3.10   1.0   A   29   GLY   H     H     A   30   GLY   H      H      C_8000336   1   
+     102   102   .   .   .   1   1   29   GLY   HA2   1   1   30   GLY   H      .   .   .   .   .   2.94   3.76   1.0   A   29   GLY   HA2   HA2   A   30   GLY   H      H      C_8000336   1   
+     103   103   .   .   .   1   1   29   GLY   HA3   1   1   30   GLY   H      .   .   .   .   .   2.94   3.76   1.0   A   29   GLY   HA3   HA3   A   30   GLY   H      H      C_8000336   1   
+     104   104   .   .   .   1   1   30   GLY   H     1   1   30   GLY   HA3    .   .   .   .   .   2.71   3.32   1.0   A   30   GLY   H     H     A   30   GLY   HA3    HA3    C_8000336   1   
+     105   105   .   .   .   1   1   30   GLY   H     1   1   30   GLY   HA2    .   .   .   .   .   2.46   3.01   1.0   A   30   GLY   H     H     A   30   GLY   HA2    HA2    C_8000336   1   
+     106   106   .   .   .   1   1   30   GLY   HA2   1   1   33   SER   H      .   .   .   .   .   3.51   4.29   1.0   A   30   GLY   HA2   HA2   A   33   SER   H      H      C_8000336   1   
+     107   107   .   .   .   1   1   30   GLY   HA2   1   1   31   PRO   HD3    .   .   .   .   .   2.82   3.44   1.0   A   30   GLY   HA2   HA2   A   31   PRO   HD3    HD3    C_8000336   1   
+     108   108   .   .   .   1   1   30   GLY   HA3   1   1   33   SER   H      .   .   .   .   .   4.18   5.10   1.0   A   30   GLY   HA3   HA3   A   33   SER   H      H      C_8000336   1   
+     109   109   .   .   .   1   1   30   GLY   HA3   1   1   31   PRO   HD2    .   .   .   .   .   2.44   2.98   1.0   A   30   GLY   HA3   HA3   A   31   PRO   HD2    HD2    C_8000336   1   
+     110   110   .   .   .   1   1   30   GLY   HA3   1   1   31   PRO   HD3    .   .   .   .   .   2.49   3.05   1.0   A   30   GLY   HA3   HA3   A   31   PRO   HD3    HD3    C_8000336   1   
+     111   111   .   .   .   1   1   34   GLY   H     1   1   35   ALA   H      .   .   .   .   .   2.62   3.20   1.0   A   34   GLY   H     H     A   35   ALA   H      H      C_8000336   1   
+     112   112   .   .   .   1   1   23   ILE   H     1   1   24   GLU   H      .   .   .   .   .   2.73   3.34   1.0   A   23   ILE   H     H     A   24   GLU   H      H      C_8000336   1   
+     113   113   .   .   .   1   1   23   ILE   H     1   1   23   ILE   HB     .   .   .   .   .   2.40   2.93   1.0   A   23   ILE   H     H     A   23   ILE   HB     HB     C_8000336   1   
+     114   114   .   .   .   1   1   23   ILE   H     1   1   23   ILE   HA     .   .   .   .   .   2.76   3.38   1.0   A   23   ILE   H     H     A   23   ILE   HA     HA     C_8000336   1   
+     115   115   .   .   .   1   1   23   ILE   HA    1   1   27   LYS   H      .   .   .   .   .   3.27   4.00   1.0   A   23   ILE   HA    HA    A   27   LYS   H      H      C_8000336   1   
+     116   116   .   .   .   1   1   23   ILE   HA    1   1   24   GLU   H      .   .   .   .   .   3.05   3.73   1.0   A   23   ILE   HA    HA    A   24   GLU   H      H      C_8000336   1   
+     117   117   .   .   .   1   1   23   ILE   HA    1   1   26   LEU   HG     .   .   .   .   .   2.83   3.46   1.0   A   23   ILE   HA    HA    A   26   LEU   HG     HG     C_8000336   1   
+     118   118   .   .   .   1   1   23   ILE   HB    1   1   24   GLU   H      .   .   .   .   .   2.65   3.24   1.0   A   23   ILE   HB    HB    A   24   GLU   H      H      C_8000336   1   
+     119   119   .   .   .   1   1   10   LEU   H     1   1   12   LYS   H      .   .   .   .   .   3.59   4.39   1.0   A   10   LEU   H     H     A   12   LYS   H      H      C_8000336   1   
+     120   120   .   .   .   1   1   10   LEU   H     1   1   10   LEU   HA     .   .   .   .   .   2.63   3.21   1.0   A   10   LEU   H     H     A   10   LEU   HA     HA     C_8000336   1   
+     121   121   .   .   .   1   1   10   LEU   HA    1   1   11   SER   H      .   .   .   .   .   2.98   3.64   1.0   A   10   LEU   HA    HA    A   11   SER   H      H      C_8000336   1   
+     122   122   .   .   .   1   1   10   LEU   HA    1   1   13   GLN   H      .   .   .   .   .   3.20   3.91   1.0   A   10   LEU   HA    HA    A   13   GLN   H      H      C_8000336   1   
+     123   123   .   .   .   1   1   10   LEU   HA    1   1   12   LYS   H      .   .   .   .   .   3.74   4.57   1.0   A   10   LEU   HA    HA    A   12   LYS   H      H      C_8000336   1   
+     124   124   .   .   .   1   1   26   LEU   H     1   1   27   LYS   H      .   .   .   .   .   2.75   3.37   1.0   A   26   LEU   H     H     A   27   LYS   H      H      C_8000336   1   
+     125   125   .   .   .   1   1   26   LEU   H     1   1   28   ASN   H      .   .   .   .   .   3.93   4.80   1.0   A   26   LEU   H     H     A   28   ASN   H      H      C_8000336   1   
+     126   126   .   .   .   1   1   26   LEU   H     1   1   29   GLY   H      .   .   .   .   .   4.88   5.97   1.0   A   26   LEU   H     H     A   29   GLY   H      H      C_8000336   1   
+     127   127   .   .   .   1   1   26   LEU   H     1   1   26   LEU   HG     .   .   .   .   .   2.57   3.14   1.0   A   26   LEU   H     H     A   26   LEU   HG     HG     C_8000336   1   
+     128   128   .   .   .   1   1   26   LEU   H     1   1   26   LEU   HA     .   .   .   .   .   2.67   3.27   1.0   A   26   LEU   H     H     A   26   LEU   HA     HA     C_8000336   1   
+     129   129   .   .   .   1   1   26   LEU   H     1   1   28   ASN   HB3    .   .   .   .   .   4.40   5.37   1.0   A   26   LEU   H     H     A   28   ASN   HB3    HB3    C_8000336   1   
+     130   130   .   .   .   1   1   26   LEU   H     1   1   28   ASN   HB2    .   .   .   .   .   4.63   5.66   1.0   A   26   LEU   H     H     A   28   ASN   HB2    HB2    C_8000336   1   
+     131   131   .   .   .   1   1   26   LEU   HA    1   1   27   LYS   H      .   .   .   .   .   3.24   3.96   1.0   A   26   LEU   HA    HA    A   27   LYS   H      H      C_8000336   1   
+     132   132   .   .   .   1   1   26   LEU   HA    1   1   30   GLY   H      .   .   .   .   .   2.67   3.27   1.0   A   26   LEU   HA    HA    A   30   GLY   H      H      C_8000336   1   
+     133   133   .   .   .   1   1   26   LEU   HA    1   1   29   GLY   H      .   .   .   .   .   3.13   3.82   1.0   A   26   LEU   HA    HA    A   29   GLY   H      H      C_8000336   1   
+     134   134   .   .   .   1   1   26   LEU   HA    1   1   28   ASN   H      .   .   .   .   .   3.75   4.59   1.0   A   26   LEU   HA    HA    A   28   ASN   H      H      C_8000336   1   
+     135   135   .   .   .   1   1   26   LEU   HA    1   1   30   GLY   HA2    .   .   .   .   .   2.78   3.39   1.0   A   26   LEU   HA    HA    A   30   GLY   HA2    HA2    C_8000336   1   
+     136   136   .   .   .   1   1   26   LEU   HA    1   1   26   LEU   HG     .   .   .   .   .   2.80   3.42   1.0   A   26   LEU   HA    HA    A   26   LEU   HG     HG     C_8000336   1   
+     137   137   .   .   .   1   1   26   LEU   HA    1   1   30   GLY   HA3    .   .   .   .   .   2.88   3.52   1.0   A   26   LEU   HA    HA    A   30   GLY   HA3    HA3    C_8000336   1   
+     138   138   .   .   .   1   1   12   LYS   H     1   1   13   GLN   H      .   .   .   .   .   2.66   3.25   1.0   A   12   LYS   H     H     A   13   GLN   H      H      C_8000336   1   
+     139   139   .   .   .   1   1   12   LYS   H     1   1   12   LYS   HA     .   .   .   .   .   2.55   3.12   1.0   A   12   LYS   H     H     A   12   LYS   HA     HA     C_8000336   1   
+     140   140   .   .   .   1   1   12   LYS   H     1   1   15   ASP   HB3    .   .   .   .   .   3.99   4.93   1.0   A   12   LYS   H     H     A   15   ASP   HB3    HB3    C_8000336   1   
+     141   141   .   .   .   1   1   12   LYS   H     1   1   15   ASP   HB2    .   .   .   .   .   3.99   4.93   1.0   A   12   LYS   H     H     A   15   ASP   HB2    HB2    C_8000336   1   
+     142   142   .   .   .   1   1   12   LYS   H     1   1   12   LYS   HB3    .   .   .   .   .   2.52   3.26   1.0   A   12   LYS   H     H     A   12   LYS   HB3    HB3    C_8000336   1   
+     143   143   .   .   .   1   1   12   LYS   H     1   1   12   LYS   HB2    .   .   .   .   .   2.52   3.26   1.0   A   12   LYS   H     H     A   12   LYS   HB2    HB2    C_8000336   1   
+     144   144   .   .   .   1   1   12   LYS   HA    1   1   15   ASP   H      .   .   .   .   .   3.00   3.67   1.0   A   12   LYS   HA    HA    A   15   ASP   H      H      C_8000336   1   
+     145   145   .   .   .   1   1   12   LYS   HA    1   1   13   GLN   H      .   .   .   .   .   2.77   3.39   1.0   A   12   LYS   HA    HA    A   13   GLN   H      H      C_8000336   1   
+     146   146   .   .   .   1   1   12   LYS   HB2   1   1   13   GLN   H      .   .   .   .   .   2.97   3.69   1.0   A   12   LYS   HB2   HB2   A   13   GLN   H      H      C_8000336   1   
+     147   147   .   .   .   1   1   12   LYS   HB3   1   1   13   GLN   H      .   .   .   .   .   2.97   3.69   1.0   A   12   LYS   HB3   HB3   A   13   GLN   H      H      C_8000336   1   
+     148   148   .   .   .   1   1   14   LYS   HA    1   1   14   LYS   H      .   .   .   .   .   2.7    3.3    1.0   A   14   LYS   HA    HA    A   14   LYS   H      H      C_8000336   1   
+     149   149   .   .   .   1   1   27   LYS   H     1   1   30   GLY   H      .   .   .   .   .   4.44   5.43   1.0   A   27   LYS   H     H     A   30   GLY   H      H      C_8000336   1   
+     150   150   .   .   .   1   1   27   LYS   H     1   1   29   GLY   H      .   .   .   .   .   3.70   4.52   1.0   A   27   LYS   H     H     A   29   GLY   H      H      C_8000336   1   
+     151   151   .   .   .   1   1   27   LYS   H     1   1   28   ASN   H      .   .   .   .   .   2.7    3.3    1.0   A   27   LYS   H     H     A   28   ASN   H      H      C_8000336   1   
+     152   152   .   .   .   1   1   27   LYS   H     1   1   28   ASN   HB2    .   .   .   .   .   4.33   5.30   1.0   A   27   LYS   H     H     A   28   ASN   HB2    HB2    C_8000336   1   
+     153   153   .   .   .   1   1   27   LYS   H     1   1   28   ASN   HB3    .   .   .   .   .   3.90   4.77   1.0   A   27   LYS   H     H     A   28   ASN   HB3    HB3    C_8000336   1   
+     154   154   .   .   .   1   1   27   LYS   H     1   1   27   LYS   HA     .   .   .   .   .   2.58   3.16   1.0   A   27   LYS   H     H     A   27   LYS   HA     HA     C_8000336   1   
+     155   155   .   .   .   1   1   27   LYS   HA    1   1   28   ASN   H      .   .   .   .   .   3.08   3.76   1.0   A   27   LYS   HA    HA    A   28   ASN   H      H      C_8000336   1   
+     156   156   .   .   .   1   1   27   LYS   HB2   1   1   28   ASN   H      .   .   .   .   .   2.81   3.73   1.0   A   27   LYS   HB2   HB2   A   28   ASN   H      H      C_8000336   1   
+     157   157   .   .   .   1   1   27   LYS   HB3   1   1   28   ASN   H      .   .   .   .   .   2.81   3.73   1.0   A   27   LYS   HB3   HB3   A   28   ASN   H      H      C_8000336   1   
+     158   158   .   .   .   1   1   22   PHE   CG    1   1   26   LEU   H      .   .   .   .   .   4.34   7.30   1.0   A   22   PHE   CG    CG    A   26   LEU   H      H      C_8000336   1   
+     159   159   .   .   .   1   1   22   PHE   CG    1   1   23   ILE   H      .   .   .   .   .   3.54   6.33   1.0   A   22   PHE   CG    CG    A   23   ILE   H      H      C_8000336   1   
+     160   160   .   .   .   1   1   22   PHE   CG    1   1   22   PHE   H      .   .   .   .   .   3.81   6.66   1.0   A   22   PHE   CG    CG    A   22   PHE   H      H      C_8000336   1   
+     161   161   .   .   .   1   1   22   PHE   CG    1   1   38   PRO   HD3    .   .   .   .   .   3.86   6.71   1.0   A   22   PHE   CG    CG    A   38   PRO   HD3    HD3    C_8000336   1   
+     162   162   .   .   .   1   1   22   PHE   CG    1   1   38   PRO   HD2    .   .   .   .   .   3.36   6.11   1.0   A   22   PHE   CG    CG    A   38   PRO   HD2    HD2    C_8000336   1   
+     163   163   .   .   .   1   1   22   PHE   CG    1   1   37   PRO   HA     .   .   .   .   .   4.33   7.30   1.0   A   22   PHE   CG    CG    A   37   PRO   HA     HA     C_8000336   1   
+     164   164   .   .   .   1   1   22   PHE   CG    1   1   26   LEU   HG     .   .   .   .   .   3.53   6.31   1.0   A   22   PHE   CG    CG    A   26   LEU   HG     HG     C_8000336   1   
+     165   165   .   .   .   1   1   22   PHE   CG    1   1   23   ILE   HA     .   .   .   .   .   3.21   5.92   1.0   A   22   PHE   CG    CG    A   23   ILE   HA     HA     C_8000336   1   
+     166   166   .   .   .   1   1   22   PHE   CG    1   1   38   PRO   HB3    .   .   .   .   .   4.68   7.72   1.0   A   22   PHE   CG    CG    A   38   PRO   HB3    HB3    C_8000336   1   
+     167   167   .   .   .   1   1   22   PHE   CG    1   1   38   PRO   HB2    .   .   .   .   .   3.24   5.97   1.0   A   22   PHE   CG    CG    A   38   PRO   HB2    HB2    C_8000336   1   
+     168   168   .   .   .   1   1   22   PHE   H     1   1   23   ILE   H      .   .   .   .   .   2.73   3.33   1.0   A   22   PHE   H     H     A   23   ILE   H      H      C_8000336   1   
+     169   169   .   .   .   1   1   22   PHE   H     1   1   24   GLU   H      .   .   .   .   .   3.44   4.21   1.0   A   22   PHE   H     H     A   24   GLU   H      H      C_8000336   1   
+     170   170   .   .   .   1   1   22   PHE   H     1   1   23   ILE   HB     .   .   .   .   .   4.14   5.05   1.0   A   22   PHE   H     H     A   23   ILE   HB     HB     C_8000336   1   
+     171   171   .   .   .   1   1   22   PHE   H     1   1   22   PHE   HB3    .   .   .   .   .   2.48   3.03   1.0   A   22   PHE   H     H     A   22   PHE   HB3    HB3    C_8000336   1   
+     172   172   .   .   .   1   1   22   PHE   H     1   1   22   PHE   HB2    .   .   .   .   .   2.47   3.02   1.0   A   22   PHE   H     H     A   22   PHE   HB2    HB2    C_8000336   1   
+     173   173   .   .   .   1   1   22   PHE   H     1   1   22   PHE   HA     .   .   .   .   .   2.67   3.26   1.0   A   22   PHE   H     H     A   22   PHE   HA     HA     C_8000336   1   
+     174   174   .   .   .   1   1   22   PHE   HA    1   1   23   ILE   H      .   .   .   .   .   3.20   3.91   1.0   A   22   PHE   HA    HA    A   23   ILE   H      H      C_8000336   1   
+     175   175   .   .   .   1   1   22   PHE   HA    1   1   24   GLU   H      .   .   .   .   .   3.74   4.57   1.0   A   22   PHE   HA    HA    A   24   GLU   H      H      C_8000336   1   
+     176   176   .   .   .   1   1   22   PHE   HA    1   1   26   LEU   H      .   .   .   .   .   3.18   3.89   1.0   A   22   PHE   HA    HA    A   26   LEU   H      H      C_8000336   1   
+     177   177   .   .   .   1   1   22   PHE   HB2   1   1   23   ILE   H      .   .   .   .   .   3.03   3.70   1.0   A   22   PHE   HB2   HB2   A   23   ILE   H      H      C_8000336   1   
+     178   178   .   .   .   1   1   22   PHE   HB3   1   1   23   ILE   H      .   .   .   .   .   2.78   3.40   1.0   A   22   PHE   HB3   HB3   A   23   ILE   H      H      C_8000336   1   
+     179   179   .   .   .   1   1   22   PHE   HB3   1   1   24   GLU   H      .   .   .   .   .   3.95   4.83   1.0   A   22   PHE   HB3   HB3   A   24   GLU   H      H      C_8000336   1   
+     180   180   .   .   .   1   1   6    PHE   CG    1   1   6    PHE   H      .   .   .   .   .   3.70   6.52   1.0   A   6    PHE   CG    CG    A   6    PHE   H      H      C_8000336   1   
+     181   181   .   .   .   1   1   6    PHE   CG    1   1   7    THR   H      .   .   .   .   .   4.22   7.16   1.0   A   6    PHE   CG    CG    A   7    THR   H      H      C_8000336   1   
+     182   182   .   .   .   1   1   6    PHE   H     1   1   6    PHE   HB2    .   .   .   .   .   2.81   3.60   1.0   A   6    PHE   H     H     A   6    PHE   HB2    HB2    C_8000336   1   
+     183   183   .   .   .   1   1   6    PHE   H     1   1   6    PHE   HB3    .   .   .   .   .   2.81   3.60   1.0   A   6    PHE   H     H     A   6    PHE   HB3    HB3    C_8000336   1   
+     184   184   .   .   .   1   1   6    PHE   H     1   1   7    THR   H      .   .   .   .   .   3.50   4.28   1.0   A   6    PHE   H     H     A   7    THR   H      H      C_8000336   1   
+     185   185   .   .   .   1   1   6    PHE   HA    1   1   9    ASP   HB3    .   .   .   .   .   3.46   4.30   1.0   A   6    PHE   HA    HA    A   9    ASP   HB3    HB3    C_8000336   1   
+     186   186   .   .   .   1   1   6    PHE   HA    1   1   9    ASP   HB2    .   .   .   .   .   3.46   4.30   1.0   A   6    PHE   HA    HA    A   9    ASP   HB2    HB2    C_8000336   1   
+     187   187   .   .   .   1   1   6    PHE   HB2   1   1   7    THR   H      .   .   .   .   .   3.16   4.22   1.0   A   6    PHE   HB2   HB2   A   7    THR   H      H      C_8000336   1   
+     188   188   .   .   .   1   1   6    PHE   HB3   1   1   7    THR   H      .   .   .   .   .   3.16   4.22   1.0   A   6    PHE   HB3   HB3   A   7    THR   H      H      C_8000336   1   
+     189   189   .   .   .   1   1   31   PRO   HA    1   1   33   SER   H      .   .   .   .   .   3.14   3.84   1.0   A   31   PRO   HA    HA    A   33   SER   H      H      C_8000336   1   
+     190   190   .   .   .   1   1   31   PRO   HA    1   1   34   GLY   H      .   .   .   .   .   3.50   4.28   1.0   A   31   PRO   HA    HA    A   34   GLY   H      H      C_8000336   1   
+     191   191   .   .   .   1   1   31   PRO   HA    1   1   32   SER   H      .   .   .   .   .   2.99   3.66   1.0   A   31   PRO   HA    HA    A   32   SER   H      H      C_8000336   1   
+     192   192   .   .   .   1   1   31   PRO   HB3   1   1   32   SER   H      .   .   .   .   .   3.61   4.41   1.0   A   31   PRO   HB3   HB3   A   32   SER   H      H      C_8000336   1   
+     193   193   .   .   .   1   1   31   PRO   HB3   1   1   33   SER   H      .   .   .   .   .   4.63   5.66   1.0   A   31   PRO   HB3   HB3   A   33   SER   H      H      C_8000336   1   
+     194   194   .   .   .   1   1   31   PRO   HD2   1   1   32   SER   H      .   .   .   .   .   2.90   3.54   1.0   A   31   PRO   HD2   HD2   A   32   SER   H      H      C_8000336   1   
+     195   195   .   .   .   1   1   31   PRO   HD3   1   1   32   SER   H      .   .   .   .   .   3.17   3.87   1.0   A   31   PRO   HD3   HD3   A   32   SER   H      H      C_8000336   1   
+     196   196   .   .   .   1   1   31   PRO   HG2   1   1   32   SER   H      .   .   .   .   .   3.44   4.20   1.0   A   31   PRO   HG2   HG2   A   32   SER   H      H      C_8000336   1   
+     197   197   .   .   .   1   1   37   PRO   HA    1   1   38   PRO   HD2    .   .   .   .   .   2.34   2.86   1.0   A   37   PRO   HA    HA    A   38   PRO   HD2    HD2    C_8000336   1   
+     198   198   .   .   .   1   1   37   PRO   HB2   1   1   39   SER   H      .   .   .   .   .   3.89   4.75   1.0   A   37   PRO   HB2   HB2   A   39   SER   H      H      C_8000336   1   
+     199   199   .   .   .   1   1   37   PRO   HB3   1   1   39   SER   H      .   .   .   .   .   4.98   6.09   1.0   A   37   PRO   HB3   HB3   A   39   SER   H      H      C_8000336   1   
+     200   200   .   .   .   1   1   38   PRO   HB2   1   1   39   SER   H      .   .   .   .   .   3.22   3.93   1.0   A   38   PRO   HB2   HB2   A   39   SER   H      H      C_8000336   1   
+     201   201   .   .   .   1   1   38   PRO   HB3   1   1   39   SER   H      .   .   .   .   .   3.32   4.06   1.0   A   38   PRO   HB3   HB3   A   39   SER   H      H      C_8000336   1   
+     202   202   .   .   .   1   1   38   PRO   HD2   1   1   39   SER   H      .   .   .   .   .   4.20   5.13   1.0   A   38   PRO   HD2   HD2   A   39   SER   H      H      C_8000336   1   
+     203   203   .   .   .   1   1   38   PRO   HD3   1   1   39   SER   H      .   .   .   .   .   4.14   5.06   1.0   A   38   PRO   HD3   HD3   A   39   SER   H      H      C_8000336   1   
+     204   204   .   .   .   1   1   11   SER   H     1   1   12   LYS   H      .   .   .   .   .   2.69   3.29   1.0   A   11   SER   H     H     A   12   LYS   H      H      C_8000336   1   
+     205   205   .   .   .   1   1   11   SER   H     1   1   11   SER   HB3    .   .   .   .   .   2.70   3.39   1.0   A   11   SER   H     H     A   11   SER   HB3    HB3    C_8000336   1   
+     206   206   .   .   .   1   1   11   SER   H     1   1   11   SER   HB2    .   .   .   .   .   2.70   3.39   1.0   A   11   SER   H     H     A   11   SER   HB2    HB2    C_8000336   1   
+     207   207   .   .   .   1   1   11   SER   H     1   1   11   SER   HA     .   .   .   .   .   2.37   2.89   1.0   A   11   SER   H     H     A   11   SER   HA     HA     C_8000336   1   
+     208   208   .   .   .   1   1   11   SER   HA    1   1   15   ASP   H      .   .   .   .   .   3.31   4.05   1.0   A   11   SER   HA    HA    A   15   ASP   H      H      C_8000336   1   
+     209   209   .   .   .   1   1   11   SER   HA    1   1   12   LYS   H      .   .   .   .   .   2.85   3.49   1.0   A   11   SER   HA    HA    A   12   LYS   H      H      C_8000336   1   
+     210   210   .   .   .   1   1   11   SER   HB2   1   1   12   LYS   H      .   .   .   .   .   3.23   4.05   1.0   A   11   SER   HB2   HB2   A   12   LYS   H      H      C_8000336   1   
+     211   211   .   .   .   1   1   11   SER   HB3   1   1   12   LYS   H      .   .   .   .   .   3.23   4.05   1.0   A   11   SER   HB3   HB3   A   12   LYS   H      H      C_8000336   1   
+     212   212   .   .   .   1   1   16   SER   H     1   1   17   ARG   H      .   .   .   .   .   2.91   3.56   1.0   A   16   SER   H     H     A   17   ARG   H      H      C_8000336   1   
+     213   213   .   .   .   1   1   16   SER   H     1   1   19   ALA   H      .   .   .   .   .   3.76   4.60   1.0   A   16   SER   H     H     A   19   ALA   H      H      C_8000336   1   
+     214   214   .   .   .   1   1   16   SER   H     1   1   18   ARG   H      .   .   .   .   .   3.54   4.33   1.0   A   16   SER   H     H     A   18   ARG   H      H      C_8000336   1   
+     215   215   .   .   .   1   1   16   SER   H     1   1   17   ARG   HB3    .   .   .   .   .   3.31   4.69   1.0   A   16   SER   H     H     A   17   ARG   HB3    HB3    C_8000336   1   
+     216   216   .   .   .   1   1   16   SER   H     1   1   17   ARG   HB2    .   .   .   .   .   3.31   4.69   1.0   A   16   SER   H     H     A   17   ARG   HB2    HB2    C_8000336   1   
+     217   217   .   .   .   1   1   16   SER   HA    1   1   17   ARG   H      .   .   .   .   .   2.87   3.51   1.0   A   16   SER   HA    HA    A   17   ARG   H      H      C_8000336   1   
+     218   218   .   .   .   1   1   16   SER   HA    1   1   19   ALA   H      .   .   .   .   .   3.18   3.89   1.0   A   16   SER   HA    HA    A   19   ALA   H      H      C_8000336   1   
+     219   219   .   .   .   1   1   16   SER   HA    1   1   16   SER   H      .   .   .   .   .   2.60   3.18   1.0   A   16   SER   HA    HA    A   16   SER   H      H      C_8000336   1   
+     220   220   .   .   .   1   1   16   SER   HB2   1   1   16   SER   H      .   .   .   .   .   2.70   3.25   1.0   A   16   SER   HB2   HB2   A   16   SER   H      H      C_8000336   1   
+     221   221   .   .   .   1   1   16   SER   HB2   1   1   17   ARG   H      .   .   .   .   .   3.02   3.79   1.0   A   16   SER   HB2   HB2   A   17   ARG   H      H      C_8000336   1   
+     222   222   .   .   .   1   1   16   SER   HB3   1   1   16   SER   H      .   .   .   .   .   2.70   3.25   1.0   A   16   SER   HB3   HB3   A   16   SER   H      H      C_8000336   1   
+     223   223   .   .   .   1   1   16   SER   HB3   1   1   17   ARG   H      .   .   .   .   .   3.02   3.79   1.0   A   16   SER   HB3   HB3   A   17   ARG   H      H      C_8000336   1   
+     224   224   .   .   .   1   1   32   SER   H     1   1   33   SER   H      .   .   .   .   .   2.62   3.20   1.0   A   32   SER   H     H     A   33   SER   H      H      C_8000336   1   
+     225   225   .   .   .   1   1   32   SER   H     1   1   34   GLY   H      .   .   .   .   .   3.81   4.65   1.0   A   32   SER   H     H     A   34   GLY   H      H      C_8000336   1   
+     226   226   .   .   .   1   1   32   SER   H     1   1   32   SER   HB3    .   .   .   .   .   2.56   3.24   1.0   A   32   SER   H     H     A   32   SER   HB3    HB3    C_8000336   1   
+     227   227   .   .   .   1   1   32   SER   H     1   1   32   SER   HB2    .   .   .   .   .   2.56   3.24   1.0   A   32   SER   H     H     A   32   SER   HB2    HB2    C_8000336   1   
+     228   228   .   .   .   1   1   32   SER   H     1   1   32   SER   HA     .   .   .   .   .   2.66   3.25   1.0   A   32   SER   H     H     A   32   SER   HA     HA     C_8000336   1   
+     229   229   .   .   .   1   1   32   SER   HA    1   1   33   SER   H      .   .   .   .   .   2.97   3.63   1.0   A   32   SER   HA    HA    A   33   SER   H      H      C_8000336   1   
+     230   230   .   .   .   1   1   32   SER   HA    1   1   34   GLY   H      .   .   .   .   .   3.29   4.03   1.0   A   32   SER   HA    HA    A   34   GLY   H      H      C_8000336   1   
+     231   231   .   .   .   1   1   33   SER   H     1   1   34   GLY   H      .   .   .   .   .   2.66   3.25   1.0   A   33   SER   H     H     A   34   GLY   H      H      C_8000336   1   
+     232   232   .   .   .   1   1   33   SER   H     1   1   33   SER   HA     .   .   .   .   .   2.78   3.40   1.0   A   33   SER   H     H     A   33   SER   HA     HA     C_8000336   1   
+     233   233   .   .   .   1   1   33   SER   HA    1   1   34   GLY   H      .   .   .   .   .   3.05   3.72   1.0   A   33   SER   HA    HA    A   34   GLY   H      H      C_8000336   1   
+     234   234   .   .   .   1   1   39   SER   H     1   1   39   SER   HB3    .   .   .   .   .   3.24   4.15   1.0   A   39   SER   H     H     A   39   SER   HB3    HB3    C_8000336   1   
+     235   235   .   .   .   1   1   39   SER   H     1   1   39   SER   HB2    .   .   .   .   .   3.24   4.15   1.0   A   39   SER   H     H     A   39   SER   HB2    HB2    C_8000336   1   
+     236   236   .   .   .   1   1   8    SER   HA    1   1   11   SER   H      .   .   .   .   .   3.25   3.97   1.0   A   8    SER   HA    HA    A   11   SER   H      H      C_8000336   1   
+     237   237   .   .   .   1   1   8    SER   HA    1   1   10   LEU   H      .   .   .   .   .   3.75   4.58   1.0   A   8    SER   HA    HA    A   10   LEU   H      H      C_8000336   1   
+     238   238   .   .   .   1   1   8    SER   HA    1   1   12   LYS   H      .   .   .   .   .   4.01   4.90   1.0   A   8    SER   HA    HA    A   12   LYS   H      H      C_8000336   1   
+     239   239   .   .   .   1   1   8    SER   HB2   1   1   9    ASP   H      .   .   .   .   .   3.08   4.18   1.0   A   8    SER   HB2   HB2   A   9    ASP   H      H      C_8000336   1   
+     240   240   .   .   .   1   1   8    SER   HB3   1   1   9    ASP   H      .   .   .   .   .   3.08   4.18   1.0   A   8    SER   HB3   HB3   A   9    ASP   H      H      C_8000336   1   
+     241   241   .   .   .   1   1   5    THR   H     1   1   6    PHE   H      .   .   .   .   .   3.54   4.32   1.0   A   5    THR   H     H     A   6    PHE   H      H      C_8000336   1   
+     242   242   .   .   .   1   1   5    THR   HA    1   1   6    PHE   H      .   .   .   .   .   2.73   3.34   1.0   A   5    THR   HA    HA    A   6    PHE   H      H      C_8000336   1   
+     243   243   .   .   .   1   1   5    THR   HA    1   1   7    THR   H      .   .   .   .   .   4.02   4.91   1.0   A   5    THR   HA    HA    A   7    THR   H      H      C_8000336   1   
+     244   244   .   .   .   1   1   7    THR   H     1   1   8    SER   H      .   .   .   .   .   3.18   3.89   1.0   A   7    THR   H     H     A   8    SER   H      H      C_8000336   1   
+     245   245   .   .   .   1   1   25   TRP   H     1   1   27   LYS   H      .   .   .   .   .   3.97   4.86   1.0   A   25   TRP   H     H     A   27   LYS   H      H      C_8000336   1   
+     246   246   .   .   .   1   1   25   TRP   H     1   1   26   LEU   H      .   .   .   .   .   2.72   3.32   1.0   A   25   TRP   H     H     A   26   LEU   H      H      C_8000336   1   
+     247   247   .   .   .   1   1   25   TRP   H     1   1   25   TRP   HB3    .   .   .   .   .   2.41   2.95   1.0   A   25   TRP   H     H     A   25   TRP   HB3    HB3    C_8000336   1   
+     248   248   .   .   .   1   1   25   TRP   H     1   1   25   TRP   HB2    .   .   .   .   .   2.37   2.90   1.0   A   25   TRP   H     H     A   25   TRP   HB2    HB2    C_8000336   1   
+     249   249   .   .   .   1   1   25   TRP   HE1   1   1   35   ALA   H      .   .   .   .   .   3.63   4.44   1.0   A   25   TRP   HE1   HE1   A   35   ALA   H      H      C_8000336   1   
+     250   250   .   .   .   1   1   25   TRP   HE1   1   1   35   ALA   HA     .   .   .   .   .   4.48   5.48   1.0   A   25   TRP   HE1   HE1   A   35   ALA   HA     HA     C_8000336   1   
+     251   251   .   .   .   1   1   25   TRP   HE1   1   1   31   PRO   HA     .   .   .   .   .   3.66   4.48   1.0   A   25   TRP   HE1   HE1   A   31   PRO   HA     HA     C_8000336   1   
+     252   252   .   .   .   1   1   25   TRP   HE1   1   1   37   PRO   HA     .   .   .   .   .   3.14   3.83   1.0   A   25   TRP   HE1   HE1   A   37   PRO   HA     HA     C_8000336   1   
+     253   253   .   .   .   1   1   25   TRP   HE1   1   1   37   PRO   HB3    .   .   .   .   .   4.44   5.43   1.0   A   25   TRP   HE1   HE1   A   37   PRO   HB3    HB3    C_8000336   1   
+     254   254   .   .   .   1   1   25   TRP   HE1   1   1   37   PRO   HB2    .   .   .   .   .   4.89   5.97   1.0   A   25   TRP   HE1   HE1   A   37   PRO   HB2    HB2    C_8000336   1   
+     255   255   .   .   .   1   1   25   TRP   HE1   1   1   38   PRO   HD3    .   .   .   .   .   4.27   5.22   1.0   A   25   TRP   HE1   HE1   A   38   PRO   HD3    HD3    C_8000336   1   
+     256   256   .   .   .   1   1   25   TRP   HE1   1   1   38   PRO   HD2    .   .   .   .   .   4.29   5.24   1.0   A   25   TRP   HE1   HE1   A   38   PRO   HD2    HD2    C_8000336   1   
+     257   257   .   .   .   1   1   25   TRP   HE1   1   1   30   GLY   HA2    .   .   .   .   .   3.87   4.73   1.0   A   25   TRP   HE1   HE1   A   30   GLY   HA2    HA2    C_8000336   1   
+     258   258   .   .   .   1   1   25   TRP   HD1   1   1   26   LEU   H      .   .   .   .   .   4.62   5.65   1.0   A   25   TRP   HD1   HD1   A   26   LEU   H      H      C_8000336   1   
+     259   259   .   .   .   1   1   25   TRP   HD1   1   1   35   ALA   H      .   .   .   .   .   4.43   5.42   1.0   A   25   TRP   HD1   HD1   A   35   ALA   H      H      C_8000336   1   
+     260   260   .   .   .   1   1   25   TRP   HD1   1   1   37   PRO   HA     .   .   .   .   .   3.36   4.11   1.0   A   25   TRP   HD1   HD1   A   37   PRO   HA     HA     C_8000336   1   
+     261   261   .   .   .   1   1   25   TRP   HD1   1   1   38   PRO   HD3    .   .   .   .   .   3.32   4.05   1.0   A   25   TRP   HD1   HD1   A   38   PRO   HD3    HD3    C_8000336   1   
+     262   262   .   .   .   1   1   25   TRP   HD1   1   1   38   PRO   HD2    .   .   .   .   .   3.72   4.54   1.0   A   25   TRP   HD1   HD1   A   38   PRO   HD2    HD2    C_8000336   1   
+     263   263   .   .   .   1   1   25   TRP   HD1   1   1   30   GLY   HA2    .   .   .   .   .   3.99   4.88   1.0   A   25   TRP   HD1   HD1   A   30   GLY   HA2    HA2    C_8000336   1   
+     264   264   .   .   .   1   1   25   TRP   HE3   1   1   26   LEU   H      .   .   .   .   .   2.91   3.56   1.0   A   25   TRP   HE3   HE3   A   26   LEU   H      H      C_8000336   1   
+     265   265   .   .   .   1   1   25   TRP   HE3   1   1   30   GLY   HA2    .   .   .   .   .   3.50   4.28   1.0   A   25   TRP   HE3   HE3   A   30   GLY   HA2    HA2    C_8000336   1   
+     266   266   .   .   .   1   1   25   TRP   HE3   1   1   30   GLY   HA3    .   .   .   .   .   3.71   4.54   1.0   A   25   TRP   HE3   HE3   A   30   GLY   HA3    HA3    C_8000336   1   
+     267   267   .   .   .   1   1   25   TRP   HZ3   1   1   31   PRO   HA     .   .   .   .   .   4.21   5.15   1.0   A   25   TRP   HZ3   HZ3   A   31   PRO   HA     HA     C_8000336   1   
+     268   268   .   .   .   1   1   25   TRP   HZ3   1   1   38   PRO   HD2    .   .   .   .   .   4.56   5.57   1.0   A   25   TRP   HZ3   HZ3   A   38   PRO   HD2    HD2    C_8000336   1   
+     269   269   .   .   .   1   1   25   TRP   HZ3   1   1   38   PRO   HD3    .   .   .   .   .   5.09   6.22   1.0   A   25   TRP   HZ3   HZ3   A   38   PRO   HD3    HD3    C_8000336   1   
+     270   270   .   .   .   1   1   25   TRP   HZ3   1   1   37   PRO   HA     .   .   .   .   .   4.26   5.20   1.0   A   25   TRP   HZ3   HZ3   A   37   PRO   HA     HA     C_8000336   1   
+     271   271   .   .   .   1   1   25   TRP   HZ3   1   1   26   LEU   HA     .   .   .   .   .   3.75   4.58   1.0   A   25   TRP   HZ3   HZ3   A   26   LEU   HA     HA     C_8000336   1   
+     272   272   .   .   .   1   1   25   TRP   HZ3   1   1   26   LEU   HG     .   .   .   .   .   3.40   4.15   1.0   A   25   TRP   HZ3   HZ3   A   26   LEU   HG     HG     C_8000336   1   
+     273   273   .   .   .   1   1   25   TRP   HZ3   1   1   37   PRO   HG2    .   .   .   .   .   5.31   6.49   1.0   A   25   TRP   HZ3   HZ3   A   37   PRO   HG2    HG2    C_8000336   1   
+     274   274   .   .   .   1   1   25   TRP   HZ3   1   1   37   PRO   HG3    .   .   .   .   .   4.30   5.25   1.0   A   25   TRP   HZ3   HZ3   A   37   PRO   HG3    HG3    C_8000336   1   
+     275   275   .   .   .   1   1   25   TRP   HZ3   1   1   31   PRO   HG2    .   .   .   .   .   4.26   5.21   1.0   A   25   TRP   HZ3   HZ3   A   31   PRO   HG2    HG2    C_8000336   1   
+     276   276   .   .   .   1   1   25   TRP   HZ3   1   1   31   PRO   HG3    .   .   .   .   .   3.87   4.73   1.0   A   25   TRP   HZ3   HZ3   A   31   PRO   HG3    HG3    C_8000336   1   
+     277   277   .   .   .   1   1   25   TRP   HZ3   1   1   31   PRO   HD3    .   .   .   .   .   3.34   4.08   1.0   A   25   TRP   HZ3   HZ3   A   31   PRO   HD3    HD3    C_8000336   1   
+     278   278   .   .   .   1   1   25   TRP   HZ3   1   1   30   GLY   HA2    .   .   .   .   .   3.6    4.4    1.0   A   25   TRP   HZ3   HZ3   A   30   GLY   HA2    HA2    C_8000336   1   
+     279   279   .   .   .   1   1   25   TRP   HZ3   1   1   26   LEU   H      .   .   .   .   .   4.19   5.12   1.0   A   25   TRP   HZ3   HZ3   A   26   LEU   H      H      C_8000336   1   
+     280   280   .   .   .   1   1   25   TRP   HZ3   1   1   31   PRO   HD2    .   .   .   .   .   3.65   4.46   1.0   A   25   TRP   HZ3   HZ3   A   31   PRO   HD2    HD2    C_8000336   1   
+     281   281   .   .   .   1   1   25   TRP   HZ3   1   1   30   GLY   HA3    .   .   .   .   .   3.67   4.49   1.0   A   25   TRP   HZ3   HZ3   A   30   GLY   HA3    HA3    C_8000336   1   
+     282   282   .   .   .   1   1   25   TRP   HZ3   1   1   37   PRO   HB2    .   .   .   .   .   4.01   4.90   1.0   A   25   TRP   HZ3   HZ3   A   37   PRO   HB2    HB2    C_8000336   1   
+     283   283   .   .   .   1   1   25   TRP   HZ3   1   1   37   PRO   HB3    .   .   .   .   .   3.80   4.65   1.0   A   25   TRP   HZ3   HZ3   A   37   PRO   HB3    HB3    C_8000336   1   
+     284   284   .   .   .   1   1   25   TRP   HH2   1   1   31   PRO   HA     .   .   .   .   .   3.17   3.87   1.0   A   25   TRP   HH2   HH2   A   31   PRO   HA     HA     C_8000336   1   
+     285   285   .   .   .   1   1   25   TRP   HH2   1   1   37   PRO   HA     .   .   .   .   .   3.95   4.83   1.0   A   25   TRP   HH2   HH2   A   37   PRO   HA     HA     C_8000336   1   
+     286   286   .   .   .   1   1   25   TRP   HH2   1   1   37   PRO   HG2    .   .   .   .   .   4.50   5.51   1.0   A   25   TRP   HH2   HH2   A   37   PRO   HG2    HG2    C_8000336   1   
+     287   287   .   .   .   1   1   25   TRP   HH2   1   1   37   PRO   HG3    .   .   .   .   .   3.62   4.43   1.0   A   25   TRP   HH2   HH2   A   37   PRO   HG3    HG3    C_8000336   1   
+     288   288   .   .   .   1   1   25   TRP   HH2   1   1   37   PRO   HB3    .   .   .   .   .   3.60   4.41   1.0   A   25   TRP   HH2   HH2   A   37   PRO   HB3    HB3    C_8000336   1   
+     289   289   .   .   .   1   1   25   TRP   HH2   1   1   37   PRO   HB2    .   .   .   .   .   3.97   4.85   1.0   A   25   TRP   HH2   HH2   A   37   PRO   HB2    HB2    C_8000336   1   
+     290   290   .   .   .   1   1   25   TRP   HH2   1   1   31   PRO   HG2    .   .   .   .   .   3.61   4.41   1.0   A   25   TRP   HH2   HH2   A   31   PRO   HG2    HG2    C_8000336   1   
+     291   291   .   .   .   1   1   25   TRP   HH2   1   1   31   PRO   HD3    .   .   .   .   .   2.93   3.58   1.0   A   25   TRP   HH2   HH2   A   31   PRO   HD3    HD3    C_8000336   1   
+     292   292   .   .   .   1   1   25   TRP   HH2   1   1   30   GLY   HA2    .   .   .   .   .   3.66   4.47   1.0   A   25   TRP   HH2   HH2   A   30   GLY   HA2    HA2    C_8000336   1   
+     293   293   .   .   .   1   1   25   TRP   HH2   1   1   38   PRO   HD2    .   .   .   .   .   4.73   5.78   1.0   A   25   TRP   HH2   HH2   A   38   PRO   HD2    HD2    C_8000336   1   
+     294   294   .   .   .   1   1   25   TRP   HH2   1   1   38   PRO   HD3    .   .   .   .   .   5.12   6.26   1.0   A   25   TRP   HH2   HH2   A   38   PRO   HD3    HD3    C_8000336   1   
+     295   295   .   .   .   1   1   25   TRP   HH2   1   1   30   GLY   HA3    .   .   .   .   .   3.6    4.4    1.0   A   25   TRP   HH2   HH2   A   30   GLY   HA3    HA3    C_8000336   1   
+     296   296   .   .   .   1   1   25   TRP   HH2   1   1   31   PRO   HD2    .   .   .   .   .   3.20   3.91   1.0   A   25   TRP   HH2   HH2   A   31   PRO   HD2    HD2    C_8000336   1   
+     297   297   .   .   .   1   1   25   TRP   HH2   1   1   31   PRO   HB3    .   .   .   .   .   3.45   4.21   1.0   A   25   TRP   HH2   HH2   A   31   PRO   HB3    HB3    C_8000336   1   
+     298   298   .   .   .   1   1   25   TRP   HZ2   1   1   31   PRO   HA     .   .   .   .   .   2.64   3.23   1.0   A   25   TRP   HZ2   HZ2   A   31   PRO   HA     HA     C_8000336   1   
+     299   299   .   .   .   1   1   25   TRP   HZ2   1   1   31   PRO   HD3    .   .   .   .   .   3.51   4.29   1.0   A   25   TRP   HZ2   HZ2   A   31   PRO   HD3    HD3    C_8000336   1   
+     300   300   .   .   .   1   1   25   TRP   HZ2   1   1   37   PRO   HA     .   .   .   .   .   3.66   4.47   1.0   A   25   TRP   HZ2   HZ2   A   37   PRO   HA     HA     C_8000336   1   
+     301   301   .   .   .   1   1   25   TRP   HZ2   1   1   30   GLY   HA2    .   .   .   .   .   3.63   4.44   1.0   A   25   TRP   HZ2   HZ2   A   30   GLY   HA2    HA2    C_8000336   1   
+     302   302   .   .   .   1   1   25   TRP   HZ2   1   1   30   GLY   HA3    .   .   .   .   .   3.78   4.62   1.0   A   25   TRP   HZ2   HZ2   A   30   GLY   HA3    HA3    C_8000336   1   
+     303   303   .   .   .   1   1   25   TRP   HZ2   1   1   37   PRO   HG3    .   .   .   .   .   3.82   4.67   1.0   A   25   TRP   HZ2   HZ2   A   37   PRO   HG3    HG3    C_8000336   1   
+     304   304   .   .   .   1   1   25   TRP   HZ2   1   1   37   PRO   HB3    .   .   .   .   .   3.68   4.50   1.0   A   25   TRP   HZ2   HZ2   A   37   PRO   HB3    HB3    C_8000336   1   
+     305   305   .   .   .   1   1   25   TRP   HZ2   1   1   31   PRO   HB3    .   .   .   .   .   3.47   4.24   1.0   A   25   TRP   HZ2   HZ2   A   31   PRO   HB3    HB3    C_8000336   1   
+     306   306   .   .   .   1   1   25   TRP   HA    1   1   27   LYS   H      .   .   .   .   .   3.97   4.85   1.0   A   25   TRP   HA    HA    A   27   LYS   H      H      C_8000336   1   
+     307   307   .   .   .   1   1   25   TRP   HA    1   1   26   LEU   H      .   .   .   .   .   3.44   4.20   1.0   A   25   TRP   HA    HA    A   26   LEU   H      H      C_8000336   1   
+     308   308   .   .   .   1   1   25   TRP   HA    1   1   28   ASN   H      .   .   .   .   .   3.10   3.79   1.0   A   25   TRP   HA    HA    A   28   ASN   H      H      C_8000336   1   
+     309   309   .   .   .   1   1   25   TRP   HA    1   1   25   TRP   HD1    .   .   .   .   .   2.68   3.28   1.0   A   25   TRP   HA    HA    A   25   TRP   HD1    HD1    C_8000336   1   
+     310   310   .   .   .   1   1   25   TRP   HA    1   1   28   ASN   HD22   .   .   .   .   .   3.80   4.91   1.0   A   25   TRP   HA    HA    A   28   ASN   HD22   HD22   C_8000336   1   
+     311   311   .   .   .   1   1   25   TRP   HA    1   1   28   ASN   HD21   .   .   .   .   .   3.80   4.91   1.0   A   25   TRP   HA    HA    A   28   ASN   HD21   HD21   C_8000336   1   
+
+   stop_
+
+save_

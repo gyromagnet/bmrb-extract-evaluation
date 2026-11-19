@@ -1,44 +1,97 @@
 {
-  "status": "not_submitted",
-  "format": "TALOS",
-  "study": "1D3Z/5387",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing."
   ],
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/talos-1d3z/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/talos-1d3z/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/talos-1d3z/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/talos-1d3z/inputs/1d3z_pred.tab"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:21:25.221369+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/talos-1d3z/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/talos-1d3z/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/talos-1d3z/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/talos-1d3z/inputs/1d3z_pred.tab"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:29:28.022674+00:00"
+    }
+  ],
+  "flow": "separated",
+  "readiness": "blocked",
+  "scope_note": "The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
   "upload_plan": [
     {
       "path": "inputs/1D3Z.cif",
-      "selector": "co-cif",
       "role": "coordinates",
-      "git_blob_sha1": "df110f0df71b8d4bbce49afe47609837c5a94775",
-      "historical_sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/1D3Z.cif",
-      "original_depositor_url": "https://files.rcsb.org/download/1D3Z.cif",
-      "archive_member": null
+      "selector": "co-cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407"
     },
     {
       "path": "inputs/bmr5387_3.str",
-      "selector": "nm-shi",
       "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "90548b8cc2e09644bd4a1d627bc70c04ddd96395",
-      "historical_sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/bmr5387_3.str",
-      "original_depositor_url": "https://bmrb.io/rest/bmrb/5387/nmr-star3",
-      "archive_member": null
+      "selector": "nm-shi",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54"
     },
     {
       "path": "inputs/1d3z_pred.tab",
-      "selector": "nm-res-dyn",
       "role": "restraints_or_prediction",
-      "git_blob_sha1": "a9fd9f616d95e5600ce452e654d53f0e4ee4c195",
-      "historical_sha256": null,
-      "source_repository_path": "test_files/scraped/restraints/talos/1d3z_pred.tab",
-      "original_depositor_url": null,
-      "archive_member": "TALOS+ pred.tab generated from ../1d3z.talos (source input missing)"
+      "selector": "nm-res-dyn",
+      "sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d"
     }
-  ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  ]
 }

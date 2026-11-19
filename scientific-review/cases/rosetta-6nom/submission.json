@@ -1,44 +1,97 @@
 {
-  "status": "not_submitted",
-  "format": "ROSETTA",
-  "study": "6NOM/30561",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM."
   ],
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/rosetta-6nom/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/rosetta-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/rosetta-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-ros=scientific-review/cases/rosetta-6nom/inputs/6nom-study-distance-subset.cst"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:19:49.163353+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/rosetta-6nom/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/rosetta-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/rosetta-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-ros=scientific-review/cases/rosetta-6nom/inputs/6nom-study-distance-subset.cst"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:21:15.318517+00:00"
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
   "upload_plan": [
     {
       "path": "inputs/6NOM.cif",
-      "selector": "co-cif",
       "role": "coordinates",
-      "git_blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d",
-      "historical_sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-rosetta/inputs/6NOM.cif",
-      "original_depositor_url": "https://files.rcsb.org/download/6NOM.cif",
-      "archive_member": null
+      "selector": "co-cif",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e"
+    },
+    {
+      "path": "inputs/bmr30561_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100"
     },
     {
       "path": "inputs/6nom-study-distance-subset.cst",
-      "selector": "nm-res-ros",
       "role": "restraints_or_prediction",
-      "git_blob_sha1": "71fdc8e30972472317950ff0750be88d66973b73",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-rosetta/inputs/6nom-study-distance-subset.cst",
-      "original_depositor_url": null,
-      "archive_member": null
-    },
-    {
-      "path": "inputs/bmr30561_3.str",
-      "selector": "nm-shi",
-      "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "6a2d4e69f6bcff7fa4fb2b7fa50c2182aa95a2ab",
-      "historical_sha256": "b8e9d8399b73141ae4fa80bf249c060d5f0afdf01cf50c3f406af501bd2ce2e0",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6nom-study-rosetta/inputs/bmr30561_3.str",
-      "original_depositor_url": "https://bmrb.io/rest/bmrb/30561/nmr-star3",
-      "archive_member": null
+      "selector": "nm-res-ros",
+      "sha256": "57222165780db69db4fb1c64a544094d969db7f827bcee1d41de50e354313785"
     }
-  ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  ]
 }

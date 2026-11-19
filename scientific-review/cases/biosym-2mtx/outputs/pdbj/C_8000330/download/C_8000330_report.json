@@ -1,0 +1,2305 @@
+{
+  "information": {
+    "input_sources": [
+      {
+        "file_name": "C_8000330_nmr-data.str",
+        "file_type": "nmr-star",
+        "original_file_name": null,
+        "content_type": "nmr-data-str",
+        "content_subtype": {
+          "poly_seq": 1,
+          "entity": 1,
+          "chem_shift": 1,
+          "chem_shift_ref": 1,
+          "dist_restraint": 2,
+          "dihed_restraint": 1
+        },
+        "polymer_sequence": [
+          {
+            "chain_id": "1",
+            "seq_id": [
+              1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+            ],
+            "comp_id": [
+              "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+            ]
+          }
+        ],
+        "polymer_sequence_in_loop": {
+          "chem_shift": [
+            {
+              "list_id": 1,
+              "sf_framecode": "assigned_chem_shift_list_1",
+              "polymer_sequence": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS"
+                  ],
+                  "alt_comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS"
+                  ]
+                }
+              ]
+            }
+          ],
+          "dist_restraint": [
+            {
+              "list_id": 1,
+              "sf_framecode": "BIOSYM_distance_restraints_1",
+              "polymer_sequence": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    12, 13, 14, 15, 16, 17
+                  ],
+                  "comp_id": [
+                    "PHE", "LYS", ".", ".", "ARG", "TYR"
+                  ]
+                }
+              ]
+            },
+            {
+              "list_id": 2,
+              "sf_framecode": "BIOSYM_distance_restraints_2",
+              "polymer_sequence": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS"
+                  ]
+                }
+              ]
+            }
+          ],
+          "dihed_restraint": [
+            {
+              "list_id": 1,
+              "sf_framecode": "BIOSYM_dihedral_angle_restraints_1",
+              "polymer_sequence": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "non_standard_residue": [
+          {
+            "chain_id": "1",
+            "seq_id": [
+              21
+            ],
+            "comp_id": [
+              "NH2"
+            ],
+            "chem_comp_name": [
+              "AMINO GROUP"
+            ],
+            "exptl_data": [
+              {
+                "chem_shift": false,
+                "dist_restraint": false,
+                "dihed_restraint": false,
+                "rdc_restraint": false,
+                "spectral_peak": false,
+                "coordinate": true
+              }
+            ]
+          }
+        ],
+        "disulfide_bond": null,
+        "other_bond": [
+          {
+            "chain_id_1": "1",
+            "seq_id_1": 20,
+            "comp_id_1": "HIS",
+            "atom_id_1": "C",
+            "chain_id_2": "1",
+            "seq_id_2": 21,
+            "comp_id_2": "NH2",
+            "atom_id_2": "N",
+            "distance_value": 1.327,
+            "warning_description_1": null,
+            "warning_description_2": null,
+            "bond_type": "covalent",
+            "ca_chem_shift_1": null,
+            "cb_chem_shift_1": null,
+            "ca_chem_shift_2": null,
+            "cb_chem_shift_2": null,
+            "redox_state_pred_1": "unknown",
+            "redox_state_pred_2": "unknown"
+          }
+        ],
+        "stats_of_exptl_data": {
+          "poly_seq": [
+            {
+              "list_id": 1,
+              "sf_framecode": "assembly",
+              "number_of_rows": 1,
+              "status": "OK"
+            }
+          ],
+          "chem_shift": [
+            {
+              "list_id": 1,
+              "sf_framecode": "assigned_chem_shift_list_1",
+              "number_of_rows": 134,
+              "sequence_coverage": [
+                {
+                  "chain_id": "1",
+                  "length": 21,
+                  "sequence_coverage": 0.952
+                }
+              ],
+              "number_of_assignments": {
+                "1h_chemical_shifts": 134
+              },
+              "completeness": [
+                {
+                  "chain_id": "1",
+                  "completeness_of_all_assignments": [
+                    {
+                      "atom_group": "all_1h_chemical_shifts",
+                      "number_of_assigned_shifts": 114,
+                      "number_of_target_shifts": 127,
+                      "completeness": 0.898
+                    }
+                  ],
+                  "excluded_comp_id_in_statistics": null,
+                  "excluded_atom_id_in_statistics": [
+                    {
+                      "seq_id": 16,
+                      "comp_id": "ARG",
+                      "atom_id": "HH11",
+                      "value": 6.98
+                    },
+                    {
+                      "seq_id": 16,
+                      "comp_id": "ARG",
+                      "atom_id": "HH12",
+                      "value": 6.98
+                    },
+                    {
+                      "seq_id": 16,
+                      "comp_id": "ARG",
+                      "atom_id": "HH21",
+                      "value": 6.98
+                    },
+                    {
+                      "seq_id": 16,
+                      "comp_id": "ARG",
+                      "atom_id": "HH22",
+                      "value": 6.98
+                    }
+                  ],
+                  "completeness_of_backbone_assignments": [
+                    {
+                      "atom_group": "backbone_1h_chemical_shifts",
+                      "number_of_assigned_shifts": 40,
+                      "number_of_target_shifts": 40,
+                      "completeness": 1.0
+                    }
+                  ],
+                  "completeness_of_sidechain_assignments": [
+                    {
+                      "atom_group": "sidechain_1h_chemical_shifts",
+                      "number_of_assigned_shifts": 74,
+                      "number_of_target_shifts": 87,
+                      "completeness": 0.851
+                    }
+                  ],
+                  "completeness_of_methyl_assignments": [
+                    {
+                      "atom_group": "methyl_1h_chemical_shifts",
+                      "number_of_assigned_shifts": 8,
+                      "number_of_target_shifts": 9,
+                      "completeness": 0.889
+                    }
+                  ],
+                  "completeness_of_aromatic_assignments": [
+                    {
+                      "atom_group": "aromatic_1h_chemical_shifts",
+                      "number_of_assigned_shifts": 8,
+                      "number_of_target_shifts": 16,
+                      "completeness": 0.5
+                    }
+                  ]
+                }
+              ],
+              "histogram": {
+                "range_of_values": [
+                  -1.625, -1.5625, -1.5, -1.4375, -1.375, -1.3125, -1.25, -1.1875, -1.125, -1.0625, -1.0, -0.9375, -0.875, -0.8125, -0.75, -0.6875, -0.625, -0.5625, -0.5, -0.4375, -0.375, -0.3125, -0.25, -0.1875, -0.125, -0.0625, 0.0, 0.0625, 0.125, 0.1875, 0.25, 0.3125, 0.375, 0.4375, 0.5, 0.5625
+                ],
+                "number_of_values": {
+                  "1h_chemical_shifts": [
+                    1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 1, 4, 3, 2, 5, 7, 9, 5, 10, 5, 13, 10, 6, 6, 4, 11, 6, 2, 11, 1, 1, 3, 1, 3
+                  ]
+                },
+                "annotations": []
+              },
+              "pro_cis_trans": [
+                {
+                  "chain_id": "1",
+                  "seq_id": 8,
+                  "cb_chem_shift": null,
+                  "cg_chem_shift": null,
+                  "cis_trans_pred": "unknown"
+                }
+              ],
+              "his_tautomeric_state": [
+                {
+                  "chain_id": "1",
+                  "seq_id": 20,
+                  "cg_chem_shift": null,
+                  "cd2_chem_shift": null,
+                  "nd1_chem_shift": null,
+                  "ne2_chem_shift": null,
+                  "tautomeric_state_pred": "unknown",
+                  "tautomeric_state": "unknown"
+                }
+              ],
+              "ilv_rotameric_state": [
+                {
+                  "chain_id": "1",
+                  "seq_id": 2,
+                  "comp_id": "ILE",
+                  "cd1_chem_shift": null,
+                  "rotameric_state_pred": "unknown",
+                  "rotameric_state": [
+                    {
+                      "name": "chi1",
+                      "unknown": 1.0
+                    },
+                    {
+                      "name": "chi2",
+                      "unknown": 1.0
+                    }
+                  ]
+                },
+                {
+                  "chain_id": "1",
+                  "seq_id": 7,
+                  "comp_id": "LEU",
+                  "cd1_chem_shift": null,
+                  "cd2_chem_shift": null,
+                  "rotameric_state_pred": "unknown",
+                  "rotameric_state": [
+                    {
+                      "name": "chi1",
+                      "unknown": 1.0
+                    },
+                    {
+                      "name": "chi2",
+                      "unknown": 1.0
+                    }
+                  ]
+                }
+              ],
+              "random_coil_index": [
+                {
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+                  ],
+                  "rci": [
+                    0.374, 0.331, 0.289, 0.24, 0.238, 0.226, 0.192, 0.157, 0.124, 0.132, 0.117, 0.103, 0.079, 0.072, 0.061, 0.056, 0.051, 0.064, 0.076, 0.086
+                  ],
+                  "nmr_rmsd": [
+                    6.142, 5.447, 4.751, 3.946, 3.911, 3.723, 3.159, 2.586, 2.036, 2.17, 1.927, 1.69, 1.301, 1.178, 1.004, 0.914, 0.843, 1.044, 1.254, 1.42
+                  ],
+                  "s2": [
+                    0.188, 0.229, 0.276, 0.337, 0.34, 0.356, 0.407, 0.468, 0.536, 0.518, 0.551, 0.585, 0.65, 0.672, 0.707, 0.726, 0.742, 0.699, 0.658, 0.629
+                  ],
+                  "chain_id": "1",
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS"
+                  ],
+                  "struct_conf": [
+                    null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+                  ]
+                }
+              ],
+              "atom_name_mapping": null,
+              "warning_descriptions": [
+                "auth_atom_nomenclature_mismatch: Atom (1:1:MET:H) is not present in the coordinates. However, it is acceptable if corresponding atom name, H1, is given during biocuration because polymer sequence starts with the residue in the coordinates.", "unusual/rare_data: _Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH11 in ARG is 1.1% in BMRB archive.", "unusual/rare_data: _Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH12 in ARG is 0.9% in BMRB archive.", "unusual/rare_data: _Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.", "unusual/rare_data: _Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH22 in ARG is 0.8% in BMRB archive."
+              ],
+              "status": "Warning"
+            }
+          ],
+          "chem_shift_ref": [
+            {
+              "list_id": 1,
+              "sf_framecode": "chemical_shift_reference_1",
+              "number_of_rows": 4,
+              "loop": [
+                {
+                  "Atom_type": "C",
+                  "Atom_isotope_number": 13,
+                  "Mol_common_name": "DSS",
+                  "Atom_group": "methyl protons",
+                  "Chem_shift_val": 0.0,
+                  "Chem_shift_units": "ppm",
+                  "Correction_val": null,
+                  "External_ref_axis": null,
+                  "External_ref_loc": null,
+                  "External_ref_sample_geometry": null,
+                  "Indirect_shift_ratio": 0.25144953,
+                  "Rank": null,
+                  "Ref_correction_type": null,
+                  "Ref_method": "na",
+                  "Ref_type": "indirect",
+                  "Solvent": null,
+                  "Chem_shift_reference_ID": 1
+                },
+                {
+                  "Atom_type": "H",
+                  "Atom_isotope_number": 1,
+                  "Mol_common_name": "DSS",
+                  "Atom_group": "methyl protons",
+                  "Chem_shift_val": 0.0,
+                  "Chem_shift_units": "ppm",
+                  "Correction_val": null,
+                  "External_ref_axis": null,
+                  "External_ref_loc": null,
+                  "External_ref_sample_geometry": null,
+                  "Indirect_shift_ratio": 1.0,
+                  "Rank": null,
+                  "Ref_correction_type": null,
+                  "Ref_method": "internal",
+                  "Ref_type": "direct",
+                  "Solvent": null,
+                  "Chem_shift_reference_ID": 1
+                },
+                {
+                  "Atom_type": "N",
+                  "Atom_isotope_number": 15,
+                  "Mol_common_name": "DSS",
+                  "Atom_group": "methyl protons",
+                  "Chem_shift_val": 0.0,
+                  "Chem_shift_units": "ppm",
+                  "Correction_val": null,
+                  "External_ref_axis": null,
+                  "External_ref_loc": null,
+                  "External_ref_sample_geometry": null,
+                  "Indirect_shift_ratio": 0.101329118,
+                  "Rank": null,
+                  "Ref_correction_type": null,
+                  "Ref_method": "na",
+                  "Ref_type": "indirect",
+                  "Solvent": null,
+                  "Chem_shift_reference_ID": 1
+                },
+                {
+                  "Atom_type": "P",
+                  "Atom_isotope_number": 31,
+                  "Mol_common_name": "DSS",
+                  "Atom_group": "methyl protons",
+                  "Chem_shift_val": 0.0,
+                  "Chem_shift_units": "ppm",
+                  "Correction_val": null,
+                  "External_ref_axis": null,
+                  "External_ref_loc": null,
+                  "External_ref_sample_geometry": null,
+                  "Indirect_shift_ratio": 0.404808636,
+                  "Rank": null,
+                  "Ref_correction_type": null,
+                  "Ref_method": "na",
+                  "Ref_type": "indirect",
+                  "Solvent": null,
+                  "Chem_shift_reference_ID": 1
+                }
+              ],
+              "saveframe_tag": null,
+              "status": "OK"
+            }
+          ],
+          "dist_restraint": [
+            {
+              "list_id": 1,
+              "sf_framecode": "BIOSYM_distance_restraints_1",
+              "number_of_rows": 2,
+              "exp_type": "hydrogen bond",
+              "sequence_coverage": [
+                {
+                  "chain_id": "1",
+                  "length": 21,
+                  "sequence_coverage": 0.19
+                }
+              ],
+              "number_of_constraints": {
+                "hydrogen_bonds_O...H-x": 2
+              },
+              "number_of_constraint_sets": 2,
+              "constraints_per_residue": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ],
+                  "struct_conf": [
+                    null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+                  ],
+                  "hydrogen_bonds_O...H-x": [
+                    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0
+                  ]
+                }
+              ],
+              "constraints_on_contact_map": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ],
+                  "struct_conf": [
+                    null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+                  ],
+                  "hydrogen_bonds_O...H-x": [
+                    {
+                      "seq_id_1": 12,
+                      "seq_id_2": 16,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 13,
+                      "seq_id_2": 17,
+                      "total": 1
+                    }
+                  ]
+                }
+              ],
+              "range": {
+                "max_value": 2.15,
+                "min_value": 2.15
+              },
+              "weight_of_constraints": {
+                "hydrogen_bonds_O...H-x": [
+                  [30.0, 2]
+                ]
+              },
+              "potential_type_of_constraints": {
+                "hydrogen_bonds_O...H-x": [
+                  ["square-well-parabolic", 2]
+                ]
+              },
+              "status": "OK"
+            },
+            {
+              "list_id": 2,
+              "sf_framecode": "BIOSYM_distance_restraints_2",
+              "number_of_rows": 154,
+              "exp_type": "NOE",
+              "sequence_coverage": [
+                {
+                  "chain_id": "1",
+                  "length": 21,
+                  "sequence_coverage": 0.952
+                }
+              ],
+              "number_of_constraints": {
+                "sequential_constraints_backbone-backbone": 20,
+                "intra-residue_constraints": 74,
+                "medium_range_constraints_backbone-backbone": 1,
+                "sequential_constraints_backbone-sidechain": 3
+              },
+              "number_of_constraint_sets": 100,
+              "constraints_per_residue": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ],
+                  "struct_conf": [
+                    null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+                  ],
+                  "sequential_constraints_backbone-backbone": [
+                    1, 2, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 3, 4, 4, 3, 2, 2, 2, 1, 0
+                  ],
+                  "intra-residue_constraints": [
+                    0, 8, 8, 0, 6, 14, 10, 14, 6, 2, 6, 12, 16, 4, 6, 6, 16, 12, 0, 2, 0
+                  ],
+                  "medium_range_constraints_backbone-backbone": [
+                    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0
+                  ],
+                  "sequential_constraints_backbone-sidechain": [
+                    0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0
+                  ]
+                }
+              ],
+              "constraints_on_contact_map": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ],
+                  "struct_conf": [
+                    null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+                  ],
+                  "sequential_constraints_backbone-backbone": [
+                    {
+                      "seq_id_1": 9,
+                      "seq_id_2": 8,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 13,
+                      "seq_id_2": 12,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 16,
+                      "seq_id_2": 15,
+                      "total": 2
+                    },
+                    {
+                      "seq_id_1": 18,
+                      "seq_id_2": 17,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 7,
+                      "seq_id_2": 6,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 2,
+                      "seq_id_2": 1,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 3,
+                      "seq_id_2": 2,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 20,
+                      "seq_id_2": 19,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 10,
+                      "seq_id_2": 9,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 15,
+                      "seq_id_2": 14,
+                      "total": 2
+                    },
+                    {
+                      "seq_id_1": 5,
+                      "seq_id_2": 4,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 19,
+                      "seq_id_2": 18,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 4,
+                      "seq_id_2": 3,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 17,
+                      "seq_id_2": 16,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 6,
+                      "seq_id_2": 5,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 14,
+                      "seq_id_2": 13,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 11,
+                      "seq_id_2": 10,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 13,
+                      "seq_id_2": 14,
+                      "total": 1
+                    }
+                  ],
+                  "intra-residue_constraints": [
+                    {
+                      "seq_id_1": 12,
+                      "seq_id_2": 12,
+                      "total": 6
+                    },
+                    {
+                      "seq_id_1": 17,
+                      "seq_id_2": 17,
+                      "total": 8
+                    },
+                    {
+                      "seq_id_1": 6,
+                      "seq_id_2": 6,
+                      "total": 7
+                    },
+                    {
+                      "seq_id_1": 15,
+                      "seq_id_2": 15,
+                      "total": 3
+                    },
+                    {
+                      "seq_id_1": 2,
+                      "seq_id_2": 2,
+                      "total": 4
+                    },
+                    {
+                      "seq_id_1": 5,
+                      "seq_id_2": 5,
+                      "total": 3
+                    },
+                    {
+                      "seq_id_1": 18,
+                      "seq_id_2": 18,
+                      "total": 6
+                    },
+                    {
+                      "seq_id_1": 16,
+                      "seq_id_2": 16,
+                      "total": 3
+                    },
+                    {
+                      "seq_id_1": 11,
+                      "seq_id_2": 11,
+                      "total": 3
+                    },
+                    {
+                      "seq_id_1": 13,
+                      "seq_id_2": 13,
+                      "total": 8
+                    },
+                    {
+                      "seq_id_1": 9,
+                      "seq_id_2": 9,
+                      "total": 3
+                    },
+                    {
+                      "seq_id_1": 20,
+                      "seq_id_2": 20,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 10,
+                      "seq_id_2": 10,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 3,
+                      "seq_id_2": 3,
+                      "total": 4
+                    },
+                    {
+                      "seq_id_1": 14,
+                      "seq_id_2": 14,
+                      "total": 2
+                    },
+                    {
+                      "seq_id_1": 7,
+                      "seq_id_2": 7,
+                      "total": 5
+                    },
+                    {
+                      "seq_id_1": 8,
+                      "seq_id_2": 8,
+                      "total": 7
+                    }
+                  ],
+                  "medium_range_constraints_backbone-backbone": [
+                    {
+                      "seq_id_1": 17,
+                      "seq_id_2": 15,
+                      "total": 1
+                    }
+                  ],
+                  "sequential_constraints_backbone-sidechain": [
+                    {
+                      "seq_id_1": 16,
+                      "seq_id_2": 15,
+                      "total": 1
+                    },
+                    {
+                      "seq_id_1": 8,
+                      "seq_id_2": 7,
+                      "total": 2
+                    }
+                  ]
+                }
+              ],
+              "range": {
+                "max_value": 4.75,
+                "min_value": 2.3
+              },
+              "weight_of_constraints": {
+                "sequential_constraints_backbone-backbone": [
+                  [30.0, 20]
+                ],
+                "intra-residue_constraints": [
+                  [30.0, 74]
+                ],
+                "medium_range_constraints_backbone-backbone": [
+                  [30.0, 1]
+                ],
+                "sequential_constraints_backbone-sidechain": [
+                  [30.0, 3]
+                ]
+              },
+              "potential_type_of_constraints": {
+                "sequential_constraints_backbone-backbone": [
+                  ["square-well-parabolic", 20]
+                ],
+                "intra-residue_constraints": [
+                  ["square-well-parabolic", 74]
+                ],
+                "medium_range_constraints_backbone-backbone": [
+                  ["square-well-parabolic", 1]
+                ],
+                "sequential_constraints_backbone-sidechain": [
+                  ["square-well-parabolic", 3]
+                ]
+              },
+              "histogram": {
+                "range_of_values": [
+                  2.25, 2.375, 2.5, 2.625, 2.75, 2.875, 3.0, 3.125, 3.25, 3.375, 3.5, 3.625, 3.75, 3.875, 4.0, 4.125, 4.25, 4.375, 4.5, 4.625, 4.75
+                ],
+                "number_of_values": {
+                  "sequential_constraints_backbone-backbone": [
+                    17, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+                  ],
+                  "intra-residue_constraints": [
+                    40, 0, 0, 0, 45, 0, 0, 7, 12, 0, 12, 2, 0, 0, 0, 2, 4, 0, 0, 0, 4
+                  ],
+                  "medium_range_constraints_backbone-backbone": [
+                    0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+                  ],
+                  "sequential_constraints_backbone-sidechain": [
+                    2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0
+                  ]
+                }
+              },
+              "atom_name_mapping": [
+                {
+                  "comp_id": "ALA",
+                  "history": [
+                    {
+                      "atom_name": "HB*",
+                      "atom_id": [
+                        "HB1", "HB2", "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "ARG",
+                  "history": [
+                    {
+                      "atom_name": "HB*",
+                      "atom_id": [
+                        "HB2", "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HD*",
+                      "atom_id": [
+                        "HD2", "HD3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "ASP",
+                  "history": [
+                    {
+                      "atom_name": "HB*",
+                      "atom_id": [
+                        "HB2", "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "GLY",
+                  "history": [
+                    {
+                      "atom_name": "HA*",
+                      "atom_id": [
+                        "HA2", "HA3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "HIS",
+                  "history": [
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "ILE",
+                  "history": [
+                    {
+                      "atom_name": "HD1*",
+                      "atom_id": [
+                        "HD11", "HD12", "HD13"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "LEU",
+                  "history": [
+                    {
+                      "atom_name": "HB*",
+                      "atom_id": [
+                        "HB2", "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HD*",
+                      "atom_id": [
+                        "HD11", "HD12", "HD13", "HD21", "HD22", "HD23"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "LYS",
+                  "history": [
+                    {
+                      "atom_name": "HBR",
+                      "atom_id": [
+                        "HB2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HBS",
+                      "atom_id": [
+                        "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HD*",
+                      "atom_id": [
+                        "HD2", "HD3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HG*",
+                      "atom_id": [
+                        "HG2", "HG3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "PHE",
+                  "history": [
+                    {
+                      "atom_name": "HBR",
+                      "atom_id": [
+                        "HB2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HBS",
+                      "atom_id": [
+                        "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HD*",
+                      "atom_id": [
+                        "HD1", "HD2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "PRO",
+                  "history": [
+                    {
+                      "atom_name": "HBR",
+                      "atom_id": [
+                        "HB2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HBS",
+                      "atom_id": [
+                        "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HDR",
+                      "atom_id": [
+                        "HD3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HDS",
+                      "atom_id": [
+                        "HD2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HG*",
+                      "atom_id": [
+                        "HG2", "HG3"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "SER",
+                  "history": [
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "THR",
+                  "history": [
+                    {
+                      "atom_name": "HG*",
+                      "atom_id": [
+                        "HG1", "HG21", "HG22", "HG23"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "comp_id": "TYR",
+                  "history": [
+                    {
+                      "atom_name": "HBR",
+                      "atom_id": [
+                        "HB2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HBS",
+                      "atom_id": [
+                        "HB3"
+                      ]
+                    },
+                    {
+                      "atom_name": "HD*",
+                      "atom_id": [
+                        "HD1", "HD2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HE*",
+                      "atom_id": [
+                        "HE1", "HE2"
+                      ]
+                    },
+                    {
+                      "atom_name": "HN",
+                      "atom_id": [
+                        "H"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "status": "OK"
+            }
+          ],
+          "dihed_restraint": [
+            {
+              "list_id": 1,
+              "sf_framecode": "BIOSYM_dihedral_angle_restraints_1",
+              "number_of_rows": 19,
+              "exp_type": "backbone chemical shifts",
+              "sequence_coverage": [
+                {
+                  "chain_id": "1",
+                  "length": 21,
+                  "sequence_coverage": 0.952
+                }
+              ],
+              "number_of_constraints": {
+                "omega_angle_constraints": 19
+              },
+              "number_of_constraint_sets": 19,
+              "constraints_per_polymer_type": {
+                "protein": 19
+              },
+              "constraints_per_residue": [
+                {
+                  "chain_id": "1",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ],
+                  "struct_conf": [
+                    null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+                  ],
+                  "omega_angle_constraints": [
+                    179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, 179.0, null, null
+                  ]
+                }
+              ],
+              "potential_type_of_constraints": {
+                "omega_angle_constraints": [
+                  ["square-well-parabolic", 19]
+                ]
+              },
+              "atom_name_mapping": null,
+              "status": "OK"
+            }
+          ]
+        },
+        "ensemble_composition": null,
+        "ignore_error": false
+      },
+      {
+        "file_name": "C_8000330_model.cif",
+        "file_type": "pdbx",
+        "original_file_name": null,
+        "content_type": "model",
+        "content_subtype": {
+          "poly_seq": 1,
+          "coordinate": 1
+        },
+        "polymer_sequence": [
+          {
+            "chain_id": "A",
+            "auth_chain_id": "A",
+            "seq_id": [
+              1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+            ],
+            "comp_id": [
+              "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+            ],
+            "auth_seq_id": [
+              1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+            ],
+            "gap_in_auth_seq": false,
+            "auth_comp_id": [
+              "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+            ],
+            "alt_comp_id": [
+              "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+            ],
+            "struct_conf": [
+              null, null, null, null, null, null, null, null, null, null, null, "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", null, null, null, null
+            ]
+          }
+        ],
+        "polymer_sequence_in_loop": {
+          "coordinate": [
+            {
+              "list_id": 1,
+              "polymer_sequence": [
+                {
+                  "chain_id": "A",
+                  "auth_chain_id": "A",
+                  "seq_id": [
+                    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+                  ],
+                  "comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ],
+                  "auth_comp_id": [
+                    "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS", "NH2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "non_standard_residue": [
+          {
+            "chain_id": "A",
+            "seq_id": [
+              21
+            ],
+            "comp_id": [
+              "NH2"
+            ],
+            "chem_comp_name": [
+              "AMINO GROUP"
+            ],
+            "exptl_data": [
+              {
+                "coordinate": true
+              }
+            ]
+          }
+        ],
+        "disulfide_bond": null,
+        "other_bond": null,
+        "stats_of_exptl_data": null,
+        "ensemble_composition": {
+          "total_models": 1,
+          "eff_model_ids": [
+            1
+          ],
+          "representative_model_id": 1,
+          "selection_criteria": "lowest energy"
+        },
+        "ignore_error": false
+      }
+    ],
+    "sequence_alignments": {
+      "model_poly_seq_vs_coordinate": [
+        {
+          "length": 21,
+          "matched": 21,
+          "conflict": 0,
+          "unmapped": 0,
+          "sequence_coverage": 1.0,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "|||||||||||||||||||||",
+          "test_code": "MIKSAFLPTGAFKADRYKSHX",
+          "test_gauge_code": "--------10--------20-",
+          "list_id": 1,
+          "chain_id": "A"
+        }
+      ],
+      "model_poly_seq_vs_nmr_poly_seq": [
+        {
+          "length": 21,
+          "matched": 21,
+          "conflict": 0,
+          "unmapped": 0,
+          "sequence_coverage": 1.0,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "|||||||||||||||||||||",
+          "test_code": "MIKSAFLPTGAFKADRYKSHX",
+          "test_gauge_code": "--------10--------20-",
+          "ref_chain_id": "A",
+          "test_chain_id": "1",
+          "ref_auth_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ]
+        }
+      ],
+      "nmr_poly_seq_vs_model_poly_seq": [
+        {
+          "length": 21,
+          "matched": 21,
+          "conflict": 0,
+          "unmapped": 0,
+          "sequence_coverage": 1.0,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "|||||||||||||||||||||",
+          "test_code": "MIKSAFLPTGAFKADRYKSHX",
+          "test_gauge_code": "--------10--------20-",
+          "ref_chain_id": "1",
+          "test_chain_id": "A",
+          "test_auth_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ]
+        }
+      ],
+      "model_poly_seq_vs_mr_restraint": null,
+      "model_poly_seq_vs_mr_topology": null,
+      "model_poly_seq_vs_spectral_peak": null,
+      "nmr_poly_seq_vs_chem_shift": [
+        {
+          "list_id": 1,
+          "sf_framecode": "assigned_chem_shift_list_1",
+          "chain_id": "1",
+          "length": 21,
+          "matched": 20,
+          "conflict": 0,
+          "unmapped": 1,
+          "sequence_coverage": 0.952,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "|||||||||||||||||||| ",
+          "test_code": "MIKSAFLPTGAFKADRYKSH",
+          "test_gauge_code": "--------10--------20"
+        }
+      ],
+      "nmr_poly_seq_vs_dist_restraint": [
+        {
+          "list_id": 1,
+          "sf_framecode": "BIOSYM_distance_restraints_1",
+          "chain_id": "1",
+          "length": 21,
+          "matched": 4,
+          "conflict": 0,
+          "unmapped": 17,
+          "sequence_coverage": 0.19,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "           ||  ||    ",
+          "test_code": "...........FK..RY",
+          "test_gauge_code": "--------10-------"
+        },
+        {
+          "list_id": 2,
+          "sf_framecode": "BIOSYM_distance_restraints_2",
+          "chain_id": "1",
+          "length": 21,
+          "matched": 20,
+          "conflict": 0,
+          "unmapped": 1,
+          "sequence_coverage": 0.952,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "|||||||||||||||||||| ",
+          "test_code": "MIKSAFLPTGAFKADRYKSH",
+          "test_gauge_code": "--------10--------20"
+        }
+      ],
+      "nmr_poly_seq_vs_dihed_restraint": [
+        {
+          "list_id": 1,
+          "sf_framecode": "BIOSYM_dihedral_angle_restraints_1",
+          "chain_id": "1",
+          "length": 21,
+          "matched": 20,
+          "conflict": 0,
+          "unmapped": 1,
+          "sequence_coverage": 0.952,
+          "ref_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+          ],
+          "test_seq_id": [
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+          ],
+          "ref_gauge_code": "--------10--------20-",
+          "ref_code": "MIKSAFLPTGAFKADRYKSHX",
+          "mid_code": "|||||||||||||||||||| ",
+          "test_code": "MIKSAFLPTGAFKADRYKSH",
+          "test_gauge_code": "--------10--------20"
+        }
+      ],
+      "nmr_poly_seq_vs_rdc_restraint": null,
+      "nmr_poly_seq_vs_spectral_peak": null,
+      "nmr_poly_seq_vs_spectral_peak_alt": null,
+      "nmr_poly_seq_vs_noepk_restraint": null,
+      "nmr_poly_seq_vs_jcoup_restraint": null,
+      "nmr_poly_seq_vs_rdc_raw_data": null,
+      "nmr_poly_seq_vs_csa_restraint": null,
+      "nmr_poly_seq_vs_ddc_restraint": null,
+      "nmr_poly_seq_vs_hvycs_restraint": null,
+      "nmr_poly_seq_vs_procs_restraint": null,
+      "nmr_poly_seq_vs_csp_restraint": null,
+      "nmr_poly_seq_vs_auto_relax_restraint": null,
+      "nmr_poly_seq_vs_heteronucl_noe_data": null,
+      "nmr_poly_seq_vs_heteronucl_t1_data": null,
+      "nmr_poly_seq_vs_heteronucl_t2_data": null,
+      "nmr_poly_seq_vs_heteronucl_t1r_data": null,
+      "nmr_poly_seq_vs_order_param_data": null,
+      "nmr_poly_seq_vs_coupling_const_data": null,
+      "nmr_poly_seq_vs_ccr_d_csa_restraint": null,
+      "nmr_poly_seq_vs_ccr_dd_restraint": null,
+      "nmr_poly_seq_vs_fchiral_restraint": null,
+      "nmr_poly_seq_vs_other_restraint": null
+    },
+    "chain_assignments": {
+      "model_poly_seq_vs_nmr_poly_seq": [
+        {
+          "ref_chain_id": "A",
+          "test_chain_id": "1",
+          "length": 21,
+          "matched": 21,
+          "conflict": 0,
+          "unmapped": 0,
+          "sequence_coverage": 1.0,
+          "ref_auth_chain_id": "A"
+        }
+      ],
+      "nmr_poly_seq_vs_model_poly_seq": [
+        {
+          "ref_chain_id": "1",
+          "test_chain_id": "A",
+          "length": 21,
+          "matched": 21,
+          "conflict": 0,
+          "unmapped": 0,
+          "sequence_coverage": 1.0,
+          "test_auth_chain_id": "A"
+        }
+      ]
+    },
+    "output_statistics": {
+      "file_name": "C_8000330_nmr-data.str",
+      "file_type": "nmr-star",
+      "entry_id": "C_8000330",
+      "entry_title": "\n\nProtection against experimental P. falciparum malaria is associated with short AMA-1 peptide analogue alpha-helical structures\n",
+      "entry_authors": "Marcia, 1., Luz Mary, 2., Libardo, 3., Manuel Elkin, 4.",
+      "submission_date": "2014-09-01",
+      "processed_date": "2026-11-19",
+      "processed_site": "bmrb-extract.pdbj.org",
+      "file_size": 105904,
+      "md5_checksum": "ae3f16bfbfe62206d6e68b57628e8158",
+      "model": {
+        "file_name": "C_8000330_model.cif",
+        "file_type": "pdbx",
+        "file_size": 64713,
+        "md5_checksum": "bf5af38facfb2f40f7072cbdfe45f517",
+        "struct_title": "Protection against experimental P. falciparum malaria is associated with short AMA-1 peptide analogue alpha-helical structures"
+      },
+      "software": [
+        {
+          "name": "wwpdb.utils.nmr.NmrDpUtility",
+          "version": "5.4.7",
+          "classification": "workflow that performs file conversion, integrity checks, and data validation"
+        },
+        {
+          "name": "wwpdb.utils.nmr.NmrVrptUtility",
+          "version": "v1.3.3",
+          "classification": "workflow that performs chemical shift and restraint validations"
+        },
+        {
+          "name": "wwpdb.utils.io.CifReader",
+          "version": "1.2.1",
+          "classification": "PDBx/mmCIF parser, domain recognition, and clustering analysis of the ensemble structure"
+        },
+        {
+          "name": "wwpdb.utils.nmr.rci.RCI",
+          "version": "v_1n_10_6_12_A",
+          "classification": "random coil index (RCI) calculation"
+        }
+      ],
+      "assembly": {
+        "name": "malaria short AMA-1 peptide analogue",
+        "number_of_components": 1,
+        "non_standard_bonds": true,
+        "paramagnetic": false,
+        "thiol_state": "not present",
+        "molecular_mass": 2271.683,
+        "entity_assembly": [
+          {
+            "entity_assembly_id": 1,
+            "entity_assembly_name": "entity_1",
+            "entity_id": 1,
+            "entity_label": "entity_1",
+            "chain_id": "A",
+            "auth_chain_id": "A",
+            "experimental_data_reported": true
+          }
+        ]
+      },
+      "entity": [
+        {
+          "entity_id": 1,
+          "label": "entity_1",
+          "name": "Apical membrane antigen-1",
+          "type": "polymer",
+          "polymer_common_type": "protein",
+          "polymer_type": "polypeptide(L)",
+          "auth_chain_id": [
+            "A"
+          ],
+          "polymer_seq_one_letter_code": "MIKSAFLPTGAFKADRYKSH(NH2)",
+          "nstd_monomer": true,
+          "nstd_linkage": false,
+          "number_of_monomers": 21,
+          "paramagnetic": false,
+          "thiol_state": "not present",
+          "fragment": "UNP residues 374-393"
+        }
+      ],
+      "chem_shift_summary": {
+        "number_of_target_shifts_in_full_length_region": 654,
+        "number_of_assigned_shifts_in_full_length_region": 151,
+        "number_of_favorable_assigned_shifts_in_full_length_region": 151,
+        "completeness_in_full_length_region": 0.231,
+        "completeness_in_full_length_region_with_favorable_shift": 0.231
+      },
+      "chem_shift": [
+        {
+          "list_id": 1,
+          "sf_framecode": "assigned_chem_shift_list_1",
+          "original_file_name": "bmr25190_3.str",
+          "number_of_parsed": 134,
+          "number_of_unparsed_with_error": 0,
+          "number_of_mapped_to_model": 134,
+          "number_of_mapped_to_unmodel": 0,
+          "number_of_unmapped_to_model": 0,
+          "completeness_in_well_defined_region": {},
+          "completeness_in_full_length_region": {
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "number_of_assigned_shifts": 151,
+                "number_of_target_shifts": 654,
+                "completeness": 0.231
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "number_of_assigned_shifts": 151,
+                "number_of_target_shifts": 501,
+                "completeness": 0.301
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 125,
+                "completeness": 0.0
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 28,
+                "completeness": 0.0
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "number_of_assigned_shifts": 151,
+                "number_of_target_shifts": 654,
+                "completeness": 0.231
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "number_of_assigned_shifts": 151,
+                "number_of_target_shifts": 501,
+                "completeness": 0.301
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 125,
+                "completeness": 0.0
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 28,
+                "completeness": 0.0
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "number_of_assigned_shifts": 57,
+                "number_of_target_shifts": 456,
+                "completeness": 0.125
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "number_of_assigned_shifts": 57,
+                "number_of_target_shifts": 374,
+                "completeness": 0.152
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 61,
+                "completeness": 0.0
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 21,
+                "completeness": 0.0
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "number_of_assigned_shifts": 86,
+                "number_of_target_shifts": 158,
+                "completeness": 0.544
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "number_of_assigned_shifts": 86,
+                "number_of_target_shifts": 109,
+                "completeness": 0.789
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 43,
+                "completeness": 0.0
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 6,
+                "completeness": 0.0
+              }
+            ],
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "number_of_assigned_shifts": 8,
+                "number_of_target_shifts": 40,
+                "completeness": 0.2
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "number_of_assigned_shifts": 8,
+                "number_of_target_shifts": 18,
+                "completeness": 0.444
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 21,
+                "completeness": 0.0
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 1,
+                "completeness": 0.0
+              }
+            ],
+            "completeness_of_stereomethyl_assignments": [
+              {
+                "atom_group": "stereomethyl_13c_chemical_shifts",
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 1,
+                "completeness": 0.0
+              }
+            ]
+          },
+          "number_of_outliers": 0,
+          "histogram": null,
+          "random_coil_index": [
+            {
+              "auth_chain_id": "A",
+              "auth_seq_id": [
+                1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+              ],
+              "rci": [
+                0.374, 0.331, 0.289, 0.24, 0.238, 0.226, 0.192, 0.157, 0.124, 0.132, 0.117, 0.103, 0.079, 0.072, 0.061, 0.056, 0.051, 0.064, 0.076, 0.086
+              ],
+              "nmr_rmsd": [
+                6.142, 5.447, 4.751, 3.946, 3.911, 3.723, 3.159, 2.586, 2.036, 2.17, 1.927, 1.69, 1.301, 1.178, 1.004, 0.914, 0.843, 1.044, 1.254, 1.42
+              ],
+              "s2": [
+                0.188, 0.229, 0.276, 0.337, 0.34, 0.356, 0.407, 0.468, 0.536, 0.518, 0.551, 0.585, 0.65, 0.672, 0.707, 0.726, 0.742, 0.699, 0.658, 0.629
+              ],
+              "comp_id": [
+                "MET", "ILE", "LYS", "SER", "ALA", "PHE", "LEU", "PRO", "THR", "GLY", "ALA", "PHE", "LYS", "ALA", "ASP", "ARG", "TYR", "LYS", "SER", "HIS"
+              ],
+              "struct_conf": [
+                null, null, null, null, null, null, null, null, null, null, null, "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", "HELX_P:AA1", null, null, null
+              ]
+            }
+          ],
+          "number_of_parsed_with_warning": 0,
+          "atom_name_mapping": null
+        }
+      ],
+      "restraint_summary": {
+        "total_distance_restraints": 100,
+        "intra-residue": 76,
+        "sequential": 23,
+        "medium_range": 1,
+        "long_range": 0,
+        "inter-chain": 0,
+        "hydrogen_bond_restraints": 2,
+        "hydrogen_bond_dist_types": "mr",
+        "total_dihedral_angle_restraints": 19,
+        "number_of_unmapped_restraints": 0,
+        "number_of_restraints_per_residue": 5.7,
+        "number_of_long_range_restraints_per_residue": 0.0,
+        "average_number_of_dist_violations_per_model": [
+          {
+            "bin_type": "0.1-0.2 (Small)",
+            "average_number_of_violations_per_model": 6.0,
+            "max_violation_in_bin": 0.19
+          },
+          {
+            "bin_type": "0.2-0.5 (Medium)",
+            "average_number_of_violations_per_model": 1.0,
+            "max_violation_in_bin": 0.4
+          },
+          {
+            "bin_type": ">0.5 (Large)",
+            "average_number_of_violations_per_model": null,
+            "max_violation_in_bin": null
+          }
+        ],
+        "average_number_of_dihed_violations_per_model": [
+          {
+            "bin_type": "1.0-10.0 (Small)",
+            "average_number_of_violations_per_model": null,
+            "max_violation_in_bin": null
+          },
+          {
+            "bin_type": "10.0-20.0 (Medium)",
+            "average_number_of_violations_per_model": null,
+            "max_violation_in_bin": null
+          },
+          {
+            "bin_type": ">20.0 (Large)",
+            "average_number_of_violations_per_model": null,
+            "max_violation_in_bin": null
+          }
+        ],
+        "dist_violation_summary": [
+          {
+            "restraint_type": "intra-residue (|i - j| = 0)",
+            "restraint_count": 76,
+            "restraint_percent": 76.0,
+            "viol_count": 7,
+            "viol_inline_percent": 9.2,
+            "viol_absol_percent": 7.0,
+            "consist_viol_count": 7,
+            "consist_viol_inline_percent": 9.2,
+            "consist_viol_absol_percent": 7.0
+          },
+          {
+            "restraint_type": "ir; backbone-backbone",
+            "restraint_count": 13,
+            "restraint_percent": 13.0,
+            "viol_count": 2,
+            "viol_inline_percent": 15.4,
+            "viol_absol_percent": 2.0,
+            "consist_viol_count": 2,
+            "consist_viol_inline_percent": 15.4,
+            "consist_viol_absol_percent": 2.0
+          },
+          {
+            "restraint_type": "ir; backbone-sidechain",
+            "restraint_count": 53,
+            "restraint_percent": 53.0,
+            "viol_count": 5,
+            "viol_inline_percent": 9.4,
+            "viol_absol_percent": 5.0,
+            "consist_viol_count": 5,
+            "consist_viol_inline_percent": 9.4,
+            "consist_viol_absol_percent": 5.0
+          },
+          {
+            "restraint_type": "ir; sidechain-sidechain",
+            "restraint_count": 10,
+            "restraint_percent": 10.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "sequential (|i - j| = 1)",
+            "restraint_count": 23,
+            "restraint_percent": 23.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "sq; backbone-backbone",
+            "restraint_count": 20,
+            "restraint_percent": 20.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "sq; backbone-sidechain",
+            "restraint_count": 3,
+            "restraint_percent": 3.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "sq; sidechain-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "medium_range (1 < |i - j| < 5)",
+            "restraint_count": 1,
+            "restraint_percent": 1.0,
+            "viol_count": 1,
+            "viol_inline_percent": 100.0,
+            "viol_absol_percent": 1.0,
+            "consist_viol_count": 1,
+            "consist_viol_inline_percent": 100.0,
+            "consist_viol_absol_percent": 1.0
+          },
+          {
+            "restraint_type": "mr; backbone-backbone",
+            "restraint_count": 1,
+            "restraint_percent": 1.0,
+            "viol_count": 1,
+            "viol_inline_percent": 100.0,
+            "viol_absol_percent": 1.0,
+            "consist_viol_count": 1,
+            "consist_viol_inline_percent": 100.0,
+            "consist_viol_absol_percent": 1.0
+          },
+          {
+            "restraint_type": "mr; backbone-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "mr; sidechain-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "long_range (|i - j| \u2265 5)",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "lr; backbone-backbone",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "lr; backbone-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "lr; sidechain-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "inter-chain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "ic; backbone-backbone",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "ic; backbone-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "ic; sidechain-sidechain",
+            "restraint_count": 0,
+            "restraint_percent": 0.0,
+            "viol_count": 0,
+            "viol_inline_percent": null,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": null,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "hydrogen_bond",
+            "restraint_count": 2,
+            "restraint_percent": 2.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "total",
+            "restraint_count": 100,
+            "restraint_percent": 100.0,
+            "viol_count": 8,
+            "viol_inline_percent": 8.0,
+            "viol_absol_percent": 8.0,
+            "consist_viol_count": 8,
+            "consist_viol_inline_percent": 8.0,
+            "consist_viol_absol_percent": 8.0
+          },
+          {
+            "restraint_type": "total; backbone-backbone",
+            "restraint_count": 34,
+            "restraint_percent": 34.0,
+            "viol_count": 3,
+            "viol_inline_percent": 8.8,
+            "viol_absol_percent": 3.0,
+            "consist_viol_count": 3,
+            "consist_viol_inline_percent": 8.8,
+            "consist_viol_absol_percent": 3.0
+          },
+          {
+            "restraint_type": "total; backbone-sidechain",
+            "restraint_count": 56,
+            "restraint_percent": 56.0,
+            "viol_count": 5,
+            "viol_inline_percent": 8.9,
+            "viol_absol_percent": 5.0,
+            "consist_viol_count": 5,
+            "consist_viol_inline_percent": 8.9,
+            "consist_viol_absol_percent": 5.0
+          },
+          {
+            "restraint_type": "total; sidechain-sidechain",
+            "restraint_count": 10,
+            "restraint_percent": 10.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          }
+        ],
+        "dist_violation_for_each_model": [
+          {
+            "model_id": 1,
+            "ir_viol_count": 7,
+            "sq_viol_count": 0,
+            "mr_viol_count": 1,
+            "lr_viol_count": 0,
+            "ic_viol_count": 0,
+            "total_viol_count": 8,
+            "mean_violation": 0.17,
+            "min_violation": 0.1,
+            "max_violation": 0.4,
+            "std_violation": 0.09,
+            "median_violation": 0.14
+          }
+        ],
+        "dist_violation_for_ensemble": [
+          {
+            "fraction_count": 1,
+            "fraction_percent": 100.0,
+            "ir_viol_count": 7,
+            "sq_viol_count": 0,
+            "mr_viol_count": 1,
+            "lr_viol_count": 0,
+            "ic_viol_count": 0,
+            "total_viol_count": 8
+          }
+        ],
+        "all_dist_violations": [
+          {
+            "restraint_key": "(2,7)",
+            "atom_key_1": "A:17:TYR:H",
+            "atom_key_2": "A:15:ASP:HA",
+            "distance_type": "medium_range",
+            "model_id": 1,
+            "violation": 0.4
+          },
+          {
+            "restraint_key": "(2,67)",
+            "atom_key_1": "A:17:TYR:HB3",
+            "atom_key_2": "A:17:TYR:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.19
+          },
+          {
+            "restraint_key": "(2,66)",
+            "atom_key_1": "A:6:PHE:HB3",
+            "atom_key_2": "A:6:PHE:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.19
+          },
+          {
+            "restraint_key": "(2,62)",
+            "atom_key_1": "A:6:PHE:HD1",
+            "atom_key_2": "A:6:PHE:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.15
+          },
+          {
+            "restraint_key": "(2,62)",
+            "atom_key_1": "A:6:PHE:HD2",
+            "atom_key_2": "A:6:PHE:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.15
+          },
+          {
+            "restraint_key": "(2,57)",
+            "atom_key_1": "A:13:LYS:H",
+            "atom_key_2": "A:13:LYS:HB3",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.13
+          },
+          {
+            "restraint_key": "(2,75)",
+            "atom_key_1": "A:3:LYS:HB2",
+            "atom_key_2": "A:3:LYS:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.12
+          },
+          {
+            "restraint_key": "(2,26)",
+            "atom_key_1": "A:9:THR:H",
+            "atom_key_2": "A:9:THR:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.11
+          },
+          {
+            "restraint_key": "(2,21)",
+            "atom_key_1": "A:18:LYS:H",
+            "atom_key_2": "A:18:LYS:HA",
+            "distance_type": "intra-residue",
+            "model_id": 1,
+            "violation": 0.1
+          }
+        ],
+        "dihed_violation_summary": [
+          {
+            "restraint_type": "omega",
+            "restraint_count": 19,
+            "restraint_percent": 100.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          },
+          {
+            "restraint_type": "total",
+            "restraint_count": 19,
+            "restraint_percent": 100.0,
+            "viol_count": 0,
+            "viol_inline_percent": 0.0,
+            "viol_absol_percent": 0.0,
+            "consist_viol_count": 0,
+            "consist_viol_inline_percent": 0.0,
+            "consist_viol_absol_percent": 0.0
+          }
+        ],
+        "dihed_violation_for_each_model": [
+          {
+            "model_id": 1,
+            "omega_viol_count": 0,
+            "total_viol_count": 0,
+            "mean_violation": null,
+            "min_violation": null,
+            "max_violation": null,
+            "std_violation": null,
+            "median_violation": null
+          }
+        ],
+        "dihed_violation_for_ensemble": [
+          {
+            "fraction_count": 1,
+            "fraction_percent": 100.0,
+            "omega_viol_count": 0,
+            "total_viol_count": 0
+          }
+        ]
+      },
+      "dist_restraint": [
+        {
+          "list_id": 1,
+          "sf_framecode": "BIOSYM_distance_restraints_1",
+          "original_file_name": "2MTX_biosym.mr",
+          "number_of_parsed": 2,
+          "number_of_mapped_to_model": 2,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 0,
+          "number_of_parsed_with_warning": 0,
+          "atom_name_mapping": null
+        },
+        {
+          "list_id": 2,
+          "sf_framecode": "BIOSYM_distance_restraints_2",
+          "original_file_name": "2MTX_biosym.mr",
+          "number_of_parsed": 100,
+          "number_of_mapped_to_model": 100,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 0,
+          "number_of_parsed_with_warning": 0,
+          "atom_name_mapping": null
+        }
+      ],
+      "dihed_restraint": [
+        {
+          "list_id": 1,
+          "sf_framecode": "BIOSYM_dihedral_angle_restraints_1",
+          "original_file_name": "2MTX_biosym.mr",
+          "number_of_parsed": 19,
+          "number_of_mapped_to_model": 19,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 0,
+          "number_of_parsed_with_warning": 0,
+          "atom_name_mapping": null
+        }
+      ],
+      "rdc_restraint": null,
+      "spectral_peak": null
+    },
+    "diamagnetic": true,
+    "disulfide_bond": false,
+    "other_bond": true,
+    "cyclic_polymer": false,
+    "status": "Warning"
+  },
+  "error": null,
+  "warning": {
+    "auth_atom_nomenclature_mismatch": [
+      {
+        "file_name": "/workspace/8000330/1/output/C_8000330_nmr-data.str",
+        "sf_framecode": "assigned_chem_shift_list_1",
+        "category": "Atom_chem_shift",
+        "description": "Atom (1:1:MET:H) is not present in the coordinates. However, it is acceptable if corresponding atom name, H1, is given during biocuration because polymer sequence starts with the residue in the coordinates.",
+        "subtotal": 1
+      }
+    ],
+    "unusual/rare_data": [
+      {
+        "file_name": "C_8000330_nmr-data.str",
+        "sf_framecode": "assigned_chem_shift_list_1",
+        "category": "Atom_chem_shift",
+        "description": "_Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH11 in ARG is 1.1% in BMRB archive.",
+        "row_location": {
+          "Entity_assembly_ID": "1",
+          "Comp_index_ID": "16",
+          "Comp_ID": "ARG",
+          "Atom_ID": "HH11"
+        }
+      },
+      {
+        "file_name": "C_8000330_nmr-data.str",
+        "sf_framecode": "assigned_chem_shift_list_1",
+        "category": "Atom_chem_shift",
+        "description": "_Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH12 in ARG is 0.9% in BMRB archive.",
+        "row_location": {
+          "Entity_assembly_ID": "1",
+          "Comp_index_ID": "16",
+          "Comp_ID": "ARG",
+          "Atom_ID": "HH12"
+        }
+      },
+      {
+        "file_name": "C_8000330_nmr-data.str",
+        "sf_framecode": "assigned_chem_shift_list_1",
+        "category": "Atom_chem_shift",
+        "description": "_Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+        "row_location": {
+          "Entity_assembly_ID": "1",
+          "Comp_index_ID": "16",
+          "Comp_ID": "ARG",
+          "Atom_ID": "HH21"
+        }
+      },
+      {
+        "file_name": "C_8000330_nmr-data.str",
+        "sf_framecode": "assigned_chem_shift_list_1",
+        "category": "Atom_chem_shift",
+        "description": "_Atom_chem_shift.Val 6.98 is an unusual/rare assignment. Occurrence of HH22 in ARG is 0.8% in BMRB archive.",
+        "row_location": {
+          "Entity_assembly_ID": "1",
+          "Comp_index_ID": "16",
+          "Comp_ID": "ARG",
+          "Atom_ID": "HH22"
+        }
+      }
+    ],
+    "total": 5
+  },
+  "corrected_warning": null
+}

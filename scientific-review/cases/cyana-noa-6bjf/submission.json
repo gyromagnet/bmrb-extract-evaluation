@@ -1,44 +1,97 @@
 {
-  "status": "not_submitted",
-  "format": "CYANA NOA",
-  "study": "6BJF/30371",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "One shift atom remains unresolved. Check the NOA numbering and producer semantics against the complete refinement archive."
   ],
-  "upload_plan": [
+  "executed_commands": [
     {
-      "path": "inputs/1_cycle7.noa",
-      "selector": "nm-res-noa",
-      "role": "restraints_or_prediction",
-      "git_blob_sha1": "2d54df90a8de429f86f7d4b4f7db8475714e7add",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6bjf-cyana-noa/inputs/1_cycle7.noa",
-      "original_depositor_url": null,
-      "archive_member": null
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/cyana-noa-6bjf/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/cyana-noa-6bjf/inputs/6BJF.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/cyana-noa-6bjf/inputs/bmr30371_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-noa=scientific-review/cases/cyana-noa-6bjf/inputs/1_cycle7.noa"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:21:00.208986+00:00"
     },
     {
-      "path": "inputs/6BJF.cif",
-      "selector": "co-cif",
-      "role": "coordinates",
-      "git_blob_sha1": "8ee4252dd1d7cbf8df0565134e494304f300e3a3",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6bjf-cyana-noa/inputs/6BJF.cif",
-      "original_depositor_url": "https://files.rcsb.org/download/6BJF.cif",
-      "archive_member": null
-    },
-    {
-      "path": "inputs/bmr30371_3.str",
-      "selector": "nm-shi",
-      "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "e6888e225706abc2c8fc78e5dacfd82729f5864d",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6bjf-cyana-noa/inputs/bmr30371_3.str",
-      "original_depositor_url": "https://bmrb.io/rest/bmrb/30371/nmr-star3",
-      "archive_member": null
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/cyana-noa-6bjf/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/cyana-noa-6bjf/inputs/6BJF.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/cyana-noa-6bjf/inputs/bmr30371_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-noa=scientific-review/cases/cyana-noa-6bjf/inputs/1_cycle7.noa"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:27:12.283684+00:00"
     }
   ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "One shift atom remains unresolved. Check the NOA numbering and producer semantics against the complete refinement archive.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6BJF.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "3aa5c0204fb9c6b9e3045fd63714d8984aa393ff94b5e62bff17b0a3db1958a8"
+    },
+    {
+      "path": "inputs/bmr30371_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "0f75b76b95b000f4fb6f6364136d85fcddd6405f1a2e1f4b399c04224e65f012"
+    },
+    {
+      "path": "inputs/1_cycle7.noa",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-noa",
+      "sha256": "ab2504b52f5342f6657d85cb625b0fa7abccb9a77dec908eebd1630a77f8bcab"
+    }
+  ]
 }

@@ -1,5 +1,12 @@
-# Submission record
+# Upload plan
 
-**Not submitted** to either public service. No verified CLI/API endpoint or executable submission command is available in this dossier. The proposed file-to-selector mapping is recorded in submission.json.
+Use this mapping on both sites with the procedure in the [reviewer guide](../../REVIEWER_GUIDE.md#submit-a-ready-case).
 
-When a submission is performed, record the exact command or UI actions, endpoint, date/time, upload hashes, session ID, software version if available, and output retrieval command. Do not treat the upload plan as proof of submission.
+Original wwPDB unified example. Same PDB data identifier replaces the reciprocal cross-reference pattern expected for a BMRB accession.
+
+| File | Code | UI menu label |
+|---|---|---|
+| `inputs/6R28.cif` | `co-cif` | Coordinates (PDBx/mmCIF format) |
+| `inputs/6R28_nmr-data.str` | `nm-uni-str` | NMR unified data (NMR-STAR V3) |
+
+See [service feedback](feedback.md) for the actual test outcome.

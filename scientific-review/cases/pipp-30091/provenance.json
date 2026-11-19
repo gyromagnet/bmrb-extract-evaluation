@@ -1,0 +1,38 @@
+{
+  "case": "pipp-30091",
+  "evidence_class": "native extract",
+  "inputs": [],
+  "references": [
+    {
+      "bytes": 3128264,
+      "sha256": "cebfb1d5afcbf41600367d20ae210de53a373beb2d75b2737810c4e2016c6d29",
+      "source": "source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/5JYT.cif"
+    },
+    {
+      "bytes": 363617,
+      "sha256": "0d2b86521484bd357570569ed6f655fd732ea445ed7e610974f8ed92314f91fa",
+      "source": "source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/5jyt.mr.gz"
+    },
+    {
+      "bytes": 2573,
+      "sha256": "0025fedc573cb95360131250f6e2edc46d6314963e3e5db77c4c6615582617e5",
+      "source": "source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/acquisition-manifest.json"
+    },
+    {
+      "bytes": 478115,
+      "sha256": "3e4a4551b3ef8feebd7c469fb18442d85a7cb71bed5bc31e639373546e73017f",
+      "source": "source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/bmr30091_3.str"
+    },
+    {
+      "bytes": 100041,
+      "sha256": "114549c3e4fa2409b3705b7d3d5a950e451fa2360276ec49ffc539075fee2558",
+      "source": "source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/spectral_peak_list_1--n15noesy_V24.PCK"
+    },
+    {
+      "bytes": 133467,
+      "sha256": "c7be8148cb5a4e43333e676f338c3ca73ea5d376bc1d33221b08c55f906561ae",
+      "source": "source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/spectral_peak_list_2--c13noesy_v25.PCK"
+    }
+  ],
+  "study": "5JYT/30091"
+}

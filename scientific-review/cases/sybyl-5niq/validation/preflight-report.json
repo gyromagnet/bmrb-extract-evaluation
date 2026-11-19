@@ -1,0 +1,85 @@
+{
+  "declared_blockers": [
+    "Only 311 of 455 parent records were selected by literal atom matching. The archived selection lists all 144 omitted lines. Resolve GLU1 prime names and other unmatched source names, two STAR shift atoms and the entity sequence mismatch before a complete upload."
+  ],
+  "disposition": "blocked",
+  "files": [
+    {
+      "checks": [
+        "Gemmi coordinate parse"
+      ],
+      "errors": [],
+      "models": 10,
+      "path": "inputs/5NIQ.cif",
+      "selector": "co-cif"
+    },
+    {
+      "checks": [
+        "STAR lexical structure, loop arity and shift values"
+      ],
+      "errors": [],
+      "loop_rows": {
+        "atom_chem_shift": 252,
+        "chem_comp_atom": 83,
+        "chem_comp_bond": 80,
+        "chem_comp_descriptor": 21,
+        "chem_comp_identifier": 6,
+        "chem_shift_experiment": 4,
+        "chem_shift_ref": 1,
+        "citation_author": 13,
+        "data_set": 1,
+        "datum": 1,
+        "entity_assembly": 2,
+        "entity_common_name": 1,
+        "entity_comp_index": 41,
+        "entity_experimental_src": 1,
+        "entity_natural_src": 1,
+        "entity_poly_seq": 40,
+        "entity_systematic_name": 2,
+        "entry_author": 2,
+        "entry_experimental_methods": 1,
+        "experiment": 4,
+        "nmr_spectrometer_view": 2,
+        "related_entries": 1,
+        "release": 2,
+        "sample_component": 2,
+        "sample_condition_variable": 4,
+        "struct_keywords": 3,
+        "task": 3,
+        "vendor": 3
+      },
+      "path": "inputs/bmr34119_3.str",
+      "repeated_shift_assignment_keys": [],
+      "saveframe_categories": {
+        "NMR_spectrometer": 2,
+        "NMR_spectrometer_list": 1,
+        "assembly": 1,
+        "assigned_chemical_shifts": 1,
+        "chem_comp": 3,
+        "chem_shift_reference": 1,
+        "citations": 1,
+        "entity": 2,
+        "entry_information": 1,
+        "experiment_list": 1,
+        "experimental_source": 1,
+        "natural_source": 1,
+        "sample": 1,
+        "sample_conditions": 1,
+        "software": 3
+      },
+      "selector": "nm-shi"
+    },
+    {
+      "checks": [],
+      "coverage": "no automated record parser for this dialect",
+      "errors": [],
+      "noncomment_lines": 312,
+      "path": "inputs/Peptide14_exact_atoms_subset.txt",
+      "repeated_identical_lines": 0,
+      "selector": "nm-res-syb"
+    }
+  ],
+  "manifest_and_syntax_errors": [],
+  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
+  "scope_note": "Only 311 of 455 parent records were selected by literal atom matching. The archived selection lists all 144 omitted lines. Resolve GLU1 prime names and other unmatched source names, two STAR shift atoms and the entity sequence mismatch before a complete upload."
+}

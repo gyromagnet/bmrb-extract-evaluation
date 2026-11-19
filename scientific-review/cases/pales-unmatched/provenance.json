@@ -1,0 +1,28 @@
+{
+  "case": "pales-unmatched",
+  "evidence_class": "unmatched diagnostic",
+  "inputs": [],
+  "references": [
+    {
+      "bytes": 8837,
+      "sha256": "12a0f75a956f8d6fce1989f7853c6852d890d3889a996295b205a88d3846bc11",
+      "source": "source-packets/2026-11-19/pales-unmatched/diagnostics/asyn_PALES.in"
+    },
+    {
+      "bytes": 3318,
+      "sha256": "c6f2c342a574785e98b508645396978993ec93b8d3459a31db838526bc0dfc90",
+      "source": "source-packets/2026-11-19/pales-unmatched/diagnostics/ubiquitin_rdc.tbl"
+    },
+    {
+      "bytes": 17962,
+      "sha256": "ab1d05a94faa9f95aee63e40bb79a12d0ce019a05bffb8bfc8153144f44d4602",
+      "source": "source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/1p7f.mr.gz"
+    },
+    {
+      "bytes": 431,
+      "sha256": "0c7810e957709a7f5708a6456c0a575024cd44d02a84e3305ef3201d1c930836",
+      "source": "source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/acquisition.json"
+    }
+  ],
+  "study": "unmatched"
+}

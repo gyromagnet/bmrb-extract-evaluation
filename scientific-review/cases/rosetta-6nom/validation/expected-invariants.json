@@ -1,0 +1,17 @@
+{
+  "expert_question": "Trace each generated pair and function to the XPLOR source and distinguish a parameterization choice from a source experimental fact.",
+  "invariants": [
+    "Resolve all generated file references against the same construct. Account for additions, omissions, duplicates and numerical changes at source-record level.",
+    "Preserve entity, chain, component, atom and isotope identities, assigned shifts in ppm, uncertainty, ambiguity and null values.",
+    "Preserve logical constraint membership and averaging, atom selections, numerical values, units, bounds, weights and uncertainties."
+  ],
+  "scientific_focus": "ROSETTA atom-pair function and distance-bound representation",
+  "transformation_classifications": [
+    "exact preservation",
+    "scientifically equivalent representation",
+    "expected documented transformation",
+    "information loss",
+    "scientific inconsistency",
+    "unresolved"
+  ]
+}

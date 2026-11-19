@@ -1,0 +1,29 @@
+{
+  "second_archived_aria_spectrum": {
+    "available_bytes": 2755777,
+    "parse_error": "no element found: line 72662, column 0"
+  },
+  "shift_coordinate": {
+    "accession_links": {
+      "coordinate_entry_id": "5LG9",
+      "errors": [],
+      "pass": true,
+      "source_entry_id": "34022"
+    },
+    "archive_naming_map": null,
+    "errors": [],
+    "exact_atom_names_found": 1925,
+    "mapped_atom_names_found": 0,
+    "qualified": false,
+    "resolved_aliases": [],
+    "sequence_components": 156,
+    "shift_observations": 1925,
+    "unchecked": [
+      "author numbering and naming maps",
+      "ambiguity and isotope semantics",
+      "restraint correspondence and geometry",
+      "full dictionary relationships"
+    ],
+    "unresolved_atom_names": []
+  }
+}

@@ -1,5 +1,12 @@
-# Submission record
+# Upload plan
 
-**Not submitted** to either public service. No verified CLI/API endpoint or executable submission command is available in this dossier. The proposed file-to-selector mapping is recorded in submission.json.
+Use this mapping on both sites with the procedure in the [reviewer guide](../../REVIEWER_GUIDE.md#submit-a-ready-case).
 
-When a submission is performed, record the exact command or UI actions, endpoint, date/time, upload hashes, session ID, software version if available, and output retrieval command. Do not treat the upload plan as proof of submission.
+Ready to reproduce the negative regression with the pinned source fixture. PDBStat NEF is a derivative exchange fixture. Review any ambiguous names against the NEF specification.
+
+| File | Code | UI menu label |
+|---|---|---|
+| `inputs/1pqx.pdb` | `co-pdb` | Coordinates (PDB format) |
+| `inputs/1pqx.nef` | `nm-uni-nef` | NMR unified data (NEF) |
+
+See [service feedback](feedback.md) for the actual test outcome.

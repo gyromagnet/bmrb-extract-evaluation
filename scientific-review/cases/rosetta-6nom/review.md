@@ -1,18 +1,10 @@
-# Scientific review: rosetta-6nom
+# Scientific review
 
-- Study: 6NOM/30561
-- Format: ROSETTA
-- Input files staged: 3
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Trace each generated pair and function to the XPLOR source and distinguish a parameterization choice from a source experimental fact.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Original ROSETTA constraint file and producer provenance
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

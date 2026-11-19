@@ -1,0 +1,116 @@
+{
+  "case": "aria-peaks-5lg9",
+  "operational_comparison": "different_terminal_status",
+  "paired_identical_inputs": true,
+  "paired_nmr_representations": [],
+  "scientific_parity": "not_comparable",
+  "service_outcomes": {
+    "bmrb": {
+      "conversion_id": "8900034",
+      "execution": "failed",
+      "manifest": "outputs/bmrb/C_8900034/manifest.json",
+      "other_attempts": [],
+      "retrieval": "unavailable",
+      "scientific_artifacts": {},
+      "submitted_bundle": {
+        "files": [
+          {
+            "file_type": "co-cif",
+            "name": "5LG9.cif",
+            "purpose": "coordinates",
+            "role": "coordinates",
+            "sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487",
+            "size": 3413573
+          },
+          {
+            "file_type": "nm-shi",
+            "name": "bmr34022_3.str",
+            "purpose": "chemical_shifts",
+            "role": "chemical_shifts",
+            "sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360",
+            "size": 315996
+          },
+          {
+            "file_type": "nm-pea-ari",
+            "name": "1_nnoesy_xpk.xml",
+            "purpose": "peaks",
+            "role": "peaks",
+            "sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+            "size": 729014
+          }
+        ],
+        "target_depsys": "onedep"
+      },
+      "tasks": [
+        {
+          "report_status": null,
+          "status": "failed",
+          "task": "convert_model"
+        },
+        {
+          "report_status": null,
+          "status": "aborted",
+          "task": "convert_nmr_data"
+        }
+      ],
+      "validation": "unknown"
+    },
+    "pdbj": {
+      "conversion_id": "8000337",
+      "execution": "completed",
+      "manifest": "outputs/pdbj/C_8000337/manifest.json",
+      "other_attempts": [],
+      "retrieval": "partially_downloaded",
+      "scientific_artifacts": {
+        ".cif": {
+          "observations": null,
+          "path": "outputs/pdbj/C_8000337/diagnostics/C_8000337_model.cif"
+        }
+      },
+      "submitted_bundle": {
+        "files": [
+          {
+            "file_type": "co-cif",
+            "name": "5LG9.cif",
+            "purpose": "coordinates",
+            "role": "coordinates",
+            "sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487",
+            "size": 3413573
+          },
+          {
+            "file_type": "nm-shi",
+            "name": "bmr34022_3.str",
+            "purpose": "chemical_shifts",
+            "role": "chemical_shifts",
+            "sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360",
+            "size": 315996
+          },
+          {
+            "file_type": "nm-pea-ari",
+            "name": "1_nnoesy_xpk.xml",
+            "purpose": "peaks",
+            "role": "peaks",
+            "sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+            "size": 729014
+          }
+        ],
+        "target_depsys": "onedep"
+      },
+      "tasks": [
+        {
+          "report_status": null,
+          "status": "completed",
+          "task": "convert_model"
+        },
+        {
+          "report_status": "Error",
+          "status": "completed",
+          "task": "convert_nmr_data"
+        }
+      ],
+      "validation": "error"
+    }
+  },
+  "source_to_bmrb": {},
+  "source_to_pdbj": {}
+}

@@ -1,13 +1,14 @@
-# Provenance: pales-unmatched
+# Provenance
 
-Study: unmatched. Format: PALES diagnostic. Historical case: none.
+Unmatched diagnostic from unmatched. See the [source case](../../../source-packets/2026-11-19/pales-unmatched/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. Retrieved 1P7F corrects the experimental lead to GB3 in five media, but its archive is not native PALES and lacks a verified same-study shift/PALES bundle.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| None acquired | — | — | — |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: diagnostics/ubiquitin_rdc.tbl, diagnostics/asyn_PALES.in.
+## Reference files
 
-**Scientific caveats:** Original measured RDCs linked to 1P7F/1IGD, shifts and model for SAME construct. Files may be derivatives or incomplete rather than original native producer outputs.
+- [asyn_PALES.in](../../../source-packets/2026-11-19/pales-unmatched/diagnostics/asyn_PALES.in)
+- [ubiquitin_rdc.tbl](../../../source-packets/2026-11-19/pales-unmatched/diagnostics/ubiquitin_rdc.tbl)
+- [1p7f.mr.gz](../../../source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/1p7f.mr.gz)
+- [acquisition.json](../../../source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/acquisition.json)

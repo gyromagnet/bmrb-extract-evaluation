@@ -1,0 +1,5461 @@
+{
+  "artifacts": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "collection_status": "observed",
+  "conversion_id": 8000337,
+  "conversion_status": "completed",
+  "diagnostics": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Error",
+      "report_summary": "Found total 1 errors in NMR data<br /><ul><li>Missing mandatory content: Deposition of restraints used for the structure determination is mandatory. Please verify uploaded restraint file, &#x27;3_1_nnoesy_xpk.xml&#x27;, is consistent with the coordinates and re-upload valid restraint file(s).</li></ul>Found total 271 warnings in NMR data<br /><ul><li>Total of 270 Anomalous chemical shift found.</li><li>Total of 1 Conflicted data found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-11-14",
+        "ccd_nmr": "2026-11-14",
+        "cs_stat": "2026-11-18",
+        "pdbx_dict": "5.419"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.7"
+      }
+    },
+    "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+    "observed_at": "2026-11-19T17:31:00.681271+00:00",
+    "status": "reported"
+  },
+  "execution_status": "completed",
+  "failed_stage": "validation",
+  "input_bundle": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "5LG9.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487",
+        "size": 3413573
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr34022_3.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360",
+        "size": 315996
+      },
+      {
+        "file_type": "nm-pea-ari",
+        "name": "1_nnoesy_xpk.xml",
+        "purpose": "peaks",
+        "role": "peaks",
+        "sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+        "size": 729014
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "output_files": {
+    "files": [
+      {
+        "file_size": 3413893,
+        "file_type": "pdbx",
+        "name": "C_8000337_model.cif"
+      },
+      {
+        "file_size": 918349,
+        "file_type": "nmr-star",
+        "name": "C_8000337_nmr-data.str"
+      },
+      {
+        "file_size": 556592,
+        "file_type": "json_report",
+        "name": "C_8000337_report.json"
+      }
+    ],
+    "nef_generating": false,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": true,
+    "ensemble_composition": {
+      "cluster_analysis": [
+        {
+          "centroid_model_id": 2,
+          "cluster_id": 1,
+          "mean_rmsd": 0.431,
+          "model_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "principal_components": [
+            {
+              "model_id": 1,
+              "pc1": 0.1083,
+              "pc2": 0.0449
+            },
+            {
+              "model_id": 2,
+              "pc1": 0.2793,
+              "pc2": 0.2082
+            },
+            {
+              "model_id": 3,
+              "pc1": 0.0768,
+              "pc2": 0.2629
+            },
+            {
+              "model_id": 4,
+              "pc1": 0.2025,
+              "pc2": 0.2095
+            },
+            {
+              "model_id": 5,
+              "pc1": 0.3766,
+              "pc2": 0.1553
+            },
+            {
+              "model_id": 6,
+              "pc1": 0.1509,
+              "pc2": 0.0767
+            },
+            {
+              "model_id": 7,
+              "pc1": 0.2388,
+              "pc2": 0.2401
+            },
+            {
+              "model_id": 8,
+              "pc1": 0.2226,
+              "pc2": 0.4251
+            },
+            {
+              "model_id": 9,
+              "pc1": 0.1269,
+              "pc2": 0.019
+            },
+            {
+              "model_id": 10,
+              "pc1": 0.309,
+              "pc2": 0.2475
+            },
+            {
+              "model_id": 11,
+              "pc1": 0.2537,
+              "pc2": 0.2733
+            },
+            {
+              "model_id": 12,
+              "pc1": 0.5138,
+              "pc2": 0.1788
+            },
+            {
+              "model_id": 13,
+              "pc1": 0.0659,
+              "pc2": 0.2216
+            },
+            {
+              "model_id": 14,
+              "pc1": 0.3689,
+              "pc2": 0.1113
+            },
+            {
+              "model_id": 15,
+              "pc1": 0.2482,
+              "pc2": 0.2427
+            }
+          ]
+        }
+      ],
+      "representative_model_id": 1,
+      "selection_criteria": "lowest energy",
+      "total_models": 15,
+      "well_defined_region": [
+        {
+          "domain_id": 1,
+          "medoid_model_id": 2,
+          "medoid_rmsd": 0.3735,
+          "number_of_monomers": 135,
+          "percent_of_core": 86.5,
+          "range_of_seq_id": "A:5-A:38,A:51-A:88,A:96-A:158"
+        }
+      ]
+    },
+    "report_timestamp": "2026-11-19 17:31:57",
+    "restraint_bookkeeping": {
+      "dihed_restraint": [],
+      "dist_restraint": [],
+      "rdc_restraint": [],
+      "spectral_peak": [
+        {
+          "list_id": 1,
+          "number_of_mapped_to_model": 0,
+          "number_of_parsed": 1787,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 1787,
+          "number_of_unparsed_with_error": 0,
+          "original_file_name": "3_1_nnoesy_xpk.xml",
+          "sf_framecode": "ARIA_3D_spectral_peak_list_1"
+        }
+      ]
+    },
+    "statistics": {
+      "assembly": {
+        "entity_assembly": [
+          {
+            "auth_chain_id": "A",
+            "chain_id": "A",
+            "entity_assembly_id": 1,
+            "entity_assembly_name": "entity_1",
+            "entity_id": 1,
+            "entity_label": "entity_1",
+            "experimental_data_reported": true
+          }
+        ],
+        "molecular_mass": 17607.484,
+        "name": "Uncharacterized protein",
+        "non_standard_bonds": false,
+        "number_of_components": 1,
+        "paramagnetic": false,
+        "thiol_state": "all free"
+      },
+      "chem_shift": [
+        {
+          "chemical_shift_outlier": [
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 3,
+              "comp_id": "GLU",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.52,
+                "min_value": 47.06
+              },
+              "ins_code": null,
+              "value": 26.0763,
+              "z_score": -15.26
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 5,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.7077,
+              "z_score": 29.78
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 7,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 2.57,
+                "min_value": 0.14
+              },
+              "ins_code": null,
+              "value": -0.361,
+              "z_score": -7.07
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 7,
+              "comp_id": "ALA",
+              "details": "The nearest aromatic ring (A:23:TRP:['CZ3', 'CE3', 'CD2', 'CE2', 'CZ2', 'CH2']) is located at a distance of 2.6\u00c5, and has an elevation angle of 27.3\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 2.57,
+                "min_value": 0.14
+              },
+              "ins_code": null,
+              "value": -0.361,
+              "z_score": -7.07
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "HB3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 7,
+              "comp_id": "ALA",
+              "details": "The nearest aromatic ring (A:23:TRP:['CD2', 'CE2', 'CZ2', 'CH2', 'CZ3', 'CE3']) is located at a distance of 3.7\u00c5, and has an elevation angle of 4.1\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 2.57,
+                "min_value": 0.14
+              },
+              "ins_code": null,
+              "value": -0.361,
+              "z_score": -7.07
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 7,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 51.5117,
+              "z_score": 18.71
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 8,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 139.67,
+                "min_value": 125.76
+              },
+              "ins_code": null,
+              "value": 35.4699,
+              "z_score": -69.91
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 8,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 124.54,
+                "min_value": 111.35
+              },
+              "ins_code": null,
+              "value": 54.6666,
+              "z_score": -47.97
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 9,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 55.3467,
+              "z_score": 19.39
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 9,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 55.3807,
+              "z_score": 18.78
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 10,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 29.0593,
+              "z_score": -11.91
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 10,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.3277,
+              "z_score": 23.4
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 10,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 53.9507,
+              "z_score": 21.54
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 11,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.7299,
+              "z_score": -76.43
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 11,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 33.4499,
+              "z_score": -73.19
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 14,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 51.4877,
+              "z_score": 18.69
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 15,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 29.2013,
+              "z_score": -23.07
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 18,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 74.87,
+                "min_value": 49.53
+              },
+              "ins_code": null,
+              "value": 29.5903,
+              "z_score": -12.87
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 18,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 78.04,
+                "min_value": 61.37
+              },
+              "ins_code": null,
+              "value": 41.1053,
+              "z_score": -17.15
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 18,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.03,
+                "min_value": 16.06
+              },
+              "ins_code": null,
+              "value": 53.3227,
+              "z_score": 28.97
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 19,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 57.4867,
+              "z_score": 20.74
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 19,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 54.7887,
+              "z_score": 18.42
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 20,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.7299,
+              "z_score": -76.43
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 20,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 32.4799,
+              "z_score": -73.92
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 21,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 28.6273,
+              "z_score": -12.37
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 21,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 46.0127,
+              "z_score": 19.91
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 21,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 49.0067,
+              "z_score": 24.11
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 22,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 28.2923,
+              "z_score": -12.18
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 22,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.9447,
+              "z_score": 23.85
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 22,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 54.0627,
+              "z_score": 21.61
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 23,
+              "comp_id": "TRP",
+              "details": null,
+              "expected_range": {
+                "max_value": 136.06,
+                "min_value": 117.03
+              },
+              "ins_code": null,
+              "value": 30.4199,
+              "z_score": -50.51
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 23,
+              "comp_id": "TRP",
+              "details": null,
+              "expected_range": {
+                "max_value": 171.14,
+                "min_value": 103.94
+              },
+              "ins_code": null,
+              "value": 56.4176,
+              "z_score": -12.07
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 23,
+              "comp_id": "TRP",
+              "details": null,
+              "expected_range": {
+                "max_value": 129.78,
+                "min_value": 111.18
+              },
+              "ins_code": null,
+              "value": 56.4666,
+              "z_score": -34.4
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CH2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 23,
+              "comp_id": "TRP",
+              "details": null,
+              "expected_range": {
+                "max_value": 131.74,
+                "min_value": 115.82
+              },
+              "ins_code": null,
+              "value": 26.6529,
+              "z_score": -61.01
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 23,
+              "comp_id": "TRP",
+              "details": null,
+              "expected_range": {
+                "max_value": 121.46,
+                "min_value": 107.09
+              },
+              "ins_code": null,
+              "value": 50.2406,
+              "z_score": -44.56
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 23,
+              "comp_id": "TRP",
+              "details": null,
+              "expected_range": {
+                "max_value": 129.41,
+                "min_value": 113.33
+              },
+              "ins_code": null,
+              "value": 56.3396,
+              "z_score": -40.44
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 28,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 28.8873,
+              "z_score": -11.97
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 28,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.3887,
+              "z_score": 23.44
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 28,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 54.0177,
+              "z_score": 21.58
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 29,
+              "comp_id": "GLU",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.52,
+                "min_value": 47.06
+              },
+              "ins_code": null,
+              "value": 25.9883,
+              "z_score": -15.31
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 31,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 53.4577,
+              "z_score": 19.83
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 32,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 53.7927,
+              "z_score": 18.41
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 32,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 55.7867,
+              "z_score": 19.02
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE",
+              "auth_chain_id": "A",
+              "auth_seq_id": 33,
+              "comp_id": "MET",
+              "details": null,
+              "expected_range": {
+                "max_value": 25.57,
+                "min_value": 8.66
+              },
+              "ins_code": null,
+              "value": 50.4767,
+              "z_score": 19.73
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 34,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.8499,
+              "z_score": -76.34
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 34,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 35.8499,
+              "z_score": -71.38
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ",
+              "auth_chain_id": "A",
+              "auth_seq_id": 34,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 136.87,
+                "min_value": 121.61
+              },
+              "ins_code": null,
+              "value": 35.7499,
+              "z_score": -61.27
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 35,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 27.3183,
+              "z_score": -12.86
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 35,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 44.6327,
+              "z_score": 19.06
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 35,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 50.2277,
+              "z_score": 25.05
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 36,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.6977,
+              "z_score": 29.77
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 37,
+              "comp_id": "PRO",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.72,
+                "min_value": 55.94
+              },
+              "ins_code": null,
+              "value": 31.0843,
+              "z_score": -21.82
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 38,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 74.87,
+                "min_value": 49.53
+              },
+              "ins_code": null,
+              "value": 30.6453,
+              "z_score": -12.45
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 38,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 78.04,
+                "min_value": 61.37
+              },
+              "ins_code": null,
+              "value": 37.5873,
+              "z_score": -19.26
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 38,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.03,
+                "min_value": 16.06
+              },
+              "ins_code": null,
+              "value": 53.5557,
+              "z_score": 29.18
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 39,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 56.5427,
+              "z_score": 28.72
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 41,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 26.8523,
+              "z_score": -12.7
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 41,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.2257,
+              "z_score": 23.32
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 41,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 53.2257,
+              "z_score": 21.06
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 42,
+              "comp_id": "PRO",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.72,
+                "min_value": 55.94
+              },
+              "ins_code": null,
+              "value": 30.9663,
+              "z_score": -21.9
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 43,
+              "comp_id": "GLU",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.52,
+                "min_value": 47.06
+              },
+              "ins_code": null,
+              "value": 26.7823,
+              "z_score": -14.92
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 44,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 28.2563,
+              "z_score": -11.79
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 44,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.9499,
+              "z_score": -76.26
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 44,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 35.6499,
+              "z_score": -71.53
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "HB3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 45,
+              "comp_id": "LYS",
+              "details": "The nearest aromatic ring (A:23:TRP:['CD1', 'CG', 'CD2', 'CE2', 'NE1']) is located at a distance of 3.4\u00c5, and has an elevation angle of 29.4\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 3.04,
+                "min_value": 0.47
+              },
+              "ins_code": null,
+              "value": 0.027,
+              "z_score": -6.72
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "HD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 45,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 2.64,
+                "min_value": 0.58
+              },
+              "ins_code": null,
+              "value": 0.48,
+              "z_score": -5.47
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "HD3",
+              "auth_chain_id": "A",
+              "auth_seq_id": 45,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 2.65,
+                "min_value": 0.56
+              },
+              "ins_code": null,
+              "value": 0.212,
+              "z_score": -6.64
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "A",
+              "auth_seq_id": 45,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 34.42,
+                "min_value": 23.52
+              },
+              "ins_code": null,
+              "value": 56.5817,
+              "z_score": 25.33
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 46,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 27.2083,
+              "z_score": -12.21
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 46,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 36.3499,
+              "z_score": -75.94
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 46,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 35.9799,
+              "z_score": -71.29
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CZ",
+              "auth_chain_id": "A",
+              "auth_seq_id": 46,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 136.87,
+                "min_value": 121.61
+              },
+              "ins_code": null,
+              "value": 33.2299,
+              "z_score": -62.92
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 47,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 31.9383,
+              "z_score": -10.89
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 47,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.2887,
+              "z_score": 23.37
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 47,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 53.2887,
+              "z_score": 21.1
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 49,
+              "comp_id": "ARG",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.01,
+                "min_value": 45.5
+              },
+              "ins_code": null,
+              "value": 25.7243,
+              "z_score": -13.79
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "A",
+              "auth_seq_id": 51,
+              "comp_id": "GLY",
+              "details": null,
+              "expected_range": {
+                "max_value": 127.06,
+                "min_value": 92.05
+              },
+              "ins_code": null,
+              "value": 130.248,
+              "z_score": 5.91
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 52,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.7097,
+              "z_score": 29.78
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 54,
+              "comp_id": "GLU",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.52,
+                "min_value": 47.06
+              },
+              "ins_code": null,
+              "value": 26.3393,
+              "z_score": -15.13
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 55,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 55.7967,
+              "z_score": 19.67
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 55,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 55.7037,
+              "z_score": 18.97
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 56,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 27.9213,
+              "z_score": -12.64
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 56,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 46.9057,
+              "z_score": 20.45
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 56,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 49.4507,
+              "z_score": 24.45
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 57,
+              "comp_id": "ARG",
+              "details": null,
+              "expected_range": {
+                "max_value": 33.18,
+                "min_value": 21.25
+              },
+              "ins_code": null,
+              "value": 56.4957,
+              "z_score": 24.54
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 59,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 66.11,
+                "min_value": 45.23
+              },
+              "ins_code": null,
+              "value": 26.0763,
+              "z_score": -14.17
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 59,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 57.6977,
+              "z_score": 20.17
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 59,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.15,
+                "min_value": 21.42
+              },
+              "ins_code": null,
+              "value": 57.7287,
+              "z_score": 28.84
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 60,
+              "comp_id": "GLN",
+              "details": null,
+              "expected_range": {
+                "max_value": 66.81,
+                "min_value": 46.21
+              },
+              "ins_code": null,
+              "value": 25.7463,
+              "z_score": -14.94
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 61,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 27.7453,
+              "z_score": -15.35
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 61,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 31.9883,
+              "z_score": -21.21
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 63,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.65,
+                "min_value": 46.23
+              },
+              "ins_code": null,
+              "value": 27.6573,
+              "z_score": -13.67
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 63,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.4407,
+              "z_score": 29.53
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 64,
+              "comp_id": "LYS",
+              "details": "The nearest aromatic ring (A:67:TYR:['CD1', 'CG', 'CD2', 'CE2', 'CZ', 'CE1']) is located at a distance of 3.6\u00c5, and has an elevation angle of 35.6\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 67.65,
+                "min_value": 46.23
+              },
+              "ins_code": null,
+              "value": 27.4603,
+              "z_score": -13.76
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 64,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.6927,
+              "z_score": 29.76
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 65,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 57.5997,
+              "z_score": 20.81
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 65,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 54.6087,
+              "z_score": 18.31
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 66,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 30.1533,
+              "z_score": -11.04
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 66,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 36.0499,
+              "z_score": -76.18
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 66,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 36.1499,
+              "z_score": -71.16
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 67,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.47,
+                "min_value": 45.83
+              },
+              "ins_code": null,
+              "value": 27.3333,
+              "z_score": -12.51
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 67,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 139.67,
+                "min_value": 125.76
+              },
+              "ins_code": null,
+              "value": 36.4799,
+              "z_score": -69.19
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 67,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 124.54,
+                "min_value": 111.35
+              },
+              "ins_code": null,
+              "value": 53.8366,
+              "z_score": -48.6
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 68,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 30.4683,
+              "z_score": -14.0
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 68,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 30.4683,
+              "z_score": -22.23
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 70,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 32.8733,
+              "z_score": -10.78
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 70,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 45.2557,
+              "z_score": 19.44
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 70,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 50.5297,
+              "z_score": 25.28
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 71,
+              "comp_id": "CYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.25,
+                "min_value": 40.76
+              },
+              "ins_code": null,
+              "value": 32.3143,
+              "z_score": -7.45
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 72,
+              "comp_id": "GLN",
+              "details": null,
+              "expected_range": {
+                "max_value": 66.81,
+                "min_value": 46.21
+              },
+              "ins_code": null,
+              "value": 26.9543,
+              "z_score": -14.35
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 73,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 30.4253,
+              "z_score": -10.94
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 73,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.7299,
+              "z_score": -76.43
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 74,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 35.1263,
+              "z_score": -9.75
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 74,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 55.9507,
+              "z_score": 25.32
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 74,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 54.5797,
+              "z_score": 21.95
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 75,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.65,
+                "min_value": 46.23
+              },
+              "ins_code": null,
+              "value": 28.6243,
+              "z_score": -13.22
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 75,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.3817,
+              "z_score": 29.48
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 76,
+              "comp_id": "GLU",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.52,
+                "min_value": 47.06
+              },
+              "ins_code": null,
+              "value": 27.4343,
+              "z_score": -14.6
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 77,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 50.1677,
+              "z_score": 17.94
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 78,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.65,
+                "min_value": 46.23
+              },
+              "ins_code": null,
+              "value": 27.4813,
+              "z_score": -13.75
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 78,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.2767,
+              "z_score": 29.39
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 80,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 28.6013,
+              "z_score": -12.38
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 80,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 46.3587,
+              "z_score": 20.12
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 80,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 49.4407,
+              "z_score": 24.45
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD",
+              "auth_chain_id": "A",
+              "auth_seq_id": 81,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 34.42,
+                "min_value": 23.52
+              },
+              "ins_code": null,
+              "value": 57.5667,
+              "z_score": 26.24
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 81,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.4697,
+              "z_score": 29.56
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "A",
+              "auth_seq_id": 82,
+              "comp_id": "GLY",
+              "details": null,
+              "expected_range": {
+                "max_value": 127.06,
+                "min_value": 92.05
+              },
+              "ins_code": null,
+              "value": 131.04,
+              "z_score": 6.14
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 84,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 56.6717,
+              "z_score": 19.55
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 85,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 74.87,
+                "min_value": 49.53
+              },
+              "ins_code": null,
+              "value": 29.8543,
+              "z_score": -12.76
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 85,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 78.04,
+                "min_value": 61.37
+              },
+              "ins_code": null,
+              "value": 39.6083,
+              "z_score": -18.05
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 85,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.03,
+                "min_value": 16.06
+              },
+              "ins_code": null,
+              "value": 54.1937,
+              "z_score": 29.76
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 87,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 54.3277,
+              "z_score": 18.15
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 89,
+              "comp_id": "HIS",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.86,
+                "min_value": 45.05
+              },
+              "ins_code": null,
+              "value": 27.8213,
+              "z_score": -12.55
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 89,
+              "comp_id": "HIS",
+              "details": null,
+              "expected_range": {
+                "max_value": 149.1,
+                "min_value": 126.06
+              },
+              "ins_code": null,
+              "value": 42.98,
+              "z_score": -41.06
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 90,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 25.8433,
+              "z_score": -12.75
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 90,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.1949,
+              "z_score": -76.86
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 90,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 35.2299,
+              "z_score": -71.85
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 92,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 28.8873,
+              "z_score": -14.79
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 92,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 32.4023,
+              "z_score": -20.94
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 93,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 27.3943,
+              "z_score": -15.53
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 93,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 33.1933,
+              "z_score": -20.41
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 94,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 36.2299,
+              "z_score": -76.03
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "HD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 95,
+              "comp_id": "PRO",
+              "details": "The nearest aromatic ring (A:94:PHE:['CD2', 'CG', 'CD1', 'CE1', 'CZ', 'CE2']) is located at a distance of 2.7\u00c5, and has an elevation angle of 36.6\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 5.37,
+                "min_value": 1.93
+              },
+              "ins_code": null,
+              "value": 1.446,
+              "z_score": -6.41
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 95,
+              "comp_id": "PRO",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.72,
+                "min_value": 55.94
+              },
+              "ins_code": null,
+              "value": 33.2913,
+              "z_score": -20.32
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 96,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 28.3403,
+              "z_score": -12.48
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 96,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 44.5757,
+              "z_score": 19.03
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 96,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 50.4997,
+              "z_score": 25.26
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 97,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 56.7957,
+              "z_score": 28.95
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 98,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 26.9543,
+              "z_score": -12.66
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 98,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 54.8167,
+              "z_score": 24.49
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 98,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 50.7097,
+              "z_score": 19.4
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 100,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 57.5347,
+              "z_score": 20.77
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 101,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 139.67,
+                "min_value": 125.76
+              },
+              "ins_code": null,
+              "value": 35.9499,
+              "z_score": -69.57
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 101,
+              "comp_id": "TYR",
+              "details": null,
+              "expected_range": {
+                "max_value": 124.54,
+                "min_value": 111.35
+              },
+              "ins_code": null,
+              "value": 54.6666,
+              "z_score": -47.97
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 102,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 36.1499,
+              "z_score": -76.1
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 102,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 36.1499,
+              "z_score": -71.16
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 103,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 55.2107,
+              "z_score": 19.3
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 103,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 55.2427,
+              "z_score": 18.7
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 104,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.4007,
+              "z_score": 29.5
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 106,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 25.7983,
+              "z_score": -16.32
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 106,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 32.5873,
+              "z_score": -20.82
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 107,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.1797,
+              "z_score": 29.3
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 108,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 30.6363,
+              "z_score": -11.35
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 108,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 54.5207,
+              "z_score": 24.27
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 108,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 54.4987,
+              "z_score": 21.9
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 110,
+              "comp_id": "PRO",
+              "details": "The nearest aromatic ring (A:101:TYR:['CG', 'CD1', 'CE1', 'CZ', 'CE2', 'CD2']) is located at a distance of 3.8\u00c5, and has an elevation angle of 15.3\u00b0 with the ring plane. It may explain a primary factor behind the outlier.",
+              "expected_range": {
+                "max_value": 70.72,
+                "min_value": 55.94
+              },
+              "ins_code": null,
+              "value": 30.0513,
+              "z_score": -22.52
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 111,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 56.3497,
+              "z_score": 20.02
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 113,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 74.87,
+                "min_value": 49.53
+              },
+              "ins_code": null,
+              "value": 33.0033,
+              "z_score": -11.52
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 113,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 78.04,
+                "min_value": 61.37
+              },
+              "ins_code": null,
+              "value": 36.7373,
+              "z_score": -19.77
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 113,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.03,
+                "min_value": 16.06
+              },
+              "ins_code": null,
+              "value": 53.5257,
+              "z_score": 29.15
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 116,
+              "comp_id": "PRO",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.72,
+                "min_value": 55.94
+              },
+              "ins_code": null,
+              "value": 31.2603,
+              "z_score": -21.7
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 117,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.9499,
+              "z_score": -76.26
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 117,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 35.7299,
+              "z_score": -71.47
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 118,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 31.6113,
+              "z_score": -11.0
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 118,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.3147,
+              "z_score": 23.39
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 118,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 53.3417,
+              "z_score": 21.14
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 119,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 29.7663,
+              "z_score": -11.66
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 119,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 53.6607,
+              "z_score": 23.64
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 119,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 54.6787,
+              "z_score": 22.02
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 122,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 28.3223,
+              "z_score": -12.49
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 122,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 46.6027,
+              "z_score": 20.27
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 122,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 36.26,
+                "min_value": 19.25
+              },
+              "ins_code": null,
+              "value": 57.5787,
+              "z_score": 17.53
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 122,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 51.6477,
+              "z_score": 26.14
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 124,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 54.2427,
+              "z_score": 20.28
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 126,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 26.4843,
+              "z_score": -15.98
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 126,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 35.7473,
+              "z_score": -18.71
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 127,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 28.1933,
+              "z_score": -12.22
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 127,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 54.0877,
+              "z_score": 23.96
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 127,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 54.0647,
+              "z_score": 21.61
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 128,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.54,
+                "min_value": 16.69
+              },
+              "ins_code": null,
+              "value": 55.7087,
+              "z_score": 19.62
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 129,
+              "comp_id": "PRO",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.72,
+                "min_value": 55.94
+              },
+              "ins_code": null,
+              "value": 31.0843,
+              "z_score": -21.82
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 130,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 55.5467,
+              "z_score": 27.82
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 132,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 27.3683,
+              "z_score": -15.54
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 132,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 31.1513,
+              "z_score": -21.77
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 133,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 26.9893,
+              "z_score": -15.73
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 133,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 31.9403,
+              "z_score": -21.25
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 134,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 29.5513,
+              "z_score": -14.46
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 134,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 30.9383,
+              "z_score": -21.92
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 135,
+              "comp_id": "LEU",
+              "details": null,
+              "expected_range": {
+                "max_value": 32.43,
+                "min_value": 15.77
+              },
+              "ins_code": null,
+              "value": 56.6127,
+              "z_score": 19.52
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 136,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.2457,
+              "z_score": 29.36
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 137,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 27.3063,
+              "z_score": -12.54
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 137,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 51.4137,
+              "z_score": 21.99
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 137,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 53.7727,
+              "z_score": 21.42
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 138,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.65,
+                "min_value": 46.23
+              },
+              "ins_code": null,
+              "value": 26.6813,
+              "z_score": -14.13
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 138,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.2727,
+              "z_score": 29.38
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 139,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 74.87,
+                "min_value": 49.53
+              },
+              "ins_code": null,
+              "value": 26.8523,
+              "z_score": -13.95
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 139,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 78.04,
+                "min_value": 61.37
+              },
+              "ins_code": null,
+              "value": 40.3903,
+              "z_score": -17.58
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 139,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.03,
+                "min_value": 16.06
+              },
+              "ins_code": null,
+              "value": 53.4807,
+              "z_score": 29.11
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE",
+              "auth_chain_id": "A",
+              "auth_seq_id": 140,
+              "comp_id": "MET",
+              "details": null,
+              "expected_range": {
+                "max_value": 25.57,
+                "min_value": 8.66
+              },
+              "ins_code": null,
+              "value": 32.5,
+              "z_score": 9.1
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 141,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 51.8777,
+              "z_score": 18.92
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 142,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.65,
+                "min_value": 46.23
+              },
+              "ins_code": null,
+              "value": 28.4323,
+              "z_score": -13.31
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG",
+              "auth_chain_id": "A",
+              "auth_seq_id": 142,
+              "comp_id": "LYS",
+              "details": null,
+              "expected_range": {
+                "max_value": 30.4,
+                "min_value": 19.38
+              },
+              "ins_code": null,
+              "value": 57.1277,
+              "z_score": 29.25
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 144,
+              "comp_id": "MET",
+              "details": null,
+              "expected_range": {
+                "max_value": 67.0,
+                "min_value": 45.23
+              },
+              "ins_code": null,
+              "value": 25.7283,
+              "z_score": -13.96
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CE",
+              "auth_chain_id": "A",
+              "auth_seq_id": 144,
+              "comp_id": "MET",
+              "details": null,
+              "expected_range": {
+                "max_value": 25.57,
+                "min_value": 8.66
+              },
+              "ins_code": null,
+              "value": 49.7167,
+              "z_score": 19.28
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 145,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 30.0563,
+              "z_score": -11.08
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 145,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.9499,
+              "z_score": -76.26
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 145,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 35.9499,
+              "z_score": -71.31
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 146,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 76.56,
+                "min_value": 48.47
+              },
+              "ins_code": null,
+              "value": 33.4203,
+              "z_score": -10.36
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 146,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.29,
+                "min_value": 14.68
+              },
+              "ins_code": null,
+              "value": 54.7847,
+              "z_score": 24.47
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 146,
+              "comp_id": "VAL",
+              "details": null,
+              "expected_range": {
+                "max_value": 28.88,
+                "min_value": 13.72
+              },
+              "ins_code": null,
+              "value": 53.1237,
+              "z_score": 20.99
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 147,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.74,
+                "min_value": 48.6
+              },
+              "ins_code": null,
+              "value": 29.4833,
+              "z_score": -14.49
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 147,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 30.8833,
+              "z_score": -21.95
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 148,
+              "comp_id": "ARG",
+              "details": null,
+              "expected_range": {
+                "max_value": 68.01,
+                "min_value": 45.5
+              },
+              "ins_code": null,
+              "value": 27.2183,
+              "z_score": -13.12
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "N",
+              "auth_chain_id": "A",
+              "auth_seq_id": 149,
+              "comp_id": "GLY",
+              "details": null,
+              "expected_range": {
+                "max_value": 127.06,
+                "min_value": 92.05
+              },
+              "ins_code": null,
+              "value": 130.264,
+              "z_score": 5.92
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 151,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 74.87,
+                "min_value": 49.53
+              },
+              "ins_code": null,
+              "value": 33.8963,
+              "z_score": -11.17
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 151,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 78.04,
+                "min_value": 61.37
+              },
+              "ins_code": null,
+              "value": 37.2353,
+              "z_score": -19.48
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 151,
+              "comp_id": "THR",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.03,
+                "min_value": 16.06
+              },
+              "ins_code": null,
+              "value": 53.5697,
+              "z_score": 29.19
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 154,
+              "comp_id": "ALA",
+              "details": null,
+              "expected_range": {
+                "max_value": 27.66,
+                "min_value": 10.26
+              },
+              "ins_code": null,
+              "value": 55.9607,
+              "z_score": 21.26
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 155,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 35.5363,
+              "z_score": -18.85
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 156,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 75.01,
+                "min_value": 48.31
+              },
+              "ins_code": null,
+              "value": 28.2223,
+              "z_score": -12.52
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 156,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 21.58,
+                "min_value": 5.19
+              },
+              "ins_code": null,
+              "value": 46.8197,
+              "z_score": 20.4
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CG2",
+              "auth_chain_id": "A",
+              "auth_seq_id": 156,
+              "comp_id": "ILE",
+              "details": null,
+              "expected_range": {
+                "max_value": 24.05,
+                "min_value": 10.98
+              },
+              "ins_code": null,
+              "value": 48.2857,
+              "z_score": 23.56
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CB",
+              "auth_chain_id": "A",
+              "auth_seq_id": 157,
+              "comp_id": "SER",
+              "details": null,
+              "expected_range": {
+                "max_value": 71.28,
+                "min_value": 56.29
+              },
+              "ins_code": null,
+              "value": 32.9743,
+              "z_score": -20.56
+            },
+            {
+              "ambig_code": 1,
+              "atom_id": "CA",
+              "auth_chain_id": "A",
+              "auth_seq_id": 158,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 70.76,
+                "min_value": 45.45
+              },
+              "ins_code": null,
+              "value": 27.1153,
+              "z_score": -12.24
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CD1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 158,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.85,
+                "min_value": 125.31
+              },
+              "ins_code": null,
+              "value": 35.9499,
+              "z_score": -76.26
+            },
+            {
+              "ambig_code": null,
+              "atom_id": "CE1",
+              "auth_chain_id": "A",
+              "auth_seq_id": 158,
+              "comp_id": "PHE",
+              "details": null,
+              "expected_range": {
+                "max_value": 137.36,
+                "min_value": 124.07
+              },
+              "ins_code": null,
+              "value": 34.2299,
+              "z_score": -72.6
+            }
+          ],
+          "completeness_in_full_length_region": {
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "completeness": 0.406,
+                "number_of_assigned_shifts": 80,
+                "number_of_target_shifts": 197
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "completeness": 0.46,
+                "number_of_assigned_shifts": 40,
+                "number_of_target_shifts": 87
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "completeness": 0.364,
+                "number_of_assigned_shifts": 39,
+                "number_of_target_shifts": 107
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "completeness": 0.333,
+                "number_of_assigned_shifts": 1,
+                "number_of_target_shifts": 3
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "completeness": 0.308,
+                "number_of_assigned_shifts": 1056,
+                "number_of_target_shifts": 3434
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "completeness": 0.162,
+                "number_of_assigned_shifts": 454,
+                "number_of_target_shifts": 2810
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "completeness": 0.979,
+                "number_of_assigned_shifts": 458,
+                "number_of_target_shifts": 468
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "completeness": 0.923,
+                "number_of_assigned_shifts": 144,
+                "number_of_target_shifts": 156
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "completeness": 0.401,
+                "number_of_assigned_shifts": 1984,
+                "number_of_target_shifts": 4947
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "completeness": 0.323,
+                "number_of_assigned_shifts": 1224,
+                "number_of_target_shifts": 3787
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "completeness": 0.645,
+                "number_of_assigned_shifts": 618,
+                "number_of_target_shifts": 958
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "completeness": 0.703,
+                "number_of_assigned_shifts": 142,
+                "number_of_target_shifts": 202
+              }
+            ],
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "completeness": 0.449,
+                "number_of_assigned_shifts": 2220,
+                "number_of_target_shifts": 4947
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "completeness": 0.325,
+                "number_of_assigned_shifts": 1231,
+                "number_of_target_shifts": 3787
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "completeness": 0.881,
+                "number_of_assigned_shifts": 844,
+                "number_of_target_shifts": 958
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "completeness": 0.718,
+                "number_of_assigned_shifts": 145,
+                "number_of_target_shifts": 202
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "completeness": 0.824,
+                "number_of_assigned_shifts": 1084,
+                "number_of_target_shifts": 1316
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "completeness": 0.828,
+                "number_of_assigned_shifts": 737,
+                "number_of_target_shifts": 890
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "completeness": 0.906,
+                "number_of_assigned_shifts": 347,
+                "number_of_target_shifts": 383
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 43
+              }
+            ],
+            "completeness_of_stereomethyl_assignments": [
+              {
+                "atom_group": "stereomethyl_13c_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 27
+              }
+            ]
+          },
+          "completeness_in_well_defined_region": {
+            "completeness_of_aromatic_assignments": [
+              {
+                "atom_group": "aromatic_all_chemical_shifts",
+                "completeness": 0.431,
+                "number_of_assigned_shifts": 62,
+                "number_of_target_shifts": 144
+              },
+              {
+                "atom_group": "aromatic_1h_chemical_shifts",
+                "completeness": 0.492,
+                "number_of_assigned_shifts": 31,
+                "number_of_target_shifts": 63
+              },
+              {
+                "atom_group": "aromatic_13c_chemical_shifts",
+                "completeness": 0.375,
+                "number_of_assigned_shifts": 30,
+                "number_of_target_shifts": 80
+              },
+              {
+                "atom_group": "aromatic_15n_chemical_shifts",
+                "completeness": 1.0,
+                "number_of_assigned_shifts": 1,
+                "number_of_target_shifts": 1
+              }
+            ],
+            "completeness_of_backbone_assignments": [
+              {
+                "atom_group": "backbone_all_chemical_shifts",
+                "completeness": 0.312,
+                "number_of_assigned_shifts": 928,
+                "number_of_target_shifts": 2976
+              },
+              {
+                "atom_group": "backbone_1h_chemical_shifts",
+                "completeness": 0.165,
+                "number_of_assigned_shifts": 401,
+                "number_of_target_shifts": 2436
+              },
+              {
+                "atom_group": "backbone_13c_chemical_shifts",
+                "completeness": 0.985,
+                "number_of_assigned_shifts": 399,
+                "number_of_target_shifts": 405
+              },
+              {
+                "atom_group": "backbone_15n_chemical_shifts",
+                "completeness": 0.948,
+                "number_of_assigned_shifts": 128,
+                "number_of_target_shifts": 135
+              }
+            ],
+            "completeness_of_favorable_assignments": [
+              {
+                "atom_group": "favorable_all_chemical_shifts",
+                "completeness": 0.409,
+                "number_of_assigned_shifts": 1748,
+                "number_of_target_shifts": 4274
+              },
+              {
+                "atom_group": "favorable_1h_chemical_shifts",
+                "completeness": 0.33,
+                "number_of_assigned_shifts": 1083,
+                "number_of_target_shifts": 3283
+              },
+              {
+                "atom_group": "favorable_13c_chemical_shifts",
+                "completeness": 0.658,
+                "number_of_assigned_shifts": 539,
+                "number_of_target_shifts": 819
+              },
+              {
+                "atom_group": "favorable_15n_chemical_shifts",
+                "completeness": 0.733,
+                "number_of_assigned_shifts": 126,
+                "number_of_target_shifts": 172
+              }
+            ],
+            "completeness_of_overall_assignments": [
+              {
+                "atom_group": "overall_all_chemical_shifts",
+                "completeness": 0.456,
+                "number_of_assigned_shifts": 1950,
+                "number_of_target_shifts": 4274
+              },
+              {
+                "atom_group": "overall_1h_chemical_shifts",
+                "completeness": 0.331,
+                "number_of_assigned_shifts": 1086,
+                "number_of_target_shifts": 3283
+              },
+              {
+                "atom_group": "overall_13c_chemical_shifts",
+                "completeness": 0.897,
+                "number_of_assigned_shifts": 735,
+                "number_of_target_shifts": 819
+              },
+              {
+                "atom_group": "overall_15n_chemical_shifts",
+                "completeness": 0.75,
+                "number_of_assigned_shifts": 129,
+                "number_of_target_shifts": 172
+              }
+            ],
+            "completeness_of_sidechain_assignments": [
+              {
+                "atom_group": "sidechain_all_chemical_shifts",
+                "completeness": 0.832,
+                "number_of_assigned_shifts": 960,
+                "number_of_target_shifts": 1154
+              },
+              {
+                "atom_group": "sidechain_1h_chemical_shifts",
+                "completeness": 0.834,
+                "number_of_assigned_shifts": 654,
+                "number_of_target_shifts": 784
+              },
+              {
+                "atom_group": "sidechain_13c_chemical_shifts",
+                "completeness": 0.916,
+                "number_of_assigned_shifts": 306,
+                "number_of_target_shifts": 334
+              },
+              {
+                "atom_group": "sidechain_15n_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 36
+              }
+            ],
+            "completeness_of_stereomethyl_assignments": [
+              {
+                "atom_group": "stereomethyl_13c_chemical_shifts",
+                "completeness": 0.0,
+                "number_of_assigned_shifts": 0,
+                "number_of_target_shifts": 25
+              }
+            ]
+          },
+          "list_id": 1,
+          "number_of_mapped_to_model": 1925,
+          "number_of_mapped_to_unmodel": 0,
+          "number_of_outliers": 236,
+          "number_of_parsed": 1925,
+          "number_of_parsed_with_warning": 0,
+          "number_of_unmapped_to_model": 0,
+          "number_of_unparsed_with_error": 0,
+          "original_file_name": "bmr34022_3.str",
+          "rci": [
+            {
+              "bands": [
+                {
+                  "end": 9,
+                  "label": "STRN:AA1:2",
+                  "start": 3,
+                  "type": "strand"
+                },
+                {
+                  "end": 14,
+                  "label": "HELX_P:AA1",
+                  "start": 10,
+                  "type": "helix"
+                },
+                {
+                  "end": 21,
+                  "label": "STRN:AA1:1",
+                  "start": 15,
+                  "type": "strand"
+                },
+                {
+                  "end": 33,
+                  "label": "STRN:AA1:3",
+                  "start": 30,
+                  "type": "strand"
+                },
+                {
+                  "end": 45,
+                  "label": "HELX_P:AA2",
+                  "start": 39,
+                  "type": "helix"
+                },
+                {
+                  "end": 59,
+                  "label": "HELX_P:AA3",
+                  "start": 55,
+                  "type": "helix"
+                },
+                {
+                  "end": 78,
+                  "label": "HELX_P:AA4",
+                  "start": 60,
+                  "type": "helix"
+                },
+                {
+                  "end": 83,
+                  "label": "STRN:AA1:4",
+                  "start": 80,
+                  "type": "strand"
+                },
+                {
+                  "end": 90,
+                  "label": "HELX_P:AA5",
+                  "start": 86,
+                  "type": "helix"
+                },
+                {
+                  "end": 101,
+                  "label": "STRN:AA2:2",
+                  "start": 95,
+                  "type": "strand"
+                },
+                {
+                  "end": 107,
+                  "label": "STRN:AA2:1",
+                  "start": 104,
+                  "type": "strand"
+                },
+                {
+                  "end": 115,
+                  "label": "STRN:AA1:5",
+                  "start": 114,
+                  "type": "strand"
+                },
+                {
+                  "end": 126,
+                  "label": "STRN:AA2:3",
+                  "start": 121,
+                  "type": "strand"
+                },
+                {
+                  "end": 132,
+                  "label": "HELX_P:AA6",
+                  "start": 128,
+                  "type": "helix"
+                },
+                {
+                  "end": 150,
+                  "label": "HELX_P:AA7",
+                  "start": 138,
+                  "type": "helix"
+                },
+                {
+                  "end": 154,
+                  "label": "STRN:AA2:4",
+                  "start": 152,
+                  "type": "strand"
+                }
+              ],
+              "categories": [
+                "GLU 3",
+                "GLU 4",
+                "LYS 5",
+                "GLY 6",
+                "ALA 7",
+                "TYR 8",
+                "LEU 9",
+                "VAL 10",
+                "PHE 11",
+                "ASP 12",
+                "ASN 13",
+                "ALA 14",
+                "SER 15",
+                "ASN 16",
+                "GLY 17",
+                "THR 18",
+                "LEU 19",
+                "PHE 20",
+                "ILE 21",
+                "VAL 22",
+                "TRP 23",
+                "LYS 24",
+                "LYS 25",
+                "GLU 26",
+                "LYS 27",
+                "VAL 28",
+                "GLU 29",
+                "ASN 30",
+                "ALA 31",
+                "LEU 32",
+                "MET 33",
+                "PHE 34",
+                "ILE 35",
+                "LYS 36",
+                "PRO 37",
+                "THR 38",
+                "LYS 39",
+                "GLU 40",
+                "VAL 41",
+                "PRO 42",
+                "GLU 43",
+                "PHE 44",
+                "LYS 45",
+                "PHE 46",
+                "VAL 47",
+                "ASN 48",
+                "ARG 49",
+                "ASN 50",
+                "GLY 51",
+                "LYS 52",
+                "ASN 53",
+                "GLU 54",
+                "LEU 55",
+                "ILE 56",
+                "ARG 57",
+                "ASN 58",
+                "LEU 59",
+                "GLN 60",
+                "SER 61",
+                "ASP 62",
+                "LYS 63",
+                "LYS 64",
+                "LEU 65",
+                "PHE 66",
+                "TYR 67",
+                "SER 68",
+                "GLY 69",
+                "ILE 70",
+                "CYS 71",
+                "GLN 72",
+                "PHE 73",
+                "VAL 74",
+                "LYS 75",
+                "GLU 76",
+                "ALA 77",
+                "LYS 78",
+                "ASP 79",
+                "ILE 80",
+                "LYS 81",
+                "GLY 82",
+                "LYS 83",
+                "LEU 84",
+                "THR 85",
+                "LEU 86",
+                "LEU 87",
+                "GLN 88",
+                "HIS 89",
+                "PHE 90",
+                "ASP 91",
+                "SER 92",
+                "SER 93",
+                "PHE 94",
+                "PRO 95",
+                "ILE 96",
+                "LYS 97",
+                "VAL 98",
+                "ASP 99",
+                "LEU 100",
+                "TYR 101",
+                "PHE 102",
+                "LEU 103",
+                "LYS 104",
+                "GLY 105",
+                "SER 106",
+                "LYS 107",
+                "VAL 108",
+                "MET 109",
+                "PRO 110",
+                "LEU 111",
+                "ASN 112",
+                "THR 113",
+                "GLY 114",
+                "GLU 115",
+                "PRO 116",
+                "PHE 117",
+                "VAL 118",
+                "VAL 119",
+                "GLN 120",
+                "ASP 121",
+                "ILE 122",
+                "ASP 123",
+                "ALA 124",
+                "MET 125",
+                "SER 126",
+                "VAL 127",
+                "LEU 128",
+                "PRO 129",
+                "LYS 130",
+                "GLY 131",
+                "SER 132",
+                "SER 133",
+                "SER 134",
+                "LEU 135",
+                "LYS 136",
+                "VAL 137",
+                "LYS 138",
+                "THR 139",
+                "MET 140",
+                "ALA 141",
+                "LYS 142",
+                "ASP 143",
+                "MET 144",
+                "PHE 145",
+                "VAL 146",
+                "SER 147",
+                "ARG 148",
+                "GLY 149",
+                "ASN 150",
+                "THR 151",
+                "GLU 152",
+                "GLY 153",
+                "ALA 154",
+                "SER 155",
+                "ILE 156",
+                "SER 157",
+                "PHE 158"
+              ],
+              "chain": "A",
+              "label": "RCI / S\u00b2",
+              "series": [
+                {
+                  "data": [
+                    0.033,
+                    0.029,
+                    0.021,
+                    0.014,
+                    0.012,
+                    0.01,
+                    0.008,
+                    0.005,
+                    0.012,
+                    0.02,
+                    0.025,
+                    0.021,
+                    0.017,
+                    0.012,
+                    0.009,
+                    0.004,
+                    0.004,
+                    0.004,
+                    0.003,
+                    0.003,
+                    0.01,
+                    0.015,
+                    0.023,
+                    0.018,
+                    0.013,
+                    0.004,
+                    0.004,
+                    0.009,
+                    0.013,
+                    0.016,
+                    0.011,
+                    0.008,
+                    0.004,
+                    0.004,
+                    0.003,
+                    0.004,
+                    0.006,
+                    0.006,
+                    0.004,
+                    0.002,
+                    0.002,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.004,
+                    0.005,
+                    0.012,
+                    0.018,
+                    0.018,
+                    0.013,
+                    0.006,
+                    0.005,
+                    0.004,
+                    0.005,
+                    0.005,
+                    0.004,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.002,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.002,
+                    0.002,
+                    0.002,
+                    0.002,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.004,
+                    0.004,
+                    0.01,
+                    0.013,
+                    0.013,
+                    0.008,
+                    0.005,
+                    0.015,
+                    0.017,
+                    0.016,
+                    0.005,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.004,
+                    0.013,
+                    0.017,
+                    0.021,
+                    0.017,
+                    0.017,
+                    0.013,
+                    0.009,
+                    0.004,
+                    0.005,
+                    0.004,
+                    0.005,
+                    0.005,
+                    0.006,
+                    0.006,
+                    0.006,
+                    0.006,
+                    0.006,
+                    0.005,
+                    0.004,
+                    0.003,
+                    0.004,
+                    0.005,
+                    0.006,
+                    0.005,
+                    0.007,
+                    0.007,
+                    0.006,
+                    0.003,
+                    0.002,
+                    0.004,
+                    0.005,
+                    0.006,
+                    0.005,
+                    0.003,
+                    0.002,
+                    0.003,
+                    0.005,
+                    0.005,
+                    0.003,
+                    0.002,
+                    0.003,
+                    0.004,
+                    0.005,
+                    0.005,
+                    0.004,
+                    0.003,
+                    0.002,
+                    0.002,
+                    0.002,
+                    0.004,
+                    0.005,
+                    0.006,
+                    0.006,
+                    0.011,
+                    0.013,
+                    0.017,
+                    0.017,
+                    0.02,
+                    0.02,
+                    0.021
+                  ],
+                  "name": "RCI"
+                },
+                {
+                  "data": [
+                    0.815,
+                    0.835,
+                    0.873,
+                    0.912,
+                    0.923,
+                    0.935,
+                    0.947,
+                    0.966,
+                    0.92,
+                    0.877,
+                    0.856,
+                    0.875,
+                    0.896,
+                    0.92,
+                    0.944,
+                    0.97,
+                    0.97,
+                    0.974,
+                    0.978,
+                    0.978,
+                    0.937,
+                    0.906,
+                    0.864,
+                    0.891,
+                    0.92,
+                    0.972,
+                    0.974,
+                    0.941,
+                    0.917,
+                    0.9,
+                    0.929,
+                    0.95,
+                    0.973,
+                    0.975,
+                    0.979,
+                    0.971,
+                    0.962,
+                    0.962,
+                    0.972,
+                    0.983,
+                    0.983,
+                    0.981,
+                    0.978,
+                    0.979,
+                    0.978,
+                    0.97,
+                    0.964,
+                    0.921,
+                    0.889,
+                    0.887,
+                    0.918,
+                    0.961,
+                    0.967,
+                    0.972,
+                    0.965,
+                    0.967,
+                    0.974,
+                    0.981,
+                    0.981,
+                    0.978,
+                    0.977,
+                    0.977,
+                    0.977,
+                    0.981,
+                    0.982,
+                    0.983,
+                    0.98,
+                    0.981,
+                    0.983,
+                    0.985,
+                    0.985,
+                    0.985,
+                    0.983,
+                    0.982,
+                    0.976,
+                    0.977,
+                    0.971,
+                    0.97,
+                    0.936,
+                    0.918,
+                    0.919,
+                    0.948,
+                    0.968,
+                    0.904,
+                    0.897,
+                    0.9,
+                    0.966,
+                    0.979,
+                    0.981,
+                    0.981,
+                    0.98,
+                    0.979,
+                    0.979,
+                    0.98,
+                    0.977,
+                    0.972,
+                    0.919,
+                    0.892,
+                    0.873,
+                    0.893,
+                    0.896,
+                    0.918,
+                    0.941,
+                    0.972,
+                    0.968,
+                    0.972,
+                    0.966,
+                    0.966,
+                    0.959,
+                    0.96,
+                    0.961,
+                    0.961,
+                    0.958,
+                    0.964,
+                    0.97,
+                    0.978,
+                    0.97,
+                    0.963,
+                    0.958,
+                    0.964,
+                    0.952,
+                    0.956,
+                    0.96,
+                    0.981,
+                    0.983,
+                    0.973,
+                    0.964,
+                    0.959,
+                    0.968,
+                    0.978,
+                    0.985,
+                    0.977,
+                    0.968,
+                    0.967,
+                    0.977,
+                    0.983,
+                    0.981,
+                    0.971,
+                    0.965,
+                    0.966,
+                    0.973,
+                    0.981,
+                    0.983,
+                    0.986,
+                    0.985,
+                    0.976,
+                    0.967,
+                    0.959,
+                    0.958,
+                    0.93,
+                    0.92,
+                    0.895,
+                    0.895,
+                    0.878,
+                    0.878,
+                    0.876
+                  ],
+                  "name": "S\u00b2"
+                }
+              ],
+              "sf": "assigned_chemical_shifts_1",
+              "threshold": null,
+              "ymax": 1,
+              "ymin": 0
+            },
+            {
+              "bands": [
+                {
+                  "end": 35,
+                  "label": "well-defined core 1",
+                  "start": 2,
+                  "type": "core"
+                },
+                {
+                  "end": 85,
+                  "label": "well-defined core 1",
+                  "start": 48,
+                  "type": "core"
+                },
+                {
+                  "end": 155,
+                  "label": "well-defined core 1",
+                  "start": 93,
+                  "type": "core"
+                }
+              ],
+              "categories": [
+                "GLU 3",
+                "GLU 4",
+                "LYS 5",
+                "GLY 6",
+                "ALA 7",
+                "TYR 8",
+                "LEU 9",
+                "VAL 10",
+                "PHE 11",
+                "ASP 12",
+                "ASN 13",
+                "ALA 14",
+                "SER 15",
+                "ASN 16",
+                "GLY 17",
+                "THR 18",
+                "LEU 19",
+                "PHE 20",
+                "ILE 21",
+                "VAL 22",
+                "TRP 23",
+                "LYS 24",
+                "LYS 25",
+                "GLU 26",
+                "LYS 27",
+                "VAL 28",
+                "GLU 29",
+                "ASN 30",
+                "ALA 31",
+                "LEU 32",
+                "MET 33",
+                "PHE 34",
+                "ILE 35",
+                "LYS 36",
+                "PRO 37",
+                "THR 38",
+                "LYS 39",
+                "GLU 40",
+                "VAL 41",
+                "PRO 42",
+                "GLU 43",
+                "PHE 44",
+                "LYS 45",
+                "PHE 46",
+                "VAL 47",
+                "ASN 48",
+                "ARG 49",
+                "ASN 50",
+                "GLY 51",
+                "LYS 52",
+                "ASN 53",
+                "GLU 54",
+                "LEU 55",
+                "ILE 56",
+                "ARG 57",
+                "ASN 58",
+                "LEU 59",
+                "GLN 60",
+                "SER 61",
+                "ASP 62",
+                "LYS 63",
+                "LYS 64",
+                "LEU 65",
+                "PHE 66",
+                "TYR 67",
+                "SER 68",
+                "GLY 69",
+                "ILE 70",
+                "CYS 71",
+                "GLN 72",
+                "PHE 73",
+                "VAL 74",
+                "LYS 75",
+                "GLU 76",
+                "ALA 77",
+                "LYS 78",
+                "ASP 79",
+                "ILE 80",
+                "LYS 81",
+                "GLY 82",
+                "LYS 83",
+                "LEU 84",
+                "THR 85",
+                "LEU 86",
+                "LEU 87",
+                "GLN 88",
+                "HIS 89",
+                "PHE 90",
+                "ASP 91",
+                "SER 92",
+                "SER 93",
+                "PHE 94",
+                "PRO 95",
+                "ILE 96",
+                "LYS 97",
+                "VAL 98",
+                "ASP 99",
+                "LEU 100",
+                "TYR 101",
+                "PHE 102",
+                "LEU 103",
+                "LYS 104",
+                "GLY 105",
+                "SER 106",
+                "LYS 107",
+                "VAL 108",
+                "MET 109",
+                "PRO 110",
+                "LEU 111",
+                "ASN 112",
+                "THR 113",
+                "GLY 114",
+                "GLU 115",
+                "PRO 116",
+                "PHE 117",
+                "VAL 118",
+                "VAL 119",
+                "GLN 120",
+                "ASP 121",
+                "ILE 122",
+                "ASP 123",
+                "ALA 124",
+                "MET 125",
+                "SER 126",
+                "VAL 127",
+                "LEU 128",
+                "PRO 129",
+                "LYS 130",
+                "GLY 131",
+                "SER 132",
+                "SER 133",
+                "SER 134",
+                "LEU 135",
+                "LYS 136",
+                "VAL 137",
+                "LYS 138",
+                "THR 139",
+                "MET 140",
+                "ALA 141",
+                "LYS 142",
+                "ASP 143",
+                "MET 144",
+                "PHE 145",
+                "VAL 146",
+                "SER 147",
+                "ARG 148",
+                "GLY 149",
+                "ASN 150",
+                "THR 151",
+                "GLU 152",
+                "GLY 153",
+                "ALA 154",
+                "SER 155",
+                "ILE 156",
+                "SER 157",
+                "PHE 158"
+              ],
+              "chain": "A",
+              "label": "NMR RMSD (\u00c5)",
+              "series": [
+                {
+                  "data": [
+                    0.547,
+                    0.474,
+                    0.347,
+                    0.229,
+                    0.197,
+                    0.163,
+                    0.131,
+                    0.082,
+                    0.205,
+                    0.335,
+                    0.404,
+                    0.34,
+                    0.275,
+                    0.204,
+                    0.141,
+                    0.071,
+                    0.072,
+                    0.062,
+                    0.053,
+                    0.052,
+                    0.157,
+                    0.246,
+                    0.377,
+                    0.292,
+                    0.207,
+                    0.067,
+                    0.062,
+                    0.148,
+                    0.215,
+                    0.262,
+                    0.181,
+                    0.124,
+                    0.064,
+                    0.059,
+                    0.05,
+                    0.07,
+                    0.091,
+                    0.093,
+                    0.068,
+                    0.041,
+                    0.04,
+                    0.046,
+                    0.051,
+                    0.051,
+                    0.052,
+                    0.073,
+                    0.089,
+                    0.202,
+                    0.296,
+                    0.302,
+                    0.21,
+                    0.094,
+                    0.081,
+                    0.068,
+                    0.086,
+                    0.079,
+                    0.063,
+                    0.046,
+                    0.044,
+                    0.052,
+                    0.054,
+                    0.055,
+                    0.054,
+                    0.046,
+                    0.042,
+                    0.04,
+                    0.048,
+                    0.045,
+                    0.041,
+                    0.035,
+                    0.037,
+                    0.036,
+                    0.04,
+                    0.043,
+                    0.057,
+                    0.056,
+                    0.069,
+                    0.071,
+                    0.16,
+                    0.212,
+                    0.21,
+                    0.13,
+                    0.077,
+                    0.251,
+                    0.273,
+                    0.264,
+                    0.081,
+                    0.05,
+                    0.045,
+                    0.044,
+                    0.047,
+                    0.051,
+                    0.051,
+                    0.047,
+                    0.056,
+                    0.066,
+                    0.208,
+                    0.287,
+                    0.348,
+                    0.283,
+                    0.275,
+                    0.212,
+                    0.148,
+                    0.067,
+                    0.077,
+                    0.067,
+                    0.083,
+                    0.083,
+                    0.1,
+                    0.099,
+                    0.094,
+                    0.096,
+                    0.102,
+                    0.089,
+                    0.072,
+                    0.052,
+                    0.073,
+                    0.09,
+                    0.103,
+                    0.088,
+                    0.119,
+                    0.109,
+                    0.098,
+                    0.046,
+                    0.041,
+                    0.065,
+                    0.087,
+                    0.101,
+                    0.078,
+                    0.051,
+                    0.037,
+                    0.055,
+                    0.077,
+                    0.08,
+                    0.056,
+                    0.039,
+                    0.045,
+                    0.07,
+                    0.086,
+                    0.081,
+                    0.064,
+                    0.046,
+                    0.039,
+                    0.032,
+                    0.036,
+                    0.059,
+                    0.079,
+                    0.099,
+                    0.102,
+                    0.177,
+                    0.206,
+                    0.278,
+                    0.28,
+                    0.33,
+                    0.332,
+                    0.337
+                  ],
+                  "name": "NMR RMSD"
+                }
+              ],
+              "sf": "assigned_chemical_shifts_1",
+              "threshold": 0.37,
+              "ymax": 3.0,
+              "ymin": 0
+            }
+          ],
+          "sf_framecode": "assigned_chemical_shifts_1"
+        }
+      ],
+      "chem_shift_summary": {
+        "completeness_in_full_length_region": 0.449,
+        "completeness_in_full_length_region_with_favorable_shift": 0.401,
+        "completeness_in_well_defined_region": 0.456,
+        "completeness_in_well_defined_region_with_favorable_shift": 0.409,
+        "number_of_assigned_shifts_in_full_length_region": 2220,
+        "number_of_assigned_shifts_in_well_defined_region": 1950,
+        "number_of_favorable_assigned_shifts_in_full_length_region": 1984,
+        "number_of_favorable_assigned_shifts_in_well_defined_region": 1748,
+        "number_of_target_shifts_in_full_length_region": 4947,
+        "number_of_target_shifts_in_well_defined_region": 4274
+      },
+      "entity": [
+        {
+          "auth_chain_id": [
+            "A"
+          ],
+          "entity_id": 1,
+          "label": "entity_1",
+          "name": "Uncharacterized protein",
+          "nstd_linkage": false,
+          "nstd_monomer": false,
+          "number_of_monomers": 156,
+          "paramagnetic": false,
+          "polymer_common_type": "protein",
+          "polymer_seq_one_letter_code": "EEKGAYLVFDNASNGTLFIVWKKEKVENALMFIKPTKEVPEFKFVNRNGKNELIRNLQSDKKLFYSGICQFVKEAKDIKGKLTLLQHFDSSFPIKVDLYFLKGSKVMPLNTGEPFVVQDIDAMSVLPKGSSSLKVKTMAKDMFVSRGNTEGASISF",
+          "polymer_type": "polypeptide(L)",
+          "thiol_state": "all free",
+          "type": "polymer"
+        }
+      ],
+      "entry_authors": "S., 1., S., 2.",
+      "entry_id": "C_8000337",
+      "entry_title": "\n\nStructure of PfIMP2 (Immune Mapped Protein 2 from Plasmodium falciparum) - an antigenic protein\n",
+      "file_name": "C_8000337_nmr-data.str",
+      "file_size": 918349,
+      "file_type": "nmr-star",
+      "md5_checksum": "b07549f0ff99236543e7c12326f631e1",
+      "model": {
+        "file_name": "C_8000337_model.cif",
+        "file_size": 3413893,
+        "file_type": "pdbx",
+        "md5_checksum": "9aa794c3b2a4ec09e87fcc491e619fc8",
+        "struct_title": "Structure of PfIMP2 (Immune Mapped Protein 2 from Plasmodium falciparum) - an antigenic protein"
+      },
+      "processed_date": "2026-11-19",
+      "processed_site": "bmrb-extract.pdbj.org",
+      "restraint_summary": null,
+      "software": [
+        {
+          "classification": "workflow that performs file conversion, integrity checks, and data validation",
+          "name": "wwpdb.utils.nmr.NmrDpUtility",
+          "version": "5.4.7"
+        },
+        {
+          "classification": "workflow that performs chemical shift and restraint validations",
+          "name": "wwpdb.utils.nmr.NmrVrptUtility",
+          "version": "v1.3.3"
+        },
+        {
+          "classification": "PDBx/mmCIF parser, domain recognition, and clustering analysis of the ensemble structure",
+          "name": "wwpdb.utils.io.CifReader",
+          "version": "1.2.1"
+        },
+        {
+          "classification": "random coil index (RCI) calculation",
+          "name": "wwpdb.utils.nmr.rci.RCI",
+          "version": "v_1n_10_6_12_A"
+        }
+      ],
+      "submission_date": "2016-07-06"
+    }
+  },
+  "server_done": true,
+  "stage_events": [
+    {
+      "at": "2026-11-19T17:31:00.728755+00:00",
+      "detail": "hosted",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:01.526427+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:01.527976+00:00",
+      "detail": "Recovery token secured",
+      "instance": "pdbj_hosted",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:01.528330+00:00",
+      "detail": "Consented session created",
+      "instance": "pdbj_hosted",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:01.528674+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:01.841403+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:01.841724+00:00",
+      "detail": "Fresh consented session",
+      "instance": "pdbj_hosted",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:01.842033+00:00",
+      "detail": "onedep",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:02.140771+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:02.141468+00:00",
+      "detail": "5LG9.cif (co-cif)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:04.380965+00:00",
+      "detail": "5LG9.cif",
+      "instance": "pdbj_hosted",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:04.381453+00:00",
+      "detail": "bmr34022_3.str (nm-shi)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:04.824589+00:00",
+      "detail": "bmr34022_3.str",
+      "instance": "pdbj_hosted",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:04.825004+00:00",
+      "detail": "1_nnoesy_xpk.xml (nm-pea-ari)",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:05.183160+00:00",
+      "detail": "1_nnoesy_xpk.xml",
+      "instance": "pdbj_hosted",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:05.183644+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:05.864845+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:05.865240+00:00",
+      "detail": "conversion_id=8000337",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:05.865436+00:00",
+      "detail": "Following server tasks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:31:06.144087+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:31:06.144392+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:31:17.647691+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:31:17.648266+00:00",
+      "detail": "server=pending",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:31:40.683541+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:31:40.684139+00:00",
+      "detail": "server=processing",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:32:03.801385+00:00",
+      "detail": "server=completed",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_model",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:32:03.802339+00:00",
+      "detail": "server=completed, validation=error; Found total 1 errors in NMR data Missing mandatory content: Deposition of restraints used for the structure determination is mandatory. Please verify uploaded r",
+      "instance": "pdbj_hosted",
+      "stage": "task.convert_nmr_data",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-19T17:32:03.803607+00:00",
+      "detail": "11 checks",
+      "instance": "pdbj_hosted",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:32:03.804175+00:00",
+      "detail": "completed",
+      "instance": "pdbj_hosted",
+      "stage": "conversion",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:32:03.804449+00:00",
+      "detail": "error; errors=1, warnings=271",
+      "instance": "pdbj_hosted",
+      "stage": "validation",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-19T17:32:03.804746+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:32:04.469153+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:32:04.469865+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:32:05.136732+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:32:05.137611+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:32:05.396059+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:32:05.396450+00:00",
+      "detail": "",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:32:05.636874+00:00",
+      "detail": "ConversionNotCompleted",
+      "instance": "pdbj_hosted",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ],
+  "status": "accepted",
+  "timing": {
+    "conversion_observed_seconds": 57.937,
+    "poll_count": 11,
+    "polling_seconds": 7.892000000000001,
+    "retrieval_seconds": {
+      "artifact_download": 0.241,
+      "nmr_preview": 0.667,
+      "output_files": 0.258,
+      "output_statistics": 0.665
+    },
+    "setup_seconds": {
+      "configuration": 0.299,
+      "process_submit": 0.682,
+      "session_check": 0.313,
+      "uploads": [
+        {
+          "name": "5LG9.cif",
+          "seconds": 2.239
+        },
+        {
+          "name": "bmr34022_3.str",
+          "seconds": 0.443
+        },
+        {
+          "name": "1_nnoesy_xpk.xml",
+          "seconds": 0.358
+        }
+      ]
+    },
+    "task_transitions": [
+      {
+        "elapsed_seconds": 0,
+        "states": [
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 11,
+        "states": [
+          {
+            "report_status": null,
+            "status": "processing",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 34,
+        "states": [
+          {
+            "report_status": null,
+            "status": "completed",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "processing",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 57,
+        "states": [
+          {
+            "report_status": null,
+            "status": "completed",
+            "task": "convert_model"
+          },
+          {
+            "report_status": "Error",
+            "status": "completed",
+            "task": "convert_nmr_data"
+          }
+        ]
+      }
+    ]
+  },
+  "validation_errors": 1,
+  "validation_status": "error",
+  "validation_warnings": 271
+}

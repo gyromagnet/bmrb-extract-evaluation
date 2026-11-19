@@ -1,0 +1,68 @@
+{
+  "case": "pipp-30093",
+  "evidence_class": "native extract",
+  "inputs": [],
+  "references": [
+    {
+      "bytes": 6408269,
+      "sha256": "e6480b80bf374303f50ace8d90d00721b665621220e521afb0c53b58cef95e4e",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/5JYV.cif"
+    },
+    {
+      "bytes": 735814,
+      "sha256": "fafe5762b1b3e91bacf2b0c026f659280e3ac775f7322cec6561b898aac72d16",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/5jyv.mr.gz"
+    },
+    {
+      "bytes": 5997,
+      "sha256": "5b5526f1bfd00e492e7eca48844a4ef104a6bcaa11b60b8ffbbedf392e3cd2fa",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/acquisition-manifest.json"
+    },
+    {
+      "bytes": 792462,
+      "sha256": "b1e629a37e6e5e32ef075e6915e190d0d750630ca23b51af485b70d4eb00ec6e",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/bmr30093_3.str"
+    },
+    {
+      "bytes": 1386,
+      "sha256": "ea11ca5d8212738e03c30b781e5f83f0f6d7b1e061cd34418336aa8b7507f830",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_1--a.PCK"
+    },
+    {
+      "bytes": 56986,
+      "sha256": "e2dd71bc3cf665bd31f9b57e50886adf1fc37757c409492671f021d6302262bf",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_2--n15noesy_v8.PCK"
+    },
+    {
+      "bytes": 78463,
+      "sha256": "38d624e3a08e265a7604f11e4157040e161ce59b19a205cc259f4f823fd0b63a",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_3--c13noesy_combine_v9.PCK"
+    },
+    {
+      "bytes": 12650,
+      "sha256": "a55c2470d7cb7bb0018469a8a6e2b63b2bd8475e176d2c247c875913699ad176",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_4--c12c13internoesy_v9.PCK"
+    },
+    {
+      "bytes": 1737,
+      "sha256": "eff0fc148c873198fd816874d5b87576c151cf19a3a8c7869e107c53624cb5ae",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_5--a.PCK"
+    },
+    {
+      "bytes": 78463,
+      "sha256": "38d624e3a08e265a7604f11e4157040e161ce59b19a205cc259f4f823fd0b63a",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_6--c13noesy_combine_v9.PCK"
+    },
+    {
+      "bytes": 12719,
+      "sha256": "b50123d6bdb0e558f292bfcddc58b9dfaf63d41231347aaedded7a6eecaf102c",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_7--c12c13internoesy_v9.PCK"
+    },
+    {
+      "bytes": 43501,
+      "sha256": "19069c732eef386beec9e2fef9eddfe9d150e7d81f83386681284af2512748c0",
+      "source": "source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_8--n15noesy_v9.PCK"
+    }
+  ],
+  "study": "5JYV/30093"
+}

@@ -1,0 +1,89 @@
+{
+  "declared_blockers": [
+    "The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints."
+  ],
+  "disposition": "blocked",
+  "files": [
+    {
+      "checks": [
+        "Gemmi coordinate parse"
+      ],
+      "errors": [],
+      "models": 15,
+      "path": "inputs/5LG9.cif",
+      "selector": "co-cif"
+    },
+    {
+      "checks": [
+        "STAR lexical structure, loop arity and shift values"
+      ],
+      "errors": [],
+      "loop_rows": {
+        "atom_chem_shift": 1925,
+        "chem_shift_experiment": 11,
+        "chem_shift_ref": 3,
+        "citation_author": 16,
+        "data_set": 1,
+        "datum": 3,
+        "entity_assembly": 1,
+        "entity_comp_index": 156,
+        "entity_experimental_src": 1,
+        "entity_natural_src": 1,
+        "entity_poly_seq": 156,
+        "entry_author": 2,
+        "experiment": 11,
+        "nmr_spectrometer_view": 2,
+        "related_entries": 1,
+        "release": 2,
+        "sample_component": 5,
+        "sample_condition_variable": 4,
+        "struct_keywords": 5,
+        "task": 4,
+        "vendor": 4
+      },
+      "path": "inputs/bmr34022_3.str",
+      "repeated_shift_assignment_keys": [],
+      "saveframe_categories": {
+        "NMR_spectrometer": 2,
+        "NMR_spectrometer_list": 1,
+        "assembly": 1,
+        "assigned_chemical_shifts": 1,
+        "chem_shift_reference": 1,
+        "citations": 2,
+        "entity": 1,
+        "entry_information": 1,
+        "experiment_list": 1,
+        "experimental_source": 1,
+        "natural_source": 1,
+        "sample": 1,
+        "sample_conditions": 1,
+        "software": 4
+      },
+      "selector": "nm-shi"
+    },
+    {
+      "checks": [
+        "XML well-formedness (not schema or producer conformance)",
+        "ARIA required observation elements"
+      ],
+      "coverage": "bounded parser",
+      "errors": [],
+      "path": "inputs/1_nnoesy_xpk.xml",
+      "selector": "nm-pea-ari",
+      "xml_elements": {
+        "hetero1": 1787,
+        "hetero2": 1787,
+        "intensity": 1787,
+        "peak": 1787,
+        "proton1": 1787,
+        "proton2": 1787,
+        "shift": 7148,
+        "spectrum": 1,
+        "volume": 1787
+      }
+    }
+  ],
+  "manifest_and_syntax_errors": [],
+  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
+  "scope_note": "The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints."
+}

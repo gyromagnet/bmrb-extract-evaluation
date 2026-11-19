@@ -1,13 +1,17 @@
 {
-  "status": "not_submitted",
-  "format": "PIPP native PCK lead",
-  "study": "5JYT/30091",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping."
   ],
-  "upload_plan": [],
   "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  "flow": "separated",
+  "readiness": "blocked",
+  "scope_note": "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "not_submitted",
+  "target": "onedep",
+  "upload_plan": []
 }

@@ -1,0 +1,166 @@
+{
+  "services": {
+    "bmrb": {
+      "attempt_manifest": "outputs/bmrb/C_8900040/manifest.json",
+      "conversion_id": "8900040",
+      "conversion_messages": [],
+      "errors": [],
+      "omitted_records": [],
+      "other_attempts": [],
+      "raw_response_refs": [
+        "outputs/bmrb/C_8900040/diagnostics/coordinate_validation.json",
+        "outputs/bmrb/C_8900040/diagnostics/http-redacted.jsonl",
+        "outputs/bmrb/C_8900040/diagnostics/log-convert_model.json",
+        "outputs/bmrb/C_8900040/diagnostics/nmr_validation.json",
+        "outputs/bmrb/C_8900040/diagnostics/observation.json",
+        "outputs/bmrb/C_8900040/diagnostics/output_files.json"
+      ],
+      "retrieval_status": "unavailable",
+      "service_url": "https://extract.bmrb.io/",
+      "session_id": null,
+      "software_version": {
+        "data": {
+          "resource": {
+            "ccd_co": "2026-11-14",
+            "ccd_nmr": "2026-11-14",
+            "cs_stat": "2026-11-18",
+            "pdbx_dict": "5.419"
+          },
+          "software": {
+            "maxit": "11.400",
+            "utils_nmr": "5.4.7"
+          }
+        },
+        "endpoint": "https://extract.bmrb.io/api/versions",
+        "observed_at": "2026-11-19T17:21:25.532513+00:00",
+        "status": "reported"
+      },
+      "status": "conversion_failed",
+      "timestamp": "2026-11-19T17:31:51.323915+00:00",
+      "warnings": []
+    },
+    "pdbj": {
+      "attempt_manifest": "outputs/pdbj/C_8000335/manifest.json",
+      "conversion_id": "8000335",
+      "conversion_messages": [
+        "Found total 12 warnings in NMR data<br /><ul><li>Total of 7 Anomalous chemical shift found.</li><li>Total of 5 Unusual/rare data found.</li></ul>"
+      ],
+      "errors": [],
+      "omitted_records": [],
+      "other_attempts": [],
+      "raw_response_refs": [
+        "outputs/pdbj/C_8000335/diagnostics/coordinate_validation.json",
+        "outputs/pdbj/C_8000335/diagnostics/http-redacted.jsonl",
+        "outputs/pdbj/C_8000335/diagnostics/log-convert_model.json",
+        "outputs/pdbj/C_8000335/diagnostics/log-convert_nmr_data.json",
+        "outputs/pdbj/C_8000335/diagnostics/nmr_validation.json",
+        "outputs/pdbj/C_8000335/diagnostics/observation.json",
+        "outputs/pdbj/C_8000335/diagnostics/output_files.json"
+      ],
+      "retrieval_status": "downloaded",
+      "service_url": "https://bmrb-extract.pdbj.org/",
+      "session_id": null,
+      "software_version": {
+        "data": {
+          "resource": {
+            "ccd_co": "2026-11-14",
+            "ccd_nmr": "2026-11-14",
+            "cs_stat": "2026-11-18",
+            "pdbx_dict": "5.419"
+          },
+          "software": {
+            "maxit": "11.400",
+            "utils_nmr": "5.4.7"
+          }
+        },
+        "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+        "observed_at": "2026-11-19T17:29:28.950866+00:00",
+        "status": "reported"
+      },
+      "status": "conversion_completed",
+      "timestamp": "2026-11-19T17:31:56.512160+00:00",
+      "warnings": [
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 7,
+          "level": 4,
+          "rows": [
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:41:GLN:NE2 (104.5 ppm, 4.33 sigma), which is outside of expected range (120.38 ~ 103.37 ppm, avg 111.872, std 1.701, min 92.49, max 133.301). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;41, <b>Comp_ID:</b>&nbsp;GLN, <b>Atom_ID:</b>&nbsp;NE2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:20:SER:N (103.8 ppm, 3.73 sigma), which is outside of expected range (133.15 ~ 99.52 ppm, avg 116.338, std 3.363, min 95.97, max 133.684). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;20, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;N, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "Verify chemical shift value for 1:61:ILE:HG13 (-0.4 ppm, 3.97 sigma), which is outside of expected range (3.22 ~ -0.82 ppm, avg 1.203, std 0.404, min -2.368, max 2.99). The nearest aromatic ring (1:45:PHE:[&#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;]) is located at a distance of 5.0Å, and has an elevation angle of 21.8° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;ILE, <b>Atom_ID:</b>&nbsp;HG13, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche+ of 1:44:ILE can not be verified with the assigned chemical shift values (CD1 14.2 ppm, rotameric_state_pred gauche+ 4.2%, trans 84.9%, gauche- 10.9%).",
+              "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche+ of 1:67:LEU can not be verified with the assigned chemical shift values (CD1 25.4 ppm, CD2 24.9 ppm, rotameric_state_pred gauche+ 45.0%, trans 55.0%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche+ of 1:69:LEU can not be verified with the assigned chemical shift values (CD1 25.9 ppm, CD2 23.5 ppm, rotameric_state_pred gauche+ 26.0%, trans 74.0%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:70:VAL can not be verified with the assigned chemical shift values (CG1 21.4 ppm, CG2 21.4 ppm, rotameric_state_pred gauche+ 37.5%, trans 36.9%, gauche- 25.6%).",
+              "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+            }
+          ],
+          "title": "Anomalous chemical shift",
+          "type": "anomalous_chemical_shift"
+        },
+        {
+          "color": "lightyellow",
+          "corrected": false,
+          "count": 5,
+          "level": 1,
+          "rows": [
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 159.3 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;42, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 159.5 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;54, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 5.97 is an unusual/rare assignment. Occurrence of HG in SER is 1.0% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;65, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HG, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 159.5 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;72, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 159.7 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;74, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+            }
+          ],
+          "title": "Unusual/rare data",
+          "type": "unusual/rare_data"
+        }
+      ]
+    }
+  }
+}

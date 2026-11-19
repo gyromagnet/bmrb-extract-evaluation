@@ -1,0 +1,110 @@
+data_nef_c_8000317
+
+save_assembly
+   _nef_molecular_system.sf_category   nef_molecular_system
+   _nef_molecular_system.sf_framecode  assembly
+
+   loop_
+      _nef_sequence.index
+      _nef_sequence.chain_code
+      _nef_sequence.sequence_code
+      _nef_sequence.residue_name
+      _nef_sequence.linking
+      _nef_sequence.residue_variant
+      _nef_sequence.cis_peptide
+
+     1    A   1    MET   start    .   .       
+     2    A   2    LYS   middle   .   .       
+     3    A   3    ILE   middle   .   .       
+     4    A   4    ILE   middle   .   .       
+     5    A   5    SER   middle   .   .       
+     6    A   6    ILE   middle   .   .       
+     7    A   7    SER   middle   .   .       
+     8    A   8    GLU   middle   .   .       
+     9    A   9    THR   middle   .   .       
+     10   A   10   PRO   middle   .   false   
+     11   A   11   ASN   middle   .   .       
+     12   A   12   HIS   middle   .   .       
+     13   A   13   ASN   middle   .   .       
+     14   A   14   THR   middle   .   .       
+     15   A   15   MET   middle   .   .       
+     16   A   16   LYS   middle   .   .       
+     17   A   17   ILE   middle   .   .       
+     18   A   18   THR   middle   .   .       
+     19   A   19   LEU   middle   .   .       
+     20   A   20   SER   middle   .   .       
+     21   A   21   GLU   middle   .   .       
+     22   A   22   SER   middle   .   .       
+     23   A   23   ARG   middle   .   .       
+     24   A   24   GLU   middle   .   .       
+     25   A   25   GLY   middle   .   false   
+     26   A   26   MET   middle   .   .       
+     27   A   27   THR   middle   .   .       
+     28   A   28   SER   middle   .   .       
+     29   A   29   ASP   middle   .   .       
+     30   A   30   THR   middle   .   .       
+     31   A   31   TYR   middle   .   .       
+     32   A   32   THR   middle   .   .       
+     33   A   33   LYS   middle   .   .       
+     34   A   34   VAL   middle   .   .       
+     35   A   35   ASP   middle   .   .       
+     36   A   36   ASP   middle   .   .       
+     37   A   37   SER   middle   .   .       
+     38   A   38   GLN   middle   .   .       
+     39   A   39   PRO   middle   .   false   
+     40   A   40   ALA   middle   .   .       
+     41   A   41   PHE   middle   .   .       
+     42   A   42   ILE   middle   .   .       
+     43   A   43   ASN   middle   .   .       
+     44   A   44   ASP   middle   .   .       
+     45   A   45   ILE   middle   .   .       
+     46   A   46   LEU   middle   .   .       
+     47   A   47   LYS   middle   .   .       
+     48   A   48   VAL   middle   .   .       
+     49   A   49   GLU   middle   .   .       
+     50   A   50   GLY   middle   .   false   
+     51   A   51   VAL   middle   .   .       
+     52   A   52   LYS   middle   .   .       
+     53   A   53   SER   middle   .   .       
+     54   A   54   ILE   middle   .   .       
+     55   A   55   PHE   middle   .   .       
+     56   A   56   HIS   middle   .   .       
+     57   A   57   VAL   middle   .   .       
+     58   A   58   MET   middle   .   .       
+     59   A   59   ASP   middle   .   .       
+     60   A   60   PHE   middle   .   .       
+     61   A   61   ILE   middle   .   .       
+     62   A   62   SER   middle   .   .       
+     63   A   63   VAL   middle   .   .       
+     64   A   64   ASP   middle   .   .       
+     65   A   65   LYS   middle   .   .       
+     66   A   66   GLU   middle   .   .       
+     67   A   67   ASN   middle   .   .       
+     68   A   68   ASP   middle   .   .       
+     69   A   69   ALA   middle   .   .       
+     70   A   70   ASN   middle   .   .       
+     71   A   71   TRP   middle   .   .       
+     72   A   72   GLU   middle   .   .       
+     73   A   73   THR   middle   .   .       
+     74   A   74   VAL   middle   .   .       
+     75   A   75   LEU   middle   .   .       
+     76   A   76   PRO   middle   .   false   
+     77   A   77   LYS   middle   .   .       
+     78   A   78   VAL   middle   .   .       
+     79   A   79   GLU   middle   .   .       
+     80   A   80   ALA   middle   .   .       
+     81   A   81   VAL   middle   .   .       
+     82   A   82   PHE   middle   .   .       
+     83   A   83   GLU   middle   .   .       
+     84   A   84   LEU   middle   .   .       
+     85   A   85   GLU   middle   .   .       
+     86   A   86   HIS   middle   .   .       
+     87   A   87   HIS   middle   .   .       
+     88   A   88   HIS   middle   .   .       
+     89   A   89   HIS   middle   .   .       
+     90   A   90   HIS   middle   .   .       
+     91   A   91   HIS   end      .   .       
+
+   stop_
+
+save_

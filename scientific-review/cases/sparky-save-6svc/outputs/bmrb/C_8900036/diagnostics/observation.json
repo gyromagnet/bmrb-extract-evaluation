@@ -1,0 +1,415 @@
+{
+  "artifacts": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "collection_status": "observed",
+  "conversion_id": 8900036,
+  "conversion_status": "aborted",
+  "diagnostics": [
+    {
+      "label": "Coordinate conversion",
+      "status": "failed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": null,
+      "report_summary": null,
+      "status": "aborted",
+      "task": "convert_nmr_data"
+    }
+  ],
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-11-14",
+        "ccd_nmr": "2026-11-14",
+        "cs_stat": "2026-11-18",
+        "pdbx_dict": "5.419"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.7"
+      }
+    },
+    "endpoint": "https://extract.bmrb.io/api/versions",
+    "observed_at": "2026-11-19T17:20:30.060872+00:00",
+    "status": "reported"
+  },
+  "execution_status": "failed",
+  "failed_stage": "conversion",
+  "input_bundle": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "6SVC.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+        "size": 2040680
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr34432_3.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
+        "size": 86280
+      },
+      {
+        "file_type": "nm-res-cya",
+        "name": "4_bundleShort.upl",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
+        "size": 69460
+      },
+      {
+        "file_type": "nm-pea-sps",
+        "name": "6svc-C13NOESY-position-only.save",
+        "purpose": "peaks",
+        "role": "peaks",
+        "sha256": "88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099",
+        "size": 57086
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "nmr_preview": {
+    "available": false
+  },
+  "output_files": {
+    "files": [],
+    "nef_generating": false,
+    "pdf_generating": false
+  },
+  "output_statistics": {
+    "available": false
+  },
+  "server_done": false,
+  "stage_events": [
+    {
+      "at": "2026-11-19T17:20:30.091742+00:00",
+      "detail": "production",
+      "instance": "bmrb_production",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:30.259337+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "bmrb_production",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:30.260021+00:00",
+      "detail": "Recovery token secured",
+      "instance": "bmrb_production",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.260191+00:00",
+      "detail": "Consented session created",
+      "instance": "bmrb_production",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.260394+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:30.326279+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.326455+00:00",
+      "detail": "Fresh consented session",
+      "instance": "bmrb_production",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.326631+00:00",
+      "detail": "onedep",
+      "instance": "bmrb_production",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:30.412597+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.412850+00:00",
+      "detail": "6SVC.cif (co-cif)",
+      "instance": "bmrb_production",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:30.840120+00:00",
+      "detail": "6SVC.cif",
+      "instance": "bmrb_production",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.840368+00:00",
+      "detail": "bmr34432_3.str (nm-shi)",
+      "instance": "bmrb_production",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:30.935483+00:00",
+      "detail": "bmr34432_3.str",
+      "instance": "bmrb_production",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:30.935705+00:00",
+      "detail": "4_bundleShort.upl (nm-res-cya)",
+      "instance": "bmrb_production",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:31.069632+00:00",
+      "detail": "4_bundleShort.upl",
+      "instance": "bmrb_production",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:31.069850+00:00",
+      "detail": "6svc-C13NOESY-position-only.save (nm-pea-sps)",
+      "instance": "bmrb_production",
+      "stage": "upload.4",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:31.171991+00:00",
+      "detail": "6svc-C13NOESY-position-only.save",
+      "instance": "bmrb_production",
+      "stage": "upload.4",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:31.172189+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:31.699606+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "submission.process",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:31.699823+00:00",
+      "detail": "conversion_id=8900036",
+      "instance": "bmrb_production",
+      "stage": "conversion",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:31.699989+00:00",
+      "detail": "Following server tasks",
+      "instance": "bmrb_production",
+      "stage": "conversion.poll",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:31.786547+00:00",
+      "detail": "server=pending",
+      "instance": "bmrb_production",
+      "stage": "task.convert_model",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:20:31.786772+00:00",
+      "detail": "server=pending",
+      "instance": "bmrb_production",
+      "stage": "task.convert_nmr_data",
+      "state": "running"
+    },
+    {
+      "at": "2026-11-19T17:20:47.130267+00:00",
+      "detail": "server=failed",
+      "instance": "bmrb_production",
+      "stage": "task.convert_model",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.130989+00:00",
+      "detail": "server=aborted",
+      "instance": "bmrb_production",
+      "stage": "task.convert_nmr_data",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.131833+00:00",
+      "detail": "4 checks",
+      "instance": "bmrb_production",
+      "stage": "conversion.poll",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.132232+00:00",
+      "detail": "failed",
+      "instance": "bmrb_production",
+      "stage": "conversion",
+      "state": "failed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.132560+00:00",
+      "detail": "unknown; errors=None, warnings=None",
+      "instance": "bmrb_production",
+      "stage": "validation",
+      "state": "warning"
+    },
+    {
+      "at": "2026-11-19T17:20:47.132842+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.output_statistics",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:47.206594+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.output_statistics",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.207294+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.nmr_preview",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:47.292074+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.nmr_preview",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.292673+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.output_files",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:47.472928+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.output_files",
+      "state": "completed"
+    },
+    {
+      "at": "2026-11-19T17:20:47.473338+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "results.download",
+      "state": "started"
+    },
+    {
+      "at": "2026-11-19T17:20:47.572710+00:00",
+      "detail": "ConversionNotCompleted",
+      "instance": "bmrb_production",
+      "stage": "results.download",
+      "state": "warning"
+    }
+  ],
+  "status": "rejected",
+  "timing": {
+    "conversion_observed_seconds": 15.432,
+    "poll_count": 4,
+    "polling_seconds": 0.414,
+    "retrieval_seconds": {
+      "artifact_download": 0.1,
+      "nmr_preview": 0.085,
+      "output_files": 0.18,
+      "output_statistics": 0.074
+    },
+    "setup_seconds": {
+      "configuration": 0.086,
+      "process_submit": 0.528,
+      "session_check": 0.066,
+      "uploads": [
+        {
+          "name": "6SVC.cif",
+          "seconds": 0.427
+        },
+        {
+          "name": "bmr34432_3.str",
+          "seconds": 0.095
+        },
+        {
+          "name": "4_bundleShort.upl",
+          "seconds": 0.134
+        },
+        {
+          "name": "6svc-C13NOESY-position-only.save",
+          "seconds": 0.102
+        }
+      ]
+    },
+    "task_transitions": [
+      {
+        "elapsed_seconds": 0,
+        "states": [
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "pending",
+            "task": "convert_nmr_data"
+          }
+        ]
+      },
+      {
+        "elapsed_seconds": 15,
+        "states": [
+          {
+            "report_status": null,
+            "status": "failed",
+            "task": "convert_model"
+          },
+          {
+            "report_status": null,
+            "status": "aborted",
+            "task": "convert_nmr_data"
+          }
+        ]
+      }
+    ]
+  },
+  "validation_errors": null,
+  "validation_status": "unknown",
+  "validation_warnings": null
+}

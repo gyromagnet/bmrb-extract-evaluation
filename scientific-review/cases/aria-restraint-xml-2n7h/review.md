@@ -1,18 +1,10 @@
-# Scientific review: aria-restraint-xml-2n7h
+# Scientific review
 
-- Study: 2N7H/25334
-- Format: ARIA restraint XML
-- Input files staged: 3
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Account for each restraint contribution, ambiguous assignment and source bound.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Review scientific correspondence and source provenance
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

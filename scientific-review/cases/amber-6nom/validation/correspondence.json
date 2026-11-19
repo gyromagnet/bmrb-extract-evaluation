@@ -1,0 +1,40 @@
+{
+  "indexed_restraints": {
+    "atom_indices": 715,
+    "invalid_intervals": [],
+    "out_of_range_indices": [],
+    "restraint_rows": 263,
+    "scope": "Generated mapping. Raw topology labels are used without guessing forcefield aliases or atom order.",
+    "unresolved_literal_coordinate_names": [
+      [
+        10,
+        "1",
+        "LYS",
+        "H"
+      ]
+    ]
+  },
+  "shift_coordinate": {
+    "accession_links": {
+      "coordinate_entry_id": "6NOM",
+      "errors": [],
+      "pass": true,
+      "source_entry_id": "30561"
+    },
+    "archive_naming_map": null,
+    "errors": [],
+    "exact_atom_names_found": 489,
+    "mapped_atom_names_found": 0,
+    "qualified": false,
+    "resolved_aliases": [],
+    "sequence_components": 47,
+    "shift_observations": 489,
+    "unchecked": [
+      "author numbering and naming maps",
+      "ambiguity and isotope semantics",
+      "restraint correspondence and geometry",
+      "full dictionary relationships"
+    ],
+    "unresolved_atom_names": []
+  }
+}

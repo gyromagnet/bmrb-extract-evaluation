@@ -1,9 +1,11 @@
-# Scientific review dossiers
+# BMRB-Extract scientific review
 
-**Status: staged, not submitted, not scientifically validated.** This workspace provides 24 compact case folders drawn from source-packets/2026-11-19. It does not modify original evidence. Each case has inputs/, provenance.md, submission.json, submission.md, feedback.md, outputs/README.md, and review.md. Only input files are copied; archive parents/diagnostics remain in source-packets.
+Start with the [paired hosted results](HOSTED_RESULTS.md). The dossier contains 23 paired production tests and three source-only cases. PDBj provided 22 official ZIPs and one partial result. All BMRB production jobs failed during coordinate conversion. The [machine-readable results](hosted-results.csv) record conversion IDs, artifact retrieval and whether scientific parity could be examined.
 
-The files in inputs/ are proposed uploads, not necessarily complete or native producer originals. In particular, some AMBER, GROMACS, ROSETTA and SPARKY inputs are derived controls; the PALES example is unmatched, PIPP has not been downloaded, and SYBYL is incomplete. Do not submit blocked packets without resolving the documented gaps.
+Use the [review index](review-index.csv) to navigate individual cases, exact upload files, provenance, recorded feedback, result manifests and comparisons. Their original readiness labels describe the input evidence. The campaign also ran incomplete staged specimens to observe failure and partial conversion.
 
-The submission.json records historical selector mappings and empty executed_commands; there are no fabricated CLI commands or results. Outputs are empty by design. See review-index.csv to triage cases.
-
-Workflow: inspect provenance → verify matched inputs and selectors → submit manually later if appropriate → record commands and raw feedback → store both services' outputs → compare scientific semantics and internal consistency → record verdict.
+- [Reviewer guide](REVIEWER_GUIDE.md) for scientific invariants, comparison and decisions.
+- [Coverage matrix](coverage-matrix.csv) for format, semantic and source evidence.
+- [Acquisition and triage](ACQUISITION.md) for recovered original sources and remaining gaps.
+- [Service procedures](SERVICES.md) for reproduction and output capture.
+- [Historical service runs](../review-packets/README.md) for earlier evidence.

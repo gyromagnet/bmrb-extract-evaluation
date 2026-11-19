@@ -1,1 +1,3 @@
-No output files exist: no submission has been performed. On execution, preserve exact downloaded outputs under outputs/pdbj/ and outputs/bmrb/ and record their SHA-256 values.
+# Output capture
+
+See [PDBj](pdbj/README.md) and [BMRB production](bmrb/README.md) for captured downloads and response evidence. Each attempt manifest records artifact paths and hashes. [Schema](../../../output-manifest.schema.json)

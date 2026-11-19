@@ -1,0 +1,17 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "All eight native tables and original STAR, CIF and MR are retained. Confirm actual PIPP grammar support and resolve spectrum-specific chain and atom notation before choosing upload files."
+  ],
+  "executed_commands": [],
+  "flow": "separated",
+  "readiness": "blocked",
+  "scope_note": "All eight native tables and original STAR, CIF and MR are retained. Confirm actual PIPP grammar support and resolve spectrum-specific chain and atom notation before choosing upload files.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "not_submitted",
+  "target": "onedep",
+  "upload_plan": []
+}

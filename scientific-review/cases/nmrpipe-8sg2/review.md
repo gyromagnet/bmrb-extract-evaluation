@@ -1,18 +1,10 @@
-# Scientific review: nmrpipe-8sg2
+# Scientific review
 
-- Study: 8SG2/31080
-- Format: NMRPipe peak
-- Input files staged: 4
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Preserve VARS order, ppm positions and signed volumes. Compare the five failed historical companion restraint records with the intact source.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Clean companion restraints (5 old unparsed); ideally new original peak packet
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

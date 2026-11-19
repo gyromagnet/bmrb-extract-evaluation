@@ -1,18 +1,10 @@
-# Scientific review: nmrview-7uv4
+# Scientific review
 
-- Study: 7UV4/31016
-- Format: NMRView peak
-- Input files staged: 4
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Verify header/order, assignment identities and nullable fields. Compare only to the same source spectrum saveframe.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Avoid double counting when full input STAR includes same peaks
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

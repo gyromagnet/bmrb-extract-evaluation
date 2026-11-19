@@ -1,0 +1,17 @@
+{
+  "expert_question": "Compare all excluded source records and distinguish prime-marked atom names from stereospecific aliases.",
+  "invariants": [
+    "Resolve all generated file references against the same construct. Account for additions, omissions, duplicates and numerical changes at source-record level.",
+    "Preserve entity, chain, component, atom and isotope identities, assigned shifts in ppm, uncertainty, ambiguity and null values.",
+    "Preserve logical constraint membership and averaging, atom selections, numerical values, units, bounds, weights and uncertainties."
+  ],
+  "scientific_focus": "SYBYL atom naming, modified residues and selection loss",
+  "transformation_classifications": [
+    "exact preservation",
+    "scientifically equivalent representation",
+    "expected documented transformation",
+    "information loss",
+    "scientific inconsistency",
+    "unresolved"
+  ]
+}

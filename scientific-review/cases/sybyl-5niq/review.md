@@ -1,18 +1,10 @@
-# Scientific review: sybyl-5niq
+# Scientific review
 
-- Study: 5NIQ/34119
-- Format: SYBYL
-- Input files staged: 3
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Compare all excluded source records and distinguish prime-marked atom names from stereospecific aliases.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Map 144 excluded names including GLU1 prime or obtain matching model
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

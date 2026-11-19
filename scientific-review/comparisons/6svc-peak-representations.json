@@ -1,0 +1,21 @@
+{
+  "xeasy": {
+    "path": "cases/xeasy-6svc/outputs/pdbj/C_8000318/download/C_8000318_nmr-data.str",
+    "peak_rows": 1411,
+    "shift_rows": 731
+  },
+  "sparky_list": {
+    "path": "cases/sparky-6svc/outputs/pdbj/C_8000327/download/C_8000327_nmr-data.str",
+    "peak_rows": 1411,
+    "shift_rows": 374
+  },
+  "sparky_ornament": {
+    "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000328/download/C_8000328_nmr-data.str",
+    "peak_rows": 0,
+    "shift_rows": 374,
+    "source_position_rows": 1411
+  },
+  "shared_exact_ppm_and_volume_records": 1411,
+  "assignment_field_discrepancies": [],
+  "scope": "Exact Decimal position and volume comparisons and literal assignment field differences. Axis metadata, uncertainty, and scientific equivalence require separate review."
+}

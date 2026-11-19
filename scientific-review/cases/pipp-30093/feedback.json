@@ -1,0 +1,30 @@
+{
+  "services": {
+    "bmrb": {
+      "conversion_messages": [],
+      "errors": [],
+      "omitted_records": [],
+      "raw_response_refs": [],
+      "retrieval_status": "awaiting_submission",
+      "service_url": "https://extract.bmrb.io/",
+      "session_id": null,
+      "software_version": null,
+      "status": "not_submitted",
+      "timestamp": null,
+      "warnings": []
+    },
+    "pdbj": {
+      "conversion_messages": [],
+      "errors": [],
+      "omitted_records": [],
+      "raw_response_refs": [],
+      "retrieval_status": "awaiting_submission",
+      "service_url": "https://bmrb-extract.pdbj.org/",
+      "session_id": null,
+      "software_version": null,
+      "status": "not_submitted",
+      "timestamp": null,
+      "warnings": []
+    }
+  }
+}

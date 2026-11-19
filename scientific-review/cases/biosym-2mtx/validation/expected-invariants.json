@@ -1,0 +1,17 @@
+{
+  "expert_question": "Resolve the one unmatched shift atom and inspect the per-restraint name map and declared ensemble averaging.",
+  "invariants": [
+    "Resolve all generated file references against the same construct. Account for additions, omissions, duplicates and numerical changes at source-record level.",
+    "Preserve entity, chain, component, atom and isotope identities, assigned shifts in ppm, uncertainty, ambiguity and null values.",
+    "Preserve logical constraint membership and averaging, atom selections, numerical values, units, bounds, weights and uncertainties."
+  ],
+  "scientific_focus": "BIOSYM distance limits, pseudoatoms and geometry rules",
+  "transformation_classifications": [
+    "exact preservation",
+    "scientifically equivalent representation",
+    "expected documented transformation",
+    "information loss",
+    "scientific inconsistency",
+    "unresolved"
+  ]
+}

@@ -1,10 +1,8 @@
-# Warnings, errors and feedback
+# Service feedback
 
-**NOT RUN.** No feedback has been generated for this dossier.
+| Service | Conversion ID | Execution | Output capture |
+|---|---|---|---|
+| PDBJ | 8000331 | completed | [downloaded](outputs/pdbj/C_8000331/manifest.json) |
+| BMRB | 8900038 | failed | [unavailable](outputs/bmrb/C_8900038/manifest.json) |
 
-| Service | Submission | Warnings | Errors | Raw response |
-|---|---|---|---|---|
-| bmrb-extract.pdbj.org | Not performed | Not available | Not available | Not available |
-| extract.bmrb.io | Not performed | Not available | Not available | Not available |
-
-Historical observations, if any, belong to previous review evidence and are not represented as new results.
+See the [structured feedback](feedback.json) and [comparison](validation/hosted-comparison.json).

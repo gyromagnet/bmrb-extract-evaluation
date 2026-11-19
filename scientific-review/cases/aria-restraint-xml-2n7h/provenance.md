@@ -1,15 +1,21 @@
-# Provenance: aria-restraint-xml-2n7h
+# Provenance
 
-Study: 2N7H/25334. Format: ARIA restraint XML. Historical case: 2n7h-aria-xml.
+Native extract from 2N7H/25334. See the [source case](../../../source-packets/2026-11-19/aria-restraint-xml-2n7h/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+Coordinate-to-STAR sequence and shift atom identities agree. Resolve the missing reverse PDB reference and audit native contribution identities and source context.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| `2N7H.cif` | `co-cif` | `review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/2N7H.cif` | unverified |
-| `archived-native.xml` | `nm-res-arx` | `review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/archived-native.xml` | unverified |
-| `bmr25334_3.str` | `nm-shi` | `review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/bmr25334_3.str` | unverified |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: parents/sources/extraction-provenance.json.
+## Reference files
 
-**Scientific caveats:** Review scientific correspondence and source provenance. Files may be derivatives or incomplete rather than original native producer outputs.
+- [extraction-provenance.json](../../../source-packets/2026-11-19/aria-restraint-xml-2n7h/parents/sources/extraction-provenance.json)
+
+## Prior staged inputs
+
+- [review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/2N7H.cif](../../../review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/2N7H.cif)
+- [review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/archived-native.xml](../../../review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/archived-native.xml)
+- [review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/bmr25334_3.str](../../../review-packets/pdbj-2026-11-05/2n7h-aria-xml/inputs/bmr25334_3.str)
+
+## Newly verified archive files
+
+- [2n7h.mr.gz](../../../source-packets/2026-11-19/aria-restraint-xml-2n7h/acquired-2026-11-19/2n7h.mr.gz)

@@ -1,0 +1,88 @@
+{
+  "declared_blockers": [
+    "The save file was generated from 6SVC data for the ornament reader. Native saved-project evidence is missing."
+  ],
+  "disposition": "partial",
+  "files": [
+    {
+      "checks": [
+        "Gemmi coordinate parse"
+      ],
+      "errors": [],
+      "models": 20,
+      "path": "inputs/6SVC.cif",
+      "selector": "co-cif"
+    },
+    {
+      "checks": [
+        "STAR lexical structure, loop arity and shift values"
+      ],
+      "errors": [],
+      "loop_rows": {
+        "atom_chem_shift": 374,
+        "chem_shift_experiment": 1,
+        "chem_shift_ref": 3,
+        "citation_author": 11,
+        "data_set": 1,
+        "datum": 3,
+        "entity_assembly": 1,
+        "entity_common_name": 3,
+        "entity_comp_index": 35,
+        "entity_experimental_src": 1,
+        "entity_natural_src": 1,
+        "entity_poly_seq": 35,
+        "entry_author": 6,
+        "entry_experimental_methods": 1,
+        "experiment": 1,
+        "nmr_spectrometer_view": 1,
+        "related_entries": 1,
+        "release": 2,
+        "sample_component": 4,
+        "sample_condition_variable": 4,
+        "struct_keywords": 2,
+        "task": 4,
+        "vendor": 4
+      },
+      "path": "inputs/bmr34432_3.str",
+      "repeated_shift_assignment_keys": [],
+      "saveframe_categories": {
+        "NMR_spectrometer": 1,
+        "NMR_spectrometer_list": 1,
+        "assembly": 1,
+        "assigned_chemical_shifts": 1,
+        "chem_shift_reference": 1,
+        "citations": 1,
+        "entity": 1,
+        "entry_information": 1,
+        "experiment_list": 1,
+        "experimental_source": 1,
+        "natural_source": 1,
+        "sample": 1,
+        "sample_conditions": 1,
+        "software": 4
+      },
+      "selector": "nm-shi"
+    },
+    {
+      "checks": [
+        "CYANA upper-distance row subset"
+      ],
+      "coverage": "bounded parser",
+      "errors": [],
+      "noncomment_lines": 603,
+      "path": "inputs/4_bundleShort.upl",
+      "repeated_identical_lines": 0,
+      "selector": "nm-res-cya"
+    },
+    {
+      "checks": [],
+      "coverage": "no automated record parser for this dialect",
+      "errors": [],
+      "path": "inputs/6svc-C13NOESY-position-only.save",
+      "selector": "nm-pea-sps"
+    }
+  ],
+  "manifest_and_syntax_errors": [],
+  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
+  "scope_note": "The save file was generated from 6SVC data for the ornament reader. Native saved-project evidence is missing."
+}

@@ -1,0 +1,762 @@
+data_nef_c_8000319
+
+save_nef_nmr_meta_data
+   _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+   _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+   _nef_nmr_meta_data.format_name      .
+   _nef_nmr_meta_data.format_version   .
+   _nef_nmr_meta_data.program_name     .
+   _nef_nmr_meta_data.program_version  .
+   _nef_nmr_meta_data.creation_date    .
+   _nef_nmr_meta_data.uuid             .
+
+save_
+
+save_nef_molecular_system
+   _nef_molecular_system.sf_category   nef_molecular_system
+   _nef_molecular_system.sf_framecode  nef_molecular_system
+
+   loop_
+      _nef_covalent_links.chain_code_1
+      _nef_covalent_links.sequence_code_1
+      _nef_covalent_links.residue_name_1
+      _nef_covalent_links.atom_name_1
+      _nef_covalent_links.chain_code_2
+      _nef_covalent_links.sequence_code_2
+      _nef_covalent_links.residue_name_2
+      _nef_covalent_links.atom_name_2
+
+     A   4   HCS   SD   A   13   CYS   SG   
+     A   3   ILE   C    A   4    HCS   N    
+     A   4   HCS   C    A   5    HIS   N    
+
+   stop_
+
+   loop_
+      _nef_sequence.index
+      _nef_sequence.chain_code
+      _nef_sequence.sequence_code
+      _nef_sequence.residue_name
+      _nef_sequence.linking
+      _nef_sequence.residue_variant
+      _nef_sequence.cis_peptide
+
+     1    A   1    PRO   start    .          false   
+     2    A   2    SER   middle   .          .       
+     3    A   3    ILE   middle   -OXT       .       
+     4    A   4    HCS   middle   -H2,-OXT   .       
+     5    A   5    HIS   middle   -H2        .       
+     6    A   6    VAL   middle   .          .       
+     7    A   7    HIS   middle   .          .       
+     8    A   8    ARG   middle   .          .       
+     9    A   9    PRO   middle   .          false   
+     10   A   10   ASP   middle   .          .       
+     11   A   11   TRP   middle   .          .       
+     12   A   12   PRO   middle   .          false   
+     13   A   13   CYS   middle   -HG        .       
+     14   A   14   TRP   middle   .          .       
+     15   A   15   TYR   middle   .          .       
+     16   A   16   ARG   end      .          .       
+
+   stop_
+
+save_
+
+save_nef_chemical_shift_list_peptide7.csv4
+   _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+   _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_peptide7.csv4
+
+   loop_
+      _nef_chemical_shift.chain_code
+      _nef_chemical_shift.sequence_code
+      _nef_chemical_shift.residue_name
+      _nef_chemical_shift.atom_name
+      _nef_chemical_shift.element
+      _nef_chemical_shift.isotope_number
+      _nef_chemical_shift.value
+      _nef_chemical_shift.value_uncertainty
+
+     A   1    PRO   HA     H   1   4.349    0.002   
+     A   1    PRO   HBy    H   1   2.221    0.002   
+     A   1    PRO   HBx    H   1   1.903    0.005   
+     A   1    PRO   HDy    H   1   3.755    0.004   
+     A   1    PRO   HDx    H   1   3.621    0.002   
+     A   1    PRO   HG2    H   1   1.963    0.004   
+     A   2    SER   HA     H   1   4.457    0.005   
+     A   2    SER   HBx    H   1   3.721    0.003   
+     A   2    SER   HBy    H   1   3.747    0.003   
+     A   3    ILE   H      H   1   8.238    0.001   
+     A   3    ILE   HA     H   1   4.120    0.002   
+     A   3    ILE   HB     H   1   1.699    0.004   
+     A   3    ILE   HD1%   H   1   0.734    0.004   
+     A   3    ILE   HG1y   H   1   1.304    0.002   
+     A   3    ILE   HG1x   H   1   1.045    0.003   
+     A   3    ILE   HG2%   H   1   0.707    0.003   
+     A   4    HCS   H      H   1   8.295    0.002   
+     A   4    HCS   HA     H   1   4.404    0.001   
+     A   4    HCS   HBx    H   1   1.912    0.002   
+     A   4    HCS   HBy    H   1   1.963    0.004   
+     A   4    HCS   HGx    H   1   2.485    0.005   
+     A   4    HCS   HGy    H   1   2.642    0.004   
+     A   5    HIS   H      H   1   7.783    0.002   
+     A   5    HIS   HA     H   1   4.541    0.004   
+     A   5    HIS   HBx    H   1   2.921    0.002   
+     A   5    HIS   HBy    H   1   2.948    0.003   
+     A   5    HIS   HD2    H   1   6.857    0.002   
+     A   5    HIS   HE1    H   1   7.784    0.001   
+     A   6    VAL   H      H   1   7.980    0.000   
+     A   6    VAL   HA     H   1   3.903    0.002   
+     A   6    VAL   HB     H   1   1.868    0.003   
+     A   6    VAL   HGx%   H   1   0.732    0.005   
+     A   6    VAL   HGy%   H   1   0.699    0.003   
+     A   7    HIS   H      H   1   8.530    0.001   
+     A   7    HIS   HA     H   1   4.524    0.002   
+     A   7    HIS   HBy    H   1   3.008    0.006   
+     A   7    HIS   HBx    H   1   2.959    0.004   
+     A   7    HIS   HD2    H   1   6.853    0.004   
+     A   7    HIS   HE1    H   1   7.737    0.002   
+     A   8    ARG   H      H   1   7.737    0.001   
+     A   8    ARG   HA     H   1   4.534    0.002   
+     A   8    ARG   HBy    H   1   1.487    0.004   
+     A   8    ARG   HBx    H   1   1.324    0.005   
+     A   8    ARG   HDx    H   1   2.492    0.004   
+     A   8    ARG   HDy    H   1   2.645    0.006   
+     A   8    ARG   HE     H   1   7.410    0.003   
+     A   8    ARG   HGx    H   1   0.988    0.004   
+     A   8    ARG   HGy    H   1   1.112    0.005   
+     A   9    PRO   HA     H   1   4.178    0.003   
+     A   9    PRO   HBy    H   1   2.138    0.002   
+     A   9    PRO   HBx    H   1   1.836    0.004   
+     A   9    PRO   HDy    H   1   3.542    0.003   
+     A   9    PRO   HDx    H   1   3.484    0.006   
+     A   9    PRO   HG2    H   1   1.865    0.003   
+     A   10   ASP   H      H   1   8.607    0.001   
+     A   10   ASP   HA     H   1   4.387    0.004   
+     A   10   ASP   HBy    H   1   2.671    0.002   
+     A   10   ASP   HBx    H   1   2.532    0.001   
+     A   11   TRP   H      H   1   7.672    0.001   
+     A   11   TRP   HA     H   1   4.914    0.002   
+     A   11   TRP   HBx    H   1   2.991    0.009   
+     A   11   TRP   HBy    H   1   3.108    0.006   
+     A   11   TRP   HD1    H   1   6.951    0.001   
+     A   11   TRP   HE1    H   1   9.831    0.001   
+     A   11   TRP   HE3    H   1   7.342    0.003   
+     A   11   TRP   HH2    H   1   7.089    0.002   
+     A   11   TRP   HZ2    H   1   7.322    0.003   
+     A   11   TRP   HZ3    H   1   6.951    0.001   
+     A   12   PRO   HA     H   1   4.252    0.002   
+     A   12   PRO   HBy    H   1   1.828    0.004   
+     A   12   PRO   HBx    H   1   1.170    0.004   
+     A   12   PRO   HDx    H   1   3.025    0.004   
+     A   12   PRO   HDy    H   1   3.454    0.002   
+     A   12   PRO   HGx    H   1   1.505    0.004   
+     A   12   PRO   HGy    H   1   1.645    0.004   
+     A   13   CYS   H      H   1   8.519    0.001   
+     A   13   CYS   HA     H   1   4.478    0.003   
+     A   13   CYS   HB%    H   1   2.859    0.002   
+     A   14   TRP   H      H   1   7.729    0.002   
+     A   14   TRP   HA     H   1   4.627    0.002   
+     A   14   TRP   HBx    H   1   3.138    0.004   
+     A   14   TRP   HBy    H   1   3.225    0.004   
+     A   14   TRP   HD1    H   1   7.108    0.003   
+     A   14   TRP   HE1    H   1   10.117   0.001   
+     A   14   TRP   HE3    H   1   7.442    0.002   
+     A   14   TRP   HH2    H   1   7.088    0.002   
+     A   14   TRP   HZ2    H   1   7.350    0.003   
+     A   14   TRP   HZ3    H   1   7.027    0.002   
+     A   15   TYR   H      H   1   7.634    0.002   
+     A   15   TYR   HA     H   1   4.351    0.002   
+     A   15   TYR   HBx    H   1   2.538    0.005   
+     A   15   TYR   HBy    H   1   2.654    0.004   
+     A   15   TYR   HD%    H   1   6.714    0.003   
+     A   15   TYR   HE%    H   1   6.538    0.002   
+     A   16   ARG   H      H   1   7.957    0.002   
+     A   16   ARG   HA     H   1   4.048    0.002   
+     A   16   ARG   HBy    H   1   1.659    0.002   
+     A   16   ARG   HBx    H   1   1.466    0.003   
+     A   16   ARG   HD2    H   1   2.987    0.001   
+     A   16   ARG   HGx    H   1   1.371    0.010   
+     A   16   ARG   HGy    H   1   1.394    0.002   
+
+   stop_
+
+save_
+
+save_nef_distance_restraint_list_XPLOR-NIH/CNS_distance_restraints_1
+   _nef_distance_restraint_list.sf_category       nef_distance_restraint_list
+   _nef_distance_restraint_list.sf_framecode      nef_distance_restraint_list_XPLOR-NIH/CNS_distance_restraints_1
+   _nef_distance_restraint_list.restraint_origin  noe
+   _nef_distance_restraint_list.potential_type    square-well-parabolic
+
+   loop_
+      _nef_distance_restraint.index
+      _nef_distance_restraint.restraint_id
+      _nef_distance_restraint.restraint_combination_id
+      _nef_distance_restraint.chain_code_1
+      _nef_distance_restraint.sequence_code_1
+      _nef_distance_restraint.residue_name_1
+      _nef_distance_restraint.atom_name_1
+      _nef_distance_restraint.chain_code_2
+      _nef_distance_restraint.sequence_code_2
+      _nef_distance_restraint.residue_name_2
+      _nef_distance_restraint.atom_name_2
+      _nef_distance_restraint.weight
+      _nef_distance_restraint.target_value
+      _nef_distance_restraint.target_value_uncertainty
+      _nef_distance_restraint.lower_linear_limit
+      _nef_distance_restraint.lower_limit
+      _nef_distance_restraint.upper_limit
+      _nef_distance_restraint.upper_linear_limit
+
+     1    1    1   A   11   TRP   H      A   6    VAL   HGx%   1.0   3.7   .   .   2.0   5.4   .   
+     2    1    2   A   11   TRP   H      A   3    ILE   HG2%   1.0   3.7   .   .   2.0   5.4   .   
+     3    2    1   A   11   TRP   HZ2    A   8    ARG   HDy    1.0   3.6   .   .   0.0   6.0   .   
+     4    2    2   A   11   TRP   HZ2    A   15   TYR   HBy    1.0   3.6   .   .   0.0   6.0   .   
+     5    3    1   A   11   TRP   HZ3    A   8    ARG   HDy    1.0   2.6   .   .   0.0   6.0   .   
+     6    3    2   A   11   TRP   HZ3    A   15   TYR   HBy    1.0   2.6   .   .   0.0   6.0   .   
+     7    3    3   A   11   TRP   HD1    A   8    ARG   HDy    1.0   2.6   .   .   0.0   6.0   .   
+     8    3    4   A   11   TRP   HD1    A   15   TYR   HBy    1.0   2.6   .   .   0.0   6.0   .   
+     9    4    1   A   11   TRP   HZ3    A   15   TYR   HBx    1.0   2.9   .   .   0.0   6.0   .   
+     10   4    2   A   11   TRP   HD1    A   10   ASP   HBy    1.0   2.9   .   .   0.0   6.0   .   
+     11   5    1   A   11   TRP   HD1    A   12   PRO   HBy    1.0   3.4   .   .   0.0   6.0   .   
+     12   5    2   A   11   TRP   HD1    A   9    PRO   HBy    1.0   3.4   .   .   0.0   6.0   .   
+     13   6    1   A   14   TRP   HH2    A   12   PRO   HGx    1.0   3.4   .   .   1.9   4.9   .   
+     14   6    2   A   11   TRP   HH2    A   8    ARG   HBy    1.0   3.4   .   .   1.9   4.9   .   
+     15   7    1   A   11   TRP   HH2    A   8    ARG   HDy    1.0   3.4   .   .   0.0   6.0   .   
+     16   7    2   A   11   TRP   HH2    A   15   TYR   HBy    1.0   3.4   .   .   0.0   6.0   .   
+     17   7    3   A   14   TRP   HH2    A   15   TYR   HBy    1.0   3.4   .   .   0.0   6.0   .   
+     18   8    1   A   14   TRP   HH2    A   15   TYR   HBx    1.0   3.6   .   .   0.0   6.0   .   
+     19   8    2   A   11   TRP   HH2    A   15   TYR   HBx    1.0   3.6   .   .   0.0   6.0   .   
+     20   9    1   A   8    ARG   H      A   8    ARG   HA     1.0   2.4   .   .   1.7   3.1   .   
+     21   9    2   A   8    ARG   H      A   7    HIS   HA     1.0   2.4   .   .   1.7   3.1   .   
+     22   10   1   A   15   TYR   HD%    A   8    ARG   HBy    1.0   3.4   .   .   0.0   6.0   .   
+     23   10   2   A   15   TYR   HD%    A   16   ARG   HBx    1.0   3.4   .   .   0.0   6.0   .   
+     24   11   1   A   15   TYR   HD%    A   14   TRP   HBx    1.0   3.1   .   .   0.0   6.0   .   
+     25   11   2   A   15   TYR   HD%    A   11   TRP   HBx    1.0   3.1   .   .   0.0   6.0   .   
+     26   12   1   A   15   TYR   HE%    A   14   TRP   HBx    1.0   3.7   .   .   1.9   5.5   .   
+     27   12   2   A   15   TYR   HE%    A   11   TRP   HBx    1.0   3.7   .   .   1.9   5.5   .   
+     28   13   1   A   15   TYR   HE%    A   11   TRP   HBy    1.0   3.3   .   .   0.0   6.0   .   
+     29   13   2   A   15   TYR   HE%    A   7    HIS   HBx    1.0   3.3   .   .   0.0   6.0   .   
+     30   14   1   A   15   TYR   HD%    A   11   TRP   HH2    1.0   3.2   .   .   1.9   4.5   .   
+     31   14   2   A   15   TYR   HD%    A   14   TRP   HD1    1.0   3.2   .   .   1.9   4.5   .   
+     32   15   1   A   7    HIS   HD2    A   6    VAL   HGx%   1.0   2.7   .   .   0.0   6.0   .   
+     33   15   2   A   5    HIS   HD2    A   6    VAL   HGx%   1.0   2.7   .   .   0.0   6.0   .   
+     34   16   1   A   7    HIS   HD2    A   8    ARG   HDy    1.0   3.0   .   .   1.9   4.1   .   
+     35   16   2   A   5    HIS   HD2    A   4    HCS   HGy    1.0   3.0   .   .   1.9   4.1   .   
+     36   17   1   A   5    HIS   HBx    A   6    VAL   HGy%   1.0   3.0   .   .   0.0   6.0   .   
+     37   17   2   A   5    HIS   HBx    A   3    ILE   HG2%   1.0   3.0   .   .   0.0   6.0   .   
+     38   18   1   A   5    HIS   HBy    A   6    VAL   HGy%   1.0   3.3   .   .   1.9   4.7   .   
+     39   18   2   A   5    HIS   HBy    A   3    ILE   HG2%   1.0   3.3   .   .   1.9   4.7   .   
+     40   19   1   A   7    HIS   HBy    A   6    VAL   HGx%   1.0   3.1   .   .   1.9   4.3   .   
+     41   19   2   A   5    HIS   HBx    A   3    ILE   HG2%   1.0   3.1   .   .   1.9   4.3   .   
+     42   20   1   A   15   TYR   HBx    A   6    VAL   HGy%   1.0   3.7   .   .   0.0   6.0   .   
+     43   20   2   A   10   ASP   HBy    A   6    VAL   HGy%   1.0   3.7   .   .   0.0   6.0   .   
+     44   21   1   A   4    HCS   HGy    A   3    ILE   HG2%   1.0   3.4   .   .   2.0   4.8   .   
+     45   21   2   A   4    HCS   HGy    A   6    VAL   HGx%   1.0   3.4   .   .   2.0   4.8   .   
+     46   22   1   A   4    HCS   HGx    A   3    ILE   HG2%   1.0   3.4   .   .   0.0   6.0   .   
+     47   22   2   A   4    HCS   HGx    A   6    VAL   HGx%   1.0   3.4   .   .   0.0   6.0   .   
+     48   22   3   A   8    ARG   HDx    A   6    VAL   HGx%   1.0   3.4   .   .   0.0   6.0   .   
+     49   23   1   A   6    VAL   HA     A   7    HIS   HA     1.0   3.2   .   .   1.9   4.5   .   
+     50   23   2   A   6    VAL   HA     A   5    HIS   HA     1.0   3.2   .   .   1.9   4.5   .   
+     51   24   1   A   6    VAL   HA     A   7    HIS   HBy    1.0   3.3   .   .   1.9   4.7   .   
+     52   24   2   A   6    VAL   HA     A   5    HIS   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     53   25   1   A   9    PRO   HDy    A   3    ILE   HD1%   1.0   3.9   .   .   2.0   5.8   .   
+     54   25   2   A   9    PRO   HDy    A   3    ILE   HG2%   1.0   3.9   .   .   2.0   5.8   .   
+     55   25   3   A   9    PRO   HDy    A   6    VAL   HGy%   1.0   3.9   .   .   2.0   5.8   .   
+     56   26   1   A   9    PRO   HDx    A   3    ILE   HD1%   1.0   3.8   .   .   2.0   5.6   .   
+     57   26   2   A   9    PRO   HDx    A   3    ILE   HG2%   1.0   3.8   .   .   2.0   5.6   .   
+     58   26   3   A   9    PRO   HDx    A   6    VAL   HGy%   1.0   3.8   .   .   2.0   5.6   .   
+     59   27   1   A   6    VAL   HGx%   A   7    HIS   HA     1.0   2.9   .   .   0.0   6.0   .   
+     60   27   2   A   6    VAL   HGx%   A   5    HIS   HA     1.0   2.9   .   .   0.0   6.0   .   
+     61   28   1   A   11   TRP   HE1    A   7    HIS   HA     1.0   3.9   .   .   2.0   5.8   .   
+     62   28   2   A   11   TRP   HE1    A   8    ARG   HA     1.0   3.9   .   .   2.0   5.8   .   
+     63   29   1   A   11   TRP   HD1    A   1    PRO   HGy    1.0   3.6   .   .   0.0   6.0   .   
+     64   29   2   A   11   TRP   HD1    A   4    HCS   HBx    1.0   3.6   .   .   0.0   6.0   .   
+     65   30   1   A   15   TYR   HE%    A   12   PRO   HGy    1.0   3.9   .   .   2.0   5.8   .   
+     66   30   2   A   15   TYR   HE%    A   16   ARG   HBy    1.0   3.9   .   .   2.0   5.8   .   
+     67   31   1   A   6    VAL   H      A   3    ILE   HG2%   1.0   3.0   .   .   1.9   4.1   .   
+     68   31   2   A   6    VAL   H      A   6    VAL   HGx%   1.0   3.0   .   .   1.9   4.1   .   
+     69   32   1   A   3    ILE   HD1%   A   9    PRO   HDx    1.0   3.3   .   .   0.0   6.0   .   
+     70   32   2   A   6    VAL   HGy%   A   9    PRO   HDx    1.0   3.3   .   .   0.0   6.0   .   
+
+   stop_
+
+save_
+
+save_nef_distance_restraint_list_XPLOR-NIH/CNS_distance_restraints_2
+   _nef_distance_restraint_list.sf_category       nef_distance_restraint_list
+   _nef_distance_restraint_list.sf_framecode      nef_distance_restraint_list_XPLOR-NIH/CNS_distance_restraints_2
+   _nef_distance_restraint_list.restraint_origin  noe
+   _nef_distance_restraint_list.potential_type    square-well-parabolic
+
+   loop_
+      _nef_distance_restraint.index
+      _nef_distance_restraint.restraint_id
+      _nef_distance_restraint.restraint_combination_id
+      _nef_distance_restraint.chain_code_1
+      _nef_distance_restraint.sequence_code_1
+      _nef_distance_restraint.residue_name_1
+      _nef_distance_restraint.atom_name_1
+      _nef_distance_restraint.chain_code_2
+      _nef_distance_restraint.sequence_code_2
+      _nef_distance_restraint.residue_name_2
+      _nef_distance_restraint.atom_name_2
+      _nef_distance_restraint.weight
+      _nef_distance_restraint.target_value
+      _nef_distance_restraint.target_value_uncertainty
+      _nef_distance_restraint.lower_linear_limit
+      _nef_distance_restraint.lower_limit
+      _nef_distance_restraint.upper_limit
+      _nef_distance_restraint.upper_linear_limit
+
+     1     1     .   A   7    HIS   HD2    A   8    ARG   HGy    1.0   3.2   .   .   1.9   4.5   .   
+     2     2     .   A   11   TRP   HD1    A   6    VAL   HGx%   1.0   3.0   .   .   1.9   4.1   .   
+     3     3     1   A   14   TRP   HD1    A   6    VAL   HGy%   1.0   3.4   .   .   0.0   6.0   .   
+     4     3     2   A   14   TRP   HD1    A   6    VAL   HGx%   1.0   3.4   .   .   0.0   6.0   .   
+     5     4     1   A   3    ILE   H      A   2    SER   HBy    1.0   3.6   .   .   2.0   5.2   .   
+     6     4     2   A   3    ILE   H      A   2    SER   HBx    1.0   3.6   .   .   2.0   5.2   .   
+     7     5     .   A   3    ILE   H      A   3    ILE   HG1x   1.0   3.4   .   .   1.9   4.9   .   
+     8     6     .   A   3    ILE   H      A   3    ILE   HG1y   1.0   3.3   .   .   1.9   4.7   .   
+     9     7     .   A   3    ILE   H      A   3    ILE   HG2%   1.0   3.4   .   .   2.0   4.8   .   
+     10    8     .   A   5    HIS   H      A   3    ILE   HG2%   1.0   2.8   .   .   1.9   3.7   .   
+     11    9     .   A   4    HCS   H      A   3    ILE   HG2%   1.0   2.9   .   .   1.8   4.0   .   
+     12    10    .   A   14   TRP   H      A   12   PRO   HBy    1.0   3.0   .   .   1.9   4.1   .   
+     13    11    .   A   14   TRP   H      A   12   PRO   HBx    1.0   3.4   .   .   2.0   4.8   .   
+     14    12    .   A   11   TRP   HH2    A   15   TYR   HD%    1.0   3.4   .   .   1.9   4.9   .   
+     15    13    .   A   11   TRP   HH2    A   6    VAL   HGx%   1.0   3.2   .   .   1.9   4.5   .   
+     16    14    .   A   11   TRP   HE3    A   8    ARG   HGy    1.0   3.3   .   .   2.0   4.6   .   
+     17    15    .   A   11   TRP   HE3    A   8    ARG   HDx    1.0   3.3   .   .   2.0   4.6   .   
+     18    16    1   A   11   TRP   HZ3    A   8    ARG   HDx    1.0   2.9   .   .   1.8   4.0   .   
+     19    16    2   A   11   TRP   HD1    A   8    ARG   HDx    1.0   2.9   .   .   1.8   4.0   .   
+     20    17    .   A   11   TRP   HD1    A   6    VAL   HB     1.0   3.3   .   .   1.9   4.7   .   
+     21    18    1   A   11   TRP   HD1    A   12   PRO   HGy    1.0   3.5   .   .   0.0   6.0   .   
+     22    18    2   A   11   TRP   HZ3    A   12   PRO   HGy    1.0   3.5   .   .   0.0   6.0   .   
+     23    19    .   A   11   TRP   HD1    A   8    ARG   HBy    1.0   2.7   .   .   1.8   3.6   .   
+     24    20    .   A   14   TRP   HZ2    A   12   PRO   HBy    1.0   3.2   .   .   1.9   4.5   .   
+     25    21    .   A   11   TRP   HH2    A   8    ARG   HDx    1.0   3.6   .   .   2.0   5.2   .   
+     26    22    .   A   14   TRP   HH2    A   12   PRO   HGy    1.0   3.6   .   .   1.9   5.3   .   
+     27    23    .   A   14   TRP   HZ3    A   16   ARG   HDy    1.0   3.2   .   .   1.9   4.5   .   
+     28    24    .   A   14   TRP   HZ3    A   15   TYR   HA     1.0   3.5   .   .   1.9   5.1   .   
+     29    25    .   A   14   TRP   HE3    A   16   ARG   HDy    1.0   3.6   .   .   2.0   5.2   .   
+     30    26    .   A   15   TYR   HD%    A   6    VAL   HGx%   1.0   3.4   .   .   2.0   4.8   .   
+     31    27    .   A   15   TYR   HE%    A   6    VAL   HGx%   1.0   3.4   .   .   1.9   4.9   .   
+     32    28    .   A   15   TYR   HD%    A   12   PRO   HGy    1.0   3.4   .   .   2.0   4.8   .   
+     33    29    .   A   15   TYR   HD%    A   12   PRO   HDx    1.0   3.1   .   .   1.9   4.3   .   
+     34    30    .   A   15   TYR   HE%    A   13   CYS   HB%    1.0   3.4   .   .   1.9   4.9   .   
+     35    31    1   A   15   TYR   HE%    A   11   TRP   HZ2    1.0   3.4   .   .   2.0   4.8   .   
+     36    31    2   A   15   TYR   HE%    A   11   TRP   HE3    1.0   3.4   .   .   2.0   4.8   .   
+     37    32    .   A   15   TYR   HD%    A   11   TRP   HE3    1.0   3.1   .   .   1.9   4.3   .   
+     38    33    .   A   15   TYR   HE%    A   11   TRP   HH2    1.0   3.4   .   .   2.0   4.8   .   
+     39    34    .   A   7    HIS   HD2    A   8    ARG   HBy    1.0   3.3   .   .   1.9   4.7   .   
+     40    35    .   A   5    HIS   HD2    A   13   CYS   HB%    1.0   3.1   .   .   1.9   4.3   .   
+     41    36    .   A   5    HIS   HD2    A   4    HCS   HA     1.0   3.3   .   .   1.9   4.7   .   
+     42    37    .   A   7    HIS   HD2    A   11   TRP   HZ2    1.0   2.8   .   .   1.8   3.8   .   
+     43    38    .   A   14   TRP   H      A   12   PRO   HA     1.0   3.2   .   .   1.9   4.5   .   
+     44    39    .   A   4    HCS   HGy    A   6    VAL   HGy%   1.0   3.6   .   .   1.9   5.3   .   
+     45    40    .   A   4    HCS   HGx    A   6    VAL   HGy%   1.0   3.6   .   .   2.0   5.2   .   
+     46    41    .   A   15   TYR   HBx    A   6    VAL   HGx%   1.0   3.7   .   .   2.0   5.4   .   
+     47    42    .   A   3    ILE   HG1y   A   3    ILE   HD1%   1.0   1.9   .   .   1.5   2.3   .   
+     48    43    .   A   3    ILE   HG1x   A   3    ILE   HD1%   1.0   2.4   .   .   1.7   3.1   .   
+     49    44    .   A   6    VAL   HA     A   7    HIS   HBx    1.0   3.7   .   .   2.0   5.4   .   
+     50    45    .   A   15   TYR   HBx    A   12   PRO   HDx    1.0   3.0   .   .   1.8   4.2   .   
+     51    46    .   A   11   TRP   HBy    A   15   TYR   HBy    1.0   2.9   .   .   1.8   4.0   .   
+     52    47    .   A   7    HIS   HBy    A   8    ARG   HGx    1.0   3.2   .   .   1.9   4.5   .   
+     53    48    1   A   13   CYS   HB%    A   2    SER   HBx    1.0   3.9   .   .   2.0   5.8   .   
+     54    48    2   A   13   CYS   HB%    A   2    SER   HBy    1.0   3.9   .   .   2.0   5.8   .   
+     55    49    .   A   6    VAL   HGy%   A   5    HIS   HA     1.0   2.9   .   .   1.9   3.9   .   
+     56    50    .   A   11   TRP   HE1    A   6    VAL   HGx%   1.0   3.5   .   .   1.9   5.1   .   
+     57    51    .   A   15   TYR   HD%    A   12   PRO   HBy    1.0   3.9   .   .   2.0   5.8   .   
+     58    52    1   A   16   ARG   HGy    A   16   ARG   HDy    1.0   2.7   .   .   1.8   3.6   .   
+     59    52    2   A   16   ARG   HGx    A   16   ARG   HDy    1.0   2.7   .   .   1.8   3.6   .   
+     60    53    .   A   14   TRP   H      A   14   TRP   HD1    1.0   3.3   .   .   1.9   4.7   .   
+     61    54    .   A   12   PRO   HBx    A   12   PRO   HBy    1.0   2.2   .   .   1.6   2.8   .   
+     62    55    .   A   14   TRP   HD1    A   14   TRP   HBy    1.0   2.3   .   .   1.7   2.9   .   
+     63    56    .   A   14   TRP   HD1    A   12   PRO   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     64    57    .   A   14   TRP   HE1    A   12   PRO   HBx    1.0   3.3   .   .   2.0   4.6   .   
+     65    58    .   A   14   TRP   HE3    A   14   TRP   HBx    1.0   2.4   .   .   1.7   3.1   .   
+     66    59    .   A   13   CYS   H      A   13   CYS   HB%    1.0   3.5   .   .   2.0   5.0   .   
+     67    60    .   A   6    VAL   H      A   5    HIS   HA     1.0   2.5   .   .   1.7   3.3   .   
+     68    61    .   A   4    HCS   H      A   3    ILE   HG1x   1.0   3.6   .   .   2.0   5.2   .   
+     69    62    .   A   14   TRP   HD1    A   14   TRP   HBx    1.0   2.2   .   .   0.0   6.0   .   
+     70    63    .   A   14   TRP   HE3    A   14   TRP   HBy    1.0   2.5   .   .   0.0   6.0   .   
+     71    64    .   A   2    SER   HBx    A   13   CYS   HB%    1.0   3.7   .   .   0.0   6.0   .   
+     72    65    .   A   8    ARG   HBy    A   8    ARG   HGy    1.0   2.6   .   .   1.7   3.5   .   
+     73    66    .   A   2    SER   HBy    A   13   CYS   HB%    1.0   3.9   .   .   2.0   5.8   .   
+     74    67    .   A   8    ARG   H      A   9    PRO   HDx    1.0   3.4   .   .   2.0   4.8   .   
+     75    68    .   A   1    PRO   HDx    A   1    PRO   HBx    1.0   3.6   .   .   2.0   5.2   .   
+     76    69    .   A   8    ARG   HBy    A   8    ARG   HGx    1.0   2.7   .   .   1.8   3.6   .   
+     77    70    .   A   12   PRO   HDx    A   11   TRP   HA     1.0   2.3   .   .   1.6   3.0   .   
+     78    71    .   A   12   PRO   HGx    A   12   PRO   HBx    1.0   2.5   .   .   1.7   3.3   .   
+     79    72    .   A   8    ARG   HDx    A   8    ARG   HBx    1.0   3.2   .   .   1.9   4.5   .   
+     80    73    .   A   12   PRO   HGy    A   12   PRO   HBx    1.0   2.9   .   .   1.9   3.9   .   
+     81    74    .   A   8    ARG   HDy    A   8    ARG   HBx    1.0   3.1   .   .   1.9   4.3   .   
+     82    75    .   A   14   TRP   HD1    A   14   TRP   HA     1.0   2.6   .   .   0.0   6.0   .   
+     83    76    .   A   6    VAL   HGx%   A   6    VAL   HB     1.0   2.0   .   .   1.5   2.5   .   
+     84    77    .   A   13   CYS   HA     A   6    VAL   HGx%   1.0   3.6   .   .   1.9   5.3   .   
+     85    78    .   A   4    HCS   HA     A   4    HCS   HGx    1.0   2.6   .   .   1.8   3.4   .   
+     86    79    .   A   10   ASP   H      A   8    ARG   HGx    1.0   4.0   .   .   2.0   6.0   .   
+     87    80    .   A   9    PRO   HG2    A   9    PRO   HDy    1.0   2.3   .   .   1.6   3.0   .   
+     88    81    .   A   10   ASP   H      A   10   ASP   HBx    1.0   2.7   .   .   1.8   3.6   .   
+     89    82    .   A   14   TRP   H      A   14   TRP   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     90    83    .   A   11   TRP   HE3    A   15   TYR   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     91    84    .   A   10   ASP   H      A   9    PRO   HDx    1.0   3.2   .   .   1.9   4.5   .   
+     92    85    .   A   12   PRO   HA     A   6    VAL   HGy%   1.0   3.2   .   .   1.9   4.5   .   
+     93    86    .   A   14   TRP   H      A   13   CYS   HA     1.0   2.7   .   .   1.8   3.6   .   
+     94    87    .   A   10   ASP   H      A   9    PRO   HDy    1.0   2.8   .   .   1.8   3.8   .   
+     95    88    .   A   7    HIS   HBx    A   7    HIS   HA     1.0   2.2   .   .   1.6   2.8   .   
+     96    89    .   A   8    ARG   HDx    A   8    ARG   HA     1.0   3.0   .   .   0.0   6.0   .   
+     97    90    .   A   14   TRP   H      A   14   TRP   HA     1.0   3.1   .   .   1.9   4.3   .   
+     98    91    .   A   16   ARG   HDy    A   16   ARG   HA     1.0   3.0   .   .   0.0   6.0   .   
+     99    92    .   A   10   ASP   H      A   10   ASP   HA     1.0   2.6   .   .   1.7   3.5   .   
+     100   93    .   A   8    ARG   H      A   8    ARG   HGy    1.0   3.3   .   .   1.9   4.7   .   
+     101   94    .   A   6    VAL   HB     A   6    VAL   HA     1.0   2.6   .   .   1.8   3.4   .   
+     102   95    .   A   8    ARG   HDx    A   11   TRP   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     103   96    .   A   4    HCS   HBy    A   4    HCS   HA     1.0   2.4   .   .   1.7   3.1   .   
+     104   97    .   A   12   PRO   HA     A   13   CYS   HB%    1.0   3.4   .   .   2.0   4.8   .   
+     105   98    .   A   8    ARG   HA     A   8    ARG   HDy    1.0   3.1   .   .   1.9   4.3   .   
+     106   99    .   A   14   TRP   H      A   13   CYS   HB%    1.0   3.1   .   .   1.9   4.3   .   
+     107   100   .   A   8    ARG   H      A   8    ARG   HDy    1.0   3.3   .   .   1.9   4.7   .   
+     108   101   .   A   14   TRP   HE1    A   14   TRP   HBx    1.0   3.6   .   .   2.0   5.2   .   
+     109   102   .   A   11   TRP   HA     A   12   PRO   HGx    1.0   3.7   .   .   2.0   5.4   .   
+     110   103   .   A   9    PRO   HDy    A   8    ARG   HDx    1.0   4.1   .   .   2.0   6.0   .   
+     111   104   .   A   8    ARG   H      A   9    PRO   HDy    1.0   3.6   .   .   1.9   5.3   .   
+     112   105   .   A   4    HCS   HBy    A   4    HCS   HGy    1.0   2.4   .   .   1.7   3.1   .   
+     113   106   .   A   10   ASP   H      A   11   TRP   HBx    1.0   4.0   .   .   2.0   6.0   .   
+     114   107   .   A   8    ARG   H      A   8    ARG   HGx    1.0   3.1   .   .   1.9   4.3   .   
+     115   108   .   A   10   ASP   HA     A   11   TRP   HA     1.0   3.5   .   .   2.0   5.0   .   
+     116   109   .   A   16   ARG   H      A   16   ARG   HA     1.0   3.0   .   .   1.8   4.2   .   
+     117   110   .   A   8    ARG   H      A   8    ARG   HBx    1.0   2.9   .   .   1.9   3.9   .   
+     118   111   .   A   4    HCS   HGx    A   4    HCS   HBy    1.0   2.5   .   .   1.7   3.3   .   
+     119   112   .   A   8    ARG   HGy    A   11   TRP   HBy    1.0   3.5   .   .   1.9   5.1   .   
+     120   113   .   A   6    VAL   HGy%   A   6    VAL   HB     1.0   1.9   .   .   1.4   2.4   .   
+     121   114   .   A   8    ARG   H      A   8    ARG   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     122   115   .   A   15   TYR   HD%    A   15   TYR   H      1.0   3.1   .   .   1.9   4.3   .   
+     123   116   .   A   8    ARG   H      A   8    ARG   HDx    1.0   3.4   .   .   2.0   4.8   .   
+     124   117   .   A   10   ASP   H      A   9    PRO   HBx    1.0   3.2   .   .   1.9   4.5   .   
+     125   118   .   A   5    HIS   H      A   3    ILE   HB     1.0   3.7   .   .   2.0   5.4   .   
+     126   119   .   A   15   TYR   HD%    A   14   TRP   HA     1.0   3.5   .   .   1.9   5.1   .   
+     127   120   .   A   15   TYR   HD%    A   15   TYR   HA     1.0   2.3   .   .   0.0   6.0   .   
+     128   121   .   A   4    HCS   HGx    A   4    HCS   HBx    1.0   2.4   .   .   1.7   3.1   .   
+     129   122   .   A   9    PRO   HDx    A   8    ARG   HDx    1.0   4.2   .   .   2.0   6.0   .   
+     130   123   .   A   5    HIS   H      A   13   CYS   HB%    1.0   3.7   .   .   2.0   5.4   .   
+     131   124   .   A   8    ARG   HDx    A   8    ARG   HGx    1.0   2.7   .   .   1.8   3.6   .   
+     132   125   .   A   15   TYR   HD%    A   15   TYR   HBx    1.0   2.2   .   .   1.6   2.8   .   
+     133   126   .   A   8    ARG   HDy    A   8    ARG   HGx    1.0   2.7   .   .   1.8   3.6   .   
+     134   127   .   A   8    ARG   HDx    A   8    ARG   HGy    1.0   2.8   .   .   1.9   3.7   .   
+     135   128   .   A   14   TRP   HD1    A   12   PRO   HGy    1.0   3.4   .   .   1.9   4.9   .   
+     136   129   .   A   11   TRP   H      A   8    ARG   HGx    1.0   3.7   .   .   2.0   5.4   .   
+     137   130   .   A   5    HIS   H      A   6    VAL   HB     1.0   3.9   .   .   2.0   5.8   .   
+     138   131   .   A   8    ARG   HDy    A   8    ARG   HBy    1.0   2.9   .   .   1.9   3.9   .   
+     139   132   .   A   11   TRP   H      A   11   TRP   HBy    1.0   2.2   .   .   0.0   6.0   .   
+     140   133   .   A   15   TYR   HD%    A   15   TYR   HBy    1.0   2.1   .   .   1.5   2.7   .   
+     141   134   .   A   3    ILE   H      A   3    ILE   HB     1.0   3.1   .   .   1.9   4.3   .   
+     142   135   .   A   12   PRO   HBx    A   12   PRO   HDx    1.0   3.2   .   .   1.9   4.5   .   
+     143   136   .   A   15   TYR   HBx    A   12   PRO   HBx    1.0   3.7   .   .   2.0   5.4   .   
+     144   137   .   A   11   TRP   H      A   8    ARG   HBy    1.0   3.0   .   .   1.9   4.1   .   
+     145   138   .   A   12   PRO   HGx    A   12   PRO   HDx    1.0   2.6   .   .   1.8   3.4   .   
+     146   139   .   A   14   TRP   HD1    A   13   CYS   HA     1.0   3.3   .   .   1.9   4.7   .   
+     147   140   .   A   12   PRO   HDy    A   11   TRP   HA     1.0   2.3   .   .   1.7   2.9   .   
+     148   141   .   A   11   TRP   HE1    A   11   TRP   HZ2    1.0   2.3   .   .   1.6   3.0   .   
+     149   142   .   A   14   TRP   HD1    A   13   CYS   HB%    1.0   3.1   .   .   1.9   4.3   .   
+     150   143   .   A   4    HCS   HBx    A   4    HCS   HGy    1.0   2.4   .   .   1.7   3.1   .   
+     151   144   .   A   16   ARG   HDy    A   16   ARG   HBy    1.0   2.7   .   .   1.8   3.6   .   
+     152   145   .   A   15   TYR   HD%    A   12   PRO   HDy    1.0   3.7   .   .   2.0   5.4   .   
+     153   146   .   A   11   TRP   H      A   11   TRP   HBx    1.0   2.4   .   .   1.7   3.1   .   
+     154   147   .   A   9    PRO   HDx    A   9    PRO   HBx    1.0   2.8   .   .   1.8   3.8   .   
+     155   148   .   A   12   PRO   HDy    A   12   PRO   HGy    1.0   2.6   .   .   1.8   3.4   .   
+     156   149   .   A   11   TRP   H      A   8    ARG   HA     1.0   3.5   .   .   1.9   5.1   .   
+     157   150   .   A   16   ARG   H      A   15   TYR   HA     1.0   2.8   .   .   1.8   3.8   .   
+     158   151   .   A   11   TRP   HE1    A   11   TRP   HD1    1.0   2.0   .   .   1.5   2.5   .   
+     159   152   .   A   10   ASP   H      A   8    ARG   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     160   153   .   A   11   TRP   H      A   9    PRO   HDy    1.0   3.8   .   .   2.0   5.6   .   
+     161   154   .   A   11   TRP   HE3    A   11   TRP   HBy    1.0   2.4   .   .   1.7   3.1   .   
+     162   155   .   A   9    PRO   HBy    A   9    PRO   HA     1.0   2.5   .   .   1.7   3.3   .   
+     163   156   .   A   11   TRP   HE1    A   8    ARG   HGx    1.0   4.1   .   .   2.0   6.0   .   
+     164   157   .   A   8    ARG   HGx    A   8    ARG   HBx    1.0   2.3   .   .   1.6   3.0   .   
+     165   158   .   A   11   TRP   HE3    A   11   TRP   HBx    1.0   2.4   .   .   1.7   3.1   .   
+     166   159   .   A   9    PRO   HDy    A   9    PRO   HBx    1.0   2.9   .   .   1.9   3.9   .   
+     167   160   .   A   11   TRP   H      A   11   TRP   HA     1.0   2.4   .   .   1.7   3.1   .   
+     168   161   .   A   4    HCS   HBy    A   13   CYS   HA     1.0   3.6   .   .   2.0   5.2   .   
+     169   162   .   A   11   TRP   H      A   11   TRP   HE3    1.0   3.7   .   .   2.0   5.4   .   
+     170   163   .   A   11   TRP   H      A   11   TRP   HD1    1.0   3.0   .   .   1.9   4.1   .   
+     171   164   .   A   8    ARG   HGy    A   8    ARG   HDy    1.0   3.2   .   .   1.9   4.5   .   
+     172   165   .   A   4    HCS   HA     A   4    HCS   HBx    1.0   2.3   .   .   1.6   3.0   .   
+     173   166   .   A   10   ASP   H      A   8    ARG   HGy    1.0   3.7   .   .   2.0   5.4   .   
+     174   167   .   A   8    ARG   HGy    A   8    ARG   HA     1.0   3.2   .   .   1.9   4.5   .   
+     175   168   .   A   11   TRP   HE1    A   11   TRP   HBx    1.0   3.5   .   .   1.9   5.1   .   
+     176   169   .   A   16   ARG   HBx    A   16   ARG   HDy    1.0   2.9   .   .   1.9   3.9   .   
+     177   170   .   A   8    ARG   HGx    A   8    ARG   HA     1.0   3.0   .   .   1.9   4.1   .   
+     178   171   .   A   11   TRP   HE1    A   11   TRP   HBy    1.0   3.4   .   .   0.0   6.0   .   
+     179   172   .   A   8    ARG   HBx    A   8    ARG   HA     1.0   2.8   .   .   1.8   3.8   .   
+     180   173   .   A   8    ARG   HBy    A   8    ARG   HA     1.0   2.6   .   .   1.7   3.5   .   
+     181   174   .   A   13   CYS   HA     A   4    HCS   HGy    1.0   3.2   .   .   1.9   4.5   .   
+     182   175   .   A   14   TRP   HE1    A   12   PRO   HGx    1.0   3.4   .   .   1.9   4.9   .   
+     183   176   .   A   15   TYR   H      A   15   TYR   HBy    1.0   2.8   .   .   0.0   6.0   .   
+     184   177   .   A   15   TYR   H      A   14   TRP   HBx    1.0   3.4   .   .   2.0   4.8   .   
+     185   178   .   A   15   TYR   H      A   15   TYR   HA     1.0   3.1   .   .   1.9   4.3   .   
+     186   179   .   A   14   TRP   HD1    A   12   PRO   HBx    1.0   3.0   .   .   1.8   4.2   .   
+     187   180   .   A   14   TRP   HZ3    A   15   TYR   HBy    1.0   3.8   .   .   2.0   5.6   .   
+     188   181   .   A   15   TYR   HE%    A   15   TYR   HA     1.0   3.2   .   .   0.0   6.0   .   
+     189   182   1   A   5    HIS   H      A   5    HIS   HBx    1.0   2.7   .   .   1.8   3.6   .   
+     190   182   2   A   5    HIS   HE1    A   5    HIS   HBx    1.0   2.7   .   .   1.8   3.6   .   
+     191   183   .   A   11   TRP   HE1    A   11   TRP   HH2    1.0   3.4   .   .   0.0   6.0   .   
+     192   184   .   A   11   TRP   HBx    A   11   TRP   HA     1.0   3.2   .   .   1.9   4.5   .   
+     193   185   .   A   5    HIS   HBx    A   5    HIS   HA     1.0   2.1   .   .   1.6   2.6   .   
+     194   186   .   A   7    HIS   HD2    A   8    ARG   HGx    1.0   3.0   .   .   1.9   4.1   .   
+     195   187   .   A   5    HIS   HD2    A   4    HCS   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     196   188   .   A   11   TRP   HBy    A   11   TRP   HA     1.0   2.3   .   .   1.6   3.0   .   
+     197   189   .   A   15   TYR   HBx    A   12   PRO   HDy    1.0   3.8   .   .   2.0   5.6   .   
+     198   190   .   A   11   TRP   H      A   10   ASP   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     199   191   .   A   5    HIS   HD2    A   4    HCS   HBx    1.0   3.2   .   .   2.0   4.4   .   
+     200   192   .   A   15   TYR   HBx    A   11   TRP   HA     1.0   3.8   .   .   2.0   5.6   .   
+     201   193   .   A   7    HIS   HD2    A   8    ARG   HBx    1.0   3.1   .   .   1.9   4.3   .   
+     202   194   .   A   12   PRO   HGy    A   11   TRP   HA     1.0   3.9   .   .   2.0   5.8   .   
+     203   195   .   A   1    PRO   HBy    A   1    PRO   HA     1.0   3.3   .   .   2.0   4.6   .   
+     204   196   .   A   13   CYS   HB%    A   4    HCS   HBy    1.0   2.8   .   .   1.8   3.8   .   
+     205   197   .   A   14   TRP   HE1    A   12   PRO   HBy    1.0   3.2   .   .   1.9   4.5   .   
+     206   198   .   A   8    ARG   H      A   7    HIS   HBy    1.0   2.6   .   .   1.7   3.5   .   
+     207   199   .   A   1    PRO   HGy    A   1    PRO   HDx    1.0   3.1   .   .   1.9   4.3   .   
+     208   200   .   A   1    PRO   HBx    A   1    PRO   HDy    1.0   3.5   .   .   1.9   5.1   .   
+     209   201   .   A   13   CYS   HB%    A   4    HCS   HBx    1.0   2.6   .   .   1.8   3.4   .   
+     210   202   .   A   11   TRP   HE1    A   8    ARG   HGy    1.0   3.9   .   .   2.0   5.8   .   
+     211   203   .   A   13   CYS   HB%    A   4    HCS   HGx    1.0   2.8   .   .   1.8   3.8   .   
+     212   204   .   A   11   TRP   HH2    A   7    HIS   HBy    1.0   3.3   .   .   1.9   4.7   .   
+     213   205   .   A   4    HCS   H      A   4    HCS   HGy    1.0   3.3   .   .   2.0   4.6   .   
+     214   206   .   A   11   TRP   HH2    A   7    HIS   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     215   207   .   A   16   ARG   H      A   16   ARG   HGy    1.0   3.8   .   .   2.0   5.6   .   
+     216   208   .   A   3    ILE   HA     A   4    HCS   HGx    1.0   3.6   .   .   2.0   5.2   .   
+     217   209   .   A   14   TRP   HE3    A   15   TYR   HD%    1.0   3.6   .   .   1.9   5.3   .   
+     218   210   .   A   12   PRO   HDy    A   12   PRO   HGx    1.0   2.7   .   .   1.8   3.6   .   
+     219   211   .   A   9    PRO   HBx    A   3    ILE   HG2%   1.0   3.4   .   .   1.9   4.9   .   
+     220   212   .   A   8    ARG   H      A   6    VAL   HGx%   1.0   2.9   .   .   1.8   4.0   .   
+     221   213   .   A   14   TRP   HZ2    A   12   PRO   HBx    1.0   3.5   .   .   2.0   5.0   .   
+     222   214   .   A   9    PRO   HDy    A   8    ARG   HGy    1.0   3.6   .   .   1.9   5.3   .   
+     223   215   .   A   16   ARG   HGx    A   16   ARG   HA     1.0   2.9   .   .   1.9   3.9   .   
+     224   216   .   A   13   CYS   HB%    A   6    VAL   HGx%   1.0   3.2   .   .   1.9   4.5   .   
+     225   217   .   A   11   TRP   HE1    A   15   TYR   HD%    1.0   3.7   .   .   1.9   5.5   .   
+     226   218   .   A   16   ARG   HGy    A   16   ARG   HA     1.0   2.8   .   .   1.8   3.8   .   
+     227   219   .   A   13   CYS   HB%    A   6    VAL   HGy%   1.0   3.0   .   .   1.9   4.1   .   
+     228   220   .   A   16   ARG   HBy    A   16   ARG   HA     1.0   2.7   .   .   1.8   3.6   .   
+     229   221   .   A   6    VAL   HA     A   6    VAL   HGx%   1.0   2.1   .   .   1.5   2.7   .   
+     230   222   .   A   11   TRP   H      A   12   PRO   HA     1.0   3.8   .   .   1.9   5.7   .   
+     231   223   .   A   14   TRP   HE1    A   14   TRP   HZ2    1.0   2.4   .   .   1.7   3.1   .   
+     232   224   .   A   11   TRP   H      A   8    ARG   HGy    1.0   3.3   .   .   1.9   4.7   .   
+     233   225   .   A   11   TRP   HBx    A   8    ARG   HBx    1.0   2.9   .   .   1.9   3.9   .   
+     234   226   .   A   10   ASP   H      A   8    ARG   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     235   227   .   A   3    ILE   HD1%   A   3    ILE   HA     1.0   2.7   .   .   0.0   6.0   .   
+     236   228   .   A   11   TRP   HBx    A   8    ARG   HBy    1.0   2.9   .   .   1.8   4.0   .   
+     237   229   .   A   9    PRO   HDx    A   8    ARG   HGy    1.0   3.8   .   .   2.0   5.6   .   
+     238   230   .   A   9    PRO   HDx    A   8    ARG   HA     1.0   2.1   .   .   1.6   2.6   .   
+     239   231   .   A   3    ILE   HG2%   A   3    ILE   HA     1.0   2.3   .   .   1.7   2.9   .   
+     240   232   .   A   6    VAL   H      A   5    HIS   HBx    1.0   3.2   .   .   1.9   4.5   .   
+     241   233   .   A   3    ILE   HA     A   3    ILE   HG1x   1.0   2.8   .   .   1.8   3.8   .   
+     242   234   .   A   11   TRP   HE1    A   15   TYR   HE%    1.0   3.9   .   .   2.0   5.8   .   
+     243   235   .   A   14   TRP   HE3    A   15   TYR   HA     1.0   2.8   .   .   1.8   3.8   .   
+     244   236   .   A   14   TRP   HE3    A   14   TRP   HA     1.0   2.7   .   .   0.0   6.0   .   
+     245   237   .   A   6    VAL   HA     A   6    VAL   HGy%   1.0   2.2   .   .   1.6   2.8   .   
+     246   238   .   A   9    PRO   HA     A   9    PRO   HDx    1.0   2.9   .   .   1.9   3.9   .   
+     247   239   .   A   7    HIS   H      A   6    VAL   HA     1.0   3.2   .   .   1.9   4.5   .   
+     248   240   .   A   8    ARG   HA     A   9    PRO   HDy    1.0   2.5   .   .   1.7   3.3   .   
+     249   241   .   A   1    PRO   HGy    A   1    PRO   HA     1.0   3.4   .   .   2.0   4.8   .   
+     250   242   .   A   15   TYR   H      A   14   TRP   HA     1.0   2.8   .   .   1.8   3.8   .   
+     251   243   .   A   15   TYR   H      A   15   TYR   HBx    1.0   2.8   .   .   1.8   3.8   .   
+     252   244   .   A   3    ILE   HA     A   3    ILE   HG1y   1.0   2.7   .   .   1.8   3.6   .   
+     253   245   .   A   1    PRO   HDy    A   1    PRO   HGy    1.0   3.0   .   .   1.9   4.1   .   
+     254   246   .   A   3    ILE   HB     A   3    ILE   HG1x   1.0   2.5   .   .   1.7   3.3   .   
+     255   247   .   A   3    ILE   HG1y   A   3    ILE   HG1x   1.0   2.0   .   .   1.5   2.5   .   
+     256   248   .   A   16   ARG   HBx    A   16   ARG   HA     1.0   2.9   .   .   1.9   3.9   .   
+     257   249   .   A   9    PRO   HBy    A   9    PRO   HBx    1.0   1.9   .   .   1.5   2.3   .   
+     258   250   .   A   12   PRO   HBx    A   12   PRO   HDy    1.0   3.5   .   .   2.0   5.0   .   
+     259   251   .   A   5    HIS   HBx    A   4    HCS   HA     1.0   3.6   .   .   2.0   5.2   .   
+     260   252   .   A   11   TRP   H      A   8    ARG   HBx    1.0   3.0   .   .   1.8   4.2   .   
+     261   253   .   A   5    HIS   HBy    A   5    HIS   HA     1.0   2.2   .   .   1.6   2.8   .   
+     262   254   .   A   9    PRO   HA     A   3    ILE   HG2%   1.0   2.7   .   .   1.8   3.6   .   
+     263   255   .   A   9    PRO   HDx    A   8    ARG   HBx    1.0   3.1   .   .   1.9   4.3   .   
+     264   256   .   A   14   TRP   HBx    A   14   TRP   HA     1.0   2.2   .   .   1.6   2.8   .   
+     265   257   .   A   9    PRO   HA     A   3    ILE   HD1%   1.0   2.8   .   .   1.8   3.8   .   
+     266   258   .   A   8    ARG   HDx    A   8    ARG   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     267   259   .   A   6    VAL   H      A   6    VAL   HGy%   1.0   2.7   .   .   1.8   3.6   .   
+     268   260   .   A   9    PRO   HA     A   9    PRO   HDy    1.0   3.1   .   .   1.9   4.3   .   
+     269   261   .   A   6    VAL   H      A   6    VAL   HB     1.0   2.8   .   .   1.8   3.8   .   
+     270   262   .   A   13   CYS   HB%    A   14   TRP   HA     1.0   3.7   .   .   2.0   5.4   .   
+     271   263   .   A   10   ASP   H      A   11   TRP   HD1    1.0   3.8   .   .   2.0   5.6   .   
+     272   264   .   A   13   CYS   HB%    A   4    HCS   HA     1.0   3.1   .   .   1.9   4.3   .   
+     273   265   .   A   6    VAL   HGy%   A   4    HCS   HA     1.0   3.5   .   .   2.0   5.0   .   
+     274   266   .   A   9    PRO   HG2    A   9    PRO   HBx    1.0   2.0   .   .   1.5   2.5   .   
+     275   267   .   A   14   TRP   HE1    A   12   PRO   HGy    1.0   3.6   .   .   2.0   5.2   .   
+     276   268   .   A   16   ARG   H      A   15   TYR   HD%    1.0   3.9   .   .   2.0   5.8   .   
+     277   269   .   A   13   CYS   HB%    A   13   CYS   HA     1.0   2.1   .   .   1.6   2.6   .   
+     278   270   .   A   4    HCS   H      A   4    HCS   HBy    1.0   2.7   .   .   1.8   3.6   .   
+     279   271   .   A   5    HIS   H      A   4    HCS   HGy    1.0   3.6   .   .   2.0   5.2   .   
+     280   272   .   A   12   PRO   HGx    A   12   PRO   HBy    1.0   2.5   .   .   1.7   3.3   .   
+     281   273   .   A   15   TYR   HBx    A   12   PRO   HGx    1.0   3.3   .   .   2.0   4.6   .   
+     282   274   .   A   11   TRP   HBx    A   6    VAL   HGx%   1.0   3.7   .   .   2.0   5.4   .   
+     283   275   .   A   10   ASP   H      A   8    ARG   HA     1.0   3.2   .   .   1.9   4.5   .   
+     284   276   .   A   12   PRO   HGy    A   12   PRO   HBy    1.0   2.5   .   .   1.7   3.3   .   
+     285   277   .   A   4    HCS   H      A   4    HCS   HBx    1.0   2.8   .   .   1.8   3.8   .   
+     286   278   .   A   12   PRO   HBy    A   12   PRO   HA     1.0   2.4   .   .   1.7   3.1   .   
+     287   279   .   A   4    HCS   H      A   4    HCS   HGx    1.0   3.0   .   .   1.9   4.1   .   
+     288   280   .   A   12   PRO   HDy    A   12   PRO   HA     1.0   3.4   .   .   1.9   4.9   .   
+     289   281   .   A   12   PRO   HDx    A   12   PRO   HA     1.0   3.5   .   .   2.0   5.0   .   
+     290   282   .   A   12   PRO   HDx    A   12   PRO   HDy    1.0   1.9   .   .   1.4   2.4   .   
+     291   283   .   A   12   PRO   HGy    A   12   PRO   HA     1.0   3.3   .   .   2.0   4.6   .   
+     292   284   .   A   12   PRO   HGx    A   12   PRO   HA     1.0   3.4   .   .   2.0   4.8   .   
+     293   285   .   A   5    HIS   H      A   4    HCS   HGx    1.0   3.8   .   .   2.0   5.6   .   
+     294   286   .   A   12   PRO   HDx    A   12   PRO   HGy    1.0   2.7   .   .   1.8   3.6   .   
+     295   287   .   A   12   PRO   HBx    A   12   PRO   HA     1.0   3.0   .   .   1.9   4.1   .   
+     296   288   .   A   12   PRO   HBy    A   12   PRO   HDx    1.0   3.4   .   .   2.0   4.8   .   
+     297   289   .   A   16   ARG   H      A   16   ARG   HBy    1.0   3.6   .   .   2.0   5.2   .   
+     298   290   .   A   4    HCS   H      A   4    HCS   HA     1.0   2.6   .   .   1.7   3.5   .   
+     299   291   .   A   15   TYR   HE%    A   15   TYR   HBy    1.0   2.9   .   .   0.0   6.0   .   
+     300   292   .   A   15   TYR   HE%    A   15   TYR   HBx    1.0   3.0   .   .   0.0   6.0   .   
+     301   293   .   A   5    HIS   H      A   13   CYS   HA     1.0   3.6   .   .   2.0   5.2   .   
+     302   294   .   A   10   ASP   H      A   10   ASP   HBy    1.0   2.6   .   .   1.7   3.5   .   
+     303   295   .   A   9    PRO   HDx    A   8    ARG   HDy    1.0   3.5   .   .   2.0   5.0   .   
+     304   296   .   A   13   CYS   H      A   12   PRO   HA     1.0   3.2   .   .   1.9   4.5   .   
+     305   297   .   A   2    SER   HBx    A   2    SER   HA     1.0   2.4   .   .   1.7   3.1   .   
+     306   298   .   A   14   TRP   H      A   14   TRP   HE3    1.0   3.6   .   .   2.0   5.2   .   
+     307   299   .   A   11   TRP   HZ3    A   8    ARG   HGy    1.0   3.2   .   .   1.9   4.5   .   
+     308   300   .   A   11   TRP   HD1    A   13   CYS   HB%    1.0   3.3   .   .   0.0   6.0   .   
+     309   301   .   A   11   TRP   H      A   10   ASP   HA     1.0   2.6   .   .   1.8   3.4   .   
+     310   302   .   A   11   TRP   HD1    A   11   TRP   HBy    1.0   2.3   .   .   0.0   6.0   .   
+     311   303   .   A   11   TRP   HD1    A   11   TRP   HBx    1.0   2.3   .   .   0.0   6.0   .   
+     312   304   .   A   9    PRO   HG2    A   8    ARG   HA     1.0   3.1   .   .   1.9   4.3   .   
+     313   305   .   A   15   TYR   HD%    A   12   PRO   HBx    1.0   3.5   .   .   1.9   5.1   .   
+     314   306   .   A   14   TRP   H      A   14   TRP   HBx    1.0   3.0   .   .   1.9   4.1   .   
+     315   307   .   A   5    HIS   H      A   5    HIS   HA     1.0   3.3   .   .   1.9   4.7   .   
+     316   308   .   A   11   TRP   HD1    A   11   TRP   HA     1.0   2.0   .   .   0.0   6.0   .   
+     317   309   .   A   11   TRP   HE1    A   8    ARG   HBy    1.0   3.6   .   .   2.0   5.2   .   
+     318   310   .   A   11   TRP   HE3    A   12   PRO   HDy    1.0   3.2   .   .   1.9   4.5   .   
+     319   311   .   A   11   TRP   HE3    A   15   TYR   HBy    1.0   3.1   .   .   1.9   4.3   .   
+     320   312   .   A   15   TYR   HD%    A   16   ARG   HGx    1.0   3.5   .   .   1.9   5.1   .   
+     321   313   .   A   7    HIS   HD2    A   7    HIS   HBx    1.0   2.3   .   .   0.0   6.0   .   
+     322   314   .   A   9    PRO   HDx    A   9    PRO   HG2    1.0   2.3   .   .   1.7   2.9   .   
+     323   315   .   A   8    ARG   HGy    A   8    ARG   HBx    1.0   2.6   .   .   1.8   3.4   .   
+     324   316   .   A   13   CYS   HB%    A   4    HCS   HGy    1.0   2.6   .   .   1.7   3.5   .   
+     325   317   .   A   7    HIS   HBy    A   7    HIS   HA     1.0   2.1   .   .   0.0   6.0   .   
+     326   318   .   A   9    PRO   HDy    A   8    ARG   HDy    1.0   3.4   .   .   1.9   4.9   .   
+     327   319   .   A   11   TRP   H      A   10   ASP   HBx    1.0   3.1   .   .   1.9   4.3   .   
+     328   320   .   A   1    PRO   HBx    A   1    PRO   HBy    1.0   2.4   .   .   1.7   3.1   .   
+     329   321   .   A   9    PRO   HG2    A   9    PRO   HA     1.0   2.6   .   .   0.0   6.0   .   
+     330   322   .   A   6    VAL   HGy%   A   13   CYS   HA     1.0   3.2   .   .   1.9   4.5   .   
+     331   323   .   A   10   ASP   H      A   11   TRP   H      1.0   2.3   .   .   1.6   3.0   .   
+     332   324   .   A   3    ILE   HG2%   A   4    HCS   HA     1.0   3.4   .   .   2.0   4.8   .   
+     333   325   .   A   5    HIS   HD2    A   5    HIS   HBx    1.0   2.2   .   .   1.6   2.8   .   
+     334   326   .   A   9    PRO   HDx    A   8    ARG   HGx    1.0   3.6   .   .   1.9   5.3   .   
+     335   327   .   A   16   ARG   H      A   16   ARG   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     336   328   .   A   15   TYR   HBx    A   11   TRP   HBx    1.0   3.3   .   .   1.9   4.7   .   
+     337   329   .   A   16   ARG   HGx    A   16   ARG   HBy    1.0   2.2   .   .   0.0   6.0   .   
+     338   330   .   A   15   TYR   H      A   14   TRP   HBy    1.0   3.5   .   .   2.0   5.0   .   
+     339   331   .   A   11   TRP   HE1    A   8    ARG   HBx    1.0   3.7   .   .   2.0   5.4   .   
+     340   332   .   A   1    PRO   HDy    A   1    PRO   HBy    1.0   4.0   .   .   2.0   6.0   .   
+     341   333   .   A   9    PRO   HDy    A   8    ARG   HBx    1.0   2.9   .   .   1.8   4.0   .   
+     342   334   .   A   3    ILE   HB     A   3    ILE   HA     1.0   2.6   .   .   1.8   3.4   .   
+     343   335   .   A   11   TRP   HE1    A   13   CYS   HA     1.0   4.0   .   .   2.0   6.0   .   
+     344   336   .   A   5    HIS   HBy    A   6    VAL   HA     1.0   3.9   .   .   2.0   5.8   .   
+     345   337   .   A   6    VAL   HA     A   13   CYS   HB%    1.0   3.3   .   .   1.9   4.7   .   
+     346   338   .   A   14   TRP   HE1    A   12   PRO   HA     1.0   4.0   .   .   2.0   6.0   .   
+     347   339   .   A   1    PRO   HGy    A   1    PRO   HBy    1.0   2.6   .   .   1.7   3.5   .   
+     348   340   .   A   9    PRO   HDy    A   8    ARG   HBy    1.0   2.8   .   .   1.9   3.7   .   
+     349   341   .   A   3    ILE   HD1%   A   3    ILE   HB     1.0   2.5   .   .   1.7   3.3   .   
+     350   342   .   A   4    HCS   H      A   3    ILE   HB     1.0   3.1   .   .   1.9   4.3   .   
+     351   343   .   A   14   TRP   HE1    A   14   TRP   HBy    1.0   3.8   .   .   2.0   5.6   .   
+     352   344   .   A   9    PRO   HBx    A   8    ARG   HA     1.0   3.8   .   .   2.0   5.6   .   
+     353   345   .   A   14   TRP   HBy    A   14   TRP   HA     1.0   2.2   .   .   1.6   2.8   .   
+     354   346   .   A   3    ILE   H      A   2    SER   HA     1.0   2.7   .   .   1.8   3.6   .   
+     355   347   .   A   9    PRO   HBx    A   9    PRO   HA     1.0   2.3   .   .   1.6   3.0   .   
+     356   348   .   A   11   TRP   HBx    A   8    ARG   HGy    1.0   3.3   .   .   1.9   4.7   .   
+     357   349   .   A   15   TYR   HBy    A   12   PRO   HDy    1.0   3.6   .   .   2.0   5.2   .   
+     358   350   .   A   14   TRP   HBy    A   13   CYS   HA     1.0   3.6   .   .   1.9   5.3   .   
+     359   351   .   A   11   TRP   HE3    A   11   TRP   HA     1.0   2.8   .   .   0.0   6.0   .   
+     360   352   .   A   4    HCS   H      A   3    ILE   HA     1.0   2.3   .   .   1.6   3.0   .   
+     361   353   .   A   3    ILE   HA     A   4    HCS   HGy    1.0   3.9   .   .   2.0   5.8   .   
+     362   354   .   A   16   ARG   HGy    A   16   ARG   HBy    1.0   2.0   .   .   1.5   2.5   .   
+     363   355   .   A   13   CYS   HA     A   6    VAL   HA     1.0   3.5   .   .   2.0   5.0   .   
+     364   356   .   A   3    ILE   HG2%   A   3    ILE   HB     1.0   1.8   .   .   1.4   2.2   .   
+
+   stop_
+
+save_
+
+save_nef_distance_restraint_list_XPLOR-NIH/CNS_distance_restraints_3
+   _nef_distance_restraint_list.sf_category       nef_distance_restraint_list
+   _nef_distance_restraint_list.sf_framecode      nef_distance_restraint_list_XPLOR-NIH/CNS_distance_restraints_3
+   _nef_distance_restraint_list.restraint_origin  undefined
+   _nef_distance_restraint_list.potential_type    square-well-parabolic
+
+   loop_
+      _nef_distance_restraint.index
+      _nef_distance_restraint.restraint_id
+      _nef_distance_restraint.restraint_combination_id
+      _nef_distance_restraint.chain_code_1
+      _nef_distance_restraint.sequence_code_1
+      _nef_distance_restraint.residue_name_1
+      _nef_distance_restraint.atom_name_1
+      _nef_distance_restraint.chain_code_2
+      _nef_distance_restraint.sequence_code_2
+      _nef_distance_restraint.residue_name_2
+      _nef_distance_restraint.atom_name_2
+      _nef_distance_restraint.weight
+      _nef_distance_restraint.target_value
+      _nef_distance_restraint.target_value_uncertainty
+      _nef_distance_restraint.lower_linear_limit
+      _nef_distance_restraint.lower_limit
+      _nef_distance_restraint.upper_limit
+      _nef_distance_restraint.upper_linear_limit
+
+     1    1    .   A   7    HIS   HD2    A   8    ARG   HA     1.0   2.4   .   .   0.0   6.0   .   
+     2    2    .   A   11   TRP   HE3    A   6    VAL   HGx%   1.0   3.1   .   .   0.0   6.0   .   
+     3    3    .   A   11   TRP   HZ2    A   8    ARG   HDx    1.0   3.5   .   .   0.0   6.0   .   
+     4    4    .   A   14   TRP   HZ2    A   1    PRO   HBx    1.0   3.5   .   .   0.0   6.0   .   
+     5    5    .   A   8    ARG   H      A   11   TRP   HE3    1.0   3.4   .   .   0.0   6.0   .   
+     6    6    .   A   14   TRP   HD1    A   16   ARG   HDy    1.0   3.2   .   .   0.0   6.0   .   
+     7    7    .   A   14   TRP   HH2    A   12   PRO   HBy    1.0   3.5   .   .   0.0   6.0   .   
+     8    8    .   A   15   TYR   HE%    A   12   PRO   HGx    1.0   3.6   .   .   0.0   6.0   .   
+     9    9    .   A   5    HIS   HD2    A   6    VAL   HGy%   1.0   2.7   .   .   0.0   6.0   .   
+     10   10   .   A   11   TRP   HE3    A   7    HIS   HD2    1.0   3.4   .   .   0.0   6.0   .   
+     11   11   .   A   15   TYR   HBy    A   12   PRO   HDx    1.0   3.1   .   .   0.0   6.0   .   
+     12   12   .   A   11   TRP   HE3    A   12   PRO   HGy    1.0   3.3   .   .   0.0   6.0   .   
+     13   13   .   A   10   ASP   H      A   11   TRP   HBy    1.0   3.6   .   .   0.0   6.0   .   
+     14   14   .   A   6    VAL   HGx%   A   12   PRO   HA     1.0   3.3   .   .   0.0   6.0   .   
+     15   15   .   A   11   TRP   HE1    A   12   PRO   HDy    1.0   3.9   .   .   0.0   6.0   .   
+     16   16   .   A   13   CYS   HA     A   4    HCS   HBx    1.0   3.7   .   .   0.0   6.0   .   
+     17   17   .   A   15   TYR   HD%    A   16   ARG   HA     1.0   2.8   .   .   0.0   6.0   .   
+     18   18   .   A   14   TRP   HD1    A   12   PRO   HGx    1.0   3.4   .   .   0.0   6.0   .   
+     19   19   .   A   11   TRP   HBy    A   6    VAL   HGy%   1.0   3.2   .   .   0.0   6.0   .   
+     20   20   .   A   11   TRP   H      A   9    PRO   HBy    1.0   3.5   .   .   0.0   6.0   .   
+     21   21   .   A   11   TRP   H      A   12   PRO   HDy    1.0   3.0   .   .   0.0   6.0   .   
+     22   22   .   A   10   ASP   H      A   9    PRO   HBy    1.0   2.9   .   .   0.0   6.0   .   
+     23   23   .   A   10   ASP   H      A   9    PRO   HG2    1.0   2.8   .   .   0.0   6.0   .   
+     24   24   .   A   14   TRP   HD1    A   15   TYR   HA     1.0   3.3   .   .   0.0   6.0   .   
+     25   25   .   A   5    HIS   H      A   3    ILE   HG1x   1.0   3.9   .   .   0.0   6.0   .   
+     26   26   .   A   14   TRP   HZ3    A   15   TYR   HBx    1.0   3.6   .   .   0.0   6.0   .   
+     27   27   .   A   5    HIS   HD2    A   4    HCS   HGx    1.0   3.0   .   .   0.0   6.0   .   
+     28   28   .   A   15   TYR   HBy    A   11   TRP   HA     1.0   3.9   .   .   0.0   6.0   .   
+     29   29   .   A   11   TRP   HBx    A   8    ARG   HGx    1.0   3.4   .   .   0.0   6.0   .   
+     30   30   .   A   8    ARG   H      A   9    PRO   HA     1.0   3.3   .   .   0.0   6.0   .   
+     31   31   .   A   15   TYR   HBy    A   11   TRP   HBx    1.0   3.3   .   .   0.0   6.0   .   
+     32   32   .   A   11   TRP   HE3    A   8    ARG   HBx    1.0   3.1   .   .   0.0   6.0   .   
+     33   33   .   A   11   TRP   HBy    A   6    VAL   HGx%   1.0   3.2   .   .   0.0   6.0   .   
+     34   34   .   A   14   TRP   HE3    A   15   TYR   HBy    1.0   3.5   .   .   0.0   6.0   .   
+     35   35   .   A   14   TRP   HE3    A   15   TYR   HBx    1.0   3.4   .   .   0.0   6.0   .   
+     36   36   .   A   8    ARG   H      A   6    VAL   HGy%   1.0   3.0   .   .   0.0   6.0   .   
+     37   37   .   A   11   TRP   H      A   9    PRO   HBx    1.0   3.9   .   .   0.0   6.0   .   
+     38   38   .   A   11   TRP   HE3    A   8    ARG   HGx    1.0   3.5   .   .   0.0   6.0   .   
+     39   39   .   A   3    ILE   HD1%   A   9    PRO   HDy    1.0   3.6   .   .   0.0   6.0   .   
+     40   40   .   A   11   TRP   HD1    A   12   PRO   HDy    1.0   2.7   .   .   0.0   6.0   .   
+     41   41   .   A   11   TRP   HD1    A   10   ASP   HA     1.0   3.2   .   .   0.0   6.0   .   
+     42   42   .   A   11   TRP   HD1    A   13   CYS   HA     1.0   3.2   .   .   0.0   6.0   .   
+     43   43   .   A   15   TYR   HE%    A   16   ARG   HGx    1.0   3.9   .   .   0.0   6.0   .   
+     44   44   .   A   11   TRP   HE3    A   8    ARG   HBy    1.0   3.0   .   .   0.0   6.0   .   
+     45   45   .   A   13   CYS   HA     A   4    HCS   HGx    1.0   3.2   .   .   0.0   6.0   .   
+     46   46   .   A   10   ASP   H      A   9    PRO   HA     1.0   2.4   .   .   0.0   6.0   .   
+     47   47   .   A   11   TRP   H      A   9    PRO   HA     1.0   3.0   .   .   0.0   6.0   .   
+     48   48   .   A   11   TRP   HE1    A   8    ARG   HDx    1.0   3.4   .   .   0.0   6.0   .   
+     49   49   .   A   9    PRO   HDx    A   8    ARG   HBy    1.0   2.8   .   .   0.0   6.0   .   
+     50   50   .   A   11   TRP   HD1    A   8    ARG   HBx    1.0   2.9   .   .   0.0   6.0   .   
+     51   51   .   A   11   TRP   HZ3    A   8    ARG   HGx    1.0   3.2   .   .   0.0   6.0   .   
+     52   52   .   A   11   TRP   HBx    A   6    VAL   HGy%   1.0   3.7   .   .   0.0   6.0   .   
+
+   stop_
+
+save_

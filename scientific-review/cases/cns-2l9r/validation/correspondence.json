@@ -1,0 +1,43 @@
+{
+  "cns_geometry": {
+    "atoms": 23780,
+    "full_deposition_qualified": false,
+    "max_violation": 0.11913218255495117,
+    "models": 20,
+    "raw_violations": 129,
+    "reported_large_above_0.5": 0,
+    "reported_medium_above_0.2_to_0.5": 0,
+    "reported_small_0.1_to_0.2": 3,
+    "restraints": 38,
+    "shifts": 806,
+    "unchecked": [
+      "full CNS potential and force constants",
+      "remaining parent restraint categories",
+      "full dictionary validation",
+      "experimental correctness of shifts/coordinates"
+    ]
+  },
+  "shift_coordinate": {
+    "accession_links": {
+      "coordinate_entry_id": "2L9R",
+      "errors": [],
+      "pass": true,
+      "source_entry_id": "17484"
+    },
+    "archive_naming_map": null,
+    "errors": [],
+    "exact_atom_names_found": 806,
+    "mapped_atom_names_found": 0,
+    "qualified": false,
+    "resolved_aliases": [],
+    "sequence_components": 69,
+    "shift_observations": 806,
+    "unchecked": [
+      "author numbering and naming maps",
+      "ambiguity and isotope semantics",
+      "restraint correspondence and geometry",
+      "full dictionary relationships"
+    ],
+    "unresolved_atom_names": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "expert_question": "Verify indexed pairs against topology and compare r2/r3 with the GROMACS low/up1 after exact nm→Å conversion. Check force-function differences separately.",
+  "invariants": [
+    "Resolve all generated file references against the same construct. Account for additions, omissions, duplicates and numerical changes at source-record level.",
+    "Preserve entity, chain, component, atom and isotope identities, assigned shifts in ppm, uncertainty, ambiguity and null values.",
+    "Preserve logical constraint membership and averaging, atom selections, numerical values, units, bounds, weights and uncertainties."
+  ],
+  "scientific_focus": "1-based AMBER atom indices and r1/r2/r3/r4 in Å with rk2/rk3",
+  "transformation_classifications": [
+    "exact preservation",
+    "scientifically equivalent representation",
+    "expected documented transformation",
+    "information loss",
+    "scientific inconsistency",
+    "unresolved"
+  ]
+}

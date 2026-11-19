@@ -1,0 +1,59 @@
+{
+  "captured_at": "2026-11-19T17:21:13.080470+00:00",
+  "case": "amber-6nom",
+  "conversion_id": "8900029",
+  "files": [
+    {
+      "bytes": 33,
+      "original_filename": "coordinate_validation.json",
+      "path": "diagnostics/coordinate_validation.json",
+      "role": "report",
+      "sha256": "8ea4778c65cc6b9d50f173db8bf6408caf7cf5c11bbf933e8dd0a3cab87b2449"
+    },
+    {
+      "bytes": 3329,
+      "original_filename": "http-redacted.jsonl",
+      "path": "diagnostics/http-redacted.jsonl",
+      "role": "log",
+      "sha256": "0e1fc32db90cad7f82276bb2720683b3d1ae2ce52190637a029c5fb6b4679539"
+    },
+    {
+      "bytes": 271,
+      "original_filename": "log-convert_model.json",
+      "path": "diagnostics/log-convert_model.json",
+      "role": "log",
+      "sha256": "c3b06ee5cbde9610ebccce88041cc1a911e815dc49ed379d7cf4df8a44ba361c"
+    },
+    {
+      "bytes": 20,
+      "original_filename": "nmr_validation.json",
+      "path": "diagnostics/nmr_validation.json",
+      "role": "report",
+      "sha256": "015014073c495d68d3b951780f4adec83428f98920d8ae30f0261389d05f31f8"
+    },
+    {
+      "bytes": 10860,
+      "original_filename": "observation.json",
+      "path": "diagnostics/observation.json",
+      "role": "log",
+      "sha256": "0365b9a920da94aab281b8632eb674913b49ff4404ff925bd459ec8dde8fd3b9"
+    },
+    {
+      "bytes": 59,
+      "original_filename": "output_files.json",
+      "path": "diagnostics/output_files.json",
+      "role": "log",
+      "sha256": "11617fd6fb691a931c2d5eaf92a9dcd256e946cff627bcf4f93616bec7e51fcc"
+    }
+  ],
+  "read_only_http_status": {
+    "coordinate": 404,
+    "output_files": 200
+  },
+  "retrieval_detail": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "retrieval_status": "unavailable",
+  "service": "bmrb"
+}

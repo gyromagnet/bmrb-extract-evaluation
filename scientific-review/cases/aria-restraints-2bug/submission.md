@@ -1,5 +1,13 @@
-# Submission record
+# Upload plan
 
-**Not submitted** to either public service. No verified CLI/API endpoint or executable submission command is available in this dossier. The proposed file-to-selector mapping is recorded in submission.json.
+The mapping records this specimen’s file roles. The executed campaign included scientifically incomplete inputs to observe failure and partial-conversion behavior.
 
-When a submission is performed, record the exact command or UI actions, endpoint, date/time, upload hashes, session ID, software version if available, and output retrieval command. Do not treat the upload plan as proof of submission.
+Full native payload was extracted from the archive, excluding the separate hydrogen mapping. Establish explicit STAR chain mapping and use the archive nomenclature map for the contribution check.
+
+| File | Code | UI menu label |
+|---|---|---|
+| `inputs/2BUG.cif` | `co-cif` | Coordinates (PDBx/mmCIF format) |
+| `inputs/bmr6696_3.str` | `nm-shi` | Assigned chemical shifts (NMR-STAR V3 or NEF) |
+| `inputs/2bug-aria-native.mr` | `nm-res-ari` | NMR restraints (ARIA format) |
+
+See [service feedback](feedback.md) for the actual test outcome.

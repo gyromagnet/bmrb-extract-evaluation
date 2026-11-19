@@ -1,0 +1,87 @@
+{
+  "declared_blockers": [
+    "Native AMBER restraint and exact prmtop or depositor atom-order map are unavailable. The generated topology and restraint subset only support a derivative control."
+  ],
+  "disposition": "partial",
+  "files": [
+    {
+      "checks": [
+        "Gemmi coordinate parse"
+      ],
+      "errors": [],
+      "models": 20,
+      "path": "inputs/6NOM.cif",
+      "selector": "co-cif"
+    },
+    {
+      "checks": [
+        "STAR lexical structure, loop arity and shift values"
+      ],
+      "errors": [],
+      "loop_rows": {
+        "atom_chem_shift": 489,
+        "bond": 4,
+        "chem_shift_experiment": 11,
+        "chem_shift_ref": 1,
+        "citation_author": 5,
+        "data_set": 2,
+        "datum": 3,
+        "entity_assembly": 1,
+        "entity_common_name": 2,
+        "entity_comp_index": 47,
+        "entity_experimental_src": 1,
+        "entity_natural_src": 1,
+        "entity_poly_seq": 47,
+        "entry_author": 5,
+        "entry_experimental_methods": 1,
+        "experiment": 11,
+        "nmr_spectrometer_view": 1,
+        "related_entries": 1,
+        "release": 2,
+        "sample_component": 6,
+        "sample_condition_variable": 4,
+        "struct_keywords": 5,
+        "task": 5,
+        "vendor": 4
+      },
+      "path": "inputs/bmr30561_3-without-peaks.str",
+      "repeated_shift_assignment_keys": [],
+      "saveframe_categories": {
+        "NMR_spectrometer": 1,
+        "NMR_spectrometer_list": 1,
+        "assembly": 1,
+        "assigned_chemical_shifts": 1,
+        "chem_shift_reference": 1,
+        "citations": 1,
+        "entity": 1,
+        "entry_information": 1,
+        "experiment_list": 1,
+        "experimental_source": 1,
+        "natural_source": 1,
+        "sample": 2,
+        "sample_conditions": 1,
+        "software": 4
+      },
+      "selector": "nm-shi"
+    },
+    {
+      "checks": [],
+      "coverage": "no automated record parser for this dialect",
+      "errors": [],
+      "path": "inputs/6nom-amber14.prmtop",
+      "selector": "nm-aux-amb"
+    },
+    {
+      "checks": [],
+      "coverage": "no automated record parser for this dialect",
+      "errors": [],
+      "noncomment_lines": 263,
+      "path": "inputs/6nom-study-distance-subset.RST",
+      "repeated_identical_lines": 0,
+      "selector": "nm-res-amb"
+    }
+  ],
+  "manifest_and_syntax_errors": [],
+  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
+  "scope_note": "Native AMBER restraint and exact prmtop or depositor atom-order map are unavailable. The generated topology and restraint subset only support a derivative control."
+}

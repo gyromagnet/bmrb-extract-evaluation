@@ -1,0 +1,142 @@
+{
+  "case": "talos-1d3z",
+  "operational_comparison": "different_terminal_status",
+  "paired_identical_inputs": true,
+  "paired_nmr_representations": [],
+  "scientific_parity": "not_comparable",
+  "service_outcomes": {
+    "bmrb": {
+      "conversion_id": "8900040",
+      "execution": "failed",
+      "manifest": "outputs/bmrb/C_8900040/manifest.json",
+      "other_attempts": [],
+      "retrieval": "unavailable",
+      "scientific_artifacts": {},
+      "submitted_bundle": {
+        "files": [
+          {
+            "file_type": "co-cif",
+            "name": "1D3Z.cif",
+            "purpose": "coordinates",
+            "role": "coordinates",
+            "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+            "size": 1116383
+          },
+          {
+            "file_type": "nm-shi",
+            "name": "bmr5387_3.str",
+            "purpose": "chemical_shifts",
+            "role": "chemical_shifts",
+            "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+            "size": 194606
+          },
+          {
+            "file_type": "nm-res-dyn",
+            "name": "1d3z_pred.tab",
+            "purpose": "restraints",
+            "role": "restraints",
+            "sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d",
+            "size": 6903
+          }
+        ],
+        "target_depsys": "onedep"
+      },
+      "tasks": [
+        {
+          "report_status": null,
+          "status": "failed",
+          "task": "convert_model"
+        },
+        {
+          "report_status": null,
+          "status": "aborted",
+          "task": "convert_nmr_data"
+        }
+      ],
+      "validation": "unknown"
+    },
+    "pdbj": {
+      "conversion_id": "8000335",
+      "execution": "completed",
+      "manifest": "outputs/pdbj/C_8000335/manifest.json",
+      "other_attempts": [],
+      "retrieval": "downloaded",
+      "scientific_artifacts": {
+        ".cif": {
+          "observations": null,
+          "path": "outputs/pdbj/C_8000335/download/C_8000335_model.cif"
+        },
+        ".nef": {
+          "observations": {
+            "nef_chemical_shift": 869,
+            "nef_dihedral_restraint": 126,
+            "nef_sequence": 76
+          },
+          "path": "outputs/pdbj/C_8000335/download/C_8000335_nmr-data.nef"
+        },
+        ".str": {
+          "observations": {
+            "atom_chem_shift": 998,
+            "torsion_angle_constraint": 126
+          },
+          "path": "outputs/pdbj/C_8000335/download/C_8000335_nmr-data.str"
+        }
+      },
+      "submitted_bundle": {
+        "files": [
+          {
+            "file_type": "co-cif",
+            "name": "1D3Z.cif",
+            "purpose": "coordinates",
+            "role": "coordinates",
+            "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+            "size": 1116383
+          },
+          {
+            "file_type": "nm-shi",
+            "name": "bmr5387_3.str",
+            "purpose": "chemical_shifts",
+            "role": "chemical_shifts",
+            "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+            "size": 194606
+          },
+          {
+            "file_type": "nm-res-dyn",
+            "name": "1d3z_pred.tab",
+            "purpose": "restraints",
+            "role": "restraints",
+            "sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d",
+            "size": 6903
+          }
+        ],
+        "target_depsys": "onedep"
+      },
+      "tasks": [
+        {
+          "report_status": null,
+          "status": "completed",
+          "task": "convert_model"
+        },
+        {
+          "report_status": "Warning",
+          "status": "completed",
+          "task": "convert_nmr_data"
+        }
+      ],
+      "validation": "warning"
+    }
+  },
+  "source_to_bmrb": {},
+  "source_to_pdbj": {
+    "output_file": "C_8000335_nmr-data.str",
+    "output_observations": {
+      "atom_chem_shift": 998,
+      "torsion_angle_constraint": 126
+    },
+    "scope": "Counts are representation-dependent. Row or group comparisons below carry the qualified scope.",
+    "source_file": "bmr5387_3.str",
+    "source_observations": {
+      "atom_chem_shift": 998
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{"kind": "request", "method": "POST", "path": "/api/new_consent", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/new_consent", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "PATCH", "path": "/api/session", "payload": {"related_bmrb_id": null, "target_depsys": "onedep"}, "query": {}}
+{"kind": "response", "method": "PATCH", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "co-cif", "uploads": [{"field": "file", "name": "6NOM.cif", "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e", "size": 1293747}]}, "query": {}}

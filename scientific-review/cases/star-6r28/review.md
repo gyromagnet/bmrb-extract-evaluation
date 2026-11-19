@@ -1,18 +1,10 @@
-# Scientific review: star-6r28
+# Scientific review
 
-- Study: 6R28
-- Format: Unified NMR-STAR
-- Input files staged: 2
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Preserve 701 source distance member rows, logical constraints and list links. Check any naming normalization and the category inventory.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Inspect output loop preservation and duplicates
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

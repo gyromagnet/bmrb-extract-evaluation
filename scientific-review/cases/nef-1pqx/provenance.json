@@ -1,0 +1,62 @@
+{
+  "case": "nef-1pqx",
+  "evidence_class": "PDBStat regression",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 1193697,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.pdb",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.pdb",
+      "operation": "byte_copy",
+      "original_source_url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/data_1_1/PDBStats_it3/1pqx/source/1pqx.pdb",
+      "path": "inputs/1pqx.pdb",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-pdb",
+      "sha256": "85c76c5a87620e22d865bd9d255ebe47807b1d356af750229f1723cdb48b88c1",
+      "source": "source-packets/2026-11-19/nef-1pqx/inputs/1pqx.pdb",
+      "source_kind": "archive_copy",
+      "source_sha256": "85c76c5a87620e22d865bd9d255ebe47807b1d356af750229f1723cdb48b88c1",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 317249,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.nef",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.nef",
+      "operation": "byte_copy",
+      "original_source_url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/data_1_1/PDBStats_it3/1pqx/1pqx.nef",
+      "path": "inputs/1pqx.nef",
+      "producer": "Unified NEF",
+      "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+      "removed_saveframes": [],
+      "role": "unified_data",
+      "selector": "nm-uni-nef",
+      "sha256": "b6e22bfb1d0bb5d274c32baf83e9290d6be88df4d7e981fe44ebbf383157b16c",
+      "source": "source-packets/2026-11-19/nef-1pqx/inputs/1pqx.nef",
+      "source_kind": "transformed",
+      "source_sha256": "b6e22bfb1d0bb5d274c32baf83e9290d6be88df4d7e981fe44ebbf383157b16c",
+      "transformations": "PDBStat 5.20.4-exp exchange fixture derived from PDB 1PQX and BMRB 5844. Byte-identical copy of pinned published test fixture."
+    }
+  ],
+  "references": [
+    {
+      "bytes": 1591,
+      "sha256": "d89b9ce4f87ed761599a9c6e6b3ee4c5e56bcb6a52c198ef5d21c6a40352a08c",
+      "source": "source-packets/2026-11-19/nef-1pqx/parents/provenance.json"
+    }
+  ],
+  "study": "1PQX"
+}

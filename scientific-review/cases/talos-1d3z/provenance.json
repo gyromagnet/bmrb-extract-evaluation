@@ -1,0 +1,117 @@
+{
+  "case": "talos-1d3z",
+  "evidence_class": "prediction with unknown precursor",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 1116383,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/1D3Z.cif",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/1D3Z.cif",
+      "operation": "byte_copy",
+      "original_source_url": "https://files.rcsb.org/download/1D3Z.cif",
+      "path": "inputs/1D3Z.cif",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+      "source": "source-packets/2026-11-19/talos-1d3z/inputs/1D3Z.cif",
+      "source_kind": "archive_copy",
+      "source_sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 194606,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/bmr5387_3.str",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/ubiquitin-dynamo-with-star/inputs/bmr5387_3.str",
+      "operation": "byte_copy",
+      "original_source_url": "https://bmrb.io/rest/bmrb/5387/nmr-star3",
+      "path": "inputs/bmr5387_3.str",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+      "removed_saveframes": [],
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+      "source": "source-packets/2026-11-19/talos-1d3z/inputs/bmr5387_3.str",
+      "source_kind": "archive_copy",
+      "source_sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": "TALOS+ pred.tab generated from ../1d3z.talos (source input missing)",
+      "bytes": 6903,
+      "historical_repository_path": "test_files/scraped/restraints/talos/1d3z_pred.tab",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/test_files/scraped/restraints/talos/1d3z_pred.tab",
+      "operation": "byte_copy",
+      "original_source_url": null,
+      "path": "inputs/1d3z_pred.tab",
+      "producer": "TALOS",
+      "relationship": "Proposed same-study companion. Measured correspondence and scope are in validation/correspondence.json.",
+      "removed_saveframes": [],
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-dyn",
+      "sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d",
+      "source": "source-packets/2026-11-19/talos-1d3z/inputs/1d3z_pred.tab",
+      "source_kind": "extracted",
+      "source_sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d",
+      "transformations": "Byte copy of the staged archive extraction. See parent and linked historical packet for original extraction details."
+    }
+  ],
+  "references": [
+    {
+      "acquired_on": "2026-11-19",
+      "acquisition_method": "HTTPS GET with curl",
+      "bytes": 17197,
+      "original_source_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/ye/6yeg.mr.gz",
+      "sha256": "232f83cfd38eeed4e826e8a92a65781c2ba05c513c88f04e01b4edff81a2c36c",
+      "source": "source-packets/2026-11-19/talos-1d3z/acquired-2026-11-19/6yeg.mr.gz"
+    },
+    {
+      "acquired_on": "2026-11-19",
+      "acquisition_method": "HTTPS GET with curl",
+      "bytes": 1540188,
+      "original_source_url": "https://files.rcsb.org/download/6YEG.cif",
+      "sha256": "4b3f19b0b9577ddb4c40a2386cb8c1c91d7b273fcab8a229d3b6626daef33be2",
+      "source": "source-packets/2026-11-19/talos-1d3z/acquired-2026-11-19/6YEG.cif"
+    },
+    {
+      "acquired_on": "2026-11-19",
+      "acquisition_method": "HTTPS GET with curl",
+      "bytes": 204613,
+      "original_source_url": "https://bmrb.io/ftp/pub/bmrb/entry_directories/bmr27468/bmr27468_3.str",
+      "sha256": "3468c5d28a627a7998d07ac5843ef2c9068257b374ce67143eb52a21a9715b97",
+      "source": "source-packets/2026-11-19/talos-1d3z/acquired-2026-11-19/bmr27468_3.str"
+    },
+    {
+      "bytes": 13888,
+      "sha256": "54512367b0d6ba9e9f5a065b65fee7d3406c99203bec9cfd29cd06dd621a5b38",
+      "source": "source-packets/2026-11-19/talos-1d3z/acquired-2026-11-19/talos-pred.txt",
+      "verified_archive_extraction": {
+        "decompressed_byte_range_half_open": [
+          4410,
+          18298
+        ],
+        "parent": "source-packets/2026-11-19/talos-1d3z/acquired-2026-11-19/6yeg.mr.gz"
+      }
+    }
+  ],
+  "study": "1D3Z/5387"
+}

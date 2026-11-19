@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["service", "case", "conversion_id", "captured_at", "retrieval_status", "files"],
+  "properties": {
+    "service": {"enum": ["pdbj", "bmrb"]},
+    "case": {"type": "string", "minLength": 1},
+    "conversion_id": {"type": ["string", "null"]},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "retrieval_status": {"enum": ["downloaded", "partially_downloaded", "unavailable", "failed"]},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "original_filename", "sha256", "bytes", "role"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "original_filename": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "bytes": {"type": "integer", "minimum": 0},
+          "media_type": {"type": "string"},
+          "role": {"enum": ["original_zip", "model", "nmr_data", "report", "log", "other"]}
+        }
+      }
+    }
+  }
+}

@@ -1,44 +1,95 @@
 {
-  "status": "not_submitted",
-  "format": "CNS",
-  "study": "2L9R/17484",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [],
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/cns-2l9r/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/cns-2l9r/inputs/00_2l9r.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/cns-2l9r/inputs/01_shift-view.str",
+        "--file",
+        "restraints:nm-res-cns=scientific-review/cases/cns-2l9r/inputs/02_hbonds.tbl"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:17:04.466182+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/cns-2l9r/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/cns-2l9r/inputs/00_2l9r.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/cns-2l9r/inputs/01_shift-view.str",
+        "--file",
+        "restraints:nm-res-cns=scientific-review/cases/cns-2l9r/inputs/02_hbonds.tbl"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:17:04.466193+00:00"
+    }
   ],
+  "flow": "separated",
+  "readiness": "ready",
+  "scope_note": "Scope is the 38-line hydrogen-bond excerpt. The shifts-only view excludes 91 RDCs. Full refinement and deposition are outside this case.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
   "upload_plan": [
     {
       "path": "inputs/00_2l9r.cif",
-      "selector": "co-cif",
       "role": "coordinates",
-      "git_blob_sha1": "5bb079b3ccfab5a69870b3a12f91ad897f4687f1",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/00_2l9r.cif",
-      "original_depositor_url": null,
-      "archive_member": null
+      "selector": "co-cif",
+      "sha256": "4e13d378fe02448f751009b9e9ea1a4193c872e50169f7b2b3ac6e0597e43c02"
     },
     {
       "path": "inputs/01_shift-view.str",
-      "selector": "nm-shi",
       "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "20f368bafb43edefe04def25796536e01750e871",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/01_shift-view.str",
-      "original_depositor_url": null,
-      "archive_member": null
+      "selector": "nm-shi",
+      "sha256": "e613b0b90b8408738eb2309c8f10f5af4dfb44d0abc283d63c52f4bf1c13012f"
     },
     {
       "path": "inputs/02_hbonds.tbl",
-      "selector": "nm-res-cns",
       "role": "restraints_or_prediction",
-      "git_blob_sha1": "18063950af1fc20c8236c12272879646499d5afc",
-      "historical_sha256": null,
-      "source_repository_path": "review-packets/pdbj-2026-11-05/2l9r-hbond-subset/inputs/02_hbonds.tbl",
-      "original_depositor_url": null,
-      "archive_member": null
+      "selector": "nm-res-cns",
+      "sha256": "3b742481f2e4b0ce4269856c15632c5c81b60d29701f389eef435067f4674fd2"
     }
-  ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  ]
 }

@@ -1,18 +1,10 @@
-# Scientific review: amber-6nom
+# Scientific review
 
-- Study: 6NOM/30561
-- Format: AMBER
-- Input files staged: 4
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Verify indexed pairs against topology and compare r2/r3 with the GROMACS low/up1 after exact nm→Å conversion. Check force-function differences separately.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Exact experimental prmtop/parm files, atom order, source provenance
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

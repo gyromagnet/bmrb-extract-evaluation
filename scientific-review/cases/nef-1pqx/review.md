@@ -1,18 +1,10 @@
-# Scientific review: nef-1pqx
+# Scientific review
 
-- Study: 1PQX
-- Format: Unified NEF
-- Input files staged: 2
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Recover 954 shifts, 1,544 distance rows and 178 torsion rows. Preserve chain codes, wildcard/ambiguity semantics and member grouping. Investigate any zero-loop output.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Complete non-1PQX producer NEF with same-study coordinates
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

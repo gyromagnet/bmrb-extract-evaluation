@@ -1,15 +1,21 @@
-# Provenance: aria-restraints-2bug
+# Provenance
 
-Study: 2BUG/6696. Format: ARIA restraint text. Historical case: 2bug-aria.
+Native extract from 2BUG/6696. See the [source case](../../../source-packets/2026-11-19/aria-restraints-2bug/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+Full native payload was extracted from the archive, excluding the separate hydrogen mapping. Establish explicit STAR chain mapping and use the archive nomenclature map for the contribution check.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| `2BUG.cif` | `co-cif` | `review-packets/pdbj-2026-11-05/2bug-aria/inputs/2BUG.cif` | unverified |
-| `2bug-aria-native.mr` | `nm-res-ari` | `review-packets/pdbj-2026-11-05/2bug-aria/inputs/2bug-aria-native.mr` | unverified |
-| `bmr6696_3.str` | `nm-shi` | `review-packets/pdbj-2026-11-05/2bug-aria/inputs/bmr6696_3.str` | unverified |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: parents/sources/extraction-provenance.json.
+## Reference files
 
-**Scientific caveats:** Review restraint-group ambiguity and atom-name mapping. Files may be derivatives or incomplete rather than original native producer outputs.
+- [extraction-provenance.json](../../../source-packets/2026-11-19/aria-restraints-2bug/parents/sources/extraction-provenance.json)
+
+## Prior staged inputs
+
+- [review-packets/pdbj-2026-11-05/2bug-aria/inputs/2BUG.cif](../../../review-packets/pdbj-2026-11-05/2bug-aria/inputs/2BUG.cif)
+- [review-packets/pdbj-2026-11-05/2bug-aria/inputs/2bug-aria-native.mr](../../../review-packets/pdbj-2026-11-05/2bug-aria/inputs/2bug-aria-native.mr)
+- [review-packets/pdbj-2026-11-05/2bug-aria/inputs/bmr6696_3.str](../../../review-packets/pdbj-2026-11-05/2bug-aria/inputs/bmr6696_3.str)
+
+## Newly verified archive files
+
+- [2bug.mr.gz](../../../source-packets/2026-11-19/aria-restraints-2bug/acquired-2026-11-19/2bug.mr.gz)

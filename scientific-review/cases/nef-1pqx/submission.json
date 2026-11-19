@@ -1,34 +1,85 @@
 {
-  "status": "not_submitted",
-  "format": "Unified NEF",
-  "study": "1PQX",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
-  ],
-  "upload_plan": [
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [],
+  "executed_commands": [
     {
-      "path": "inputs/1pqx.nef",
-      "selector": "nm-uni-nef",
-      "role": "unified_nef",
-      "git_blob_sha1": "d89374457abf3df5ef568209d9a4465b407b37cd",
-      "historical_sha256": "b6e22bfb1d0bb5d274c32baf83e9290d6be88df4d7e981fe44ebbf383157b16c",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.nef",
-      "original_depositor_url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/data_1_1/PDBStats_it3/1pqx/1pqx.nef",
-      "archive_member": null
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/nef-1pqx/bmrb_production/run",
+        "--file",
+        "coordinates:co-pdb=scientific-review/cases/nef-1pqx/inputs/1pqx.pdb",
+        "--file",
+        "nef:nm-uni-nef=scientific-review/cases/nef-1pqx/inputs/1pqx.nef"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:17:19.287274+00:00"
     },
     {
-      "path": "inputs/1pqx.pdb",
-      "selector": "co-pdb",
-      "role": "coordinates",
-      "git_blob_sha1": "8ed5081962dc177851311faf73c441ea30dda61d",
-      "historical_sha256": "85c76c5a87620e22d865bd9d255ebe47807b1d356af750229f1723cdb48b88c1",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/1pqx-nef/inputs/1pqx.pdb",
-      "original_depositor_url": "https://raw.githubusercontent.com/NMRExchangeFormat/NEF/9ab6bc023a406c87df407837597efecaf289fe55/data_1_1/PDBStats_it3/1pqx/source/1pqx.pdb",
-      "archive_member": null
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/nef-1pqx/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-pdb=scientific-review/cases/nef-1pqx/inputs/1pqx.pdb",
+        "--file",
+        "nef:nm-uni-nef=scientific-review/cases/nef-1pqx/inputs/1pqx.nef"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:17:45.464085+00:00"
     }
   ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  "flow": "combined",
+  "readiness": "ready",
+  "scope_note": "Ready to reproduce the negative regression with the pinned source fixture. PDBStat NEF is a derivative exchange fixture. Review any ambiguous names against the NEF specification.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/1pqx.pdb",
+      "role": "coordinates",
+      "selector": "co-pdb",
+      "sha256": "85c76c5a87620e22d865bd9d255ebe47807b1d356af750229f1723cdb48b88c1"
+    },
+    {
+      "path": "inputs/1pqx.nef",
+      "role": "unified_data",
+      "selector": "nm-uni-nef",
+      "sha256": "b6e22bfb1d0bb5d274c32baf83e9290d6be88df4d7e981fe44ebbf383157b16c"
+    }
+  ]
 }

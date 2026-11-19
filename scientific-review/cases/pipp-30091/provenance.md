@@ -1,13 +1,16 @@
-# Provenance: pipp-30091
+# Provenance
 
-Study: 5JYT/30091. Format: PIPP native PCK lead. Historical case: none.
+Native extract from 5JYT/30091. See the [source case](../../../source-packets/2026-11-19/pipp-30091/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| None acquired | — | — | — |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: none.
+## Reference files
 
-**Scientific caveats:** Download complete STAR, extract PCK, match 5JYT or 5JYV model/shift/MR; +612 CikA offset. Files may be derivatives or incomplete rather than original native producer outputs.
+- [5JYT.cif](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/5JYT.cif)
+- [5jyt.mr.gz](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/5jyt.mr.gz)
+- [acquisition-manifest.json](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/acquisition-manifest.json)
+- [bmr30091_3.str](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/bmr30091_3.str)
+- [spectral_peak_list_1--n15noesy_V24.PCK](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/spectral_peak_list_1--n15noesy_V24.PCK)
+- [spectral_peak_list_2--c13noesy_v25.PCK](../../../source-packets/2026-11-19/pipp-30091/acquired-2026-11-19/spectral_peak_list_2--c13noesy_v25.PCK)

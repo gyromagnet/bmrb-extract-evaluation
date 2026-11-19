@@ -1,18 +1,10 @@
-# Scientific review: ccpn-6nom
+# Scientific review
 
-- Study: 6NOM/30561
-- Format: CCPN peak
-- Input files staged: 4
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Preserve None as missing, resolve Haa/Hab semantics, and trace assignments and selected NOEs to the archived native source.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Avoid duplicate spectral peak ingestion from full input STAR
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

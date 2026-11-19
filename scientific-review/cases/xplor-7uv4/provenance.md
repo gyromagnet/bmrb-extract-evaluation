@@ -1,16 +1,17 @@
-# Provenance: xplor-7uv4
+# Provenance
 
-Study: 7UV4/31016. Format: XPLOR-NIH. Historical case: 7uv4-nmrview.
+Native extract from 7UV4/31016. See the [source case](../../../source-packets/2026-11-19/xplor-7uv4/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+Document wildcard and pseudoatom expansion before submission. The current bounded CNS parser cannot interpret the native wildcard dialect.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| `7uv4.cif` | `co-cif` | `review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/7uv4.cif` | 179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac |
-| `bmr31016_3.str` | `nm-shi` | `review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/bmr31016_3.str` | 6bd546c3fcecaf03c163e6fb617268507bc34cbdb1a08d143104fce278fd4982 |
-| `noe.tbl` | `nm-res-xpl` | `review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/noe.tbl` | unverified |
-| `spectral_peak_list_1.txt` | `nm-res-xpl` | `review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/spectral_peak_list_1.txt` | 1eaa9e8d6f777e6dff188a7fd4f4ca063c958c75b22202e4daeecab41c9c968e |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: parents/7uv4.mr.gz.
+## Reference files
 
-**Scientific caveats:** Review bounds, ambiguous groups and peak duplicate; Find author-labelled mixed producer, verify actual grammar and selector. Files may be derivatives or incomplete rather than original native producer outputs.
+- [7uv4.mr.gz](../../../source-packets/2026-11-19/xplor-7uv4/parents/7uv4.mr.gz)
+
+## Prior staged inputs
+
+- [review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/7uv4.cif](../../../review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/7uv4.cif)
+- [review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/bmr31016_3.str](../../../review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/bmr31016_3.str)
+- [review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/noe.tbl](../../../review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/noe.tbl)

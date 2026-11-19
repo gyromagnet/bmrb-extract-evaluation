@@ -1,18 +1,10 @@
-# Scientific review: dynamo-1d3z
+# Scientific review
 
-- Study: 1D3Z/5387
-- Format: DYNAMO
-- Input files staged: 3
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Reconcile atom names and group counts, and distinguish same-residue anchor selections from repeated restraints.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Reconcile 5180 atom names and source/output restraint-group counts
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

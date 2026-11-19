@@ -1,0 +1,158 @@
+{
+  "accession": "30093",
+  "pdb": "5JYV",
+  "parents": [
+    {
+      "name": "bmr30093_3.str",
+      "direct_url": "https://bmrb.io/ftp/pub/bmrb/entry_directories/bmr30093/bmr30093_3.str",
+      "size": 792462,
+      "sha256": "b1e629a37e6e5e32ef075e6915e190d0d750630ca23b51af485b70d4eb00ec6e",
+      "role": "unchanged_original"
+    },
+    {
+      "name": "5JYV.cif",
+      "direct_url": "https://files.rcsb.org/download/5JYV.cif",
+      "size": 6408269,
+      "sha256": "e6480b80bf374303f50ace8d90d00721b665621220e521afb0c53b58cef95e4e",
+      "role": "unchanged_original"
+    },
+    {
+      "name": "5jyv.mr.gz",
+      "direct_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/jy/5jyv.mr.gz",
+      "size": 735814,
+      "sha256": "fafe5762b1b3e91bacf2b0c026f659280e3ac775f7322cec6561b898aac72d16",
+      "role": "unchanged_original"
+    }
+  ],
+  "peak_lists": [
+    {
+      "filename": "spectral_peak_list_1--a.PCK",
+      "producer_filename": "a.PCK",
+      "saveframe": "spectral_peak_list_1",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        484503,
+        485889
+      ],
+      "dimensions": 4,
+      "sha256": "ea11ca5d8212738e03c30b781e5f83f0f6d7b1e061cd34418336aa8b7507f830",
+      "size": 1386,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_2--n15noesy_v8.PCK",
+      "producer_filename": "n15noesy_v8.PCK",
+      "saveframe": "spectral_peak_list_2",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        488862,
+        545848
+      ],
+      "dimensions": 3,
+      "sha256": "e2dd71bc3cf665bd31f9b57e50886adf1fc37757c409492671f021d6302262bf",
+      "size": 56986,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_3--c13noesy_combine_v9.PCK",
+      "producer_filename": "c13noesy_combine_v9.PCK",
+      "saveframe": "spectral_peak_list_3",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        548745,
+        627208
+      ],
+      "dimensions": 3,
+      "sha256": "38d624e3a08e265a7604f11e4157040e161ce59b19a205cc259f4f823fd0b63a",
+      "size": 78463,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_4--c12c13internoesy_v9.PCK",
+      "producer_filename": "c12c13internoesy_v9.PCK",
+      "saveframe": "spectral_peak_list_4",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        630245,
+        642895
+      ],
+      "dimensions": 3,
+      "sha256": "a55c2470d7cb7bb0018469a8a6e2b63b2bd8475e176d2c247c875913699ad176",
+      "size": 12650,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_5--a.PCK",
+      "producer_filename": "a.PCK",
+      "saveframe": "spectral_peak_list_5",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        645921,
+        647658
+      ],
+      "dimensions": 4,
+      "sha256": "eff0fc148c873198fd816874d5b87576c151cf19a3a8c7869e107c53624cb5ae",
+      "size": 1737,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_6--c13noesy_combine_v9.PCK",
+      "producer_filename": "c13noesy_combine_v9.PCK",
+      "saveframe": "spectral_peak_list_6",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        650529,
+        728992
+      ],
+      "dimensions": 3,
+      "sha256": "38d624e3a08e265a7604f11e4157040e161ce59b19a205cc259f4f823fd0b63a",
+      "size": 78463,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_7--c12c13internoesy_v9.PCK",
+      "producer_filename": "c12c13internoesy_v9.PCK",
+      "saveframe": "spectral_peak_list_7",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        732029,
+        744748
+      ],
+      "dimensions": 3,
+      "sha256": "b50123d6bdb0e558f292bfcddc58b9dfaf63d41231347aaedded7a6eecaf102c",
+      "size": 12719,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_8--n15noesy_v9.PCK",
+      "producer_filename": "n15noesy_v9.PCK",
+      "saveframe": "spectral_peak_list_8",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30093_3.str",
+      "byte_range_half_open": [
+        747543,
+        791044
+      ],
+      "dimensions": 3,
+      "sha256": "19069c732eef386beec9e2fef9eddfe9d150e7d81f83386681284af2512748c0",
+      "size": 43501,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    }
+  ],
+  "status": "acquired / study correspondence not yet validated",
+  "duplicate_warning": "Full parent STAR also contains these peaks. Do not upload parent and extracted peak redundantly without controlled intention.",
+  "known_numbering_offset": {
+    "CikA": 612,
+    "KaiB": 200
+  },
+  "acquired_on": "2026-11-19",
+  "acquisition_method": "HTTPS GET with system CA trust, using ../acquire_pipp_sources.py",
+  "pipp_extraction_boundary": "Field payload excludes the STAR semicolon delimiter lines and the separator line ending; byte offsets address unmodified full STAR bytes."
+}

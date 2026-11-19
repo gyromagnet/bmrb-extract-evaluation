@@ -1,0 +1,40 @@
+{"kind": "request", "method": "POST", "path": "/api/new_consent", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/new_consent", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "PATCH", "path": "/api/session", "payload": {"related_bmrb_id": null, "target_depsys": "onedep"}, "query": {}}
+{"kind": "response", "method": "PATCH", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "co-cif", "uploads": [{"field": "file", "name": "6NOM.cif", "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e", "size": 1293747}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-shi", "uploads": [{"field": "file", "name": "bmr30561_3-without-peaks.str", "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100", "size": 109618}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-aux-gro", "uploads": [{"field": "file", "name": "6nom-atom-map.top", "sha256": "098a2d3c2cc4203b5e61a8c9dcd85054383f2271e6549f419d7638965664392c", "size": 62791}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-res-gro", "uploads": [{"field": "file", "name": "6nom-study-distance-subset.itp", "sha256": "2f40702a0b3b92744cc2567b3ff3b5a75fb0984251c2b084ada3a67ee7aaf99f", "size": 10395}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/process", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/process", "status": 202}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_statistics", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_statistics", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_preview", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_preview", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}

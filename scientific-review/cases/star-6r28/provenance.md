@@ -1,14 +1,17 @@
-# Provenance: star-6r28
+# Provenance
 
-Study: 6R28. Format: Unified NMR-STAR. Historical case: 6r28-unified.
+Original unified exchange from 6R28. See the [source case](../../../source-packets/2026-11-19/star-6r28/README.md) and the [file-level manifest](provenance.json) for hashes, archive members and transformation ranges.
 
-All staged files are exact existing Git blobs from source-packets/2026-11-19; they were not newly acquired. Their original repository paths and hashes are in submission.json. Missing SHA-256 values have not been recomputed. Original source links and detailed provenance are in source-packets/2026-11-19/file-detail-manifest.csv.
+Original wwPDB unified example. Same PDB data identifier replaces the reciprocal cross-reference pattern expected for a BMRB accession.
 
-| File | Upload selector | Origin | SHA-256 (historical) |
-|---|---|---|---|
-| `6R28.cif` | `co-cif` | `review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28.cif` | unverified |
-| `6R28_nmr-data.str` | `nm-uni-str` | `review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28_nmr-data.str` | unverified |
+[Measured correspondence](validation/correspondence.json)
 
-Reference-only source materials are retained in the acquisition archive, not staged for submission: parents/6R28.mr, parents/6R28_cs.str.
+## Reference files
 
-**Scientific caveats:** Inspect output loop preservation and duplicates. Files may be derivatives or incomplete rather than original native producer outputs.
+- [6R28.mr](../../../source-packets/2026-11-19/star-6r28/parents/6R28.mr)
+- [6R28_cs.str](../../../source-packets/2026-11-19/star-6r28/parents/6R28_cs.str)
+
+## Prior staged inputs
+
+- [review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28.cif](../../../review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28.cif)
+- [review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28_nmr-data.str](../../../review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28_nmr-data.str)

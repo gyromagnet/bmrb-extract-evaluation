@@ -1,0 +1,576 @@
+{
+  "services": {
+    "bmrb": {
+      "attempt_manifest": "outputs/bmrb/C_8900028/manifest.json",
+      "conversion_id": "8900028",
+      "conversion_messages": [],
+      "errors": [],
+      "omitted_records": [],
+      "other_attempts": [],
+      "raw_response_refs": [
+        "outputs/bmrb/C_8900028/diagnostics/coordinate_validation.json",
+        "outputs/bmrb/C_8900028/diagnostics/http-redacted.jsonl",
+        "outputs/bmrb/C_8900028/diagnostics/log-convert_model.json",
+        "outputs/bmrb/C_8900028/diagnostics/nmr_validation.json",
+        "outputs/bmrb/C_8900028/diagnostics/observation.json",
+        "outputs/bmrb/C_8900028/diagnostics/output_files.json"
+      ],
+      "retrieval_status": "unavailable",
+      "service_url": "https://extract.bmrb.io/",
+      "session_id": null,
+      "software_version": {
+        "data": {
+          "resource": {
+            "ccd_co": "2026-11-14",
+            "ccd_nmr": "2026-11-14",
+            "cs_stat": "2026-11-18",
+            "pdbx_dict": "5.419"
+          },
+          "software": {
+            "maxit": "11.400",
+            "utils_nmr": "5.4.7"
+          }
+        },
+        "endpoint": "https://extract.bmrb.io/api/versions",
+        "observed_at": "2026-11-19T17:19:11.012728+00:00",
+        "status": "reported"
+      },
+      "status": "conversion_failed",
+      "timestamp": "2026-11-19T17:31:50.794690+00:00",
+      "warnings": []
+    },
+    "pdbj": {
+      "attempt_manifest": "outputs/pdbj/C_8000334/manifest.json",
+      "conversion_id": "8000334",
+      "conversion_messages": [
+        "Found total 6 warnings in NMR data<br /><ul><li>Total of 4 Anomalous chemical shift found.</li><li>Total of 1 Conflicted peak list found.</li><li>Total of 1 Hydrogen not instantiated found.</li></ul>"
+      ],
+      "errors": [],
+      "omitted_records": [],
+      "other_attempts": [
+        "outputs/pdbj/36155f57-4fa3-4667-b167-632581344cbf/manifest.json"
+      ],
+      "raw_response_refs": [
+        "outputs/pdbj/C_8000334/diagnostics/C_8000334_model.cif",
+        "outputs/pdbj/C_8000334/diagnostics/coordinate_validation.json",
+        "outputs/pdbj/C_8000334/diagnostics/http-redacted.jsonl",
+        "outputs/pdbj/C_8000334/diagnostics/log-convert_model.json",
+        "outputs/pdbj/C_8000334/diagnostics/log-convert_nmr_data.json",
+        "outputs/pdbj/C_8000334/diagnostics/nmr_validation.json",
+        "outputs/pdbj/C_8000334/diagnostics/observation.json",
+        "outputs/pdbj/C_8000334/diagnostics/output_files.json",
+        "outputs/pdbj/C_8000334/diagnostics/progress.json",
+        "outputs/pdbj/C_8000334/diagnostics/recovered-observation.json"
+      ],
+      "retrieval_status": "downloaded",
+      "service_url": "https://bmrb-extract.pdbj.org/",
+      "session_id": null,
+      "software_version": {
+        "data": {
+          "resource": {
+            "ccd_co": "2026-11-14",
+            "ccd_nmr": "2026-11-14",
+            "cs_stat": "2026-11-18",
+            "pdbx_dict": "5.419"
+          },
+          "software": {
+            "maxit": "11.400",
+            "utils_nmr": "5.4.7"
+          }
+        },
+        "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+        "observed_at": "2026-11-19T17:28:26.914870+00:00",
+        "status": "reported"
+      },
+      "status": "conversion_completed",
+      "timestamp": "2026-11-19T17:31:53.390745+00:00",
+      "warnings": [
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 1,
+          "level": 4,
+          "rows": [
+            {
+              "active": false,
+              "description": "Missing ambiguity code for the following residues [&#x27;ARG&#x27;, &#x27;ASN&#x27;, &#x27;ASP&#x27;, &#x27;CYS&#x27;, &#x27;GLU&#x27;, &#x27;GLY&#x27;, &#x27;HIS&#x27;, &#x27;ILE&#x27;, &#x27;LEU&#x27;, &#x27;LYS&#x27;, &#x27;PHE&#x27;, &#x27;PRO&#x27;, &#x27;SER&#x27;, &#x27;TRP&#x27;].",
+              "location": "<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+            }
+          ],
+          "title": "Missing data",
+          "type": "missing_data"
+        },
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 4,
+          "level": 4,
+          "rows": [
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:40:ARG:CB (43.392 ppm, 7.22 sigma), which is outside of expected range (39.47 ~ 21.79 ppm, avg 30.625, std 1.768, min 17.979, max 45.12). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;40, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CB, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:33:GLY:HA2 (5.332 ppm, 3.79 sigma), which is outside of expected range (5.77 ~ 2.15 ppm, avg 3.959, std 0.362, min 0.7837959345, max 6.983). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;GLY, <b>Atom_ID:</b>&nbsp;HA2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:47:CYS:HB2 (1.365 ppm, 3.72 sigma), which is outside of expected range (5.09 ~ 0.82 ppm, avg 2.955, std 0.427, min -0.488, max 4.715). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;47, <b>Comp_ID:</b>&nbsp;CYS, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+            },
+            {
+              "active": true,
+              "description": "Disulfide bond (1:3:CYS - 1:47:CYS) can not be verified with the assigned chemical shift values (1:47:CYS:CA 52.379 ppm, 1:47:CYS:CB 19.189 ppm, redox_state_pred reduced).",
+              "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+            }
+          ],
+          "title": "Anomalous chemical shift",
+          "type": "anomalous_chemical_shift"
+        },
+        {
+          "color": "gold",
+          "corrected": false,
+          "count": 1,
+          "level": 3,
+          "rows": [
+            {
+              "active": false,
+              "description": "<b>Subtotal:</b> 17<br />[Conflicted peak assignment] [Check the 54th row of 2D spectral peaks (index=54)] Peak assignments &#x27;(37Asp/44Thr)H (30Leu/15Ile)(Hdb*/Hg2*)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 124th row of 2D spectral peaks (index=124)] Peak assignments &#x27;31LeuH (45Asn/32Ser)(Hd2b/H)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 511th row of 2D spectral peaks (index=511)] Peak assignments &#x27;30LeuHba (45Asn/32Ser)(Hd2b/H)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 539th row of 2D spectral peaks (index=539)] Peak assignments &#x27;{*}Hg* {*}(He2/He3/Hbb/Hda)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 583th row of 2D spectral peaks (index=583)] Peak assignments &#x27;22LysHd* (22Lys/19Asn)(He*/Hbb)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 658th row of 2D spectral peaks (index=658)] Peak assignments &#x27;(22Lys/28Glu)(Hb2/Hg*) (26Asn/28Glu)(Hd2a/H)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 668th row of 2D spectral peaks (index=668)] Peak assignments &#x27;{*}Hb 19AsnH&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 675th row of 2D spectral peaks (index=675)] Peak assignments &#x27;(4Glu/36Arg)(Hga/Hbb) (15Ile/30Leu)(Hg2*/Hdb*)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 736th row of 2D spectral peaks (index=736)] Peak assignments &#x27;24CysHb* (34Arg/21Asn)(Hda/Hbb)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 770th row of 2D spectral peaks (index=770)] Peak assignments &#x27;{*}Hb* {*}(Hg2/Hd3/Hbb)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 859th row of 2D spectral peaks (index=859)] Peak assignments &#x27;{*}(Hba/Hda/Hb2/He2) (34Arg/21Asn)(Hda/Hbb)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 1099th row of 2D spectral peaks (index=1099)] Peak assignments &#x27;{*}(Hbb/Hbb/Hg*) {*}Hb*&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 1110th row of 2D spectral peaks (index=1110)] Peak assignments &#x27;31LeuHg (25Arg/43Cys)(Hdb/Hbb)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 1126th row of 2D spectral peaks (index=1126)] Peak assignments &#x27;{*}H (11Lys/10Phe)(Hd3/Hba)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 1132th row of 2D spectral peaks (index=1132)] Peak assignments &#x27;{*}H (36Arg/14Cys)(Hdb/Hbb)&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 1140th row of 2D spectral peaks (index=1140)] Peak assignments &#x27;{*}Ha {*}Hb*&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 1146th row of 2D spectral peaks (index=1146)] Peak assignments &#x27;(22Lys/28Glu)(Hb*/Hg2) {*}(Hd2a/H/H/Hd2a)&#x27; could not map to the coordinates.",
+              "location": "<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;4_6nom-ccpn.txt"
+            }
+          ],
+          "title": "Conflicted peak list",
+          "type": "conflicted_peak_list"
+        },
+        {
+          "color": "lightyellow",
+          "corrected": false,
+          "count": 73,
+          "level": 1,
+          "rows": [
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:11:LYS:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;9, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;9, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:39:PHE:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;16, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:45:ASN:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;16, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:21:ASN:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;38, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HDA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;38, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;38, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:4:GLU:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;206, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:11:LYS:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;206, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:39:PHE:HE1 was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;249, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:14:CYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;252, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:1:LYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;252, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:39:PHE:HE1 was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;252, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;258, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:11:LYS:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;258, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;259, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;259, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:3:CYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;333, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:45:ASN:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;333, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:3:CYS:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;334, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:39:PHE:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;334, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;336, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;336, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;368, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:41:CYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;368, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:41:CYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;386, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;386, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:47:CYS:HG was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;500, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;514, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;514, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;543, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;543, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:10:PHE:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;562, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:5:ASN:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;562, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;573, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;573, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:41:CYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;574, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;574, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;611, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;611, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:13:PRO:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;650, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:4:GLU:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;650, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:13:PRO:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;650, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:4:GLU:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;650, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:13:PRO:HGA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;662, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:11:LYS:HGA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;662, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:3:CYS:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;748, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:45:ASN:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;748, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:45:ASN:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;748, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:3:CYS:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;748, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:45:ASN:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;786, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:26:ASN:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;786, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;812, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HGA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;812, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:4:GLU:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;812, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:4:GLU:HGA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;812, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:46:ARG:HDB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;850, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:22:LYS:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;850, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:46:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;850, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:22:LYS:HDB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;850, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;901, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;901, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:28:GLU:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;910, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;910, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:11:LYS:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;960, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:13:PRO:HBB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;960, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1032, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1032, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1040, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:34:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1040, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HBA was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1102, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:36:ARG:HGB was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1102, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            },
+            {
+              "active": false,
+              "description": "Assignment of spectral peak 1:29:HIS:HD2 was not found in assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+              "location": "<b>Peak_ID:</b>&nbsp;1147, \n<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            }
+          ],
+          "title": "Insufficient data",
+          "type": "insufficient_data"
+        },
+        {
+          "color": "lightyellow",
+          "corrected": false,
+          "count": 1,
+          "level": 1,
+          "rows": [
+            {
+              "active": false,
+              "description": "[Hydrogen not instantiated] [Check the 500th row of 2D spectral peaks (index=500)] A:47:CYS:HG is not properly instantiated in the coordinates. Please re-upload the model file.",
+              "location": "<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;4_6nom-ccpn.txt"
+            }
+          ],
+          "title": "Hydrogen not instantiated",
+          "type": "hydrogen_not_instantiated"
+        },
+        {
+          "color": "lightgray",
+          "corrected": false,
+          "count": 2,
+          "level": 0,
+          "rows": [
+            {
+              "active": false,
+              "description": "<b>Subtotal:</b> 8<br />[Invalid atom nomenclature] [Check the 54th row of 2D spectral peaks (index=54)] 15:ILE:HDB* is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 124th row of 2D spectral peaks (index=124)] 32:SER:HD2 is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 511th row of 2D spectral peaks (index=511)] 32:SER:HD2 is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 583th row of 2D spectral peaks (index=583)] 19:ASN:HE* is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 658th row of 2D spectral peaks (index=658)] 28:GLU:HD2 is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 675th row of 2D spectral peaks (index=675)] 30:LEU:HG2* is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 736th row of 2D spectral peaks (index=736)] 21:ASN:HDA is invalid atom nomenclature.\n[Invalid atom nomenclature] [Check the 1110th row of 2D spectral peaks (index=1110)] 43:CYS:HDB is invalid atom nomenclature.",
+              "location": "<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;4_6nom-ccpn.txt"
+            },
+            {
+              "active": false,
+              "description": "<b>Subtotal:</b> 23<br />Unmatched atom name &#x27;HBA&#x27; (comp_id &#x27;ARG&#x27;, ARGININE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;ARG&#x27;, ARGININE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HDA&#x27; (comp_id &#x27;ARG&#x27;, ARGININE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HDB&#x27; (comp_id &#x27;ARG&#x27;, ARGININE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGA&#x27; (comp_id &#x27;ARG&#x27;, ARGININE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGB&#x27; (comp_id &#x27;ARG&#x27;, ARGININE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBA&#x27; (comp_id &#x27;ASN&#x27;, ASPARAGINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;ASN&#x27;, ASPARAGINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBA&#x27; (comp_id &#x27;CYS&#x27;, CYSTEINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;CYS&#x27;, CYSTEINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;GLU&#x27;, GLUTAMIC ACID) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGA&#x27; (comp_id &#x27;GLU&#x27;, GLUTAMIC ACID) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGB&#x27; (comp_id &#x27;GLU&#x27;, GLUTAMIC ACID) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBA&#x27; (comp_id &#x27;LYS&#x27;, LYSINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;LYS&#x27;, LYSINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HDB&#x27; (comp_id &#x27;LYS&#x27;, LYSINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGA&#x27; (comp_id &#x27;LYS&#x27;, LYSINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGB&#x27; (comp_id &#x27;LYS&#x27;, LYSINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBA&#x27; (comp_id &#x27;PHE&#x27;, PHENYLALANINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;PHE&#x27;, PHENYLALANINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HBB&#x27; (comp_id &#x27;PRO&#x27;, PROLINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGA&#x27; (comp_id &#x27;PRO&#x27;, PROLINE) in a loop _Assigned_peak_chem_shift.\nUnmatched atom name &#x27;HGB&#x27; (comp_id &#x27;PRO&#x27;, PROLINE) in a loop _Assigned_peak_chem_shift.",
+              "location": "<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            }
+          ],
+          "title": "Atom nomenclature mismatch",
+          "type": "atom_nomenclature_mismatch"
+        },
+        {
+          "color": "lightgray",
+          "corrected": false,
+          "count": 1,
+          "level": 0,
+          "rows": [
+            {
+              "active": false,
+              "description": "<b>Subtotal:</b> 43<br />Unmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID ARG).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID ARG).\nUnmatched Auth_atom_ID &#x27;HDA&#x27; (Auth_comp_ID ARG).\nUnmatched Auth_atom_ID &#x27;HDB&#x27; (Auth_comp_ID ARG).\nUnmatched Auth_atom_ID &#x27;HGA&#x27; (Auth_comp_ID ARG).\nUnmatched Auth_atom_ID &#x27;HGB&#x27; (Auth_comp_ID ARG).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID ASN).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID ASN).\nUnmatched Auth_atom_ID &#x27;HD2A&#x27; (Auth_comp_ID ASN).\nUnmatched Auth_atom_ID &#x27;HD2B&#x27; (Auth_comp_ID ASN).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID ASP).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID ASP).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID CYS).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID CYS).\nUnmatched Auth_atom_ID &#x27;HGA&#x27; (Auth_comp_ID CYS).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID GLU).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID GLU).\nUnmatched Auth_atom_ID &#x27;HGA&#x27; (Auth_comp_ID GLU).\nUnmatched Auth_atom_ID &#x27;HGB&#x27; (Auth_comp_ID GLU).\nUnmatched Auth_atom_ID &#x27;HAA&#x27; (Auth_comp_ID GLY).\nUnmatched Auth_atom_ID &#x27;HAB&#x27; (Auth_comp_ID GLY).\nUnmatched Auth_atom_ID &#x27;HG1A&#x27; (Auth_comp_ID ILE).\nUnmatched Auth_atom_ID &#x27;HG1B&#x27; (Auth_comp_ID ILE).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID LEU).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID LEU).\nUnmatched Auth_atom_ID &#x27;HGA&#x27; (Auth_comp_ID LEU).\nUnmatched Auth_atom_ID &#x27;HGB&#x27; (Auth_comp_ID LEU).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID LYS).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID LYS).\nUnmatched Auth_atom_ID &#x27;HDB&#x27; (Auth_comp_ID LYS).\nUnmatched Auth_atom_ID &#x27;HGA&#x27; (Auth_comp_ID LYS).\nUnmatched Auth_atom_ID &#x27;HGB&#x27; (Auth_comp_ID LYS).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID PHE).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID PHE).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID PRO).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID PRO).\nUnmatched Auth_atom_ID &#x27;HDA&#x27; (Auth_comp_ID PRO).\nUnmatched Auth_atom_ID &#x27;HDB&#x27; (Auth_comp_ID PRO).\nUnmatched Auth_atom_ID &#x27;HGA&#x27; (Auth_comp_ID PRO).\nUnmatched Auth_atom_ID &#x27;HGB&#x27; (Auth_comp_ID PRO).\nUnmatched Auth_atom_ID &#x27;HAB&#x27; (Auth_comp_ID SER).\nUnmatched Auth_atom_ID &#x27;HBA&#x27; (Auth_comp_ID SER).\nUnmatched Auth_atom_ID &#x27;HBB&#x27; (Auth_comp_ID SER).",
+              "location": "<b>Category:</b>&nbsp;Assigned_peak_chem_shift, \n<b>Saveframe:</b>&nbsp;CCPN_2D_spectral_peak_list_1"
+            }
+          ],
+          "title": "Auth atom nomenclature mismatch",
+          "type": "auth_atom_nomenclature_mismatch"
+        }
+      ]
+    }
+  }
+}

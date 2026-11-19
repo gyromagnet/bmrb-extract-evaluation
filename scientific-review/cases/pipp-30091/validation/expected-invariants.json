@@ -1,0 +1,17 @@
+{
+  "expert_question": "Map PIPP assignment residue names and atom combinations to 5JYT, retaining author numbers and native spectrum metadata.",
+  "invariants": [
+    "Resolve all generated file references against the same construct. Account for additions, omissions, duplicates and numerical changes at source-record level.",
+    "Preserve entity, chain, component, atom and isotope identities, assigned shifts in ppm, uncertainty, ambiguity and null values.",
+    "Preserve dimensionality, axis/isotope order, positions in ppm, assignment alternatives, intensity/volume signs, errors and units or arbitrary scale where declared."
+  ],
+  "scientific_focus": "KaiB PIPP 3D header, signed intensity, ambiguity and native peak IDs",
+  "transformation_classifications": [
+    "exact preservation",
+    "scientifically equivalent representation",
+    "expected documented transformation",
+    "information loss",
+    "scientific inconsistency",
+    "unresolved"
+  ]
+}

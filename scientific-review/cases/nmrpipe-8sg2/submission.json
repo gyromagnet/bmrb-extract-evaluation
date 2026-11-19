@@ -1,54 +1,107 @@
 {
-  "status": "not_submitted",
-  "format": "NMRPipe peak",
-  "study": "8SG2/31080",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion."
   ],
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/nmrpipe-8sg2/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/nmrpipe-8sg2/inputs/8SG2.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/nmrpipe-8sg2/inputs/bmr31080_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-distance_H-bond.upl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-nmrpipe-peaks.tab"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:18:47.479428+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/nmrpipe-8sg2/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/nmrpipe-8sg2/inputs/8SG2.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/nmrpipe-8sg2/inputs/bmr31080_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-distance_H-bond.upl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-nmrpipe-peaks.tab"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:21:33.754000+00:00"
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
   "upload_plan": [
     {
       "path": "inputs/8SG2.cif",
-      "selector": "co-cif",
       "role": "coordinates",
-      "git_blob_sha1": "a710e4d5e440f7f75b15b20897a852648dd39d60",
-      "historical_sha256": "4cdefbe45bc480196df39abf97e69e05851f693b1b78aec26932b59f12c59351",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/8sg2-native-nmrpipe-peaks/inputs/8SG2.cif",
-      "original_depositor_url": "https://files.rcsb.org/download/8SG2.cif",
-      "archive_member": null
+      "selector": "co-cif",
+      "sha256": "4cdefbe45bc480196df39abf97e69e05851f693b1b78aec26932b59f12c59351"
+    },
+    {
+      "path": "inputs/bmr31080_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "2981954d3ff6e3c3a321413e6eaff4225818edea9686f17ea30af2e23f1743bd"
     },
     {
       "path": "inputs/8sg2-distance_H-bond.upl",
-      "selector": "nm-pea-pip",
-      "role": "spectral_peak_list",
-      "git_blob_sha1": "ec17305199112ffd7819709a1f8ed7c5cb778fcb",
-      "historical_sha256": "341452ab645d8fb7d84f35139c99c9c76b5ce3d43b63987e1ec3e78fb90e89d7",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/8sg2-native-nmrpipe-peaks/inputs/8sg2-distance_H-bond.upl",
-      "original_depositor_url": null,
-      "archive_member": null
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-cya",
+      "sha256": "341452ab645d8fb7d84f35139c99c9c76b5ce3d43b63987e1ec3e78fb90e89d7"
     },
     {
       "path": "inputs/8sg2-nmrpipe-peaks.tab",
-      "selector": "nm-pea-pip",
       "role": "spectral_peak_list",
-      "git_blob_sha1": "a7753a59eed57e1ca09e9c821129c4134aa91228",
-      "historical_sha256": "b9b8b528eb03fe60b5b508ea6a87cd0b95553499472f5eff9cc175d3be62fe60",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/8sg2-native-nmrpipe-peaks/inputs/8sg2-nmrpipe-peaks.tab",
-      "original_depositor_url": null,
-      "archive_member": "BMRB31080 spectral_peak_list_2.Text_data"
-    },
-    {
-      "path": "inputs/bmr31080_3.str",
-      "selector": "nm-shi",
-      "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "7b7f11a061ad8f69376d5a2e373a6551450fadb6",
-      "historical_sha256": "9dfd4d28633d33efe6e2dd0e1b1d648d9ce34ea170d5e99218234e6274c8a628",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/8sg2-native-nmrpipe-peaks/inputs/bmr31080_3.str",
-      "original_depositor_url": "https://bmrb.io/rest/bmrb/31080/nmr-star3",
-      "archive_member": null
+      "selector": "nm-pea-pip",
+      "sha256": "b9b8b528eb03fe60b5b508ea6a87cd0b95553499472f5eff9cc175d3be62fe60"
     }
-  ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  ]
 }

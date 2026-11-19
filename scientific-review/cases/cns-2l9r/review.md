@@ -1,18 +1,10 @@
-# Scientific review: cns-2l9r
+# Scientific review
 
-- Study: 2L9R/17484
-- Format: CNS
-- Input files staged: 3
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Preserve every pair, target and asymmetric interval in Å, HN→H identity, methyl author labels and negative shifts. Review raw geometry violations against the source ensemble.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Acquire complete native CNS table if full producer coverage required
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

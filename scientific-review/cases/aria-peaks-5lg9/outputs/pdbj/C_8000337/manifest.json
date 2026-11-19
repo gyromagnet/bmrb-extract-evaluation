@@ -1,0 +1,73 @@
+{
+  "captured_at": "2026-11-19T17:32:32.981254+00:00",
+  "case": "aria-peaks-5lg9",
+  "conversion_id": "8000337",
+  "files": [
+    {
+      "bytes": 3413893,
+      "original_filename": "C_8000337_model.cif",
+      "path": "diagnostics/C_8000337_model.cif",
+      "role": "model",
+      "sha256": "7fff9afd87a8fdea15a31cb888050a1967a22b705afe9e576795580df32bc6dc"
+    },
+    {
+      "bytes": 3916,
+      "original_filename": "coordinate_validation.json",
+      "path": "diagnostics/coordinate_validation.json",
+      "role": "report",
+      "sha256": "94dc4a311dffbcb9dd0d3f058e83741773a7f716a96aeffcd970d2668dd04708"
+    },
+    {
+      "bytes": 4298,
+      "original_filename": "http-redacted.jsonl",
+      "path": "diagnostics/http-redacted.jsonl",
+      "role": "log",
+      "sha256": "b1b1b94e75627177c2b7868e39514bb443df4a7e66e1325d6dd44e10ce796cbf"
+    },
+    {
+      "bytes": 23,
+      "original_filename": "log-convert_model.json",
+      "path": "diagnostics/log-convert_model.json",
+      "role": "log",
+      "sha256": "9fa5836cb670e3116d4d167ab52d92ada2a2d44a708119327b3555f4f39df669"
+    },
+    {
+      "bytes": 66018,
+      "original_filename": "log-convert_nmr_data.json",
+      "path": "diagnostics/log-convert_nmr_data.json",
+      "role": "log",
+      "sha256": "99981077a2e30eb644dd7396196c13b067c77eeb34415009f5d58c708aac6950"
+    },
+    {
+      "bytes": 156534,
+      "original_filename": "nmr_validation.json",
+      "path": "diagnostics/nmr_validation.json",
+      "role": "report",
+      "sha256": "cc8b7799ecfdd43e3c04983b45ff77cb22756f0998da9a30935078c4e5d3bd83"
+    },
+    {
+      "bytes": 161280,
+      "original_filename": "observation.json",
+      "path": "diagnostics/observation.json",
+      "role": "log",
+      "sha256": "51602fed8d65e328792295c408df2586de48e770c88c4b19a86cf56296498c3f"
+    },
+    {
+      "bytes": 282,
+      "original_filename": "output_files.json",
+      "path": "diagnostics/output_files.json",
+      "role": "log",
+      "sha256": "d8080abcfe5bdb17610cab33efe0e29a1362b1bdcbdab338710f7f3c481503b2"
+    }
+  ],
+  "read_only_http_status": {
+    "coordinate": 200,
+    "output_files": 200
+  },
+  "retrieval_detail": {
+    "reason": "ConversionNotCompleted",
+    "status": "unavailable"
+  },
+  "retrieval_status": "partially_downloaded",
+  "service": "pdbj"
+}

@@ -1,0 +1,19 @@
+{
+  "case": "pipp-30093",
+  "operational_comparison": "case_not_run_on_both_hosts",
+  "paired_identical_inputs": null,
+  "paired_nmr_representations": [],
+  "scientific_parity": "not_comparable",
+  "service_outcomes": {
+    "bmrb": {
+      "execution": "not_submitted",
+      "retrieval": "awaiting_submission"
+    },
+    "pdbj": {
+      "execution": "not_submitted",
+      "retrieval": "awaiting_submission"
+    }
+  },
+  "source_to_bmrb": {},
+  "source_to_pdbj": {}
+}

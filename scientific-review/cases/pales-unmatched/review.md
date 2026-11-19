@@ -1,18 +1,10 @@
-# Scientific review: pales-unmatched
+# Scientific review
 
-- Study: unmatched
-- Format: PALES diagnostic
-- Input files staged: 0
-- Conversion status: not run
-- Scientific verdict: pending
+**Pending.** Verify exact construct, bond-vector names and medium before accepting couplings. Distinguish measured RDCs from back-calculations.
 
-## Known issue / acquisition gap
+Preflight evidence is in the [case report](validation/preflight-report.json). Record observations and verdict in the [reviewer decisions table](../../decisions/reviewer-decisions.csv).
 
-Original measured RDCs linked to 1P7F/1IGD, shifts and model for SAME construct
 
-## Reviewer checks
+## Hosted results
 
-- Confirm construct, sequence, coordinates and atom/residue correspondence.
-- Compare source and converted record counts, values, units, assignments, ambiguity, uncertainty and metadata.
-- Validate all generated file cross-references and check both services independently against the original source.
-- Record exceptions and classify each as scientifically equivalent, expected transformation, information loss, error, or unresolved.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). This source-only case had no upload plan.

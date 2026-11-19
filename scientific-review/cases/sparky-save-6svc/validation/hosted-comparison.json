@@ -1,0 +1,158 @@
+{
+  "case": "sparky-save-6svc",
+  "operational_comparison": "different_terminal_status",
+  "paired_identical_inputs": true,
+  "paired_nmr_representations": [],
+  "scientific_parity": "not_comparable",
+  "service_outcomes": {
+    "bmrb": {
+      "conversion_id": "8900036",
+      "execution": "failed",
+      "manifest": "outputs/bmrb/C_8900036/manifest.json",
+      "other_attempts": [],
+      "retrieval": "unavailable",
+      "scientific_artifacts": {},
+      "submitted_bundle": {
+        "files": [
+          {
+            "file_type": "co-cif",
+            "name": "6SVC.cif",
+            "purpose": "coordinates",
+            "role": "coordinates",
+            "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+            "size": 2040680
+          },
+          {
+            "file_type": "nm-shi",
+            "name": "bmr34432_3.str",
+            "purpose": "chemical_shifts",
+            "role": "chemical_shifts",
+            "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
+            "size": 86280
+          },
+          {
+            "file_type": "nm-res-cya",
+            "name": "4_bundleShort.upl",
+            "purpose": "restraints",
+            "role": "restraints",
+            "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
+            "size": 69460
+          },
+          {
+            "file_type": "nm-pea-sps",
+            "name": "6svc-C13NOESY-position-only.save",
+            "purpose": "peaks",
+            "role": "peaks",
+            "sha256": "88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099",
+            "size": 57086
+          }
+        ],
+        "target_depsys": "onedep"
+      },
+      "tasks": [
+        {
+          "report_status": null,
+          "status": "failed",
+          "task": "convert_model"
+        },
+        {
+          "report_status": null,
+          "status": "aborted",
+          "task": "convert_nmr_data"
+        }
+      ],
+      "validation": "unknown"
+    },
+    "pdbj": {
+      "conversion_id": "8000328",
+      "execution": "completed",
+      "manifest": "outputs/pdbj/C_8000328/manifest.json",
+      "other_attempts": [],
+      "retrieval": "downloaded",
+      "scientific_artifacts": {
+        ".cif": {
+          "observations": null,
+          "path": "outputs/pdbj/C_8000328/diagnostics/C_8000328_model.cif"
+        },
+        ".nef": {
+          "observations": {
+            "nef_chemical_shift": 350,
+            "nef_distance_restraint": 703,
+            "nef_sequence": 35
+          },
+          "path": "outputs/pdbj/C_8000328/download/C_8000328_nmr-data.nef"
+        },
+        ".str": {
+          "observations": {
+            "atom_chem_shift": 374,
+            "gen_dist_constraint": 969
+          },
+          "path": "outputs/pdbj/C_8000328/download/C_8000328_nmr-data.str"
+        }
+      },
+      "submitted_bundle": {
+        "files": [
+          {
+            "file_type": "co-cif",
+            "name": "6SVC.cif",
+            "purpose": "coordinates",
+            "role": "coordinates",
+            "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
+            "size": 2040680
+          },
+          {
+            "file_type": "nm-shi",
+            "name": "bmr34432_3.str",
+            "purpose": "chemical_shifts",
+            "role": "chemical_shifts",
+            "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
+            "size": 86280
+          },
+          {
+            "file_type": "nm-res-cya",
+            "name": "4_bundleShort.upl",
+            "purpose": "restraints",
+            "role": "restraints",
+            "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
+            "size": 69460
+          },
+          {
+            "file_type": "nm-pea-sps",
+            "name": "6svc-C13NOESY-position-only.save",
+            "purpose": "peaks",
+            "role": "peaks",
+            "sha256": "88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099",
+            "size": 57086
+          }
+        ],
+        "target_depsys": "onedep"
+      },
+      "tasks": [
+        {
+          "report_status": null,
+          "status": "completed",
+          "task": "convert_model"
+        },
+        {
+          "report_status": "Warning",
+          "status": "completed",
+          "task": "convert_nmr_data"
+        }
+      ],
+      "validation": "warning"
+    }
+  },
+  "source_to_bmrb": {},
+  "source_to_pdbj": {
+    "output_file": "C_8000328_nmr-data.str",
+    "output_observations": {
+      "atom_chem_shift": 374,
+      "gen_dist_constraint": 969
+    },
+    "scope": "Counts are representation-dependent. Row or group comparisons below carry the qualified scope.",
+    "source_file": "bmr34432_3.str",
+    "source_observations": {
+      "atom_chem_shift": 374
+    }
+  }
+}

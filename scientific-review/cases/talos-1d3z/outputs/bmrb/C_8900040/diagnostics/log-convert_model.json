@@ -1,0 +1,1 @@
+{"text":"NdbToken::Read: Can't find /opt/maxit/data/binary/ndb_tokens.odb\nSpaceGroup::Read: Can't find /opt/maxit/data/binary/space_group.odb\nCategoryMapping::Read: Can't find /opt/maxit/data/binary/ndb_cif.odb\n++ERROR - Read chemical component dictionary failed.\n"}

@@ -1,0 +1,98 @@
+{
+  "declared_blockers": [
+    "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion."
+  ],
+  "disposition": "partial",
+  "files": [
+    {
+      "checks": [
+        "Gemmi coordinate parse"
+      ],
+      "errors": [],
+      "models": 20,
+      "path": "inputs/8SG2.cif",
+      "selector": "co-cif"
+    },
+    {
+      "checks": [
+        "STAR lexical structure, loop arity and shift values"
+      ],
+      "errors": [],
+      "loop_rows": {
+        "atom_chem_shift": 1960,
+        "chem_comp_atom": 51,
+        "chem_comp_bond": 47,
+        "chem_comp_descriptor": 28,
+        "chem_comp_identifier": 7,
+        "chem_shift_experiment": 94,
+        "chem_shift_ref": 3,
+        "citation_author": 4,
+        "data_set": 2,
+        "datum": 3,
+        "entity_assembly": 2,
+        "entity_common_name": 5,
+        "entity_comp_index": 188,
+        "entity_experimental_src": 2,
+        "entity_natural_src": 2,
+        "entity_poly_seq": 188,
+        "entry_author": 4,
+        "experiment": 47,
+        "nmr_spectrometer_view": 3,
+        "related_entries": 1,
+        "release": 1,
+        "sample_component": 54,
+        "sample_condition_variable": 8,
+        "struct_keywords": 6,
+        "task": 5,
+        "vendor": 5
+      },
+      "path": "inputs/bmr31080_3-without-peaks.str",
+      "repeated_shift_assignment_keys": [],
+      "saveframe_categories": {
+        "NMR_spectrometer": 3,
+        "NMR_spectrometer_list": 1,
+        "assembly": 1,
+        "assigned_chemical_shifts": 2,
+        "chem_comp": 4,
+        "chem_shift_reference": 1,
+        "citations": 1,
+        "entity": 2,
+        "entry_information": 1,
+        "experiment_list": 1,
+        "experimental_source": 1,
+        "natural_source": 1,
+        "sample": 9,
+        "sample_conditions": 2,
+        "software": 5
+      },
+      "selector": "nm-shi"
+    },
+    {
+      "checks": [
+        "CYANA upper-distance row subset"
+      ],
+      "coverage": "bounded parser",
+      "errors": [],
+      "noncomment_lines": 3132,
+      "path": "inputs/8sg2-distance_H-bond.upl",
+      "repeated_identical_lines": 0,
+      "selector": "nm-res-cya"
+    },
+    {
+      "checks": [
+        "documented NMRPipe-family column names, row widths and numeric types"
+      ],
+      "coverage": "bounded parser",
+      "duplicate_peak_ids": [],
+      "errors": [],
+      "noncomment_lines": 381,
+      "observations": 375,
+      "path": "inputs/8sg2-nmrpipe-peaks.tab",
+      "repeated_identical_lines": 0,
+      "selector": "nm-pea-pip"
+    }
+  ],
+  "manifest_and_syntax_errors": [],
+  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
+  "scope_note": "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion."
+}

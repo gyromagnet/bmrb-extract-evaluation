@@ -1,64 +1,117 @@
 {
-  "status": "not_submitted",
-  "format": "XEASY peak",
-  "study": "6SVC/34432",
-  "targets": [
-    "https://bmrb-extract.pdbj.org/",
-    "https://extract.bmrb.io/"
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Pending exact atom/assignment and restraint checks."
   ],
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/xeasy-6svc/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/xeasy-6svc/inputs/6SVC.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/xeasy-6svc/inputs/bmr34432_3.str",
+        "--file",
+        "topology:nm-aux-xea=scientific-review/cases/xeasy-6svc/inputs/ARTINA_strong.prot",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/xeasy-6svc/inputs/4_bundleShort.upl",
+        "--file",
+        "peaks:nm-pea-xea=scientific-review/cases/xeasy-6svc/inputs/C13NOESY_assigned.peaks"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:17:39.311635+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/xeasy-6svc/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/xeasy-6svc/inputs/6SVC.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/xeasy-6svc/inputs/bmr34432_3.str",
+        "--file",
+        "topology:nm-aux-xea=scientific-review/cases/xeasy-6svc/inputs/ARTINA_strong.prot",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/xeasy-6svc/inputs/4_bundleShort.upl",
+        "--file",
+        "peaks:nm-pea-xea=scientific-review/cases/xeasy-6svc/inputs/C13NOESY_assigned.peaks"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:18:05.103519+00:00"
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Pending exact atom/assignment and restraint checks.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
   "upload_plan": [
     {
-      "path": "inputs/4_bundleShort.upl",
-      "selector": "nm-res-cya",
-      "role": "restraints_or_prediction",
-      "git_blob_sha1": "cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be",
-      "historical_sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/4_bundleShort.upl",
-      "original_depositor_url": null,
-      "archive_member": null
-    },
-    {
       "path": "inputs/6SVC.cif",
-      "selector": "co-cif",
       "role": "coordinates",
-      "git_blob_sha1": "cb98965833756214254c74ea79454c3b4c2ca153",
-      "historical_sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/6SVC.cif",
-      "original_depositor_url": "https://files.rcsb.org/download/6SVC.cif",
-      "archive_member": null
-    },
-    {
-      "path": "inputs/ARTINA_strong.prot",
-      "selector": "nm-aux-xea",
-      "role": "xeasy_assignment_topology",
-      "git_blob_sha1": "fa46f757a2f41bca9fadc5d2d3e6ea65eed16f04",
-      "historical_sha256": "10ae5533f0f680e54c886ab09a5a748eaf664953d21975f33b5ea87bb7c6a0b4",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/ARTINA_strong.prot",
-      "original_depositor_url": null,
-      "archive_member": null
-    },
-    {
-      "path": "inputs/C13NOESY_assigned.peaks",
-      "selector": "nm-pea-xea",
-      "role": "spectral_peak_list",
-      "git_blob_sha1": "673826c1dd627875ae6d1677e5e031edb098a829",
-      "historical_sha256": "1972f83e7fb229008affb03ae5d63c70dd6e24fd684f5ae3949a93023b62a491",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/C13NOESY_assigned.peaks",
-      "original_depositor_url": null,
-      "archive_member": null
+      "selector": "co-cif",
+      "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb"
     },
     {
       "path": "inputs/bmr34432_3.str",
-      "selector": "nm-shi",
       "role": "assigned_chemical_shifts",
-      "git_blob_sha1": "82c0e49993e0223159fc3d029d2f04187278afb5",
-      "historical_sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791",
-      "source_repository_path": "review-packets/pdbj-2026-11-05/6svc-xeasy-peaks/inputs/bmr34432_3.str",
-      "original_depositor_url": "https://bmrb.io/rest/bmrb/34432/nmr-star3",
-      "archive_member": null
+      "selector": "nm-shi",
+      "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791"
+    },
+    {
+      "path": "inputs/ARTINA_strong.prot",
+      "role": "auxiliary_assignment_or_topology",
+      "selector": "nm-aux-xea",
+      "sha256": "10ae5533f0f680e54c886ab09a5a748eaf664953d21975f33b5ea87bb7c6a0b4"
+    },
+    {
+      "path": "inputs/4_bundleShort.upl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-cya",
+      "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c"
+    },
+    {
+      "path": "inputs/C13NOESY_assigned.peaks",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-xea",
+      "sha256": "1972f83e7fb229008affb03ae5d63c70dd6e24fd684f5ae3949a93023b62a491"
     }
-  ],
-  "executed_commands": [],
-  "verified_cli_command": null,
-  "note": "Selectors are historical candidates; verify against live UI. No API command is invented or executed."
+  ]
 }

@@ -1,0 +1,84 @@
+{
+  "declared_blockers": [
+    "The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review."
+  ],
+  "disposition": "partial",
+  "files": [
+    {
+      "checks": [
+        "Gemmi coordinate parse"
+      ],
+      "errors": [],
+      "models": 1,
+      "path": "inputs/2MTX.cif",
+      "selector": "co-cif"
+    },
+    {
+      "checks": [
+        "STAR lexical structure, loop arity and shift values"
+      ],
+      "errors": [],
+      "loop_rows": {
+        "atom_chem_shift": 134,
+        "chem_comp_atom": 3,
+        "chem_comp_bond": 2,
+        "chem_comp_descriptor": 7,
+        "chem_comp_identifier": 2,
+        "chem_shift_experiment": 1,
+        "chem_shift_ref": 4,
+        "citation_author": 4,
+        "data_set": 1,
+        "datum": 1,
+        "entity_assembly": 1,
+        "entity_comp_index": 21,
+        "entity_db_link": 37,
+        "entity_experimental_src": 1,
+        "entity_natural_src": 1,
+        "entity_poly_seq": 21,
+        "entry_author": 4,
+        "experiment": 3,
+        "nmr_spectrometer_view": 1,
+        "related_entries": 2,
+        "release": 2,
+        "sample_component": 3,
+        "sample_condition_variable": 3,
+        "sg_project": 1,
+        "struct_keywords": 1,
+        "task": 2,
+        "vendor": 1
+      },
+      "path": "inputs/bmr25190_3.str",
+      "repeated_shift_assignment_keys": [],
+      "saveframe_categories": {
+        "NMR_spectrometer": 1,
+        "NMR_spectrometer_list": 1,
+        "assembly": 1,
+        "assigned_chemical_shifts": 1,
+        "chem_comp": 1,
+        "chem_shift_reference": 1,
+        "citations": 1,
+        "entity": 1,
+        "entry_information": 1,
+        "experiment_list": 1,
+        "experimental_source": 1,
+        "natural_source": 1,
+        "sample": 1,
+        "sample_conditions": 1,
+        "software": 1
+      },
+      "selector": "nm-shi"
+    },
+    {
+      "checks": [],
+      "coverage": "no automated record parser for this dialect",
+      "errors": [],
+      "noncomment_lines": 150,
+      "path": "inputs/2MTX_biosym.mr",
+      "repeated_identical_lines": 5,
+      "selector": "nm-res-bio"
+    }
+  ],
+  "manifest_and_syntax_errors": [],
+  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
+  "scope_note": "The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review."
+}
