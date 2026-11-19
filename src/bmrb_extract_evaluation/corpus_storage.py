@@ -24,7 +24,7 @@ def _repo_path(value: str, *, allow_parent: bool = False) -> Path:
 
 
 def _git_blob_sha1(data: bytes) -> str:
-    header = f"blob {len(data)}\\0".encode("ascii")
+    header = f"blob {len(data)}".encode("ascii") + bytes([0])
     return hashlib.sha1(header + data, usedforsecurity=False).hexdigest()
 
 
