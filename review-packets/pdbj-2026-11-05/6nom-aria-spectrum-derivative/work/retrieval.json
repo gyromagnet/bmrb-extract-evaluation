@@ -1,17 +1,1 @@
-{
-  "6NOM.cif": {
-    "url": "https://files.rcsb.org/download/6NOM.cif",
-    "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
-    "size": 1293747
-  },
-  "bmr30561_3.str": {
-    "url": "https://bmrb.io/rest/bmrb/30561/nmr-star3",
-    "sha256": "b8e9d8399b73141ae4fa80bf249c060d5f0afdf01cf50c3f406af501bd2ce2e0",
-    "size": 182092
-  },
-  "6nom.mr.gz": {
-    "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/no/6nom.mr.gz",
-    "sha256": "b20cf183238e08509981e51c48ad446d0574af5c06524718a01a805e187d506b",
-    "size": 119181
-  }
-}
+../../6nom-native-ccpn/work/retrieval.json
