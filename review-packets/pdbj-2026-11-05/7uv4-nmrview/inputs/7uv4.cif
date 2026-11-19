@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/xplor-7uv4/inputs/7uv4.cif

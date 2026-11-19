@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/amber-6nom/inputs/6nom-study-distance-subset.RST

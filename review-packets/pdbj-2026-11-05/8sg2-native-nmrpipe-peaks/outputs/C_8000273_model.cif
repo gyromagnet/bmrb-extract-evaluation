@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/nmrpipe-8sg2/outputs/pdbj/C_8000326/download/C_8000326_model.cif

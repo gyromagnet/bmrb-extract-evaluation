@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/sybyl-5niq/outputs/pdbj/C_8000336/download/C_8000336_model.cif

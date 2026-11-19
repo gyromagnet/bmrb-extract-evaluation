@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/aria-restraints-2bug/outputs/pdbj/C_8000329/download/C_8000329_model.cif

@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/talos-1d3z/outputs/pdbj/C_8000335/download/C_8000335_model.cif

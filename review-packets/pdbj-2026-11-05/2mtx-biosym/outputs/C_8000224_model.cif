@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/biosym-2mtx/outputs/pdbj/C_8000330/download/C_8000330_model.cif

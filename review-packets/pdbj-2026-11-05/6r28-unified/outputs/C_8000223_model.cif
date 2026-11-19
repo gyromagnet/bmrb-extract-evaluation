@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/star-6r28/outputs/pdbj/C_8000319/download/C_8000319_model.cif

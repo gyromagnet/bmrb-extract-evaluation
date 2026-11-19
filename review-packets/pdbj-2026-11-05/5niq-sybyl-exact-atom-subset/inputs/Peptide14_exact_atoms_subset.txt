@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/sybyl-5niq/inputs/Peptide14_exact_atoms_subset.txt

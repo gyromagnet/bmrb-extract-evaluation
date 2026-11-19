@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/ccpn-6nom/outputs/pdbj/C_8000334/download/C_8000334_model.cif

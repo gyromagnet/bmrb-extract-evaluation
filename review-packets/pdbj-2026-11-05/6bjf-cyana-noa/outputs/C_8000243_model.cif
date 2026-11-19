@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/cyana-noa-6bjf/outputs/pdbj/C_8000331/download/C_8000331_model.cif
