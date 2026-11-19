@@ -8,10 +8,10 @@ Native 5JYV PIPP 3D/4D tables for CikA and KaiB with distinct numbering and isot
 
 | Input | Selector | Role |
 | --- | --- | --- |
-| [`5JYV.cif`](inputs/5JYV.cif) | `co-cif` | coordinates |
-| [`bmr30093_3-without-peaks.str`](inputs/bmr30093_3-without-peaks.str) | `nm-shi` | assigned_chemical_shifts |
-| [`n15noe-square_cika.tbl`](inputs/n15noe-square_cika.tbl) | `nm-res-xpl` | restraints_or_prediction |
-| [`n15noesy_v8.PCK`](inputs/n15noesy_v8.PCK) | `nm-pea-pip` | spectral_peak_list |
+| [`5JYV.cif`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/pipp-30093/inputs/5JYV.cif) | `co-cif` | coordinates |
+| [`bmr30093_3-without-peaks.str`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/pipp-30093/inputs/bmr30093_3-without-peaks.str) | `nm-shi` | assigned_chemical_shifts |
+| [`n15noe-square_cika.tbl`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/pipp-30093/inputs/n15noe-square_cika.tbl) | `nm-res-xpl` | restraints_or_prediction |
+| [`n15noesy_v8.PCK`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/pipp-30093/inputs/n15noesy_v8.PCK) | `nm-pea-pip` | spectral_peak_list |
 
 ## Hosted results
 
@@ -20,4 +20,6 @@ Native 5JYV PIPP 3D/4D tables for CikA and KaiB with distinct numbering and isot
 | PDBj | 8000339 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900043 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../../supporting-records/pipp-30093/provenance.json) · [Captured service feedback](../../../supporting-records/pipp-30093/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](records/provenance.json) · [Captured service feedback](records/feedback.json) · [Hosted artifacts](https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/pipp-30093/outputs)
+
+[Evidence manifest](manifest.json) · [Scientific findings](findings.json) · [Captured attempt SHA-256 manifests](records/attempts/)

@@ -8,9 +8,9 @@ Native DYNAMO distance limits (D_LO/D_HI), ambiguity, nomenclature and grouping.
 
 | Input | Selector | Role |
 | --- | --- | --- |
-| [`1D3Z.cif`](inputs/1D3Z.cif) | `co-cif` | coordinates |
-| [`bmr5387_3.str`](inputs/bmr5387_3.str) | `nm-shi` | assigned_chemical_shifts |
-| [`noes.tab`](inputs/noes.tab) | `nm-res-dyn` | restraints_or_prediction |
+| [`1D3Z.cif`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/dynamo-1d3z/inputs/1D3Z.cif) | `co-cif` | coordinates |
+| [`bmr5387_3.str`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/dynamo-1d3z/inputs/bmr5387_3.str) | `nm-shi` | assigned_chemical_shifts |
+| [`noes.tab`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/dynamo-1d3z/inputs/noes.tab) | `nm-res-dyn` | restraints_or_prediction |
 
 ## Hosted results
 
@@ -19,4 +19,6 @@ Native DYNAMO distance limits (D_LO/D_HI), ambiguity, nomenclature and grouping.
 | PDBj | 8000333 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900039 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../../supporting-records/dynamo-1d3z/provenance.json) · [Captured service feedback](../../../supporting-records/dynamo-1d3z/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](records/provenance.json) · [Captured service feedback](records/feedback.json) · [Hosted artifacts](https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/dynamo-1d3z/outputs)
+
+[Evidence manifest](manifest.json) · [Scientific findings](findings.json) · [Captured attempt SHA-256 manifests](records/attempts/)

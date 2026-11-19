@@ -8,10 +8,10 @@ Native NMRPipe 375-row 3D peak table with a CYANA restraint companion.
 
 | Input | Selector | Role |
 | --- | --- | --- |
-| [`8SG2.cif`](inputs/8SG2.cif) | `co-cif` | coordinates |
-| [`bmr31080_3-without-peaks.str`](inputs/bmr31080_3-without-peaks.str) | `nm-shi` | assigned_chemical_shifts |
+| [`8SG2.cif`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/nmrpipe-8sg2/inputs/8SG2.cif) | `co-cif` | coordinates |
+| [`bmr31080_3-without-peaks.str`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/nmrpipe-8sg2/inputs/bmr31080_3-without-peaks.str) | `nm-shi` | assigned_chemical_shifts |
 | [`8sg2-distance_H-bond.upl`](inputs/8sg2-distance_H-bond.upl) | `nm-res-cya` | restraints_or_prediction |
-| [`8sg2-nmrpipe-peaks.tab`](inputs/8sg2-nmrpipe-peaks.tab) | `nm-pea-pip` | spectral_peak_list |
+| [`8sg2-nmrpipe-peaks.tab`](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-nmrpipe-peaks.tab) | `nm-pea-pip` | spectral_peak_list |
 
 ## Hosted results
 
@@ -20,4 +20,6 @@ Native NMRPipe 375-row 3D peak table with a CYANA restraint companion.
 | PDBj | 8000326 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900027 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../../supporting-records/nmrpipe-8sg2/provenance.json) · [Captured service feedback](../../../supporting-records/nmrpipe-8sg2/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](records/provenance.json) · [Captured service feedback](records/feedback.json) · [Hosted artifacts](https://github.com/gyromagnet/bmrb-extract-evaluation/tree/3840fd7bac8489d31f57210ee8022080c179ca2f/scientific-review/cases/nmrpipe-8sg2/outputs)
+
+[Evidence manifest](manifest.json) · [Scientific findings](findings.json) · [Captured attempt SHA-256 manifests](records/attempts/)
