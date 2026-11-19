@@ -93,3 +93,14 @@ has priority over adding more format combinations.
    target profiles only with equivalent bundles and options. Hosted comparison
    remains a later, separately authorized stage. Qualification completes only
    when every required dimension has an independently supported disposition.
+
+## Evidence retention strategy
+
+Retain machine-readable scientific expectations, small active fixtures, issue
+reproductions and case-local provenance in the evaluation checkout. Preserve
+large hosted service artifacts at immutable, hash-addressed Git revisions with
+case indexes, complete source/output byte identities, original submitted roles,
+and independently verifiable SHA-256s. Recover originals for targeted scientific
+review and compare only source-equivalent, version-pinned experiments. Retire
+legacy standalone runners after tracing active callers; do not promote historical
+status reports to current scientific acceptance.

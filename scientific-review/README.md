@@ -1,58 +1,29 @@
-# BMRB-Extract scientific review
+# Scientific review of hosted conversions
 
-This bundle contains 26 cases submitted to the PDBj and BMRB production BMRB-Extract services, together with the captured conversion results.
+This is the metadata and issue-specific evidence for 26 conversion cases captured from the PDBj and BMRB production services on 19 November 2026. It records hosted observations; scientific equivalence and information preservation are not established merely by conversion completion.
 
-## Contents
+## Case records
 
 | Path | Contents |
 | --- | --- |
-| [`review-index.csv`](review-index.csv) | Case inventory and scientific context |
-| [`coverage-matrix.csv`](coverage-matrix.csv) | Input-format coverage across the cases |
-| [`hosted-results.csv`](hosted-results.csv) | Recorded conversion and output-retrieval outcomes for both services |
-| [`cases/`](cases/) | Submitted inputs, captured hosted outputs, conversion records, and a description of each case |
-| [`SOURCES.md`](SOURCES.md) | Source acquisition evidence and unresolved provenance limitations |
+| [`review-index.csv`](review-index.csv) | Case identities, scientific evidence classes and limitations |
+| [`coverage-matrix.csv`](coverage-matrix.csv) | Input format coverage |
+| [`hosted-results.csv`](hosted-results.csv) | Conversion and retrieval outcomes |
+| [`service-selectors.json`](service-selectors.json) | Explicit service input selectors |
+| [`SOURCES.md`](SOURCES.md) | Source acquisition findings and unresolved origin/semantics questions |
+| [`cases/`](cases/) | Case descriptions, evidence indexes, attempt records and selected issue specimens |
 
-Each case has the following principal files and directories:
+Each `cases/<case>/` contains a descriptive `README.md`, an artifact `manifest.json`, a conservative `findings.json`, two captured conversion JSONL logs, and `records/` with per-case provenance, submitted selectors, service feedback and hosted SHA-256 attempt manifests. `manifest.json` records each original raw path, byte count, Git blob identity and whether a specimen is still local or archived.
 
-```text
-cases/<case-id>/
-├── README.md
-├── inputs/
-├── outputs/
-│   ├── pdbj/
-│   └── bmrb/
-├── pdbj-conversion.jsonl
-└── bmrb-conversion.jsonl
-```
+Raw submitted inputs and hosted outputs not needed by existing offline issue reproductions are retained at immutable Git revision `3840fd7bac8489d31f57210ee8022080c179ca2f`, reachable via [the evidence archive record](../docs/ARCHIVED_PACKET_EVIDENCE.md). Archived originals include failed attempts, raw diagnostics, ZIPs and incomplete retrieval evidence. The original source and output SHA-256s remain in the case-local submission and attempt manifests. A subset of nine raw objects remains locally for existing offline issue reproductions.
 
-The case README describes the source study, format, provenance, submitted file-to-selector mapping, scientific limitations, and recorded service outcomes. The `inputs/` directory contains the submitted files. The `outputs/` directories contain captured artifacts from each service.
+## Recorded service outcomes
 
-The service-specific JSONL files contain executed submission commands, ordered redacted HTTP metadata, response status codes, service-reported results, warnings, errors, and references to diagnostic responses. They do not contain complete HTTP bodies or per-request timestamps. Available response bodies are stored under `outputs/<service>/<attempt>/diagnostics/`, while downloaded ZIP archives and extracted artifacts are stored under `download/`. Each attempt's `manifest.json` records captured artifacts and hashes. Missing HTTP data and missing outputs have not been reconstructed.
-
-## Hosted service outcomes
-
-| Service | Recorded outcome |
+| Service | Observed result |
 | --- | --- |
-| PDBj | All 26 conversions were reported as completed. Output bundles were downloaded for 25 cases; the ARIA 5LG9 capture is partial. |
-| BMRB production | All 26 conversions failed. Captured model-conversion logs report `++ERROR - Read chemical component dictionary failed.`, associated with missing dictionary paths. |
+| PDBj | 26 conversions reported complete; 25 output bundles downloaded and 5LG9 ARIA partially captured |
+| BMRB production | 26 conversion failures; captured diagnostics report chemical-component dictionary access errors |
 
-A reported **completed conversion** denotes service-reported execution status, not preservation of scientific information. **Downloaded** denotes captured hosted files; **partially downloaded** denotes incomplete capture. The BMRB production failures are observed service errors and do not, by themselves, establish defects in the submitted scientific data.
+A completed conversion is not a scientific pass. Missing outputs, partial captures, unverified native dialects and incomplete same-study companions remain explicitly unresolved. No new hosted submissions or local scientific qualification were performed as part of this repository restructuring.
 
-The collection includes native source extracts, derivative controls, intentionally unmatched diagnostics, and cases with incomplete same-study companions. These distinctions are documented in the case descriptions and index. No local scientific tests or new hosted submissions were performed during the dossier restructuring.
-
-## Relationship to historical source and review collections
-
-The case directories are authoritative for the **submitted bytes and captured
-hosted attempts** in the current 26-case review, not for every earlier
-acquisition or trial. Earlier source acquisition and manual-review packet
-trees have been retired from the active checkout and preserved, with all
-original regular files, at Git commit `46ba5d14245dd686fc7b67e2f81b53d4763b7e96`. See
-[archived packet evidence](../docs/ARCHIVED_PACKET_EVIDENCE.md) to recover
-their unique attempts, negative findings, parents, and source hashes.
-
-The root [supporting-records/](../supporting-records/README.md) directory
-retains this dossier's per-case provenance, submission and feedback JSON.
-Historical `source` and `historical_repository_path` fields within these
-records are interpreted against the archive commit when they point to the
-retired directories. This does not alter current submitted inputs or make
-archived diagnostic cases scientifically qualified.
+Older acquisition and manual-review packets are separate historical collections preserved at pinned revision `46ba5d14245dd686fc7b67e2f81b53d4763b7e96`, not part of the 26-case active dossier.

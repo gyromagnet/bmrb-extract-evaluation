@@ -108,6 +108,16 @@ The independent shift checker remains an evaluation oracle with explicitly
 bounded semantics. Moving it into the converter or substituting converter
 acceptance for independent expectations would weaken its evidentiary role.
 
+## Evidence storage boundary
+
+The active checkout owns executable scientific fixtures, independently justified
+expectations, compact hosted-case metadata, issue reproductions and evidence
+indexes. Large, immutable captured inputs, output bundles, transport diagnostics
+and superseded campaigns may reside at pinned archival revisions only when
+their original byte identities, locations and SHA-256s remain recoverable and
+verifiable offline. Archived evidence is not a scientific qualification oracle.
+Evidence relocation never changes captured attempt statuses or source provenance.
+
 ## Test corpus scope
 
 [Corpus scope](docs/CORPUS_SCOPE.md) and [scope-v1.toml](coverage/scope-v1.toml)

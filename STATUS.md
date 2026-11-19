@@ -1,38 +1,17 @@
 # Current status
 
-## Active work
+The active repository retains the evaluation package, regression and scientific qualification fixtures, coverage contract, 23 classified issue records, and the compact [26-case hosted review](scientific-review/README.md).
 
-This repository evaluates scientific data preservation, conversion
-diagnostics, and reproducibility across the local and hosted BMRB Extract
-implementations. The current hosted dossier is
-[scientific-review/](scientific-review/README.md): 26 cases with submitted
-inputs, capture records and outputs, and per-case
-[supporting records](supporting-records/README.md). The
-[issues catalog](issues/README.md) classifies recorded defects, uncertainty,
-historical fixes, and offline reproductions.
-
-The historical 2026-11-19 source-acquisition and 2026-11-05 manual-review
-packet trees have been removed from the active checkout. Original files remain
-at archive commit `46ba5d14245dd686fc7b67e2f81b53d4763b7e96`; see
-[archive documentation](docs/ARCHIVED_PACKET_EVIDENCE.md). References to their
-paths in provenance JSON are historical, not current working-tree locations.
+The hosted review now stores case-local provenance, submission plans, feedback, scientific limitations and 53 original SHA-256 attempt manifests. Nine raw specimens supporting offline issue reproductions remain local. Other submitted inputs and hosted output captures were externalized to pinned Git revision `3840fd7bac8489d31f57210ee8022080c179ca2f`; the full pre-change tree is on `archive/pre-lean-corpus-20261119`. The older historical packet archive is pinned separately. [Evidence archive](docs/ARCHIVED_PACKET_EVIDENCE.md).
 
 ## Hosted observations
 
-- PDBj reported completion for all 26 cases; bundles were captured for 25;
-  the 5LG9 ARIA capture is partial.
-- BMRB production reported failure for all 26, with captured
-  chemical-component dictionary access errors.
-- Reported completion does not establish scientific fidelity. Historical
-  trial results do not constitute fresh local scientific qualification.
+- PDBj reported all 26 conversions complete, with 25 downloads and one partial (5LG9 ARIA).
+- BMRB production failed all 26; observed diagnostics identify dictionary-access errors.
+- These are execution observations, not independently qualified scientific passes.
 
-## Qualification and limitations
+## Unresolved qualification
 
-The [earlier 66-packet qualification campaign](docs/CORPUS_QUALIFICATION_V9.md)
-retains its historical limitations. Independent source-to-output contracts,
-matched depositor bundles, reader semantics, and pinned runtime identities
-are still incomplete. Consult [PLAN.md](PLAN.md) and [TODO.md](TODO.md).
+Independent reader semantics, matched original-source bundles, complete source-to-output accounting, and runtime/resource equivalence remain incomplete. The 137 required [scope obligations](docs/CORPUS_SCOPE.md) are not certified by the hosted dossier. Three previously labelled byte-exact scraped fixtures (TopSpin, XWinNMR and SAXS) have unresolved source/local blob mismatches, correctly recorded in `test_files/scraped/manifest.tsv`.
 
-The cleanup altered historical corpus availability, not canonical 26-case
-submitted bytes. The full local `just check` and `just build` gates have
-not been executed in this GitHub-only session. No hosted submissions were made.
+The local `just check`, `just build`, and `just archive-verify` execution gates have not been run in this GitHub-only session. No hosted submission was performed. Immediate qualification work is in [TODO.md](TODO.md). Historical campaign results are recoverable from [the pinned archive](docs/ARCHIVED_PACKET_EVIDENCE.md).

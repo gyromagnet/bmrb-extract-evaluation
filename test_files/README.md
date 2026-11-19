@@ -17,3 +17,10 @@ Inputs are classified by **origin**, then (for synthetic files) by **test intent
 ## Provenance and interpretation
 
 `source_sha` and `target_sha` in the scraped manifest are **Git blob SHA-1** identifiers, not SHA-256 file checksums. `vendored-byte-exact` means source and local Git blobs were confirmed identical at the time of collection.
+
+`byte-identity-drift-unresolved` records a local Git blob that no longer
+matches its historically recorded source blob. It is not byte-exact evidence.
+Three current fixtures have this classification: TopSpin coffee peaklist,
+XWinNMR erythromycin peaks, and the SAXS ALDH7A1 profile. The recorded upstream
+source identities were retained for investigation. See
+[active fixture policy](../docs/ACTIVE_FIXTURE_POLICY.md).

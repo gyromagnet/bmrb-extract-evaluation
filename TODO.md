@@ -2,6 +2,18 @@
 
 Only incomplete short-horizon work appears here. Completed outcomes are in [STATUS.md](STATUS.md), [PDBJ-0001](docs/findings/PDBJ-0001-atom-chem-shift-missing.md), and Git history, per [POLICY.md](POLICY.md).
 
+## Archive and fixture integrity qualification
+
+- [ ] On a checkout containing the pinned archive objects, run `just archive-verify`
+  and correct any original-byte or SHA-256 discrepancies without recreating
+  missing hosted evidence.
+- [ ] Run `just fix`, `just check`, and `just build`; resolve all local
+  errors before merging the lean-corpus branch.
+- [ ] Reacquire or independently reconcile the three
+  `byte-identity-drift-unresolved` scraped source fixtures.
+- [ ] Establish per-obligation scientific review and direct-consumer coverage
+  for candidate fixtures still classified as scientifically unqualified.
+
 ## Consolidation follow-up
 
 - Retire backend compatibility entry points after downstream callers migrate.

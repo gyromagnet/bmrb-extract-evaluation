@@ -4,6 +4,27 @@
 
 ### Changed
 
+- Archived 631 bulky hosted input/output artifacts (about 278 MB) at pinned
+  commit `3840fd7bac8489d31f57210ee8022080c179ca2f`, while preserving nine raw inputs/outputs used by
+  offline issue reproductions. Each of 26 cases now has local provenance,
+  findings, artifact index and original SHA-256 attempt manifests.
+- Retired superseded P0 browser and staging tools, retaining the original tree
+  at the same archival revision. The active corpus and scientific code are unchanged
+  except for evidence layout and offline integrity checks.
+
+### Fixed
+
+- Demoted three scraped candidate fixtures with discrepant local Git blobs from
+  byte-exact to unresolved identities pending source requalification.
+
+### Added
+
+- Offline integrity tests for case manifests, independent replay references,
+  and fixture provenance; explicit `just archive-verify` for archived bytes.
+
+
+### Changed
+
 - Removed historical acquisition staging and manual-review packet collections
   from the active corpus, retaining the original regular files at pinned Git
   archive commit `46ba5d14245dd686fc7b67e2f81b53d4763b7e96`. The current scientific review,
