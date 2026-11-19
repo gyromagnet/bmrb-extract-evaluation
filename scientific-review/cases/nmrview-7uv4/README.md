@@ -20,4 +20,4 @@ Native aromatic NMRView 2D peak table with axis labels, assignments, volumes, in
 | PDBj | 8000322 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900025 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/nmrview-7uv4/provenance.json) · [Captured service feedback](../../supporting-records/nmrview-7uv4/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/nmrview-7uv4/provenance.json) · [Captured service feedback](../../../supporting-records/nmrview-7uv4/feedback.json) · [Hosted artifacts](outputs/)

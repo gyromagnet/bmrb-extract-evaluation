@@ -18,4 +18,4 @@ PDBStat-derived unified NEF containing 954 shifts, 1,544 distance rows and 178 t
 | PDBj | 8000317 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900020 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/nef-1pqx/provenance.json) · [Captured service feedback](../../supporting-records/nef-1pqx/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/nef-1pqx/provenance.json) · [Captured service feedback](../../../supporting-records/nef-1pqx/feedback.json) · [Hosted artifacts](outputs/)

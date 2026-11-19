@@ -20,4 +20,4 @@ Native KaiB PIPP 3D peak table with header fields, signed intensity, ambiguity a
 | PDBj | 8000338 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900042 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/pipp-30091/provenance.json) · [Captured service feedback](../../supporting-records/pipp-30091/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/pipp-30091/provenance.json) · [Captured service feedback](../../../supporting-records/pipp-30091/feedback.json) · [Hosted artifacts](outputs/)
