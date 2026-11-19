@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/pipp-30093/inputs/5JYV.cif

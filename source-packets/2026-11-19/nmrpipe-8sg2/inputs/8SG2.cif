@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/nmrpipe-8sg2/inputs/8SG2.cif

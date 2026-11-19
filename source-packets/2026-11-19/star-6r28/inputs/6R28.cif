@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/star-6r28/inputs/6R28.cif

@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/aria-restraints-2bug/inputs/2BUG.cif

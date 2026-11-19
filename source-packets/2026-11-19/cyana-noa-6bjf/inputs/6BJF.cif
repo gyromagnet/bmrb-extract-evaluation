@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/cyana-noa-6bjf/inputs/6BJF.cif

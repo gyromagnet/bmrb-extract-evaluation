@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/sybyl-5niq/inputs/5NIQ.cif

@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/ponderosa-7uv4/inputs/spectral_peak_list_8.txt

@@ -1,1 +1,0 @@
-../../../../scientific-review/cases/biosym-2mtx/inputs/2MTX.cif
