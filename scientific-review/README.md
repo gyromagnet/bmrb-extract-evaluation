@@ -1,17 +1,20 @@
 # BMRB-Extract scientific review
 
-This dossier presents **26 source-file bundles** and captured results from the PDBj and BMRB production BMRB-Extract services. The case directories contain the submitted source files, the hosted outputs, and a conversion log for each service. **No local scientific validation results or inferred scientific equivalence verdicts are included.**
+This dossier contains 26 source-file bundles submitted to the PDBj and BMRB production BMRB-Extract services, together with the captured conversion results. Its scope is the submitted inputs and evidence returned by the hosted services. It does not include local scientific validation results or scientific equivalence verdicts.
 
-## Review workflow
+## Contents
 
-1. Choose a case from the [case index](review-index.csv), with format scope in the [coverage matrix](coverage-matrix.csv).
-2. Read its `README.md` for the source study, format, provenance, input mapping, limitations, and scientific review questions.
-3. Examine the exact files under `inputs/` and the hosted files under `outputs/pdbj/` and `outputs/bmrb/`.
-4. Use `pdbj-conversion.jsonl` and `bmrb-conversion.jsonl` to inspect executed submission commands, ordered HTTP metadata, service-reported statuses, warnings, errors, and links to raw diagnostic responses.
+| Path | Contents |
+| --- | --- |
+| [`review-index.csv`](review-index.csv) | Case inventory and scientific context |
+| [`coverage-matrix.csv`](coverage-matrix.csv) | Input-format coverage across the cases |
+| [`hosted-results.csv`](hosted-results.csv) | Recorded conversion and output-retrieval outcomes for both services |
+| [`cases/`](cases/) | Submitted inputs, captured hosted outputs, conversion records, and a description of each case |
+| [`supporting-records/`](supporting-records/) | Machine-readable provenance, submission details, and captured service feedback |
+| [`ACQUISITION.md`](ACQUISITION.md) | Source acquisition history, limitations, and unresolved scientific questions |
+| [`source-packets/2026-11-19/`](../source-packets/2026-11-19/) | Original source acquisitions and associated evidence |
 
-The [hosted-results ledger](hosted-results.csv) records conversion and retrieval outcomes. **Conversion completed** means the service reported completion, not that scientific information was preserved. **Downloaded** means hosted files were captured. **Partially downloaded** means the capture is incomplete.
-
-## Case layout
+Each case has the following principal files and directories:
 
 ```text
 cases/<case-id>/
@@ -24,14 +27,17 @@ cases/<case-id>/
 └── bmrb-conversion.jsonl
 ```
 
-Each JSONL line is an independently parseable record. HTTP entries contain **redacted request metadata and response status codes**, not full HTTP bodies or per-request timestamps. Available server response bodies are retained under `outputs/<service>/<attempt>/diagnostics/`; downloaded ZIPs and extracted hosted artifacts are retained under `download/`. Each attempt's `manifest.json` identifies the captured artifacts and hashes. Missing HTTP data and missing outputs have not been reconstructed.
+The case README describes the source study, format, provenance, submitted file-to-selector mapping, scientific limitations, and recorded service outcomes. The `inputs/` directory contains the submitted files. The `outputs/` directories contain captured artifacts from each service.
 
-Full machine-readable file provenance, original submission records, and detailed captured service feedback are retained separately in [supporting-records/](supporting-records/). Original source acquisitions are retained in [source-packets](../source-packets/2026-11-19/), with [acquisition notes](ACQUISITION.md).
+The service-specific JSONL files contain executed submission commands, ordered redacted HTTP metadata, response status codes, service-reported results, warnings, errors, and references to diagnostic responses. They do not contain complete HTTP bodies or per-request timestamps. Available response bodies are stored under `outputs/<service>/<attempt>/diagnostics/`, while downloaded ZIP archives and extracted artifacts are stored under `download/`. Each attempt's `manifest.json` records captured artifacts and hashes. Missing HTTP data and missing outputs have not been reconstructed.
 
-## Observed service outcomes
+## Hosted service outcomes
 
-- **PDBj:** All 26 attempts were reported as completed; 25 have downloaded output bundles. The ARIA 5LG9 attempt has only partially captured outputs, so it must not be counted as fully retrieved.
-- **BMRB production:** All 26 attempts failed. The captured model-conversion logs report `++ERROR - Read chemical component dictionary failed.` with missing dictionary paths. These are observed hosted-service errors; they do not establish defects in the submitted scientific data.
-- The corpus includes derivative controls, intentionally unmatched diagnostics, and incomplete same-study companions. Consult the case README and [review index](review-index.csv) before treating any case as a scientifically qualified positive control.
+| Service | Recorded outcome |
+| --- | --- |
+| PDBj | All 26 conversions were reported as completed. Output bundles were downloaded for 25 cases; the ARIA 5LG9 capture is partial. |
+| BMRB production | All 26 conversions failed. Captured model-conversion logs report `++ERROR - Read chemical component dictionary failed.`, associated with missing dictionary paths. |
 
-No hosted submissions or local scientific tests were performed while restructuring this dossier.
+A reported **completed conversion** denotes service-reported execution status, not preservation of scientific information. **Downloaded** denotes captured hosted files; **partially downloaded** denotes incomplete capture. The BMRB production failures are observed service errors and do not, by themselves, establish defects in the submitted scientific data.
+
+The collection includes native source extracts, derivative controls, intentionally unmatched diagnostics, and cases with incomplete same-study companions. These distinctions are documented in the case descriptions and index. No local scientific tests or new hosted submissions were performed during the dossier restructuring.
