@@ -1,6 +1,6 @@
 # BMRB-Extract scientific review
 
-This dossier contains 26 source-file bundles submitted to the PDBj and BMRB production BMRB-Extract services, together with the captured conversion results. Its scope is the submitted inputs and evidence returned by the hosted services. It does not include local scientific validation results or scientific equivalence verdicts.
+This bundle contains 26 cases submitted to the PDBj and BMRB production BMRB-Extract services, together with the captured conversion results.
 
 ## Contents
 
@@ -10,9 +10,7 @@ This dossier contains 26 source-file bundles submitted to the PDBj and BMRB prod
 | [`coverage-matrix.csv`](coverage-matrix.csv) | Input-format coverage across the cases |
 | [`hosted-results.csv`](hosted-results.csv) | Recorded conversion and output-retrieval outcomes for both services |
 | [`cases/`](cases/) | Submitted inputs, captured hosted outputs, conversion records, and a description of each case |
-| [`supporting-records/`](supporting-records/) | Machine-readable provenance, submission details, and captured service feedback |
 | [`SOURCES.md`](SOURCES.md) | Source acquisition evidence and unresolved provenance limitations |
-| [`source-packets/2026-11-19/`](../source-packets/2026-11-19/) | Original source acquisitions and associated evidence |
 
 Each case has the following principal files and directories:
 
