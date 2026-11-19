@@ -1,0 +1,7 @@
+{
+  "mode": "pending",
+  "inputs": [
+    "test_files/qualification/shifts/nef-shifts-only.nef"
+  ],
+  "blocker": "The failing pre-v10 image and native validation transcript are required."
+}

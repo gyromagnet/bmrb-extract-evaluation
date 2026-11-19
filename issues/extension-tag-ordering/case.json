@@ -1,0 +1,7 @@
+{
+  "mode": "pending",
+  "inputs": [
+    "test_files/matched/2l9r/bmr17484_3.str"
+  ],
+  "blocker": "A pinned pre-fix PyNMRSTAR schema/runtime and repeated conversion outputs are required."
+}

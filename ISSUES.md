@@ -1,4 +1,5 @@
-1. Missing chemical-shift loop
- - The input fixture [`test_files/synthetic/positive/chemical_shifts/nmr_star/assigned_shifts.str`](test_files/synthetic/positive/chemical_shifts/nmr_star/assigned_shifts.str) contains four `_Atom_chem_shift` rows.
- - PDBj conversion `8000200` reported that the mandatory `_Atom_chem_shift` loop was missing, while tested local profiles returned `OK`.
- - The root cause and raw PDBj output contents are not yet established; this is an unresolved discrepancy, not a confirmed converter defect.
+# Issue catalog
+
+Individual observations, candidate defects, compatibility limitations, and historical fixes are documented in [`issues/`](issues/README.md). Each has its own evidence record and offline reproduction command.
+
+A recorded service error or scientific discrepancy does not by itself establish a converter-code defect. The catalog distinguishes observed behavior from hypotheses, modeled mechanisms, and cases blocked on unavailable pre-fix runtimes.

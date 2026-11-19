@@ -1,0 +1,5 @@
+{
+  "mode": "pending",
+  "inputs": [],
+  "blocker": "The failing report schema, exact null-valued payload and pre-fix version are needed."
+}

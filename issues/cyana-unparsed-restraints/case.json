@@ -1,0 +1,5 @@
+{
+  "mode": "cyana-unparsed",
+  "input": "scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-distance_H-bond.upl",
+  "report": "scientific-review/cases/nmrpipe-8sg2/outputs/pdbj/C_8000326/diagnostics/nmr_validation.json"
+}

@@ -1,0 +1,5 @@
+{
+  "mode": "pipp-warnings",
+  "input": "scientific-review/cases/pipp-30091/inputs/c13noesy_v25.PCK",
+  "log": "scientific-review/cases/pipp-30091/outputs/pdbj/C_8000338/diagnostics/log-convert_nmr_data.json"
+}

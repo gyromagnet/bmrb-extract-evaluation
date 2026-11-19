@@ -1,0 +1,7 @@
+{
+  "mode": "pending",
+  "inputs": [
+    "test_files/synthetic/positive/chemical_shifts/nmr_star/assigned_shifts.str"
+  ],
+  "blocker": "The exact failing pre-fix output and image are required."
+}

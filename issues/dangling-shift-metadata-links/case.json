@@ -1,0 +1,7 @@
+{
+  "mode": "pending",
+  "inputs": [
+    "test_files/qualification/shifts/star-shifts-only.str"
+  ],
+  "blocker": "A pinned pre-v10 converter and its exact failing output are required to demonstrate the old bug."
+}

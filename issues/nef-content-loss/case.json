@@ -1,0 +1,5 @@
+{
+  "mode": "nef-loss",
+  "input": "scientific-review/cases/nef-1pqx/inputs/1pqx.nef",
+  "output": "scientific-review/cases/nef-1pqx/outputs/pdbj/C_8000317/download/C_8000317_nmr-data.str"
+}
