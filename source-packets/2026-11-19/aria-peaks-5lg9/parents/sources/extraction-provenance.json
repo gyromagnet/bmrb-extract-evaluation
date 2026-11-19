@@ -1,0 +1,37 @@
+[
+  {
+    "name": "1_nnoesy_xpk.xml",
+    "source_member_name": "nnoesy_xpk.xml",
+    "parent": "5lg9.mr",
+    "parent_sha256": "e714b99d071a231770ef1d639b720eb7671b8ace49a2fc6c29c2c3e0c0e76ac4",
+    "byte_range_half_open": [
+      1922,
+      730936
+    ],
+    "source_lines": [
+      25,
+      28618
+    ],
+    "sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+    "size": 729014,
+    "transformation": "Exact contiguous archived subfile bytes; wrapper marker omitted"
+  },
+  {
+    "name": "2_cnoesy_xpk.xml",
+    "source_member_name": "cnoesy_xpk.xml",
+    "parent": "5lg9.mr",
+    "parent_sha256": "e714b99d071a231770ef1d639b720eb7671b8ace49a2fc6c29c2c3e0c0e76ac4",
+    "byte_range_half_open": [
+      730972,
+      2088048
+    ],
+    "source_lines": [
+      28620,
+      82109
+    ],
+    "sha256": "adc04eb259681c25f9569d054fdbbb22fcb6bd528a1beac06a5afdf8b700eff7",
+    "size": 1357076,
+    "transformation": "Exact contiguous archived subfile bytes; wrapper marker omitted",
+    "omitted_archival_hydrogen_mapping": true
+  }
+]
