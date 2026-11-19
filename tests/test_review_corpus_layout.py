@@ -60,7 +60,10 @@ def test_case_indexes_and_evidence_integrity() -> None:
             meta = json.loads((case / attempt["manifest"]).read_text(encoding="utf-8"))
             assert meta["case"] == case.name
             assert meta["service"] == attempt["service"]
-            assert str(meta["conversion_id"]) == attempt["conversion_id"].removeprefix("C_")
+            if meta["conversion_id"] is None:
+                assert not attempt["conversion_id"].startswith("C_")
+            else:
+                assert str(meta["conversion_id"]) == attempt["conversion_id"].removeprefix("C_")
             by_path = {entry["path"]: entry for entry in meta["files"]}
             assert len(by_path) == len(attempt["objects"])
             prefix = attempt["original_path"].removesuffix("/manifest.json") + "/"
