@@ -12,3 +12,7 @@ The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. R
 - [ubiquitin_rdc.tbl](../../../source-packets/2026-11-19/pales-unmatched/diagnostics/ubiquitin_rdc.tbl)
 - [1p7f.mr.gz](../../../source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/1p7f.mr.gz)
 - [acquisition.json](../../../source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/acquisition.json)
+
+## Hosted diagnostic files
+
+Intentional mismatch test. The table declares ubiquitin but has contradictory measured-row residue labels. The 1D3Z/5387 companions are the ubiquitin reference for this negative test. The [manifest](provenance.json) records provenance and exact file hashes.

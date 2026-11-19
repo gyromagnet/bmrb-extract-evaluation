@@ -3,7 +3,73 @@
   "blockers": [
     "All eight native tables and original STAR, CIF and MR are retained. Confirm actual PIPP grammar support and resolve spectrum-specific chain and atom notation before choosing upload files."
   ],
-  "executed_commands": [],
+  "diagnostic_scope": "PIPP shared-selector diagnostic. Deposited same-study companions and one native 3D peak table. The 5JYV CikA table uses its source-local numbering; all numbering and atom names are supplied as deposited.",
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/pipp-30093/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/pipp-30093/inputs/5JYV.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/pipp-30093/inputs/bmr30093_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/pipp-30093/inputs/n15noe-square_cika.tbl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/pipp-30093/inputs/n15noesy_v8.PCK"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:39:00.625852+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/pipp-30093/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/pipp-30093/inputs/5JYV.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/pipp-30093/inputs/bmr30093_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/pipp-30093/inputs/n15noe-square_cika.tbl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/pipp-30093/inputs/n15noesy_v8.PCK"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:39:35.985245+00:00"
+    }
+  ],
   "flow": "separated",
   "readiness": "blocked",
   "scope_note": "All eight native tables and original STAR, CIF and MR are retained. Confirm actual PIPP grammar support and resolve spectrum-specific chain and atom notation before choosing upload files.",
@@ -11,7 +77,32 @@
     "bmrb": "https://extract.bmrb.io/",
     "pdbj": "https://bmrb-extract.pdbj.org/"
   },
-  "status": "not_submitted",
+  "status": "submitted",
   "target": "onedep",
-  "upload_plan": []
+  "upload_plan": [
+    {
+      "path": "inputs/5JYV.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "e6480b80bf374303f50ace8d90d00721b665621220e521afb0c53b58cef95e4e"
+    },
+    {
+      "path": "inputs/bmr30093_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "cae9b3127ad12a71c48dfcfc49ea3a6a43d8f0337e43f9172b96e36f90ee905c"
+    },
+    {
+      "path": "inputs/n15noe-square_cika.tbl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-xpl",
+      "sha256": "eba008391604074d6d1c5f2a4ca2560bb190cd7fe039e072b4346724cc25ab07"
+    },
+    {
+      "path": "inputs/n15noesy_v8.PCK",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-pip",
+      "sha256": "e2dd71bc3cf665bd31f9b57e50886adf1fc37757c409492671f021d6302262bf"
+    }
+  ]
 }

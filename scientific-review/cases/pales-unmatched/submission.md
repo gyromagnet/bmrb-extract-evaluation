@@ -1,9 +1,11 @@
 # Upload plan
 
-The mapping records this specimen’s file roles. The executed campaign included scientifically incomplete inputs to observe failure and partial-conversion behavior.
+Intentional mismatch test. The table declares ubiquitin but has contradictory measured-row residue labels. The 1D3Z/5387 companions are the ubiquitin reference for this negative test.
 
-The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. Retrieved 1P7F corrects the experimental lead to GB3 in five media, but its archive is not native PALES and lacks a verified same-study shift/PALES bundle.
-
-No files are staged for upload. See the original sources under provenance.
+| File | Code | UI menu label |
+|---|---|---|
+| `inputs/1D3Z.cif` | `co-cif` | Coordinates (PDBx/mmCIF format) |
+| `inputs/bmr5387_3.str` | `nm-shi` | Assigned chemical shifts (NMR-STAR V3 or NEF) |
+| `inputs/ubiquitin_rdc.tbl` | `nm-res-dyn` | NMR restraints (DYNAMO/PALES/TALOS format) |
 
 See [service feedback](feedback.md) for the actual test outcome.

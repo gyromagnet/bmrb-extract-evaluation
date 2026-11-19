@@ -3,7 +3,73 @@
   "blockers": [
     "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping."
   ],
-  "executed_commands": [],
+  "diagnostic_scope": "PIPP shared-selector diagnostic. Deposited same-study companions and one native 3D peak table. The 5JYV CikA table uses its source-local numbering; all numbering and atom names are supplied as deposited.",
+  "executed_commands": [
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/pipp-30091/pdbj_hosted/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/pipp-30091/inputs/5JYT.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/pipp-30091/inputs/bmr30091_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/pipp-30091/inputs/n15c13noe-square.tbl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/pipp-30091/inputs/c13noesy_v25.PCK"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0,
+      "instance": "pdbj_hosted",
+      "started_at": "2026-11-19T17:38:47.609685+00:00"
+    },
+    {
+      "argv": [
+        "python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/dossier-hosted-20261119/pipp-30091/bmrb_production/run",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/pipp-30091/inputs/5JYT.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/pipp-30091/inputs/bmr30091_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/pipp-30091/inputs/n15c13noe-square.tbl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/pipp-30091/inputs/c13noesy_v25.PCK"
+      ],
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1,
+      "instance": "bmrb_production",
+      "started_at": "2026-11-19T17:38:47.612492+00:00"
+    }
+  ],
   "flow": "separated",
   "readiness": "blocked",
   "scope_note": "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping.",
@@ -11,7 +77,32 @@
     "bmrb": "https://extract.bmrb.io/",
     "pdbj": "https://bmrb-extract.pdbj.org/"
   },
-  "status": "not_submitted",
+  "status": "submitted",
   "target": "onedep",
-  "upload_plan": []
+  "upload_plan": [
+    {
+      "path": "inputs/5JYT.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "cebfb1d5afcbf41600367d20ae210de53a373beb2d75b2737810c4e2016c6d29"
+    },
+    {
+      "path": "inputs/bmr30091_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "dac61e0c7ab7caa8051162f5f70133cd991d37a1c6577336fa5d829b2bd85732"
+    },
+    {
+      "path": "inputs/n15c13noe-square.tbl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-xpl",
+      "sha256": "1ef309aeb846ad1ad630bfb59c1359bc567214a51bfb1987e45a4c723d587a21"
+    },
+    {
+      "path": "inputs/c13noesy_v25.PCK",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-pip",
+      "sha256": "c7be8148cb5a4e43333e676f338c3ca73ea5d376bc1d33221b08c55f906561ae"
+    }
+  ]
 }

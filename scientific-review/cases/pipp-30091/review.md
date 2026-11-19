@@ -7,4 +7,4 @@ Preflight evidence is in the [case report](validation/preflight-report.json). Re
 
 ## Hosted results
 
-See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). This source-only case had no upload plan.
+See [service feedback](feedback.md) and the [source and host comparison](validation/hosted-comparison.json). Paired NMR artifacts are unavailable for a scientific equivalence verdict.

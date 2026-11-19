@@ -9,3 +9,7 @@ All eight native tables and original STAR, CIF and MR are retained. Confirm actu
 Assign each spectrum to its documented sample and isotope scheme. Validate intra- and intermolecular assignments with per-frame numbering; a single global offset is invalid.
 
 [Provenance](provenance.md) · [Upload plan](submission.md) · [Feedback](feedback.md) · [Outputs](outputs/README.md) · [Scientific invariants](expected-science.md) · [Review](review.md)
+
+## Hosted diagnostic scope
+
+PIPP shared-selector diagnostic. Deposited same-study companions and one native 3D peak table. The 5JYV CikA table uses its source-local numbering; all numbering and atom names are supplied as deposited.

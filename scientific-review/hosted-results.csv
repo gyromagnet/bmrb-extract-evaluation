@@ -22,6 +22,6 @@ nmrpipe-8sg2,8000326,completed,downloaded,8900027,failed,unavailable,different_t
 ccpn-6nom,8000334,completed,downloaded,8900028,failed,unavailable,different_terminal_status,not_comparable
 nef-1pqx,8000317,completed,downloaded,8900020,failed,unavailable,different_terminal_status,not_comparable
 star-6r28,8000319,completed,downloaded,8900023,failed,unavailable,different_terminal_status,not_comparable
-pales-unmatched,,not_submitted,awaiting_submission,,not_submitted,awaiting_submission,case_not_run_on_both_hosts,not_comparable
-pipp-30091,,not_submitted,awaiting_submission,,not_submitted,awaiting_submission,case_not_run_on_both_hosts,not_comparable
-pipp-30093,,not_submitted,awaiting_submission,,not_submitted,awaiting_submission,case_not_run_on_both_hosts,not_comparable
+pales-unmatched,8000340,completed,downloaded,8900044,failed,unavailable,different_terminal_status,not_comparable
+pipp-30091,8000338,completed,downloaded,8900042,failed,unavailable,different_terminal_status,not_comparable
+pipp-30093,8000339,completed,downloaded,8900043,failed,unavailable,different_terminal_status,not_comparable

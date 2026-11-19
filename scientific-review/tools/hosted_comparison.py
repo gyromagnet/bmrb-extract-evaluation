@@ -3,6 +3,7 @@
 import argparse
 import json
 from collections import Counter, defaultdict
+from decimal import Decimal
 from pathlib import Path
 
 from compare import normalize
@@ -137,6 +138,45 @@ def run_record(directory):
     }, artifacts
 
 
+def compare_pipp_peak_values(source, output):
+    lines = source.read_text().splitlines()
+    columns = next(line.split()[1:] for line in lines if line.lstrip().startswith("VARS "))
+    indices = [columns.index(name) for name in ("X", "Y", "Z", "Intensity")]
+    before = Counter(
+        tuple(Decimal(fields[i]) for i in indices)
+        for line in lines
+        if line.lstrip()[:1].isdigit()
+        for fields in [line.split(maxsplit=max(indices) + 1)]
+    )
+    flat = output["peak_row_format"]
+    heights = output["peak_general_char"]
+    target_fields = ("position_1", "position_2", "position_3", "height")
+    after = Counter(
+        tuple(Decimal(row[k]) for k in target_fields)
+        for row in flat
+        if all(row.get(k) not in {None, ".", "?"} for k in target_fields)
+    )
+    dimensions = {
+        (row["spectral_peak_list_id"], row["peak_id"], row["spectral_dim_id"]): row["chem_shift_val"]
+        for row in output["peak_char"]
+    }
+    for row in heights:
+        if row["measurement_method"] != "height":
+            continue
+        axis_values = [dimensions.get((row["spectral_peak_list_id"], row["peak_id"], str(axis))) for axis in (1, 2, 3)]
+        values = [*axis_values, row["intensity_val"]]
+        if all(value not in {None, ".", "?"} for value in values):
+            after[tuple(Decimal(value) for value in values)] += 1
+    return {
+        "source": source.name,
+        "source_numeric_peak_rows": before.total(),
+        "output_peak_rows": len(flat) + len(heights),
+        "star_peak_layout": "split" if heights else "row format",
+        "matching_ordered_positions_and_signed_height": (before & after).total(),
+        "scope": "Exact-decimal 3D ppm and signed source intensity to STAR height, retaining multiplicity.",
+    }
+
+
 def source_output(case, artifacts):
     comparison = {}
     inputs = case / "inputs"
@@ -183,6 +223,15 @@ def source_output(case, artifacts):
                 )
 
             comparison["matching_scoped_shift_records"] = sum((counts(source) & counts(output)).values())
+        elif case.name.startswith("pipp-"):
+            peak_file = next(inputs.glob("*.PCK"))
+            comparison["native_peak_table"] = compare_pipp_peak_values(peak_file, output)
+        elif case.name == "pales-unmatched":
+            table = inputs / "ubiquitin_rdc.tbl"
+            comparison["intentional_mismatch_rdc_inventory"] = {
+                "source_rows": sum(line.lstrip()[:1].isdigit() for line in table.read_text().splitlines()),
+                "output_rows": len(output["rdc_constraint"]),
+            }
         elif case.name == "cns-2l9r" and primary.suffix == ".str":
             model = inputs / "00_2l9r.cif"
             checks = {

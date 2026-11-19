@@ -1,13 +1,23 @@
 # Paired hosted conversion results
 
-On 2026-11-19, 23 staged packets were submitted to [PDBj production](https://bmrb-extract.pdbj.org/) and [BMRB production](https://extract.bmrb.io/) in the OneDep workflow. The recorded file hashes, selectors and ordering match for all 23 pairs. The campaign included complete inputs, archival subsets, derivative controls and deliberately incomplete specimens. The [results ledger](hosted-results.csv) links the conversion IDs to the [case index](review-index.csv). Open a case's feedback record for the service-specific manifests, validation, logs and outputs. The PALES and two PIPP source cases had no staged upload plan and remain unsubmitted.
+On 2026-11-19, 26 staged packets were submitted to [PDBj production](https://bmrb-extract.pdbj.org/) and [BMRB production](https://extract.bmrb.io/) in the OneDep workflow. The recorded file hashes, selectors and ordering match for all 26 pairs. The campaign included complete inputs, archival subsets, derivative controls and deliberately incomplete specimens. The [results ledger](hosted-results.csv) links the conversion IDs to the [case index](review-index.csv). Open a case's feedback record for the service-specific manifests, validation, logs and outputs. The final three pairs ran as targeted PIPP and PALES diagnostics.
 
 | Deployment | Observed outcome |
 |---|---|
-| PDBj | 22 official ZIPs were retrieved. The 5LG9 ARIA peak-only conversion had a blocking validation result for missing mandatory restraints. Its coordinate preview and service responses are retained. |
-| BMRB production | All 23 conversions failed during coordinate conversion. NMR processing aborted and the service returned no official ZIP. The case folders retain task logs and response evidence. |
+| PDBj | 25 official ZIPs were retrieved. The 5LG9 ARIA peak-only conversion had a blocking validation result for missing mandatory restraints. Its coordinate preview and service responses are retained. |
+| BMRB production | All 26 conversions failed during coordinate conversion. NMR processing aborted and the service returned no official ZIP. The case folders retain task logs and response evidence. |
 
 **Operational parity failed for the staged workflow. Scientific cross-host parity remains untested.** BMRB production's coordinate logs report that MAXIT could not find installed dictionary files under `/opt/maxit/data/binary/` and failed to read the chemical component dictionary. The reported MAXIT and utils_nmr versions match PDBj's. The observed failure occurs before the format-specific NMR tests. The next comparable run needs BMRB production to process the identical staged packets after the dictionary issue is addressed. [2L9R BMRB model task log](cases/cns-2l9r/outputs/bmrb/C_8900019/diagnostics/log-convert_model.json)
+
+## PIPP and PALES follow-up
+
+| Case | PDBj result | BMRB production result |
+|---|---|---|
+| [5JYT / 30091 PIPP](cases/pipp-30091/feedback.md) | Conversion 8000338 preserved all 1,609 ordered 3D peak positions and signed intensities as STAR heights. The report flags unresolved peak assignments. | Conversion 8900042 failed at the MAXIT coordinate stage. |
+| [5JYV / 30093 PIPP](cases/pipp-30093/feedback.md) | Conversion 8000339 preserved all 704 positions and signed heights in split STAR loops. Its NEF contains no peak rows. The report flags unresolved assignments. | Conversion 8900043 failed at the MAXIT coordinate stage. |
+| [PALES mismatch](cases/pales-unmatched/feedback.md) | Conversion 8000340 reported sequence mismatches and produced one RDC row from 45 source rows. This was an intentional mismatch test. | Conversion 8900044 failed at the MAXIT coordinate stage. |
+
+The PIPP tests used the shared NMRPipe/PIPP selector, one deposited 3D spectrum per study and same-study coordinate, shift and restraint companions. Equal numerical peak records establish a scoped preservation result. Full assignment and cross-format equivalence remain open.
 
 ## Reproducible findings from the PDBj outputs
 

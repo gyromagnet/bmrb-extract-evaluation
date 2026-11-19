@@ -1,10 +1,5 @@
 {
-  "declared_blockers": [
-    "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping."
-  ],
-  "disposition": "blocked",
-  "files": [],
-  "manifest_and_syntax_errors": [],
-  "scope": "Bounded offline parsing and correspondence. See expected invariants and case review.",
-  "scope_note": "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping."
+  "scope": "Historical source-only scan retained separately. Hosted diagnostic run requested using staged uploads.",
+  "historical_report": "source-only-preflight.json",
+  "disposition": "diagnostic"
 }

@@ -68,12 +68,12 @@ nef-1pqx,pdbj_vs_bmrb,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases
 star-6r28,source_vs_pdbj,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases/star-6r28/validation/hosted-comparison.json,Service outcome and scoped comparisons recorded. Full scientific review is open.
 star-6r28,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,cases/star-6r28/validation/hosted-comparison.json,Coordinate conversion failed before NMR processing.
 star-6r28,pdbj_vs_bmrb,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases/star-6r28/validation/hosted-comparison.json,Different operational outcomes. BMRB production produced no NMR artifact.
-pales-unmatched,source_vs_pdbj,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pales-unmatched,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pales-unmatched,pdbj_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pipp-30091,source_vs_pdbj,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pipp-30091,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pipp-30091,pdbj_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pipp-30093,source_vs_pdbj,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pipp-30093,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
-pipp-30093,pdbj_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,,Source-only case without staged upload inputs.
+pales-unmatched,source_vs_pdbj,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases/pales-unmatched/validation/hosted-comparison.json,Intentional mismatch. Service reported sequence conflicts and kept one RDC row from 45.
+pales-unmatched,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,cases/pales-unmatched/validation/hosted-comparison.json,MAXIT coordinate stage failed before NMR processing.
+pales-unmatched,pdbj_vs_bmrb,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases/pales-unmatched/validation/hosted-comparison.json,PDBj output only. BMRB failed before NMR processing.
+pipp-30091,source_vs_pdbj,Pass with documented transformation,Codex scoped comparison,2026-11-19,,,Ordered 3D ppm and signed intensity only,expected documented transformation,,cases/pipp-30091/validation/hosted-comparison.json,1609 exact numerical matches. STAR stores intensity as height. Assignment review remains open.
+pipp-30091,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,cases/pipp-30091/validation/hosted-comparison.json,MAXIT coordinate stage failed before NMR processing.
+pipp-30091,pdbj_vs_bmrb,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases/pipp-30091/validation/hosted-comparison.json,PDBj output only. BMRB failed before NMR processing.
+pipp-30093,source_vs_pdbj,Fail,Codex scoped comparison,2026-11-19,,,Peak rows in generated NEF,information loss,,cases/pipp-30093/validation/hosted-comparison.json,All 704 numerical peaks preserved in split STAR loops. NEF peak rows absent. Assignment review remains open.
+pipp-30093,source_vs_bmrb,Blocked,Codex scoped comparison,2026-11-19,,,,,,cases/pipp-30093/validation/hosted-comparison.json,MAXIT coordinate stage failed before NMR processing.
+pipp-30093,pdbj_vs_bmrb,Inconclusive,Codex scoped comparison,2026-11-19,,,,,,cases/pipp-30093/validation/hosted-comparison.json,PDBj output only. BMRB failed before NMR processing.

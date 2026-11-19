@@ -20,3 +20,7 @@ All eight native tables and original STAR, CIF and MR are retained. Confirm actu
 - [spectral_peak_list_6--c13noesy_combine_v9.PCK](../../../source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_6--c13noesy_combine_v9.PCK)
 - [spectral_peak_list_7--c12c13internoesy_v9.PCK](../../../source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_7--c12c13internoesy_v9.PCK)
 - [spectral_peak_list_8--n15noesy_v9.PCK](../../../source-packets/2026-11-19/pipp-30093/acquired-2026-11-19/spectral_peak_list_8--n15noesy_v9.PCK)
+
+## Hosted diagnostic files
+
+PIPP shared-selector diagnostic. Deposited same-study companions and one native 3D peak table. The 5JYV CikA table uses its source-local numbering; all numbering and atom names are supplied as deposited. The [manifest](provenance.json) records provenance and exact file hashes.

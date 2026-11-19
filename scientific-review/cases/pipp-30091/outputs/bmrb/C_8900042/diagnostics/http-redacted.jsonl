@@ -1,0 +1,30 @@
+{"kind": "request", "method": "POST", "path": "/api/new_consent", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/new_consent", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "PATCH", "path": "/api/session", "payload": {"related_bmrb_id": null, "target_depsys": "onedep"}, "query": {}}
+{"kind": "response", "method": "PATCH", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "co-cif", "uploads": [{"field": "file", "name": "5JYT.cif", "sha256": "cebfb1d5afcbf41600367d20ae210de53a373beb2d75b2737810c4e2016c6d29", "size": 3128264}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-shi", "uploads": [{"field": "file", "name": "bmr30091_3-without-peaks.str", "sha256": "dac61e0c7ab7caa8051162f5f70133cd991d37a1c6577336fa5d829b2bd85732", "size": 238971}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-res-xpl", "uploads": [{"field": "file", "name": "n15c13noe-square.tbl", "sha256": "1ef309aeb846ad1ad630bfb59c1359bc567214a51bfb1987e45a4c723d587a21", "size": 196167}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-pea-pip", "uploads": [{"field": "file", "name": "c13noesy_v25.PCK", "sha256": "c7be8148cb5a4e43333e676f338c3ca73ea5d376bc1d33221b08c55f906561ae", "size": 133467}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/process", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/process", "status": 202}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_statistics", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_statistics", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_preview", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_preview", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}

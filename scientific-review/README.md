@@ -1,6 +1,6 @@
 # BMRB-Extract scientific review
 
-Start with the [paired hosted results](HOSTED_RESULTS.md). The dossier contains 23 paired production tests and three source-only cases. PDBj provided 22 official ZIPs and one partial result. All BMRB production jobs failed during coordinate conversion. The [machine-readable results](hosted-results.csv) record conversion IDs, artifact retrieval and whether scientific parity could be examined.
+Start with the [paired hosted results](HOSTED_RESULTS.md). The dossier contains 26 paired production tests. PDBj provided 25 official ZIPs and one partial result. All BMRB production jobs failed during coordinate conversion. The [machine-readable results](hosted-results.csv) record conversion IDs, artifact retrieval and whether scientific parity could be examined.
 
 Use the [review index](review-index.csv) to navigate individual cases, exact upload files, provenance, recorded feedback, result manifests and comparisons. Their original readiness labels describe the input evidence. The campaign also ran incomplete staged specimens to observe failure and partial conversion.
 

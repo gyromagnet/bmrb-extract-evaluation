@@ -1,3 +1,3 @@
 # BMRB
 
-No hosted submission was made for this source-only case.
+Conversion 8900043. Output capture is [unavailable](../../outputs/bmrb/C_8900043/manifest.json).

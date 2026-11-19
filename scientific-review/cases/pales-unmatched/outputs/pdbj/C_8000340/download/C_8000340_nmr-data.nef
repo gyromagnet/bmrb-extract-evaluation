@@ -1,0 +1,1042 @@
+data_nef_c_8000340
+
+save_nef_nmr_meta_data
+   _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+   _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+   _nef_nmr_meta_data.signature        eyJjb252ZXJpb25faWQiOiJDXzgwMDAzNDAiLCJkZXBfc3lzX25hbWUiOiJvbmVkZXAifQ.GtWK2Yi4JNZZ_FWf1qf5uTBnOr4
+   _nef_nmr_meta_data.signed_by        bmrb-extract.pdbj.org
+   _nef_nmr_meta_data.format_name      .
+   _nef_nmr_meta_data.format_version   .
+   _nef_nmr_meta_data.program_name     .
+   _nef_nmr_meta_data.program_version  .
+   _nef_nmr_meta_data.creation_date    .
+   _nef_nmr_meta_data.uuid             .
+
+   loop_
+      _nef_related_entries.database_name
+      _nef_related_entries.database_accession_code
+
+     BMRB   4245   
+     BMRB   7111   
+
+   stop_
+
+save_
+
+save_nef_molecular_system
+   _nef_molecular_system.sf_category   nef_molecular_system
+   _nef_molecular_system.sf_framecode  nef_molecular_system
+
+   loop_
+      _nef_sequence.index
+      _nef_sequence.chain_code
+      _nef_sequence.sequence_code
+      _nef_sequence.residue_name
+      _nef_sequence.linking
+      _nef_sequence.residue_variant
+      _nef_sequence.cis_peptide
+
+     1    A   1    MET   start    .   .       
+     2    A   2    GLN   middle   .   .       
+     3    A   3    ILE   middle   .   .       
+     4    A   4    PHE   middle   .   .       
+     5    A   5    VAL   middle   .   .       
+     6    A   6    LYS   middle   .   .       
+     7    A   7    THR   middle   .   .       
+     8    A   8    LEU   middle   .   .       
+     9    A   9    THR   middle   .   .       
+     10   A   10   GLY   middle   .   false   
+     11   A   11   LYS   middle   .   .       
+     12   A   12   THR   middle   .   .       
+     13   A   13   ILE   middle   .   .       
+     14   A   14   THR   middle   .   .       
+     15   A   15   LEU   middle   .   .       
+     16   A   16   GLU   middle   .   .       
+     17   A   17   VAL   middle   .   .       
+     18   A   18   GLU   middle   .   .       
+     19   A   19   PRO   middle   .   false   
+     20   A   20   SER   middle   .   .       
+     21   A   21   ASP   middle   .   .       
+     22   A   22   THR   middle   .   .       
+     23   A   23   ILE   middle   .   .       
+     24   A   24   GLU   middle   .   .       
+     25   A   25   ASN   middle   .   .       
+     26   A   26   VAL   middle   .   .       
+     27   A   27   LYS   middle   .   .       
+     28   A   28   ALA   middle   .   .       
+     29   A   29   LYS   middle   .   .       
+     30   A   30   ILE   middle   .   .       
+     31   A   31   GLN   middle   .   .       
+     32   A   32   ASP   middle   .   .       
+     33   A   33   LYS   middle   .   .       
+     34   A   34   GLU   middle   .   .       
+     35   A   35   GLY   middle   .   false   
+     36   A   36   ILE   middle   .   .       
+     37   A   37   PRO   middle   .   false   
+     38   A   38   PRO   middle   .   false   
+     39   A   39   ASP   middle   .   .       
+     40   A   40   GLN   middle   .   .       
+     41   A   41   GLN   middle   .   .       
+     42   A   42   ARG   middle   .   .       
+     43   A   43   LEU   middle   .   .       
+     44   A   44   ILE   middle   .   .       
+     45   A   45   PHE   middle   .   .       
+     46   A   46   ALA   middle   .   .       
+     47   A   47   GLY   middle   .   false   
+     48   A   48   LYS   middle   .   .       
+     49   A   49   GLN   middle   .   .       
+     50   A   50   LEU   middle   .   .       
+     51   A   51   GLU   middle   .   .       
+     52   A   52   ASP   middle   .   .       
+     53   A   53   GLY   middle   .   false   
+     54   A   54   ARG   middle   .   .       
+     55   A   55   THR   middle   .   .       
+     56   A   56   LEU   middle   .   .       
+     57   A   57   SER   middle   .   .       
+     58   A   58   ASP   middle   .   .       
+     59   A   59   TYR   middle   .   .       
+     60   A   60   ASN   middle   .   .       
+     61   A   61   ILE   middle   .   .       
+     62   A   62   GLN   middle   .   .       
+     63   A   63   LYS   middle   .   .       
+     64   A   64   GLU   middle   .   .       
+     65   A   65   SER   middle   .   .       
+     66   A   66   THR   middle   .   .       
+     67   A   67   LEU   middle   .   .       
+     68   A   68   HIS   middle   .   .       
+     69   A   69   LEU   middle   .   .       
+     70   A   70   VAL   middle   .   .       
+     71   A   71   LEU   middle   .   .       
+     72   A   72   ARG   middle   .   .       
+     73   A   73   LEU   middle   .   .       
+     74   A   74   ARG   middle   .   .       
+     75   A   75   GLY   middle   .   false   
+     76   A   76   GLY   end      .   false   
+
+   stop_
+
+save_
+
+save_nef_chemical_shift_list_shift_set_1
+   _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+   _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_shift_set_1
+
+   loop_
+      _nef_chemical_shift.chain_code
+      _nef_chemical_shift.sequence_code
+      _nef_chemical_shift.residue_name
+      _nef_chemical_shift.atom_name
+      _nef_chemical_shift.element
+      _nef_chemical_shift.isotope_number
+      _nef_chemical_shift.value
+      _nef_chemical_shift.value_uncertainty
+
+     A   1    MET   HA     H   1    4.28    0.01   
+     A   1    MET   HBy    H   1    2.15    0.01   
+     A   1    MET   HBx    H   1    2.06    0.01   
+     A   1    MET   HE%    H   1    1.63    0.01   
+     A   1    MET   HGy    H   1    2.52    0.01   
+     A   1    MET   HGx    H   1    1.96    0.01   
+     A   1    MET   C      C   13   170.5   0.05   
+     A   1    MET   CA     C   13   54.5    0.05   
+     A   1    MET   CB     C   13   33.3    0.05   
+     A   1    MET   CE     C   13   17.9    0.05   
+     A   1    MET   CG     C   13   30.9    0.05   
+     A   2    GLN   H      H   1    9.01    0.01   
+     A   2    GLN   HA     H   1    5.30    0.01   
+     A   2    GLN   HBy    H   1    1.84    0.01   
+     A   2    GLN   HBx    H   1    1.63    0.01   
+     A   2    GLN   HE2x   H   1    6.84    0.01   
+     A   2    GLN   HE2y   H   1    7.63    0.01   
+     A   2    GLN   HGy    H   1    2.21    0.01   
+     A   2    GLN   HGx    H   1    1.85    0.01   
+     A   2    GLN   C      C   13   175.9   0.05   
+     A   2    GLN   CA     C   13   55.0    0.05   
+     A   2    GLN   CB     C   13   30.8    0.05   
+     A   2    GLN   CG     C   13   34.7    0.05   
+     A   2    GLN   N      N   15   123.6   0.05   
+     A   2    GLN   NE2    N   15   112.6   0.05   
+     A   3    ILE   H      H   1    8.32    0.01   
+     A   3    ILE   HA     H   1    4.17    0.01   
+     A   3    ILE   HB     H   1    1.73    0.01   
+     A   3    ILE   HD1%   H   1    0.57    0.01   
+     A   3    ILE   HG1y   H   1    1.03    0.01   
+     A   3    ILE   HG1x   H   1    0.81    0.01   
+     A   3    ILE   HG2%   H   1    0.61    0.01   
+     A   3    ILE   C      C   13   172.3   0.05   
+     A   3    ILE   CA     C   13   59.6    0.05   
+     A   3    ILE   CB     C   13   42.1    0.05   
+     A   3    ILE   CD1    C   13   14.3    0.05   
+     A   3    ILE   CG1    C   13   24.9    0.05   
+     A   3    ILE   CG2    C   13   17.9    0.05   
+     A   3    ILE   N      N   15   115.0   0.05   
+     A   4    PHE   H      H   1    8.54    0.01   
+     A   4    PHE   HA     H   1    5.51    0.01   
+     A   4    PHE   HBy    H   1    3.03    0.01   
+     A   4    PHE   HBx    H   1    2.84    0.01   
+     A   4    PHE   HD%    H   1    7.07    0.01   
+     A   4    PHE   HE%    H   1    7.23    0.01   
+     A   4    PHE   HZ     H   1    7.24    0.01   
+     A   4    PHE   C      C   13   174.8   0.05   
+     A   4    PHE   CA     C   13   55.2    0.05   
+     A   4    PHE   CB     C   13   41.4    0.05   
+     A   4    PHE   CD1    C   13   132.2   0.05   
+     A   4    PHE   CE1    C   13   131.1   0.05   
+     A   4    PHE   CZ     C   13   129.6   0.05   
+     A   4    PHE   N      N   15   118.4   0.05   
+     A   5    VAL   H      H   1    9.33    0.01   
+     A   5    VAL   HA     H   1    4.67    0.01   
+     A   5    VAL   HB     H   1    1.93    0.01   
+     A   5    VAL   HGx%   H   1    0.72    0.01   
+     A   5    VAL   HGy%   H   1    0.70    0.01   
+     A   5    VAL   C      C   13   174.5   0.05   
+     A   5    VAL   CA     C   13   60.8    0.05   
+     A   5    VAL   CB     C   13   33.8    0.05   
+     A   5    VAL   CG1    C   13   20.8    0.05   
+     A   5    VAL   CG2    C   13   23.2    0.05   
+     A   5    VAL   N      N   15   122.1   0.05   
+     A   6    LYS   H      H   1    8.83    0.01   
+     A   6    LYS   HA     H   1    5.63    0.01   
+     A   6    LYS   HBy    H   1    1.72    0.01   
+     A   6    LYS   HBx    H   1    1.30    0.01   
+     A   6    LYS   HD%    H   1    1.60    0.01   
+     A   6    LYS   HEy    H   1    2.98    0.01   
+     A   6    LYS   HEx    H   1    2.91    0.01   
+     A   6    LYS   HGy    H   1    1.60    0.01   
+     A   6    LYS   HGx    H   1    1.26    0.01   
+     A   6    LYS   CA     C   13   54.5    0.05   
+     A   6    LYS   CB     C   13   36.5    0.05   
+     A   6    LYS   CD     C   13   29.8    0.05   
+     A   6    LYS   CE     C   13   42.2    0.05   
+     A   6    LYS   CG     C   13   25.1    0.05   
+     A   6    LYS   N      N   15   127.4   0.05   
+     A   7    THR   H      H   1    8.77    0.01   
+     A   7    THR   HA     H   1    5.33    0.01   
+     A   7    THR   HB     H   1    4.99    0.01   
+     A   7    THR   HG2%   H   1    1.22    0.01   
+     A   7    THR   C      C   13   176.6   0.05   
+     A   7    THR   CA     C   13   60.4    0.05   
+     A   7    THR   CB     C   13   70.7    0.05   
+     A   7    THR   CG2    C   13   21.6    0.05   
+     A   7    THR   N      N   15   116.5   0.05   
+     A   8    LEU   H      H   1    9.32    0.01   
+     A   8    LEU   HA     H   1    4.32    0.01   
+     A   8    LEU   HBy    H   1    1.93    0.01   
+     A   8    LEU   HBx    H   1    1.75    0.01   
+     A   8    LEU   HDx%   H   1    1.01    0.01   
+     A   8    LEU   HDy%   H   1    0.92    0.01   
+     A   8    LEU   HG     H   1    1.96    0.01   
+     A   8    LEU   C      C   13   176.5   0.05   
+     A   8    LEU   CA     C   13   57.5    0.05   
+     A   8    LEU   CB     C   13   41.8    0.05   
+     A   8    LEU   CD1    C   13   25.6    0.05   
+     A   8    LEU   CD2    C   13   23.9    0.05   
+     A   8    LEU   CG     C   13   27.4    0.05   
+     A   8    LEU   N      N   15   121.8   0.05   
+     A   9    THR   H      H   1    7.42    0.01   
+     A   9    THR   HA     H   1    4.29    0.01   
+     A   9    THR   HB     H   1    4.62    0.01   
+     A   9    THR   HG2%   H   1    1.23    0.01   
+     A   9    THR   C      C   13   174.5   0.05   
+     A   9    THR   CA     C   13   61.0    0.05   
+     A   9    THR   CB     C   13   69.0    0.05   
+     A   9    THR   CG2    C   13   22.2    0.05   
+     A   9    THR   N      N   15   101.1   0.05   
+     A   10   GLY   H      H   1    7.65    0.01   
+     A   10   GLY   HAy    H   1    4.28    0.01   
+     A   10   GLY   HAx    H   1    3.64    0.01   
+     A   10   GLY   C      C   13   174.6   0.05   
+     A   10   GLY   CA     C   13   45.6    0.05   
+     A   10   GLY   N      N   15   107.1   0.05   
+     A   11   LYS   H      H   1    7.47    0.01   
+     A   11   LYS   HA     H   1    4.33    0.01   
+     A   11   LYS   HBy    H   1    1.86    0.01   
+     A   11   LYS   HBx    H   1    1.79    0.01   
+     A   11   LYS   HD%    H   1    1.64    0.01   
+     A   11   LYS   HE%    H   1    2.95    0.01   
+     A   11   LYS   HGy    H   1    1.43    0.01   
+     A   11   LYS   HGx    H   1    1.26    0.01   
+     A   11   LYS   C      C   13   176.4   0.05   
+     A   11   LYS   CA     C   13   56.6    0.05   
+     A   11   LYS   CB     C   13   32.5    0.05   
+     A   11   LYS   CD     C   13   29.2    0.05   
+     A   11   LYS   CE     C   13   42.1    0.05   
+     A   11   LYS   CG     C   13   24.8    0.05   
+     A   11   LYS   N      N   15   122.4   0.05   
+     A   12   THR   H      H   1    8.61    0.01   
+     A   12   THR   HA     H   1    4.97    0.01   
+     A   12   THR   HB     H   1    3.98    0.01   
+     A   12   THR   HG2%   H   1    1.09    0.01   
+     A   12   THR   C      C   13   174.0   0.05   
+     A   12   THR   CA     C   13   62.6    0.05   
+     A   12   THR   CB     C   13   69.9    0.05   
+     A   12   THR   CG2    C   13   21.8    0.05   
+     A   12   THR   N      N   15   120.9   0.05   
+     A   13   ILE   H      H   1    9.62    0.01   
+     A   13   ILE   HA     H   1    4.45    0.01   
+     A   13   ILE   HB     H   1    1.84    0.01   
+     A   13   ILE   HD1%   H   1    0.70    0.01   
+     A   13   ILE   HG1y   H   1    1.50    0.01   
+     A   13   ILE   HG1x   H   1    1.04    0.01   
+     A   13   ILE   HG2%   H   1    0.87    0.01   
+     A   13   ILE   C      C   13   175.1   0.05   
+     A   13   ILE   CA     C   13   60.2    0.05   
+     A   13   ILE   CB     C   13   41.1    0.05   
+     A   13   ILE   CD1    C   13   14.8    0.05   
+     A   13   ILE   CG1    C   13   27.2    0.05   
+     A   13   ILE   CG2    C   13   17.9    0.05   
+     A   13   ILE   N      N   15   129.2   0.05   
+     A   14   THR   H      H   1    8.80    0.01   
+     A   14   THR   HA     H   1    4.92    0.01   
+     A   14   THR   HB     H   1    4.04    0.01   
+     A   14   THR   HG2%   H   1    1.13    0.01   
+     A   14   THR   C      C   13   173.7   0.05   
+     A   14   THR   CA     C   13   62.2    0.05   
+     A   14   THR   CB     C   13   69.5    0.05   
+     A   14   THR   CG2    C   13   21.9    0.05   
+     A   14   THR   N      N   15   123.2   0.05   
+     A   15   LEU   H      H   1    8.64    0.01   
+     A   15   LEU   HA     H   1    4.84    0.01   
+     A   15   LEU   HBy    H   1    1.34    0.01   
+     A   15   LEU   HBx    H   1    1.21    0.01   
+     A   15   LEU   HDx%   H   1    0.70    0.01   
+     A   15   LEU   HDy%   H   1    0.76    0.01   
+     A   15   LEU   HG     H   1    1.41    0.01   
+     A   15   LEU   C      C   13   174.5   0.05   
+     A   15   LEU   CA     C   13   52.8    0.05   
+     A   15   LEU   CB     C   13   47.2    0.05   
+     A   15   LEU   CD1    C   13   27.4    0.05   
+     A   15   LEU   CD2    C   13   24.3    0.05   
+     A   15   LEU   CG     C   13   26.8    0.05   
+     A   15   LEU   N      N   15   125.0   0.05   
+     A   16   GLU   H      H   1    8.26    0.01   
+     A   16   GLU   HA     H   1    4.88    0.01   
+     A   16   GLU   HBy    H   1    1.93    0.01   
+     A   16   GLU   HBx    H   1    1.84    0.01   
+     A   16   GLU   HGy    H   1    2.25    0.01   
+     A   16   GLU   HGx    H   1    2.09    0.01   
+     A   16   GLU   C      C   13   175.8   0.05   
+     A   16   GLU   CA     C   13   55.0    0.05   
+     A   16   GLU   CB     C   13   29.9    0.05   
+     A   16   GLU   CG     C   13   35.7    0.05   
+     A   16   GLU   N      N   15   123.3   0.05   
+     A   17   VAL   H      H   1    8.96    0.01   
+     A   17   VAL   HA     H   1    4.71    0.01   
+     A   17   VAL   HB     H   1    2.32    0.01   
+     A   17   VAL   HGx%   H   1    0.70    0.01   
+     A   17   VAL   HGy%   H   1    0.42    0.01   
+     A   17   VAL   C      C   13   174.0   0.05   
+     A   17   VAL   CA     C   13   58.4    0.05   
+     A   17   VAL   CB     C   13   36.5    0.05   
+     A   17   VAL   CG1    C   13   22.3    0.05   
+     A   17   VAL   CG2    C   13   19.7    0.05   
+     A   17   VAL   N      N   15   117.8   0.05   
+     A   18   GLU   H      H   1    8.72    0.01   
+     A   18   GLU   HA     H   1    5.07    0.01   
+     A   18   GLU   HBy    H   1    2.16    0.01   
+     A   18   GLU   HBx    H   1    1.60    0.01   
+     A   18   GLU   HGy    H   1    2.34    0.01   
+     A   18   GLU   HGx    H   1    2.23    0.01   
+     A   18   GLU   CA     C   13   52.8    0.05   
+     A   18   GLU   CB     C   13   30.9    0.05   
+     A   18   GLU   CG     C   13   35.4    0.05   
+     A   18   GLU   N      N   15   119.4   0.05   
+     A   19   PRO   HA     H   1    4.12    0.01   
+     A   19   PRO   HBy    H   1    2.44    0.01   
+     A   19   PRO   HBx    H   1    2.03    0.01   
+     A   19   PRO   HDy    H   1    4.00    0.01   
+     A   19   PRO   HDx    H   1    3.82    0.01   
+     A   19   PRO   HGy    H   1    2.24    0.01   
+     A   19   PRO   HGx    H   1    2.06    0.01   
+     A   19   PRO   C      C   13   175.3   0.05   
+     A   19   PRO   CA     C   13   65.4    0.05   
+     A   19   PRO   CB     C   13   32.0    0.05   
+     A   19   PRO   CD     C   13   50.5    0.05   
+     A   19   PRO   CG     C   13   28.1    0.05   
+     A   20   SER   H      H   1    7.11    0.01   
+     A   20   SER   HA     H   1    4.37    0.01   
+     A   20   SER   HBy    H   1    4.16    0.01   
+     A   20   SER   HBx    H   1    3.84    0.01   
+     A   20   SER   C      C   13   174.9   0.05   
+     A   20   SER   CA     C   13   57.5    0.05   
+     A   20   SER   CB     C   13   63.5    0.05   
+     A   20   SER   N      N   15   103.8   0.05   
+     A   21   ASP   H      H   1    8.12    0.01   
+     A   21   ASP   HA     H   1    4.72    0.01   
+     A   21   ASP   HBy    H   1    2.95    0.01   
+     A   21   ASP   HBx    H   1    2.50    0.01   
+     A   21   ASP   C      C   13   176.2   0.05   
+     A   21   ASP   CA     C   13   55.9    0.05   
+     A   21   ASP   CB     C   13   40.9    0.05   
+     A   21   ASP   N      N   15   124.2   0.05   
+     A   22   THR   H      H   1    7.88    0.01   
+     A   22   THR   HA     H   1    4.91    0.01   
+     A   22   THR   HB     H   1    4.86    0.01   
+     A   22   THR   HG2%   H   1    1.26    0.01   
+     A   22   THR   C      C   13   176.6   0.05   
+     A   22   THR   CA     C   13   59.6    0.05   
+     A   22   THR   CB     C   13   71.1    0.05   
+     A   22   THR   CG2    C   13   22.4    0.05   
+     A   22   THR   N      N   15   108.9   0.05   
+     A   23   ILE   H      H   1    8.66    0.01   
+     A   23   ILE   HA     H   1    3.65    0.01   
+     A   23   ILE   HB     H   1    2.67    0.01   
+     A   23   ILE   HD1%   H   1    0.54    0.01   
+     A   23   ILE   HG1y   H   1    1.88    0.01   
+     A   23   ILE   HG1x   H   1    1.27    0.01   
+     A   23   ILE   HG2%   H   1    0.75    0.01   
+     A   23   ILE   CA     C   13   62.1    0.05   
+     A   23   ILE   CB     C   13   34.0    0.05   
+     A   23   ILE   CD1    C   13   9.4     0.05   
+     A   23   ILE   CG1    C   13   27.6    0.05   
+     A   23   ILE   CG2    C   13   17.9    0.05   
+     A   23   ILE   N      N   15   122.1   0.05   
+     A   24   GLU   H      H   1    9.50    0.01   
+     A   24   GLU   HA     H   1    3.84    0.01   
+     A   24   GLU   HB%    H   1    2.02    0.01   
+     A   24   GLU   HG%    H   1    2.29    0.01   
+     A   24   GLU   C      C   13   178.6   0.05   
+     A   24   GLU   CA     C   13   60.3    0.05   
+     A   24   GLU   CB     C   13   29.3    0.05   
+     A   24   GLU   CG     C   13   35.9    0.05   
+     A   25   ASN   H      H   1    7.95    0.01   
+     A   25   ASN   HA     H   1    4.53    0.01   
+     A   25   ASN   HBy    H   1    3.26    0.01   
+     A   25   ASN   HBx    H   1    2.83    0.01   
+     A   25   ASN   HD2y   H   1    7.90    0.01   
+     A   25   ASN   HD2x   H   1    6.98    0.01   
+     A   25   ASN   C      C   13   178.3   0.05   
+     A   25   ASN   CA     C   13   56.0    0.05   
+     A   25   ASN   CB     C   13   38.4    0.05   
+     A   25   ASN   N      N   15   120.7   0.05   
+     A   25   ASN   ND2    N   15   110.4   0.05   
+     A   26   VAL   H      H   1    8.16    0.01   
+     A   26   VAL   HA     H   1    3.37    0.01   
+     A   26   VAL   HB     H   1    2.34    0.01   
+     A   26   VAL   HGx%   H   1    0.97    0.01   
+     A   26   VAL   HGy%   H   1    0.69    0.01   
+     A   26   VAL   C      C   13   177.7   0.05   
+     A   26   VAL   CA     C   13   67.7    0.05   
+     A   26   VAL   CB     C   13   30.9    0.05   
+     A   26   VAL   CG1    C   13   23.7    0.05   
+     A   26   VAL   CG2    C   13   21.5    0.05   
+     A   26   VAL   N      N   15   122.5   0.05   
+     A   27   LYS   H      H   1    8.56    0.01   
+     A   27   LYS   HA     H   1    4.58    0.01   
+     A   27   LYS   HBy    H   1    1.97    0.01   
+     A   27   LYS   HBx    H   1    1.45    0.01   
+     A   27   LYS   HD%    H   1    1.76    0.01   
+     A   27   LYS   HEy    H   1    2.65    0.01   
+     A   27   LYS   HEx    H   1    2.52    0.01   
+     A   27   LYS   HG%    H   1    1.50    0.01   
+     A   27   LYS   C      C   13   180.5   0.05   
+     A   27   LYS   CA     C   13   59.3    0.05   
+     A   27   LYS   CB     C   13   33.6    0.05   
+     A   27   LYS   CD     C   13   29.9    0.05   
+     A   27   LYS   CE     C   13   42.8    0.05   
+     A   27   LYS   CG     C   13   27.2    0.05   
+     A   27   LYS   N      N   15   119.3   0.05   
+     A   28   ALA   H      H   1    8.06    0.01   
+     A   28   ALA   HA     H   1    4.16    0.01   
+     A   28   ALA   HB%    H   1    1.63    0.01   
+     A   28   ALA   C      C   13   180.2   0.05   
+     A   28   ALA   CA     C   13   55.2    0.05   
+     A   28   ALA   CB     C   13   17.9    0.05   
+     A   28   ALA   N      N   15   123.4   0.05   
+     A   29   LYS   H      H   1    8.01    0.01   
+     A   29   LYS   HA     H   1    4.20    0.01   
+     A   29   LYS   HBy    H   1    2.12    0.01   
+     A   29   LYS   HBx    H   1    1.95    0.01   
+     A   29   LYS   HDy    H   1    1.81    0.01   
+     A   29   LYS   HDx    H   1    1.45    0.01   
+     A   29   LYS   HEy    H   1    3.19    0.01   
+     A   29   LYS   HEx    H   1    2.97    0.01   
+     A   29   LYS   HGy    H   1    1.77    0.01   
+     A   29   LYS   HGx    H   1    1.61    0.01   
+     A   29   LYS   C      C   13   180.2   0.05   
+     A   29   LYS   CA     C   13   59.8    0.05   
+     A   29   LYS   CB     C   13   33.3    0.05   
+     A   29   LYS   CD     C   13   30.3    0.05   
+     A   29   LYS   CE     C   13   42.5    0.05   
+     A   29   LYS   CG     C   13   26.5    0.05   
+     A   29   LYS   N      N   15   121.0   0.05   
+     A   30   ILE   H      H   1    8.28    0.01   
+     A   30   ILE   HA     H   1    3.49    0.01   
+     A   30   ILE   HB     H   1    2.33    0.01   
+     A   30   ILE   HD1%   H   1    0.89    0.01   
+     A   30   ILE   HG1y   H   1    2.02    0.01   
+     A   30   ILE   HG1x   H   1    0.68    0.01   
+     A   30   ILE   HG2%   H   1    0.69    0.01   
+     A   30   ILE   C      C   13   178.2   0.05   
+     A   30   ILE   CA     C   13   66.3    0.05   
+     A   30   ILE   CB     C   13   36.9    0.05   
+     A   30   ILE   CD1    C   13   15.0    0.05   
+     A   30   ILE   CG1    C   13   31.2    0.05   
+     A   30   ILE   CG2    C   13   17.1    0.05   
+     A   30   ILE   N      N   15   121.8   0.05   
+     A   31   GLN   H      H   1    8.45    0.01   
+     A   31   GLN   HA     H   1    3.84    0.01   
+     A   31   GLN   HBy    H   1    2.50    0.01   
+     A   31   GLN   HBx    H   1    2.00    0.01   
+     A   31   GLN   HE2x   H   1    6.90    0.01   
+     A   31   GLN   HE2y   H   1    7.71    0.01   
+     A   31   GLN   HGy    H   1    2.24    0.01   
+     A   31   GLN   HGx    H   1    1.96    0.01   
+     A   31   GLN   C      C   13   179.1   0.05   
+     A   31   GLN   CA     C   13   60.1    0.05   
+     A   31   GLN   CB     C   13   27.7    0.05   
+     A   31   GLN   CG     C   13   33.9    0.05   
+     A   31   GLN   N      N   15   123.5   0.05   
+     A   31   GLN   NE2    N   15   111.3   0.05   
+     A   32   ASP   H      H   1    8.26    0.01   
+     A   32   ASP   HA     H   1    4.29    0.01   
+     A   32   ASP   HBy    H   1    2.85    0.01   
+     A   32   ASP   HBx    H   1    2.78    0.01   
+     A   32   ASP   C      C   13   177.5   0.05   
+     A   32   ASP   CA     C   13   57.4    0.05   
+     A   32   ASP   CB     C   13   41.1    0.05   
+     A   32   ASP   N      N   15   120.8   0.05   
+     A   33   LYS   H      H   1    7.67    0.01   
+     A   33   LYS   HA     H   1    4.29    0.01   
+     A   33   LYS   HBy    H   1    1.98    0.01   
+     A   33   LYS   HBx    H   1    1.85    0.01   
+     A   33   LYS   HD%    H   1    1.71    0.01   
+     A   33   LYS   HEy    H   1    3.19    0.01   
+     A   33   LYS   HEx    H   1    3.15    0.01   
+     A   33   LYS   HG%    H   1    1.60    0.01   
+     A   33   LYS   C      C   13   178.0   0.05   
+     A   33   LYS   CA     C   13   58.6    0.05   
+     A   33   LYS   CB     C   13   34.1    0.05   
+     A   33   LYS   CD     C   13   29.2    0.05   
+     A   33   LYS   CE     C   13   42.3    0.05   
+     A   33   LYS   CG     C   13   25.4    0.05   
+     A   33   LYS   N      N   15   116.2   0.05   
+     A   34   GLU   H      H   1    8.64    0.01   
+     A   34   GLU   HA     H   1    4.63    0.01   
+     A   34   GLU   HBy    H   1    2.32    0.01   
+     A   34   GLU   HBx    H   1    1.63    0.01   
+     A   34   GLU   HGy    H   1    2.19    0.01   
+     A   34   GLU   HGx    H   1    2.07    0.01   
+     A   34   GLU   C      C   13   177.9   0.05   
+     A   34   GLU   CA     C   13   55.3    0.05   
+     A   34   GLU   CB     C   13   33.1    0.05   
+     A   34   GLU   CG     C   13   36.0    0.05   
+     A   34   GLU   N      N   15   113.8   0.05   
+     A   35   GLY   H      H   1    8.51    0.01   
+     A   35   GLY   HAy    H   1    4.18    0.01   
+     A   35   GLY   HAx    H   1    3.91    0.01   
+     A   35   GLY   C      C   13   174.0   0.05   
+     A   35   GLY   CA     C   13   46.1    0.05   
+     A   35   GLY   N      N   15   109.5   0.05   
+     A   36   ILE   H      H   1    6.17    0.01   
+     A   36   ILE   HA     H   1    4.38    0.01   
+     A   36   ILE   HB     H   1    1.40    0.01   
+     A   36   ILE   HD1%   H   1    0.74    0.01   
+     A   36   ILE   HG1y   H   1    1.36    0.01   
+     A   36   ILE   HG1x   H   1    1.06    0.01   
+     A   36   ILE   HG2%   H   1    0.92    0.01   
+     A   36   ILE   CA     C   13   58.1    0.05   
+     A   36   ILE   CB     C   13   40.6    0.05   
+     A   36   ILE   CD1    C   13   13.7    0.05   
+     A   36   ILE   CG1    C   13   27.0    0.05   
+     A   36   ILE   CG2    C   13   18.2    0.05   
+     A   36   ILE   N      N   15   121.1   0.05   
+     A   37   PRO   HA     H   1    4.59    0.01   
+     A   37   PRO   HBy    H   1    2.44    0.01   
+     A   37   PRO   HBx    H   1    1.93    0.01   
+     A   37   PRO   HDy    H   1    4.24    0.01   
+     A   37   PRO   HDx    H   1    3.69    0.01   
+     A   37   PRO   HGy    H   1    2.17    0.01   
+     A   37   PRO   HGx    H   1    2.05    0.01   
+     A   37   PRO   CA     C   13   61.6    0.05   
+     A   37   PRO   CB     C   13   32.0    0.05   
+     A   37   PRO   CD     C   13   51.0    0.05   
+     A   37   PRO   CG     C   13   28.4    0.05   
+     A   38   PRO   HA     H   1    4.15    0.01   
+     A   38   PRO   HBy    H   1    2.23    0.01   
+     A   38   PRO   HBx    H   1    1.99    0.01   
+     A   38   PRO   HDy    H   1    3.76    0.01   
+     A   38   PRO   HDx    H   1    3.70    0.01   
+     A   38   PRO   HGy    H   1    2.16    0.01   
+     A   38   PRO   HGx    H   1    1.61    0.01   
+     A   38   PRO   C      C   13   178.5   0.05   
+     A   38   PRO   CA     C   13   66.1    0.05   
+     A   38   PRO   CB     C   13   32.8    0.05   
+     A   38   PRO   CD     C   13   51.2    0.05   
+     A   38   PRO   CG     C   13   27.8    0.05   
+     A   39   ASP   H      H   1    8.63    0.01   
+     A   39   ASP   HA     H   1    4.41    0.01   
+     A   39   ASP   HB%    H   1    2.70    0.01   
+     A   39   ASP   C      C   13   176.7   0.05   
+     A   39   ASP   CA     C   13   55.9    0.05   
+     A   39   ASP   CB     C   13   40.0    0.05   
+     A   39   ASP   N      N   15   114.1   0.05   
+     A   40   GLN   H      H   1    7.85    0.01   
+     A   40   GLN   HA     H   1    4.41    0.01   
+     A   40   GLN   HBy    H   1    2.44    0.01   
+     A   40   GLN   HBx    H   1    1.82    0.01   
+     A   40   GLN   HE2x   H   1    6.71    0.01   
+     A   40   GLN   HE2y   H   1    7.35    0.01   
+     A   40   GLN   HGy    H   1    2.42    0.01   
+     A   40   GLN   HGx    H   1    2.36    0.01   
+     A   40   GLN   C      C   13   174.7   0.05   
+     A   40   GLN   CA     C   13   55.6    0.05   
+     A   40   GLN   CB     C   13   30.4    0.05   
+     A   40   GLN   CG     C   13   35.6    0.05   
+     A   40   GLN   N      N   15   116.9   0.05   
+     A   40   GLN   NE2    N   15   110.1   0.05   
+     A   41   GLN   H      H   1    7.47    0.01   
+     A   41   GLN   HA     H   1    4.16    0.01   
+     A   41   GLN   HBy    H   1    1.96    0.01   
+     A   41   GLN   HBx    H   1    1.80    0.01   
+     A   41   GLN   HE2x   H   1    5.93    0.01   
+     A   41   GLN   HE2y   H   1    6.45    0.01   
+     A   41   GLN   HGy    H   1    2.51    0.01   
+     A   41   GLN   HGx    H   1    1.61    0.01   
+     A   41   GLN   C      C   13   176.1   0.05   
+     A   41   GLN   CA     C   13   56.5    0.05   
+     A   41   GLN   CB     C   13   31.2    0.05   
+     A   41   GLN   CG     C   13   33.3    0.05   
+     A   41   GLN   N      N   15   117.1   0.05   
+     A   41   GLN   NE2    N   15   104.5   0.05   
+     A   42   ARG   H      H   1    8.31    0.01   
+     A   42   ARG   HA     H   1    4.59    0.01   
+     A   42   ARG   HBy    H   1    1.98    0.01   
+     A   42   ARG   HBx    H   1    1.55    0.01   
+     A   42   ARG   HDy    H   1    3.08    0.01   
+     A   42   ARG   HDx    H   1    2.75    0.01   
+     A   42   ARG   HE     H   1    7.68    0.01   
+     A   42   ARG   HG%    H   1    1.55    0.01   
+     A   42   ARG   C      C   13   174.8   0.05   
+     A   42   ARG   CA     C   13   55.1    0.05   
+     A   42   ARG   CB     C   13   31.3    0.05   
+     A   42   ARG   CD     C   13   43.9    0.05   
+     A   42   ARG   CG     C   13   27.2    0.05   
+     A   42   ARG   CZ     C   13   159.3   0.05   
+     A   42   ARG   N      N   15   122.0   0.05   
+     A   42   ARG   NE     N   15   84.0    0.05   
+     A   43   LEU   H      H   1    8.64    0.01   
+     A   43   LEU   HA     H   1    5.42    0.01   
+     A   43   LEU   HBy    H   1    1.52    0.01   
+     A   43   LEU   HBx    H   1    1.14    0.01   
+     A   43   LEU   HDx%   H   1    0.75    0.01   
+     A   43   LEU   HDy%   H   1    0.80    0.01   
+     A   43   LEU   HG     H   1    1.46    0.01   
+     A   43   LEU   C      C   13   175.5   0.05   
+     A   43   LEU   CA     C   13   53.0    0.05   
+     A   43   LEU   CB     C   13   45.5    0.05   
+     A   43   LEU   CD1    C   13   26.8    0.05   
+     A   43   LEU   CD2    C   13   24.5    0.05   
+     A   43   LEU   CG     C   13   27.1    0.05   
+     A   43   LEU   N      N   15   123.2   0.05   
+     A   44   ILE   H      H   1    9.28    0.01   
+     A   44   ILE   HA     H   1    5.11    0.01   
+     A   44   ILE   HB     H   1    1.64    0.01   
+     A   44   ILE   HD1%   H   1    0.69    0.01   
+     A   44   ILE   HG1y   H   1    1.35    0.01   
+     A   44   ILE   HG1x   H   1    0.94    0.01   
+     A   44   ILE   HG2%   H   1    0.77    0.01   
+     A   44   ILE   C      C   13   175.4   0.05   
+     A   44   ILE   CA     C   13   59.3    0.05   
+     A   44   ILE   CB     C   13   42.1    0.05   
+     A   44   ILE   CD1    C   13   14.2    0.05   
+     A   44   ILE   CG1    C   13   28.6    0.05   
+     A   44   ILE   CG2    C   13   17.9    0.05   
+     A   44   ILE   N      N   15   123.1   0.05   
+     A   45   PHE   H      H   1    8.76    0.01   
+     A   45   PHE   HA     H   1    4.94    0.01   
+     A   45   PHE   HBy    H   1    3.17    0.01   
+     A   45   PHE   HBx    H   1    2.72    0.01   
+     A   45   PHE   HD%    H   1    7.35    0.01   
+     A   45   PHE   HE%    H   1    7.54    0.01   
+     A   45   PHE   HZ     H   1    7.47    0.01   
+     A   45   PHE   C      C   13   173.9   0.05   
+     A   45   PHE   CA     C   13   57.8    0.05   
+     A   45   PHE   CB     C   13   44.4    0.05   
+     A   45   PHE   CD1    C   13   132.4   0.05   
+     A   45   PHE   CE1    C   13   132.4   0.05   
+     A   45   PHE   CZ     C   13   130.1   0.05   
+     A   45   PHE   N      N   15   125.5   0.05   
+     A   46   ALA   H      H   1    8.45    0.01   
+     A   46   ALA   HA     H   1    3.73    0.01   
+     A   46   ALA   HB%    H   1    0.99    0.01   
+     A   46   ALA   C      C   13   177.0   0.05   
+     A   46   ALA   CA     C   13   52.5    0.05   
+     A   46   ALA   CB     C   13   17.0    0.05   
+     A   46   ALA   N      N   15   131.4   0.05   
+     A   47   GLY   H      H   1    8.11    0.01   
+     A   47   GLY   HAy    H   1    3.99    0.01   
+     A   47   GLY   HAx    H   1    3.32    0.01   
+     A   47   GLY   C      C   13   171.8   0.05   
+     A   47   GLY   CA     C   13   46.0    0.05   
+     A   47   GLY   N      N   15   102.4   0.05   
+     A   48   LYS   H      H   1    7.49    0.01   
+     A   48   LYS   HA     H   1    4.80    0.01   
+     A   48   LYS   HB%    H   1    1.82    0.01   
+     A   48   LYS   HDy    H   1    1.91    0.01   
+     A   48   LYS   HDx    H   1    1.86    0.01   
+     A   48   LYS   HEy    H   1    3.24    0.01   
+     A   48   LYS   HEx    H   1    3.18    0.01   
+     A   48   LYS   HG%    H   1    1.53    0.01   
+     A   48   LYS   C      C   13   175.7   0.05   
+     A   48   LYS   CA     C   13   53.8    0.05   
+     A   48   LYS   CB     C   13   35.2    0.05   
+     A   48   LYS   CD     C   13   29.1    0.05   
+     A   48   LYS   CE     C   13   42.5    0.05   
+     A   48   LYS   CG     C   13   24.0    0.05   
+     A   48   LYS   N      N   15   115.3   0.05   
+     A   49   GLN   H      H   1    8.32    0.01   
+     A   49   GLN   HA     H   1    4.68    0.01   
+     A   49   GLN   HBy    H   1    2.06    0.01   
+     A   49   GLN   HBx    H   1    1.97    0.01   
+     A   49   GLN   HE2x   H   1    6.88    0.01   
+     A   49   GLN   HE2y   H   1    7.58    0.01   
+     A   49   GLN   HGy    H   1    2.41    0.01   
+     A   49   GLN   HGx    H   1    2.00    0.01   
+     A   49   GLN   C      C   13   176.1   0.05   
+     A   49   GLN   CA     C   13   55.9    0.05   
+     A   49   GLN   CB     C   13   29.9    0.05   
+     A   49   GLN   CG     C   13   36.3    0.05   
+     A   49   GLN   N      N   15   119.3   0.05   
+     A   49   GLN   NE2    N   15   111.9   0.05   
+     A   50   LEU   H      H   1    8.71    0.01   
+     A   50   LEU   HA     H   1    4.05    0.01   
+     A   50   LEU   HBy    H   1    1.43    0.01   
+     A   50   LEU   HBx    H   1    1.04    0.01   
+     A   50   LEU   HDx%   H   1    0.51    0.01   
+     A   50   LEU   HDy%   H   1    -0.17   0.01   
+     A   50   LEU   HG     H   1    1.50    0.01   
+     A   50   LEU   C      C   13   176.7   0.05   
+     A   50   LEU   CA     C   13   54.5    0.05   
+     A   50   LEU   CB     C   13   41.6    0.05   
+     A   50   LEU   CD1    C   13   26.0    0.05   
+     A   50   LEU   CD2    C   13   19.3    0.05   
+     A   50   LEU   CG     C   13   25.7    0.05   
+     A   50   LEU   N      N   15   124.9   0.05   
+     A   51   GLU   H      H   1    8.58    0.01   
+     A   51   GLU   HA     H   1    4.41    0.01   
+     A   51   GLU   HBy    H   1    2.24    0.01   
+     A   51   GLU   HBx    H   1    2.03    0.01   
+     A   51   GLU   HGy    H   1    2.48    0.01   
+     A   51   GLU   HGx    H   1    2.37    0.01   
+     A   51   GLU   C      C   13   176.3   0.05   
+     A   51   GLU   CA     C   13   56.3    0.05   
+     A   51   GLU   CB     C   13   31.7    0.05   
+     A   51   GLU   CG     C   13   36.7    0.05   
+     A   51   GLU   N      N   15   124.0   0.05   
+     A   52   ASP   H      H   1    8.18    0.01   
+     A   52   ASP   HA     H   1    4.33    0.01   
+     A   52   ASP   HB%    H   1    2.58    0.01   
+     A   52   ASP   CA     C   13   57.2    0.05   
+     A   52   ASP   CB     C   13   41.1    0.05   
+     A   52   ASP   N      N   15   121.3   0.05   
+     A   53   GLY   H      H   1    9.01    0.01   
+     A   53   GLY   HAy    H   1    4.20    0.01   
+     A   53   GLY   HAx    H   1    3.88    0.01   
+     A   53   GLY   C      C   13   175.0   0.05   
+     A   53   GLY   CA     C   13   45.4    0.05   
+     A   54   ARG   H      H   1    7.50    0.01   
+     A   54   ARG   HA     H   1    4.65    0.01   
+     A   54   ARG   HBy    H   1    2.17    0.01   
+     A   54   ARG   HBx    H   1    2.02    0.01   
+     A   54   ARG   HDy    H   1    3.12    0.01   
+     A   54   ARG   HDx    H   1    3.04    0.01   
+     A   54   ARG   HE     H   1    7.02    0.01   
+     A   54   ARG   HGy    H   1    1.80    0.01   
+     A   54   ARG   HGx    H   1    1.61    0.01   
+     A   54   ARG   C      C   13   175.2   0.05   
+     A   54   ARG   CA     C   13   54.6    0.05   
+     A   54   ARG   CB     C   13   32.6    0.05   
+     A   54   ARG   CD     C   13   43.0    0.05   
+     A   54   ARG   CG     C   13   27.8    0.05   
+     A   54   ARG   CZ     C   13   159.5   0.05   
+     A   54   ARG   N      N   15   119.8   0.05   
+     A   54   ARG   NE     N   15   85.2    0.05   
+     A   55   THR   H      H   1    8.83    0.01   
+     A   55   THR   HA     H   1    5.21    0.01   
+     A   55   THR   HB     H   1    4.57    0.01   
+     A   55   THR   HG2%   H   1    1.13    0.01   
+     A   55   THR   C      C   13   176.4   0.05   
+     A   55   THR   CA     C   13   59.7    0.05   
+     A   55   THR   CB     C   13   72.3    0.05   
+     A   55   THR   CG2    C   13   22.5    0.05   
+     A   55   THR   N      N   15   108.6   0.05   
+     A   56   LEU   H      H   1    8.16    0.01   
+     A   56   LEU   HA     H   1    4.05    0.01   
+     A   56   LEU   HBy    H   1    2.10    0.01   
+     A   56   LEU   HBx    H   1    1.21    0.01   
+     A   56   LEU   HDx%   H   1    0.74    0.01   
+     A   56   LEU   HDy%   H   1    0.61    0.01   
+     A   56   LEU   HG     H   1    1.70    0.01   
+     A   56   LEU   C      C   13   180.7   0.05   
+     A   56   LEU   CA     C   13   58.7    0.05   
+     A   56   LEU   CB     C   13   40.2    0.05   
+     A   56   LEU   CD1    C   13   26.9    0.05   
+     A   56   LEU   CD2    C   13   23.5    0.05   
+     A   56   LEU   CG     C   13   26.9    0.05   
+     A   56   LEU   N      N   15   118.4   0.05   
+     A   57   SER   H      H   1    8.51    0.01   
+     A   57   SER   HA     H   1    4.25    0.01   
+     A   57   SER   HBy    H   1    3.87    0.01   
+     A   57   SER   HBx    H   1    3.75    0.01   
+     A   57   SER   C      C   13   178.5   0.05   
+     A   57   SER   CA     C   13   60.9    0.05   
+     A   57   SER   CB     C   13   62.6    0.05   
+     A   57   SER   N      N   15   113.4   0.05   
+     A   58   ASP   H      H   1    8.02    0.01   
+     A   58   ASP   HA     H   1    4.28    0.01   
+     A   58   ASP   HBy    H   1    3.02    0.01   
+     A   58   ASP   HBx    H   1    2.30    0.01   
+     A   58   ASP   C      C   13   177.5   0.05   
+     A   58   ASP   CA     C   13   57.4    0.05   
+     A   58   ASP   CB     C   13   40.4    0.05   
+     A   58   ASP   N      N   15   124.9   0.05   
+     A   59   TYR   H      H   1    7.27    0.01   
+     A   59   TYR   HA     H   1    4.69    0.01   
+     A   59   TYR   HBy    H   1    3.50    0.01   
+     A   59   TYR   HBx    H   1    2.54    0.01   
+     A   59   TYR   HD%    H   1    7.24    0.01   
+     A   59   TYR   HE%    H   1    6.89    0.01   
+     A   59   TYR   C      C   13   174.5   0.05   
+     A   59   TYR   CA     C   13   58.4    0.05   
+     A   59   TYR   CB     C   13   40.1    0.05   
+     A   59   TYR   CD1    C   13   133.5   0.05   
+     A   59   TYR   CE1    C   13   118.6   0.05   
+     A   59   TYR   N      N   15   116.0   0.05   
+     A   60   ASN   H      H   1    8.15    0.01   
+     A   60   ASN   HA     H   1    4.38    0.01   
+     A   60   ASN   HBy    H   1    3.26    0.01   
+     A   60   ASN   HBx    H   1    2.93    0.01   
+     A   60   ASN   HD2y   H   1    7.57    0.01   
+     A   60   ASN   HD2x   H   1    6.91    0.01   
+     A   60   ASN   C      C   13   174.3   0.05   
+     A   60   ASN   CA     C   13   54.3    0.05   
+     A   60   ASN   CB     C   13   37.3    0.05   
+     A   60   ASN   N      N   15   115.8   0.05   
+     A   60   ASN   ND2    N   15   113.2   0.05   
+     A   61   ILE   H      H   1    7.40    0.01   
+     A   61   ILE   HA     H   1    3.40    0.01   
+     A   61   ILE   HB     H   1    1.38    0.01   
+     A   61   ILE   HD1%   H   1    0.43    0.01   
+     A   61   ILE   HG1y   H   1    1.16    0.01   
+     A   61   ILE   HG1x   H   1    -0.40   0.01   
+     A   61   ILE   HG2%   H   1    0.47    0.01   
+     A   61   ILE   C      C   13   174.4   0.05   
+     A   61   ILE   CA     C   13   62.7    0.05   
+     A   61   ILE   CB     C   13   36.8    0.05   
+     A   61   ILE   CD1    C   13   14.8    0.05   
+     A   61   ILE   CG1    C   13   28.5    0.05   
+     A   61   ILE   CG2    C   13   17.6    0.05   
+     A   61   ILE   N      N   15   119.2   0.05   
+     A   62   GLN   H      H   1    7.71    0.01   
+     A   62   GLN   HA     H   1    4.50    0.01   
+     A   62   GLN   HBy    H   1    2.22    0.01   
+     A   62   GLN   HBx    H   1    1.91    0.01   
+     A   62   GLN   HE2x   H   1    6.90    0.01   
+     A   62   GLN   HE2y   H   1    7.36    0.01   
+     A   62   GLN   HG%    H   1    2.32    0.01   
+     A   62   GLN   C      C   13   175.5   0.05   
+     A   62   GLN   CA     C   13   53.8    0.05   
+     A   62   GLN   CB     C   13   32.0    0.05   
+     A   62   GLN   CG     C   13   33.7    0.05   
+     A   62   GLN   N      N   15   125.4   0.05   
+     A   62   GLN   NE2    N   15   112.8   0.05   
+     A   63   LYS   H      H   1    8.45    0.01   
+     A   63   LYS   HA     H   1    3.94    0.01   
+     A   63   LYS   HBy    H   1    2.04    0.01   
+     A   63   LYS   HBx    H   1    1.89    0.01   
+     A   63   LYS   HD%    H   1    1.76    0.01   
+     A   63   LYS   HE%    H   1    3.06    0.01   
+     A   63   LYS   HG%    H   1    1.48    0.01   
+     A   63   LYS   C      C   13   176.0   0.05   
+     A   63   LYS   CA     C   13   58.1    0.05   
+     A   63   LYS   CB     C   13   32.7    0.05   
+     A   63   LYS   CD     C   13   29.9    0.05   
+     A   63   LYS   CE     C   13   42.3    0.05   
+     A   63   LYS   CG     C   13   24.3    0.05   
+     A   63   LYS   N      N   15   120.7   0.05   
+     A   64   GLU   H      H   1    9.35    0.01   
+     A   64   GLU   HA     H   1    3.36    0.01   
+     A   64   GLU   HBy    H   1    2.54    0.01   
+     A   64   GLU   HBx    H   1    2.39    0.01   
+     A   64   GLU   HGy    H   1    2.28    0.01   
+     A   64   GLU   HGx    H   1    2.21    0.01   
+     A   64   GLU   C      C   13   175.2   0.05   
+     A   64   GLU   CA     C   13   58.4    0.05   
+     A   64   GLU   CB     C   13   26.2    0.05   
+     A   64   GLU   CG     C   13   37.4    0.05   
+     A   64   GLU   N      N   15   115.4   0.05   
+     A   65   SER   H      H   1    7.78    0.01   
+     A   65   SER   HA     H   1    4.62    0.01   
+     A   65   SER   HBy    H   1    3.86    0.01   
+     A   65   SER   HBx    H   1    3.60    0.01   
+     A   65   SER   HG     H   1    5.97    0.01   
+     A   65   SER   C      C   13   171.9   0.05   
+     A   65   SER   CA     C   13   61.1    0.05   
+     A   65   SER   CB     C   13   64.9    0.05   
+     A   65   SER   N      N   15   115.5   0.05   
+     A   66   THR   H      H   1    8.71    0.01   
+     A   66   THR   HA     H   1    5.24    0.01   
+     A   66   THR   HB     H   1    4.06    0.01   
+     A   66   THR   HG2%   H   1    0.89    0.01   
+     A   66   THR   C      C   13   173.7   0.05   
+     A   66   THR   CA     C   13   62.2    0.05   
+     A   66   THR   CB     C   13   70.0    0.05   
+     A   66   THR   CG2    C   13   21.6    0.05   
+     A   66   THR   N      N   15   117.9   0.05   
+     A   67   LEU   H      H   1    9.35    0.01   
+     A   67   LEU   HA     H   1    4.96    0.01   
+     A   67   LEU   HB%    H   1    1.60    0.01   
+     A   67   LEU   HDx%   H   1    0.57    0.01   
+     A   67   LEU   HDy%   H   1    0.64    0.01   
+     A   67   LEU   HG     H   1    1.72    0.01   
+     A   67   LEU   C      C   13   175.7   0.05   
+     A   67   LEU   CA     C   13   53.9    0.05   
+     A   67   LEU   CB     C   13   44.1    0.05   
+     A   67   LEU   CD1    C   13   25.4    0.05   
+     A   67   LEU   CD2    C   13   24.9    0.05   
+     A   67   LEU   CG     C   13   29.7    0.05   
+     A   67   LEU   N      N   15   127.2   0.05   
+     A   68   HIS   H      H   1    9.10    0.01   
+     A   68   HIS   HA     H   1    5.45    0.01   
+     A   68   HIS   HD2    H   1    7.16    0.01   
+     A   68   HIS   HE1    H   1    8.76    0.01   
+     A   68   HIS   C      C   13   172.8   0.05   
+     A   68   HIS   CA     C   13   55.3    0.05   
+     A   68   HIS   CD2    C   13   120.4   0.05   
+     A   68   HIS   CE1    C   13   137.4   0.05   
+     A   68   HIS   N      N   15   117.8   0.05   
+     A   69   LEU   H      H   1    8.50    0.01   
+     A   69   LEU   HA     H   1    5.28    0.01   
+     A   69   LEU   HBy    H   1    1.42    0.01   
+     A   69   LEU   HBx    H   1    1.05    0.01   
+     A   69   LEU   HDx%   H   1    0.65    0.01   
+     A   69   LEU   HDy%   H   1    0.80    0.01   
+     A   69   LEU   HG     H   1    1.30    0.01   
+     A   69   LEU   C      C   13   174.2   0.05   
+     A   69   LEU   CA     C   13   53.3    0.05   
+     A   69   LEU   CB     C   13   44.7    0.05   
+     A   69   LEU   CD1    C   13   25.9    0.05   
+     A   69   LEU   CD2    C   13   23.5    0.05   
+     A   69   LEU   CG     C   13   27.5    0.05   
+     A   69   LEU   N      N   15   125.8   0.05   
+     A   70   VAL   H      H   1    8.98    0.01   
+     A   70   VAL   HA     H   1    4.35    0.01   
+     A   70   VAL   HB     H   1    1.82    0.01   
+     A   70   VAL   HGx%   H   1    1.00    0.01   
+     A   70   VAL   HGy%   H   1    0.88    0.01   
+     A   70   VAL   C      C   13   174.3   0.05   
+     A   70   VAL   CA     C   13   60.9    0.05   
+     A   70   VAL   CB     C   13   35.0    0.05   
+     A   70   VAL   CG1    C   13   21.4    0.05   
+     A   70   VAL   CG2    C   13   21.4    0.05   
+     A   70   VAL   N      N   15   127.2   0.05   
+     A   71   LEU   H      H   1    8.19    0.01   
+     A   71   LEU   HA     H   1    4.93    0.01   
+     A   71   LEU   HBy    H   1    1.81    0.01   
+     A   71   LEU   HBx    H   1    1.46    0.01   
+     A   71   LEU   HDx%   H   1    0.94    0.01   
+     A   71   LEU   HDy%   H   1    0.82    0.01   
+     A   71   LEU   HG     H   1    1.71    0.01   
+     A   71   LEU   C      C   13   176.9   0.05   
+     A   71   LEU   CA     C   13   54.4    0.05   
+     A   71   LEU   CB     C   13   42.3    0.05   
+     A   71   LEU   CD1    C   13   25.1    0.05   
+     A   71   LEU   CD2    C   13   24.6    0.05   
+     A   71   LEU   CG     C   13   28.0    0.05   
+     A   71   LEU   N      N   15   126.9   0.05   
+     A   72   ARG   H      H   1    8.36    0.01   
+     A   72   ARG   HA     H   1    4.57    0.01   
+     A   72   ARG   HBy    H   1    2.00    0.01   
+     A   72   ARG   HBx    H   1    1.59    0.01   
+     A   72   ARG   HD%    H   1    3.19    0.01   
+     A   72   ARG   HE     H   1    7.01    0.01   
+     A   72   ARG   HG%    H   1    1.57    0.01   
+     A   72   ARG   C      C   13   176.3   0.05   
+     A   72   ARG   CA     C   13   55.0    0.05   
+     A   72   ARG   CB     C   13   32.3    0.05   
+     A   72   ARG   CD     C   13   43.6    0.05   
+     A   72   ARG   CG     C   13   28.0    0.05   
+     A   72   ARG   CZ     C   13   159.5   0.05   
+     A   72   ARG   N      N   15   119.0   0.05   
+     A   72   ARG   NE     N   15   84.6    0.05   
+     A   73   LEU   H      H   1    8.23    0.01   
+     A   73   LEU   HA     H   1    4.17    0.01   
+     A   73   LEU   HBy    H   1    1.73    0.01   
+     A   73   LEU   HBx    H   1    1.60    0.01   
+     A   73   LEU   HDx%   H   1    0.96    0.01   
+     A   73   LEU   HDy%   H   1    0.91    0.01   
+     A   73   LEU   HG     H   1    1.77    0.01   
+     A   73   LEU   C      C   13   177.3   0.05   
+     A   73   LEU   CA     C   13   57.0    0.05   
+     A   73   LEU   CB     C   13   42.4    0.05   
+     A   73   LEU   CD1    C   13   25.4    0.05   
+     A   73   LEU   CD2    C   13   24.0    0.05   
+     A   73   LEU   CG     C   13   27.3    0.05   
+     A   73   LEU   N      N   15   122.9   0.05   
+     A   74   ARG   H      H   1    7.70    0.01   
+     A   74   ARG   HA     H   1    4.41    0.01   
+     A   74   ARG   HBy    H   1    1.91    0.01   
+     A   74   ARG   HBx    H   1    1.73    0.01   
+     A   74   ARG   HD%    H   1    3.19    0.01   
+     A   74   ARG   HE     H   1    7.09    0.01   
+     A   74   ARG   HG%    H   1    1.64    0.01   
+     A   74   ARG   C      C   13   176.0   0.05   
+     A   74   ARG   CA     C   13   55.3    0.05   
+     A   74   ARG   CB     C   13   31.1    0.05   
+     A   74   ARG   CD     C   13   43.4    0.05   
+     A   74   ARG   CG     C   13   27.2    0.05   
+     A   74   ARG   CZ     C   13   159.7   0.05   
+     A   74   ARG   N      N   15   115.4   0.05   
+     A   74   ARG   NE     N   15   83.6    0.05   
+     A   75   GLY   H      H   1    8.16    0.01   
+     A   75   GLY   HAy    H   1    3.92    0.01   
+     A   75   GLY   HAx    H   1    3.84    0.01   
+     A   75   GLY   C      C   13   173.9   0.05   
+     A   75   GLY   CA     C   13   45.3    0.05   
+     A   75   GLY   N      N   15   108.8   0.05   
+     A   76   GLY   H      H   1    8.16    0.01   
+     A   76   GLY   HAy    H   1    3.78    0.01   
+     A   76   GLY   HAx    H   1    3.70    0.01   
+     A   76   GLY   CA     C   13   46.2    0.05   
+     A   76   GLY   N      N   15   115.2   0.05   
+
+   stop_
+
+save_
+
+save_nef_rdc_restraint_list_DYNAMO/PALES_residual_dipolar_coupling_restraints_1
+   _nef_rdc_restraint_list.sf_category        nef_rdc_restraint_list
+   _nef_rdc_restraint_list.sf_framecode       nef_rdc_restraint_list_DYNAMO/PALES_residual_dipolar_coupling_restraints_1
+   _nef_rdc_restraint_list.potential_type     square-well-parabolic
+   _nef_rdc_restraint_list.restraint_origin   measured
+   _nef_rdc_restraint_list.tensor_magnitude   .
+   _nef_rdc_restraint_list.tensor_rhombicity  .
+
+   loop_
+      _nef_rdc_restraint.index
+      _nef_rdc_restraint.restraint_id
+      _nef_rdc_restraint.restraint_combination_id
+      _nef_rdc_restraint.chain_code_1
+      _nef_rdc_restraint.sequence_code_1
+      _nef_rdc_restraint.residue_name_1
+      _nef_rdc_restraint.atom_name_1
+      _nef_rdc_restraint.chain_code_2
+      _nef_rdc_restraint.sequence_code_2
+      _nef_rdc_restraint.residue_name_2
+      _nef_rdc_restraint.atom_name_2
+      _nef_rdc_restraint.weight
+      _nef_rdc_restraint.target_value
+      _nef_rdc_restraint.target_value_uncertainty
+      _nef_rdc_restraint.lower_linear_limit
+      _nef_rdc_restraint.lower_limit
+      _nef_rdc_restraint.upper_limit
+      _nef_rdc_restraint.upper_linear_limit
+      _nef_rdc_restraint.scale
+      _nef_rdc_restraint.distance_dependent
+
+     1   1   .   A   39   ASP   H   A   39   ASP   N   1.0   -0.496   .   .   -1.496   0.504   .   .   .   
+
+   stop_
+
+save_
