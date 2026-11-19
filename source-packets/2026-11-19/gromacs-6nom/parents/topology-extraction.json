@@ -1,12 +1,1 @@
-{
-  "parent_file": "6nom-amber14.top",
-  "parent_sha256": "17cf95f4ec6a590e9cf0f311f3da7e10e81572f0469b0fedf6fbc28587783b5a",
-  "byte_range_half_open": [
-    1702,
-    64493
-  ],
-  "output_file": "6nom-atom-map.top",
-  "output_sha256": "098a2d3c2cc4203b5e61a8c9dcd85054383f2271e6549f419d7638965664392c",
-  "ordered_atom_count": 715,
-  "local_grammar": "GromacsPTParser.gromacs_pt, ANTLR 4.13.0, zero syntax errors"
-}
+../../../../review-packets/pdbj-2026-11-05/6nom-study-gromacs-atom-map/work/topology-extraction.json
