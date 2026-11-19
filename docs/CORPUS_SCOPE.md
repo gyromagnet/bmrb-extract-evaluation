@@ -9,7 +9,7 @@ scope reclassifies their obligations rather than deleting the 96-pair matrix.
 
 ## Evidence and limits
 
-The local [historical counts](../examples/format-coverage-plan.csv) total 1,398
+The local [historical counts](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/examples/format-coverage-plan.csv) total 1,398
 restraint records and 300 peak records, including 13 and 8 unknown respectively.
 The original collection period, population, unit (files or depositions), and
 handling of multiple files per deposition are not established by that CSV.
