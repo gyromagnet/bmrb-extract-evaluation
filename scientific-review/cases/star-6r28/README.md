@@ -18,4 +18,4 @@ Original wwPDB unified NMR-STAR example with sequence, 112 shifts, three distanc
 | PDBj | 8000319 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900023 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/star-6r28/provenance.json) · [Captured service feedback](../../supporting-records/star-6r28/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/star-6r28/provenance.json) · [Captured service feedback](../../../supporting-records/star-6r28/feedback.json) · [Hosted artifacts](outputs/)

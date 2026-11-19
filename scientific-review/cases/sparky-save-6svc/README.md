@@ -20,4 +20,4 @@ Derivative SPARKY save/ornament grammar fixture containing ordered ppm axes and 
 | PDBj | 8000328 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900036 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/sparky-save-6svc/provenance.json) · [Captured service feedback](../../supporting-records/sparky-save-6svc/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/sparky-save-6svc/provenance.json) · [Captured service feedback](../../../supporting-records/sparky-save-6svc/feedback.json) · [Hosted artifacts](outputs/)

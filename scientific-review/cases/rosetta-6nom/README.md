@@ -19,4 +19,4 @@ Derivative ROSETTA atom-pair restraints with function and distance-bound represe
 | PDBj | 8000325 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900033 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/rosetta-6nom/provenance.json) · [Captured service feedback](../../supporting-records/rosetta-6nom/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/rosetta-6nom/provenance.json) · [Captured service feedback](../../../supporting-records/rosetta-6nom/feedback.json) · [Hosted artifacts](outputs/)

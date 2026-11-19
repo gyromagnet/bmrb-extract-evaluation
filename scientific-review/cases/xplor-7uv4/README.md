@@ -19,4 +19,4 @@ Native XPLOR-NIH restraints with wildcard selections, ambiguous assignment group
 | PDBj | 8000320 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900024 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/xplor-7uv4/provenance.json) · [Captured service feedback](../../supporting-records/xplor-7uv4/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/xplor-7uv4/provenance.json) · [Captured service feedback](../../../supporting-records/xplor-7uv4/feedback.json) · [Hosted artifacts](outputs/)
