@@ -73,7 +73,7 @@ NEF uses `nef`/`nm-uni-nef`.
 
 For a bounded, **local-only functional qualification** with checks for
 stage transitions, retained output files, hashes and joined ledgers, follow
-[CLI smoke validation](CLI_SMOKE_VALIDATION.md). The document also describes
+[CLI smoke validation](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/docs/CLI_SMOKE_VALIDATION.md). The document also describes
 how to authorize a single hosted run separately.
 
 The legacy **positional fixture path** mode remains available for historical

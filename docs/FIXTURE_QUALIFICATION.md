@@ -309,7 +309,7 @@ against repeating that acceptance mistake.
 
 ## Full rebased v9 campaign
 
-The [v9 packet-by-packet review](CORPUS_QUALIFICATION_V9.md) supersedes the native
+The [v9 packet-by-packet review](https://github.com/gyromagnet/bmrb-extract-evaluation/blob/3840fd7bac8489d31f57210ee8022080c179ca2f/docs/CORPUS_QUALIFICATION_V9.md) supersedes the native
 full-campaign counts as current evidence. It retains all historical snapshots.
 All 66 candidates were selected: 52 executed and 14 blocked. The seven OK,
 37 warning and eight error outcomes are unchanged from v8; six errors belong to
