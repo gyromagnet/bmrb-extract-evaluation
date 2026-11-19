@@ -40,8 +40,19 @@ A reported **completed conversion** denotes service-reported execution status, n
 
 The collection includes native source extracts, derivative controls, intentionally unmatched diagnostics, and cases with incomplete same-study companions. These distinctions are documented in the case descriptions and index. No local scientific tests or new hosted submissions were performed during the dossier restructuring.
 
-## Relationship to retained historical corpora
+## Relationship to historical source and review collections
 
-The case directories are authoritative for the **submitted bytes and captured hosted attempts** in this 26-case review, not for every earlier acquisition or trial. The historical `source-packets/2026-11-19/` acquisition dossier retains candidate sources, parents, diagnostic leads, source URLs, hash provenance, and explicit negative findings. The earlier `review-packets/pdbj-2026-11-05/` collection retains additional cases, attempts, blocked controls, and distinct output evidence. The root `supporting-records/` directory retains per-case provenance, submission and feedback JSON, which are not byte-identical with the review's conversion logs.
+The case directories are authoritative for the **submitted bytes and captured
+hosted attempts** in the current 26-case review, not for every earlier
+acquisition or trial. Earlier source acquisition and manual-review packet
+trees have been retired from the active checkout and preserved, with all
+original regular files, at Git commit `46ba5d14245dd686fc7b67e2f81b53d4763b7e96`. See
+[archived packet evidence](../docs/ARCHIVED_PACKET_EVIDENCE.md) to recover
+their unique attempts, negative findings, parents, and source hashes.
 
-The machine-readable [cross-corpus blob inventory](../docs/corpus-identity-inventory.csv) identifies identical Git blobs. It is **not** a claim of semantic or attempt-level equivalence. Do not delete source acquisition, historical review, or supporting records on the basis of matching bytes alone. In particular, retain their unique files until their scientific provenance and consumers have been reconciled.
+The root [supporting-records/](../supporting-records/README.md) directory
+retains this dossier's per-case provenance, submission and feedback JSON.
+Historical `source` and `historical_repository_path` fields within these
+records are interpreted against the archive commit when they point to the
+retired directories. This does not alter current submitted inputs or make
+archived diagnostic cases scientifically qualified.

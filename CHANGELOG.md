@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Removed historical acquisition staging and manual-review packet collections
+  from the active corpus, retaining the original regular files at pinned Git
+  archive commit `46ba5d14245dd686fc7b67e2f81b53d4763b7e96`. The current scientific review,
+  supporting records, qualification fixtures, and issue reproductions remain.
+
+
 ### Added
 
 - Explicit BMRB development and production deployment identities, preserving the
