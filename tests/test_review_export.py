@@ -23,6 +23,7 @@ from bmrb_extract_evaluation.review_export import (
 
 if TYPE_CHECKING:
     from pathlib import Path
+    from typing import Any
 
 
 def write_json(path: Path, payload: object) -> None:
@@ -84,9 +85,13 @@ def _write_case_service(
     }
 
 
-def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path, Path]:
-    source, records = tmp_path / "scientific-review", tmp_path / "supporting-records"
-    case = "test-one"
+def _seed_case_records(
+    source: Path,
+    records: Path,
+    case: str,
+    *,
+    multiple_submissions: bool,
+) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
     input_path = source / "cases" / case / "inputs" / "test.cif"
     input_path.parent.mkdir(parents=True)
     input_path.write_bytes(b"data_foo\n")
@@ -99,8 +104,8 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
         }
     ]
     provenance = {"case": case, "inputs": [{**upload_plan[0], "bytes": input_path.stat().st_size}]}
-    submission = {"target": "onedep", "upload_plan": upload_plan}
-    feedback = {"services": {}}
+    submission: dict[str, Any] = {"target": "onedep", "upload_plan": upload_plan}
+    feedback: dict[str, Any] = {"services": {}}
     services = (
         ("pdbj", "101", "conversion_completed", "downloaded"),
         ("bmrb", "202", "conversion_failed", "unavailable"),
@@ -118,7 +123,7 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
         )
     for name, body in (("provenance", provenance), ("submission", submission), ("feedback", feedback)):
         write_json(records / case / f"{name}.json", body)
-    assessment = {
+    assessment: dict[str, Any] = {
         "case": case,
         "title": "1ABC · test",
         "summary": "A test case.",
@@ -132,6 +137,18 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
             "limitation": "Unreviewed.",
         },
     }
+    return assessment, submission, feedback
+
+
+def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path, Path]:
+    source, records = tmp_path / "scientific-review", tmp_path / "supporting-records"
+    case = "test-one"
+    assessment, submission, feedback = _seed_case_records(
+        source,
+        records,
+        case,
+        multiple_submissions=multiple_submissions,
+    )
     write_json(records / "review-catalog.json", {"schema_version": 1, "case_order": [case], "cases": [assessment]})
     write_json(
         records / "review-coverage.json",
