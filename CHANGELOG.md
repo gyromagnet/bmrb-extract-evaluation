@@ -1,92 +1,36 @@
 # Changelog
 
+Notable changes to the evaluation tools and evidence artifacts. Detailed implementation history is recorded in Git.
+
 ## [Unreleased]
 
 ### Added
 
-- Explicit BMRB development and production deployment identities, preserving the
-  historical development alias and existing execution defaults.
+- Canonical source, packet, conversion-attempt and independent scientific-assessment records, a 26-case review catalog, a 72-row coverage catalog and a 695-file immutable evidence inventory.
+- Deterministic, offline `bmrb-review` export and verification commands, with checks for source/packet associations, submitted roles, conversion logs, download manifests, hashes, generated views and unexpected files.
+- Reviewer-facing paired PDBj/BMRB production dossier with exact submitted inputs, redacted conversion logs, hosted outputs and explicit limitations.
+- Independently checked, purpose-scoped NMR-STAR/NEF shift controls, negative/metamorphic tests and hash-bound repeated local evidence.
+- Matched 2L9R CNS hydrogen-bond and 2MTX/BMRB 25190 BIOSYM source probes, with preserved original materials, geometry findings and unresolved interpretations.
+- An official scope/case catalog with reader, workflow and interaction obligations, plus provenance-bound candidate building, audits, client execution and comparisons.
+- Historical source-acquisition provenance, archive pointers, and documentation of public PDB native-format source availability and its limits.
 
-- Reproducible matched 2L9R/BMRB 17484 CNS hydrogen-bond subset, immutable public
-  originals, fact-checked RDC exclusions, all-model geometry and independent
-  shift/restraint/coordinate preservation checks. Retain every raw violation and
-  unresolved native warning; do not certify the complete deposition.
-
-### Fixed
-
-- Discover hosted download approval state and support explicit acknowledgment of
-  reviewed results before retrieval. Preserve original ZIPs and hashes, enforce
-  aggregate extraction limits, and protect retained evidence during failed retries.
-
-- Accept valid whitespace-separated loop values following a semicolon text
-  delimiter; preserve their tokens and source positions instead of rejecting
-  complete archived NMR-STAR records.
-
-- Independently check XML well-formedness with entity-safe parsing, including
-  malformed diagnostic controls; well-formed XML alone does not establish
-  producer or schema conformance.
-
-- Classify unsupported CNS/XPLOR selections as unverified scientific semantics
-  instead of invalid source syntax. Continue checking other restraint files so
-  an unsupported wildcard cannot hide a measured coordinate/bound conflict.
-
-### Added
-
-- Added an independently checked, purpose-scoped STAR/NEF shift core with
-  immutable source provenance, scientific corruption/metamorphic tests,
-  hash-bound repeated native evidence and an installed `just shift-core` CLI.
-  Missing archival metadata remains distinct from a conversion-profile pass.
-
-
-- Preserve an offline matched 2MTX/BMRB 25190 source candidate, immutable
-  preparation and independent correspondence/BIOSYM geometry reports with
-  explicit unchecked semantics and retained violations.
-
-- Retain three complete archived 2BUG ARIA report groups as an explicit reader
-  probe, with matching-context results and extraction limits.
-
-- Retain the complete archived 5NIQ SYBYL table with extraction/transport limits,
-  and record rejected constructed candidates and preserved originals accurately.
-
-- Collect matching 2MTX coordinates/BMRB data with the archived BIOSYM specimen,
-  and type the verified 6YEG ISD subfile explicitly; retain qualification limits.
-
-
-- Defined a versioned, workflow-based corpus scope with reader obligations,
-  selected format interactions, topology prerequisites and explicit exclusions.
-  Historical counts remain provisional and do not imply joint usage frequencies.
-
-
-- Independent source/geometry and bounded output-preservation audit commands.
-  Unknown properties prevent scientific qualification; supplied evidence must
-  match the packet input and retained output hashes.
 ### Changed
 
-
-- Added installable packet assembly, collection, explicit execution, evidence and comparison commands; inputs are hash-verified before packet execution.
-
-
-- Made the workflow scope the default official packet selection with a packaged
-  case catalog, contract-bound build snapshots and a read-only readiness audit.
-  The historical Cartesian matrix is an explicit stress suite. Missing and
-  blocked obligations remain visible; official runs block unresolved prerequisites.
+- Reduced the active repository by retiring superseded November 5 review packets, November 19 acquisition staging, P0 browser runner and duplicated helpers. The complete pre-cleanup tree remains at `archive/review-evidence-before-cleanup-20261123`; unique original source acquisitions remain in the active tree.
+- Moved review interpretation into canonical supporting records; case READMEs and summary CSVs are derived views, not independent scientific authority.
+- Made the workflow scope the default official packet selection. The 96-pair Cartesian matrix remains available as optional stress; required-but-blocked obligations stay in the qualification denominator.
+- Explicitly distinguished BMRB production and development endpoints; recorded local, PDBj and BMRB comparisons without treating deployment/version similarity as proof of equivalence.
+- Strengthened package build isolation and the separation of evidence capture, scientific validation and hosted execution.
 
 ### Fixed
 
-- Return failure for incomplete, unchecked, non-submittable or empty packet
-  selections, so skipped checks cannot produce a successful acceptance gate.
+- Hosted download approval/retrieval, retained ZIP hashes, aggregate extraction limits and evidence preservation across failed retries.
+- Parsing of whitespace-separated loop values following a semicolon-delimited text field, with preserved source positions.
+- XML well-formedness checks using entity-safe parsing, without confusing syntax acceptance with schema/producer validity.
+- Classification of unsupported CNS/XPLOR semantics and continuation of other restraint checks despite unsupported wildcard constructs.
+- BIOSYM header/model/coordinate validation, negative XEASY attempt attribution and preservation of native failure evidence.
+- Several documentation-derived peak/restraint fixtures and synthetic polymer metadata, while retaining original inputs as negative controls.
 
-- Build through the declared isolated backend range instead of the installed
-  uv executable's potentially incompatible fast path.
+### Removed
 
-- Reject unsupported BIOSYM header versions, missing model identities and
-  nonfinite coordinate positions in matched-source checks.
-
-- Bind negative XEASY results to the last recorded attempt and exact native
-  error count, preventing stale or unrelated errors from counting as success.
-
-
-- Repair documentation-derived peak and restraint fixtures, modern NMR-STAR
-  saveframe metadata and synthetic polymer identity metadata; preserve original
-  inputs as negative controls. Retain PIPP obligations as blocked instead of
-  treating NMRPipe's selector as evidence for a PIPP peak reader.
+- Obsolete tracked `review-packets/`, `source-packets/`, `p0_suite/`, the packaged P0 runner, duplicated `complete_verified_packets.py` and the superseded root scope symlink. Historical runs remain accessible through the archival Git ref.

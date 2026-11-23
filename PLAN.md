@@ -1,95 +1,33 @@
 # Plan
 
-## 1. Assemble initial test set
+This document records execution strategy; [DESIGN.md](DESIGN.md) defines the scientific and architectural requirements, [STATUS.md](STATUS.md) reports current evidence, and [TODO.md](TODO.md) contains immediate work.
 
-1. [ ] Formats submitted to OneDep during the **past five years**, based on a list requested from Masashi
-2. [ ] Filtered subset of scraped test files (`test_files/scraped/`)
-3. [ ] Edge cases
-4. [ ] Additional test files from Kumaran
+## 1. Establish an authoritative matched-source baseline
 
-## 2. Compare hosted services
+Use immutable public source material and full acquisition provenance to construct one scientifically coherent OneDep-style bundle with coordinates, chemical shifts and restraints but no required peak list. Start with 2MTX/BMRB 25190 only while its BIOSYM producer semantics are recoverable; otherwise switch to a better-documented CNS/CYANA source. Keep full original entries and explicitly label any derived shifts-only or extracted-restraint view.
 
-1. [ ] Run comparable input bundles through PDBj and BMRB; record source files, workflow mode, generated outputs, reports, and environment metadata.
-2. [ ] Review outputs for scientific accuracy.
+Independently establish atom and residue mappings, source facts, ensemble/averaging conventions, original units and restraint tolerances. A positive control is admitted only when every asserted relationship has a justified disposition; native warnings and unchecked properties remain visible. Investigate publicly archived native restraint material without assuming it reproduces the exact OneDep upload; see [source availability](docs/DEPOSITION_SOURCE_AVAILABILITY.md).
 
-## 3. Evaluate results
+## 2. Replace synthetic geometry and qualify individual readers
 
-1. [ ] Review preservation and scientific validity of converted content
-2. [ ] Assess whether validation reports explain errors clearly and help depositors correct them.
+Replace shared synthetic geometry in *scientific positive* packets with provenance-bound matched bundles, preserving the old fixtures as constructed or negative controls. Bind each new packet to source bytes, upload roles and expected scientific facts.
 
-## Repository consolidation
+Qualify individual dialects with one real positive and a targeted single-cause negative before expanding pairwise interactions. Resolve ARIA report completeness, 6YEG numbering, the 5NIQ modified-residue mapping, a genuine PONDEROSA export and the PIPP capability/unsupported decision. For AMBER, GROMACS and CHARMM, require matched topology, parameter/include files and an independently checked atom-index map before counting positive coverage.
 
-Package the existing experiment code before changing scientific behavior. Keep
-fixture IDs, input bytes, upload roles and evidence schemas stable. Validate
-installed wheels independently of either source checkout, then run a bounded
-local conversion. Retain legacy backend entry points for the migration period.
-Reconcile branch differences by content before retiring history or evidence.
+## 3. Extend independent scientific preservation checks
 
-## Scope-based qualification
+Cover semantic distinctions in NMR-STAR/NEF and native readers: uncertainties, ambiguity and pseudoatoms, missingness, units, multiple lists, author numbering, peak dimensions, restraints and ensemble coordinates. Pin producer versions, resource/dictionary identities and applicable format rules. Require corruption and metamorphic controls for silent loss, invention, duplication, changed precision/units, assignment changes, incorrect acceptance and unjustified rejection.
 
-Use src/bmrb_extract_evaluation/data/scope-v1.toml to order individual reader and no-peak workflow
-qualification before selected interactions and optional stress. Reconcile its
-reader obligations with each pinned target's capabilities. The corpus readiness audit binds requirements and packet identities to client
-results; native/scientific qualification must be incorporated independently
-without treating blocked or unobserved results as passes. Retain the original 96-pair stress suite.
+Independent scientific expectations must not be inferred from converter completion or a second converter's agreement. Preserve the source-to-output trace and mark unsupported or unchecked properties explicitly.
 
-## Close the scientific qualification gaps
+## 4. Qualify the official corpus locally
 
-Begin with explicit-assignment shifts-only controls and independently verified
-source/output relationships. Require corruption and metamorphic checks,
-hash-bound native evidence and repeatability before expanding the admitted
-semantics. Separate a closed conversion-profile exit from archival deposition
-requirements that the source format or fixture does not provide.
+Follow the packaged `src/bmrb_extract_evaluation/data/scope-v1.toml` contract. Qualify individual readers and no-peak workflows first, then unified/replacement workflows and the 17 required interactions; retain the remaining 79 historical pairs as optional stress. Bind every result to packet hashes, selected options, target/image/resource identities, native diagnostics and scientific checks.
 
+Report each of 137 obligations separately across provenance, integrity, native outcome, diagnostics and scientific correspondence. Blocked/unobserved obligations remain in the denominator. A bounded conversion-profile qualification is not equivalent to full archival deposition qualification.
 
-Order repairs by shared prerequisite and prove each stage before expanding the
-matrix. The 38 current source-audit failures all include coordinate/restraint
-consistency failures; one also includes deliberately malformed XML. Unsupported
-CNS/XPLOR constructs remain unverified. There are no input-integrity failures. Repairing the common scientific baseline therefore
-has priority over adding more format combinations.
+## 5. Reassess hosted behavior after local controls are defensible
 
-1. Establish one matched original-source OneDep bundle without peaks. Time-box
-   the producer-semantics review of 2MTX/BMRB 25190, whose BIOSYM reader probe has zero native errors.
-   If its producer settings remain unavailable, select a complete, better-documented CNS/CYANA source bundle rather than blocking other readers. Keep the full original entry immutable. Derive an explicitly documented
-   shifts-only view when testing separate native restraints, so processed
-   restraints in the original entry are not redundantly submitted. Verify all
-   retained shift facts, entity references, author numbering and atom naming.
-   Check coordinates and restraints under their declared ensemble/averaging and
-   tolerance rules, retaining every violation and its disposition. Exit only
-   when there are no unexplained source/mapping contradictions and all native
-   warnings have independently justified dispositions.
-2. Replace shared synthetic inventory geometry in positive scientific packets
-   with qualified matched bundles. Retain compact constructed inputs for
-   isolated syntax and negative tests. Preserve old snapshots and original
-   bounds; each replacement gets new provenance and packet hashes. Exit when
-   every scientific positive has an explicit correspondence contract and no
-   unexplained consistency failure under that contract.
-3. Qualify individual reader dialects. Obtain a complete ARIA report beyond the
-   retained 2BUG excerpt; resolve 6YEG terminal tags and label/author numbering;
-   recover and verify the 5NIQ modified-residue/atom-name mapping before deciding
-   whether its prime-marked identifier is a reader defect; qualify an original
-   PONDEROSA export. Keep PIPP blocked until an advertised reader or a documented
-   unsupported disposition is established. Exit per reader requires a justified
-   positive and a single-cause negative with expected diagnostics.
-4. Unblock topology-dependent readers with matched AMBER, GROMACS and CHARMM
-   topology/parameter/include files and the exact coordinate atom order. Verify
-   the index-to-chain/residue/atom map independently, including hydrogen and
-   modified-residue conventions. Missing, reordered and mismatched mappings
-   become explicit negatives. Exit requires a complete unambiguous map and
-   preserved interpreted restraint identities and values.
-5. Pin producer/release and dictionary versions, including conditional required
-   fields and missing-value rules. Extend independent source/output accounting
-   to uncertainties, ambiguity and pseudoatoms, units, multiple lists,
-   relationships and ensemble coordinates.
-   Add counterexamples for loss, invention, duplication, changed precision,
-   changed units, wrong assignment and incorrect rejection. Use independent
-   program documentation, original exports or implementations for expectations.
-   Exit requires both valid transformations and targeted corruptions to receive
-   the justified result, with unchecked properties still reported explicitly.
-6. Re-run individual workflows and readers, then the 17 required interactions.
-   Keep remaining pairs optional stress. Bind evidence to exact inputs, options,
-   image/resource identities and output hashes. Report all 137 obligations by
-   evidence dimension; blockers stay in the denominator. Compare the two local
-   target profiles only with equivalent bundles and options. Hosted comparison
-   remains a later, separately authorized stage. Qualification completes only
-   when every required dimension has an independently supported disposition.
+Compare pinned local results with PDBj and BMRB under equivalent bundles, explicitly separating BMRB production and development. First re-examine retained sessions and public deployed-version evidence read-only. Any fresh hosted submission requires explicit operator authorization and must preserve service-specific logs, download access limits and immutable evidence identities.
+
+Only after independently reviewed facts exist should the project classify a result as a confirmed scientific converter defect, an expected rejection or inconclusive. User-facing findings and regressions follow those classifications.

@@ -2,10 +2,11 @@
 
 # Real-source packets for manual scientific review
 
-The current acquisition campaign prioritizes exact real inputs and PDBj outputs
-for coworker review. PDBj versus BMRB-Dev is the instance-parity scope; BMRB
-production is deferred. This campaign supplements the frozen official scope;
-it does not silently promote synthetic fixtures or increase qualified coverage.
+The November 5 acquisition campaign prioritized exact real inputs and PDBj
+outputs for review. Its comparison target was BMRB development, not BMRB
+production. Those historical target choices do not describe the later November 19
+paired PDBj/BMRB production dossier or current deployment status. The campaign
+supplemented the official scope without promoting synthetic fixtures to qualified coverage.
 
 ## Packet selection and coverage
 

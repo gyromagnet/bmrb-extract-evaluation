@@ -139,8 +139,8 @@ input integrity and manifest-bound client outcomes. Use --require-ready for a
 strict readiness gate; normal reporting returns successfully even for an
 incomplete corpus. Neither mode certifies scientific completeness.
 
-The scope and catalog ship inside the wheel. The root scope file links to that
-single packaged copy. Each build writes test-set.json with contract hashes,
+The scope and catalog ship inside the wheel. The packaged scope file is the
+single authoritative copy; the former root-level symlink has been removed. Each build writes test-set.json with contract hashes,
 requirement bindings and packet-manifest hashes. An official run rejects stale
 contract or packet identities. Topology-dependent/capability-blocked packets are
 not executed under the official contract. They remain visible in the audit.
