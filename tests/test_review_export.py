@@ -33,12 +33,14 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
     input_path = source / "cases" / case / "inputs" / "test.cif"
     input_path.parent.mkdir(parents=True)
     input_path.write_bytes(b"data_foo\n")
-    upload_plan = [{
-        "path": "inputs/test.cif",
-        "role": "coordinates",
-        "selector": "co-cif",
-        "sha256": hashlib.sha256(input_path.read_bytes()).hexdigest(),
-    }]
+    upload_plan = [
+        {
+            "path": "inputs/test.cif",
+            "role": "coordinates",
+            "selector": "co-cif",
+            "sha256": hashlib.sha256(input_path.read_bytes()).hexdigest(),
+        }
+    ]
     provenance = {"case": case, "inputs": [{**upload_plan[0], "bytes": input_path.stat().st_size}]}
     submission = {"target": "onedep", "upload_plan": upload_plan}
     feedback = {"services": {}}
@@ -55,11 +57,13 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
             "case": case,
             "service": service,
             "conversion_id": conversion_id,
-            "files": [{
-                "path": "diagnostics/observation.json",
-                "bytes": diagnostic.stat().st_size,
-                "sha256": hashlib.sha256(diagnostic.read_bytes()).hexdigest(),
-            }],
+            "files": [
+                {
+                    "path": "diagnostics/observation.json",
+                    "bytes": diagnostic.stat().st_size,
+                    "sha256": hashlib.sha256(diagnostic.read_bytes()).hexdigest(),
+                }
+            ],
         }
         write_json(root / "manifest.json", manifest)
         manifest_name = f"outputs/{service}/C_{conversion_id}/manifest.json"
@@ -96,8 +100,10 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
         "review_status": "not_reviewed",
         "scientific_verdict": "not_evaluated",
         "index": {
-            "format": "test", "study": "1ABC",
-            "evidence_class": "constructed", "limitation": "Unreviewed.",
+            "format": "test",
+            "study": "1ABC",
+            "evidence_class": "constructed",
+            "limitation": "Unreviewed.",
         },
     }
     write_json(records / "review-catalog.json", {"schema_version": 1, "case_order": [case], "cases": [assessment]})
@@ -148,6 +154,13 @@ def test_detect_modified_evidence(tmp_path: Path) -> None:
     (source / "cases/test-one/inputs/test.cif").write_bytes(b"data_broken\n")
     with pytest.raises(ReviewEvidenceError, match="Input hash mismatch"):
         verify(source, records)
+
+
+def test_generated_csv_views_have_final_newline(tmp_path: Path) -> None:
+    source, records = corpus(tmp_path)
+    for name in ("review-index.csv", "coverage-matrix.csv", "hosted-results.csv"):
+        assert (source / name).read_bytes().endswith(b"\n")
+    assert verify(source, records)["status"] == "verified"
 
 
 def test_detect_generated_index_drift(tmp_path: Path) -> None:

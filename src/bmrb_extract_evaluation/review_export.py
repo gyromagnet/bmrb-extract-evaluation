@@ -31,12 +31,18 @@ HEX40 = re.compile(r"[0-9a-f]{40}\Z")
 HEX64 = re.compile(r"[0-9a-f]{64}\Z")
 SERVICES = ("pdbj", "bmrb")
 SUMMARY_COLUMNS = (
-    "case", "pdbj_conversion", "pdbj_execution", "pdbj_retrieval",
-    "bmrb_conversion", "bmrb_execution", "bmrb_retrieval",
+    "case",
+    "pdbj_conversion",
+    "pdbj_execution",
+    "pdbj_retrieval",
+    "bmrb_conversion",
+    "bmrb_execution",
+    "bmrb_retrieval",
 )
 INDEX_COLUMNS = ("case", "format", "study", "evidence_class", "limitation")
 COVERAGE_COLUMNS = ("category", "format_or_obligation", "selector", "cases")
 GENERATED_ROOT = ("review-index.csv", "coverage-matrix.csv", "hosted-results.csv")
+MIN_ATTEMPT_MANIFEST_PARTS = 4
 
 
 def _require(condition: bool, message: str) -> None:
@@ -178,9 +184,16 @@ def _service_result(feedback: dict[str, Any], case: str, service: str) -> dict[s
 
 def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], feedback: dict[str, Any]) -> bytes:
     lines = [
-        f"# {record['title']}", "", record["summary"], "",
-        f"**Evidence limits:** {record['evidence_limits']}", "",
-        "## Submitted inputs", "", "| Input | Selector | Role |", "| --- | --- | --- |",
+        f"# {record['title']}",
+        "",
+        record["summary"],
+        "",
+        f"**Evidence limits:** {record['evidence_limits']}",
+        "",
+        "## Submitted inputs",
+        "",
+        "| Input | Selector | Role |",
+        "| --- | --- | --- |",
     ]
     for item in submission["upload_plan"]:
         _require(isinstance(item, dict), f"Invalid upload plan: {case}")
@@ -191,11 +204,15 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
         _require(isinstance(selector, str) and isinstance(role, str), f"Missing selector/role: {case}/{path}")
         _require("|" not in selector and "|" not in role and "|" not in path, f"Markdown-unsafe upload: {case}/{path}")
         lines.append(f"| [\x60{relative.name}\x60]({path}) | \x60{selector}\x60 | {role} |")
-    lines.extend((
-        "", "## Hosted results", "",
-        "| Service | Conversion ID | Execution | Retrieval | Record |",
-        "| --- | --- | --- | --- | --- |",
-    ))
+    lines.extend(
+        (
+            "",
+            "## Hosted results",
+            "",
+            "| Service | Conversion ID | Execution | Retrieval | Record |",
+            "| --- | --- | --- | --- | --- |",
+        )
+    )
     for service, label in (("pdbj", "PDBj"), ("bmrb", "BMRB")):
         outcome = _service_result(feedback, case, service)
         lines.append(
@@ -203,18 +220,24 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
             f"{outcome['retrieval_status']} | [log]({service}-conversion.jsonl) |"
         )
     # The supporting records live at the repository root, not inside scientific-review.
-    lines.extend((
-        "",
-        f"[Source provenance](../../../supporting-records/{case}/provenance.json) · "
-        f"[Captured service feedback](../../../supporting-records/{case}/feedback.json) · "
-        "[Hosted artifacts](outputs/)",
-    ))
+    lines.extend(
+        (
+            "",
+            f"[Source provenance](../../../supporting-records/{case}/provenance.json) · "
+            f"[Captured service feedback](../../../supporting-records/{case}/feedback.json) · "
+            "[Hosted artifacts](outputs/)",
+        )
+    )
     return ("\n".join(lines) + "\n").encode("utf-8")
 
 
 def _validate_attempt(
-    source: Path, case: str, service: str, feedback: dict[str, Any],
-    plan: list[dict[str, Any]], target: str,
+    source: Path,
+    case: str,
+    service: str,
+    feedback: dict[str, Any],
+    plan: list[dict[str, Any]],
+    target: str,
 ) -> None:
     log = source / "cases" / case / f"{service}-conversion.jsonl"
     rows = []
@@ -225,10 +248,12 @@ def _validate_attempt(
             raise ReviewEvidenceError(f"Invalid {log}:{number}: {exc}") from exc
         _require(isinstance(value, dict), f"Non-object log entry: {log}:{number}")
         rows.append(value)
+
     def one(kind: str) -> dict[str, Any]:
         found = [row for row in rows if row.get("kind") == kind]
         _require(len(found) == 1, f"Expected one {kind} record: {log}")
         return found[0]
+
     scope, result, manifest_ref = (one(k) for k in ("scope", "service_result", "attempt_manifest"))
     _require(scope.get("case") == case and scope.get("service") == service, f"Scope mismatch: {log}")
     submissions = [row for row in rows if row.get("kind") == "submission"]
@@ -237,12 +262,16 @@ def _validate_attempt(
     for submission in submissions:
         _require(submission.get("target") == target, f"Workflow target mismatch: {log}")
         _require(submission.get("upload_plan") == plan, f"Upload plan mismatch: {log}")
-    for key, other in (("conversion_id", "conversion_id"), ("execution", "status"), ("retrieval", "retrieval_status")):
+    for key, other in (
+        ("conversion_id", "conversion_id"),
+        ("execution", "status"),
+        ("retrieval", "retrieval_status"),
+    ):
         _require(str(result.get(key)) == str(feedback.get(other)), f"Service outcome mismatch: {log}:{key}")
     raw_ref = manifest_ref.get("path")
     rel = _relative(raw_ref)
     _require(
-        len(rel.parts) >= 4 and rel.parts[:2] == ("outputs", service),
+        len(rel.parts) >= MIN_ATTEMPT_MANIFEST_PARTS and rel.parts[:2] == ("outputs", service),
         f"Invalid attempt manifest reference: {raw_ref}",
     )
     _require(raw_ref == feedback.get("attempt_manifest"), f"Manifest path mismatch: {log}")
@@ -321,7 +350,7 @@ def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tu
     _require(isinstance(coverage_rows, list), "Invalid coverage rows")
     for row in coverage_rows:
         _require(
-            isinstance(row, list) and len(row) == 4 and all(isinstance(cell, str) for cell in row),
+            isinstance(row, list) and len(row) == len(COVERAGE_COLUMNS) and all(isinstance(cell, str) for cell in row),
             "Malformed coverage row",
         )
         for listed_case in filter(None, row[3].split(";")):
@@ -357,8 +386,10 @@ def verify(source: Path, records: Path) -> dict[str, int | str]:
         _regular(actual)
         _require(actual.read_bytes() == expected, f"Generated view drift: {path}")
     return {
-        "status": "verified", "cases": len(generated) - len(GENERATED_ROOT),
-        "immutable_files": len(immutable), "generated_files": len(generated),
+        "status": "verified",
+        "cases": len(generated) - len(GENERATED_ROOT),
+        "immutable_files": len(immutable),
+        "generated_files": len(generated),
     }
 
 
@@ -386,8 +417,10 @@ def build(source: Path, records: Path, destination: Path) -> dict[str, int | str
         verify(stage, records)
         stage.rename(destination)
     return {
-        "status": "built", "cases": len(generated) - len(GENERATED_ROOT),
-        "immutable_files": len(immutable), "generated_files": len(generated),
+        "status": "built",
+        "cases": len(generated) - len(GENERATED_ROOT),
+        "immutable_files": len(immutable),
+        "generated_files": len(generated),
     }
 
 
