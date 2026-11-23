@@ -11,13 +11,15 @@ import csv
 import hashlib
 import io
 import json
-import os
 import re
 import shutil
 import stat
 import tempfile
 from pathlib import Path, PurePosixPath
-from typing import Any
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from typing import Any
 
 
 class ReviewEvidenceError(ValueError):
@@ -117,9 +119,18 @@ def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
         for field in ("title", "summary", "evidence_limits"):
             value = record.get(field)
             _require(isinstance(value, str) and bool(value) and "\n" not in value, f"Invalid {case}.{field}")
-        _require(record.get("review_status") in ("not_reviewed", "under_review", "reviewed"), f"Invalid review status: {case}")
-        _require(record.get("scientific_verdict") in ("not_evaluated", "pass", "fail", "inconclusive"), f"Invalid scientific verdict: {case}")
-        _require(record.get("review_status") != "not_reviewed" or record["scientific_verdict"] == "not_evaluated", f"Unreviewed case has verdict: {case}")
+        _require(
+            record.get("review_status") in ("not_reviewed", "under_review", "reviewed"),
+            f"Invalid review status: {case}",
+        )
+        _require(
+            record.get("scientific_verdict") in ("not_evaluated", "pass", "fail", "inconclusive"),
+            f"Invalid scientific verdict: {case}",
+        )
+        _require(
+            record.get("review_status") != "not_reviewed" or record["scientific_verdict"] == "not_evaluated",
+            f"Unreviewed case has verdict: {case}",
+        )
         index = record.get("index")
         _require(isinstance(index, dict), f"Missing review index: {case}")
         for field in INDEX_COLUMNS[1:]:
@@ -139,7 +150,10 @@ def _inventory(inventory: dict[str, Any]) -> dict[str, tuple[int, str]]:
         _require(isinstance(row.get("size"), int) and row["size"] >= 0, f"Invalid file size: {path}")
         sha = row.get("blob_sha1")
         _require(isinstance(sha, str) and HEX40.fullmatch(sha) is not None, f"Invalid blob digest: {path}")
-        _require(path not in GENERATED_ROOT and not re.fullmatch(r"cases/[^/]+/README\.md", path), f"Generated file in inventory: {path}")
+        _require(
+            path not in GENERATED_ROOT and not re.fullmatch(r"cases/[^/]+/README\.md", path),
+            f"Generated file in inventory: {path}",
+        )
         result[path] = (row["size"], sha)
     return result
 
@@ -177,10 +191,17 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
         _require(isinstance(selector, str) and isinstance(role, str), f"Missing selector/role: {case}/{path}")
         _require("|" not in selector and "|" not in role and "|" not in path, f"Markdown-unsafe upload: {case}/{path}")
         lines.append(f"| [\x60{relative.name}\x60]({path}) | \x60{selector}\x60 | {role} |")
-    lines.extend(("", "## Hosted results", "", "| Service | Conversion ID | Execution | Retrieval | Record |", "| --- | --- | --- | --- | --- |"))
+    lines.extend((
+        "", "## Hosted results", "",
+        "| Service | Conversion ID | Execution | Retrieval | Record |",
+        "| --- | --- | --- | --- | --- |",
+    ))
     for service, label in (("pdbj", "PDBj"), ("bmrb", "BMRB")):
         outcome = _service_result(feedback, case, service)
-        lines.append(f"| {label} | {outcome['conversion_id']} | {outcome['status']} | {outcome['retrieval_status']} | [log]({service}-conversion.jsonl) |")
+        lines.append(
+            f"| {label} | {outcome['conversion_id']} | {outcome['status']} | "
+            f"{outcome['retrieval_status']} | [log]({service}-conversion.jsonl) |"
+        )
     # The supporting records live at the repository root, not inside scientific-review.
     lines.extend((
         "",
@@ -191,7 +212,10 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
     return ("\n".join(lines) + "\n").encode("utf-8")
 
 
-def _validate_attempt(source: Path, case: str, service: str, feedback: dict[str, Any], plan: list[dict[str, Any]], target: str) -> None:
+def _validate_attempt(
+    source: Path, case: str, service: str, feedback: dict[str, Any],
+    plan: list[dict[str, Any]], target: str,
+) -> None:
     log = source / "cases" / case / f"{service}-conversion.jsonl"
     rows = []
     for number, line in enumerate(log.read_text(encoding="utf-8").splitlines(), 1):
@@ -217,10 +241,16 @@ def _validate_attempt(source: Path, case: str, service: str, feedback: dict[str,
         _require(str(result.get(key)) == str(feedback.get(other)), f"Service outcome mismatch: {log}:{key}")
     raw_ref = manifest_ref.get("path")
     rel = _relative(raw_ref)
-    _require(len(rel.parts) >= 4 and rel.parts[:2] == ("outputs", service), f"Invalid attempt manifest reference: {raw_ref}")
+    _require(
+        len(rel.parts) >= 4 and rel.parts[:2] == ("outputs", service),
+        f"Invalid attempt manifest reference: {raw_ref}",
+    )
     _require(raw_ref == feedback.get("attempt_manifest"), f"Manifest path mismatch: {log}")
     manifest = _json(source / "cases" / case / rel)
-    _require(manifest.get("case") == case and str(manifest.get("conversion_id")) == feedback["conversion_id"], f"Attempt manifest mismatch: {raw_ref}")
+    _require(
+        manifest.get("case") == case and str(manifest.get("conversion_id")) == feedback["conversion_id"],
+        f"Attempt manifest mismatch: {raw_ref}",
+    )
     _require(manifest.get("service") == service, f"Attempt service mismatch: {raw_ref}")
     items = manifest.get("files")
     _require(isinstance(items, list), f"Missing artifact file list: {raw_ref}")
@@ -233,7 +263,10 @@ def _validate_attempt(source: Path, case: str, service: str, feedback: dict[str,
         seen.add(local)
         sha = file.get("sha256")
         size = file.get("bytes")
-        _require(isinstance(sha, str) and HEX64.fullmatch(sha) is not None, f"Invalid artifact digest: {raw_ref}/{local}")
+        _require(
+            isinstance(sha, str) and HEX64.fullmatch(sha) is not None,
+            f"Invalid artifact digest: {raw_ref}/{local}",
+        )
         _require(isinstance(size, int) and size >= 0, f"Invalid artifact size: {raw_ref}/{local}")
         actual_size, actual_sha = _digest((source / "cases" / case / rel).parent / artifact)
         _require((actual_size, actual_sha) == (size, sha), f"Artifact hash mismatch: {case}/{service}/{local}")
@@ -255,7 +288,10 @@ def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tu
         provenance, submission, feedback = _case_metadata(records, case)
         plan = submission["upload_plan"]
         source_inputs = provenance.get("inputs")
-        _require(isinstance(source_inputs, list) and len(source_inputs) == len(plan), f"Source/packet file count mismatch: {case}")
+        _require(
+            isinstance(source_inputs, list) and len(source_inputs) == len(plan),
+            f"Source/packet file count mismatch: {case}",
+        )
         mapped = {row.get("path"): row for row in source_inputs}
         _require(len(mapped) == len(plan), f"Duplicated source path: {case}")
         for row in plan:
@@ -284,13 +320,20 @@ def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tu
     coverage_rows = coverage.get("rows")
     _require(isinstance(coverage_rows, list), "Invalid coverage rows")
     for row in coverage_rows:
-        _require(isinstance(row, list) and len(row) == 4 and all(isinstance(cell, str) for cell in row), "Malformed coverage row")
+        _require(
+            isinstance(row, list) and len(row) == 4 and all(isinstance(cell, str) for cell in row),
+            "Malformed coverage row",
+        )
         for listed_case in filter(None, row[3].split(";")):
             _require(listed_case in by_id, f"Unknown case in coverage: {listed_case}")
     generated["coverage-matrix.csv"] = _csv(COVERAGE_COLUMNS, coverage_rows)
     expected = set(immutable) | set(generated)
     actual = {p.relative_to(source).as_posix() for p in source.rglob("*") if not p.is_dir()}
-    _require(actual == expected, f"Review inventory disagrees with tree: missing={sorted(expected - actual)[:8]}, extra={sorted(actual - expected)[:8]}")
+    _require(
+        actual == expected,
+        f"Review inventory disagrees with tree: missing={sorted(expected - actual)[:8]}, "
+        f"extra={sorted(actual - expected)[:8]}",
+    )
     for relative, (size, sha) in immutable.items():
         found = _digest(source / _relative(relative), git_blob=True)
         _require(found == (size, sha), f"Immutable file drift: {relative}")
@@ -304,7 +347,10 @@ def verify(source: Path, records: Path) -> dict[str, int | str]:
         actual = source / _relative(path)
         _regular(actual)
         _require(actual.read_bytes() == expected, f"Generated view drift: {path}")
-    return {"status": "verified", "cases": len(generated) - len(GENERATED_ROOT), "immutable_files": len(immutable), "generated_files": len(generated)}
+    return {
+        "status": "verified", "cases": len(generated) - len(GENERATED_ROOT),
+        "immutable_files": len(immutable), "generated_files": len(generated),
+    }
 
 
 def build(source: Path, records: Path, destination: Path) -> dict[str, int | str]:
@@ -329,8 +375,11 @@ def build(source: Path, records: Path, destination: Path) -> dict[str, int | str
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(content)
         verify(stage, records)
-        os.rename(stage, destination)
-    return {"status": "built", "cases": len(generated) - len(GENERATED_ROOT), "immutable_files": len(immutable), "generated_files": len(generated)}
+        stage.rename(destination)
+    return {
+        "status": "built", "cases": len(generated) - len(GENERATED_ROOT),
+        "immutable_files": len(immutable), "generated_files": len(generated),
+    }
 
 
 def main() -> None:
