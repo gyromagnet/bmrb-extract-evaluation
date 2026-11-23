@@ -43,9 +43,10 @@ INDEX_COLUMNS = ("case", "format", "study", "evidence_class", "limitation")
 COVERAGE_COLUMNS = ("category", "format_or_obligation", "selector", "cases")
 GENERATED_ROOT = ("review-index.csv", "coverage-matrix.csv", "hosted-results.csv")
 MIN_ATTEMPT_MANIFEST_PARTS = 4
+INPUT_PATH_PARTS = 2
 
 
-def _require(condition: bool, message: str) -> None:
+def _require(condition: object, message: str) -> None:
     if not condition:
         raise ReviewEvidenceError(message)
 
@@ -56,7 +57,7 @@ def _relative(raw: str) -> Path:
     _require("\\" not in raw and "\x00" not in raw, f"Unsafe evidence path: {raw!r}")
     posix = PurePosixPath(raw)
     _require(not posix.is_absolute(), f"Absolute evidence path: {raw!r}")
-    _require(all(part not in ("", ".", "..") for part in raw.split("/")), f"Unsafe evidence path: {raw!r}")
+    _require(all(part not in {"", ".", ".."} for part in raw.split("/")), f"Unsafe evidence path: {raw!r}")
     return Path(*posix.parts)
 
 
@@ -64,7 +65,8 @@ def _json(path: Path) -> dict[str, Any]:
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError) as exc:
-        raise ReviewEvidenceError(f"Cannot read JSON {path}: {exc}") from exc
+        message = f"Cannot read JSON {path}: {exc}"
+        raise ReviewEvidenceError(message) from exc
     _require(isinstance(value, dict), f"Expected JSON object: {path}")
     return value
 
@@ -73,7 +75,8 @@ def _regular(path: Path) -> None:
     try:
         mode = path.lstat().st_mode
     except OSError as exc:
-        raise ReviewEvidenceError(f"Missing evidence file: {path}") from exc
+        message = f"Missing evidence file: {path}"
+        raise ReviewEvidenceError(message) from exc
     _require(stat.S_ISREG(mode), f"Not a regular evidence file: {path}")
 
 
@@ -126,11 +129,11 @@ def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
             value = record.get(field)
             _require(isinstance(value, str) and bool(value) and "\n" not in value, f"Invalid {case}.{field}")
         _require(
-            record.get("review_status") in ("not_reviewed", "under_review", "reviewed"),
+            record.get("review_status") in {"not_reviewed", "under_review", "reviewed"},
             f"Invalid review status: {case}",
         )
         _require(
-            record.get("scientific_verdict") in ("not_evaluated", "pass", "fail", "inconclusive"),
+            record.get("scientific_verdict") in {"not_evaluated", "pass", "fail", "inconclusive"},
             f"Invalid scientific verdict: {case}",
         )
         _require(
@@ -199,7 +202,10 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
         _require(isinstance(item, dict), f"Invalid upload plan: {case}")
         path = item.get("path")
         relative = _relative(path)
-        _require(relative.parts[0] == "inputs" and len(relative.parts) == 2, f"Unexpected upload path: {case}/{path}")
+        _require(
+            relative.parts[0] == "inputs" and len(relative.parts) == INPUT_PATH_PARTS,
+            f"Unexpected upload path: {case}/{path}",
+        )
         selector, role = item.get("selector"), item.get("role")
         _require(isinstance(selector, str) and isinstance(role, str), f"Missing selector/role: {case}/{path}")
         _require("|" not in selector and "|" not in role and "|" not in path, f"Markdown-unsafe upload: {case}/{path}")
@@ -219,16 +225,70 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
             f"| {label} | {outcome['conversion_id']} | {outcome['status']} | "
             f"{outcome['retrieval_status']} | [log]({service}-conversion.jsonl) |"
         )
-    # The supporting records live at the repository root, not inside scientific-review.
-    lines.extend(
-        (
-            "",
-            f"[Source provenance](../../../supporting-records/{case}/provenance.json) · "
-            f"[Captured service feedback](../../../supporting-records/{case}/feedback.json) · "
-            "[Hosted artifacts](outputs/)",
-        )
+    # Supporting records are stored at the repository root.
+    lines.append("")
+    footer = (
+        f"[Source provenance](../../../supporting-records/{case}/provenance.json) · "
+        f"[Captured service feedback](../../../supporting-records/{case}/feedback.json) · "
+        "[Hosted artifacts](outputs/)"
     )
+    lines.append(footer)
     return ("\n".join(lines) + "\n").encode("utf-8")
+
+
+def _attempt_events(log: Path) -> list[dict[str, Any]]:
+    """Read unmodified JSONL attempt records."""
+    rows: list[dict[str, Any]] = []
+    for number, line in enumerate(log.read_text(encoding="utf-8").splitlines(), 1):
+        try:
+            event = json.loads(line)
+        except ValueError as exc:
+            message = f"Invalid {log}:{number}: {exc}"
+            raise ReviewEvidenceError(message) from exc
+        _require(isinstance(event, dict), f"Non-object log entry: {log}:{number}")
+        rows.append(event)
+    return rows
+
+
+def _one_event(rows: list[dict[str, Any]], kind: str, log: Path) -> dict[str, Any]:
+    matching = [event for event in rows if event.get("kind") == kind]
+    _require(len(matching) == 1, f"Expected one {kind} record: {log}")
+    return matching[0]
+
+
+def _validate_artifact(manifest_path: Path, entry: dict[str, Any], case: str, service: str) -> None:
+    local = entry.get("path")
+    artifact = _relative(local)
+    digest, size = entry.get("sha256"), entry.get("bytes")
+    _require(
+        isinstance(digest, str) and HEX64.fullmatch(digest) is not None,
+        f"Invalid artifact digest: {manifest_path}/{local}",
+    )
+    _require(isinstance(size, int) and size >= 0, f"Invalid artifact size: {manifest_path}/{local}")
+    actual_size, actual_sha = _digest(manifest_path.parent / artifact)
+    _require(
+        (actual_size, actual_sha) == (size, digest),
+        f"Artifact hash mismatch: {case}/{service}/{local}",
+    )
+
+
+def _validate_artifact_manifest(manifest_path: Path, case: str, service: str, conversion_id: str) -> None:
+    """Validate a selected manifest and all recorded artifact bytes."""
+    manifest = _json(manifest_path)
+    _require(
+        manifest.get("case") == case and str(manifest.get("conversion_id")) == conversion_id,
+        f"Attempt manifest mismatch: {manifest_path}",
+    )
+    _require(manifest.get("service") == service, f"Attempt service mismatch: {manifest_path}")
+    items = manifest.get("files")
+    _require(isinstance(items, list), f"Missing artifact file list: {manifest_path}")
+    seen: set[str] = set()
+    for item in items:
+        _require(isinstance(item, dict), f"Invalid artifact record: {manifest_path}")
+        local = item.get("path")
+        _require(local not in seen, f"Duplicate artifact path: {manifest_path}/{local}")
+        seen.add(local)
+        _validate_artifact(manifest_path, item, case, service)
 
 
 def _validate_attempt(
@@ -240,25 +300,13 @@ def _validate_attempt(
     target: str,
 ) -> None:
     log = source / "cases" / case / f"{service}-conversion.jsonl"
-    rows = []
-    for number, line in enumerate(log.read_text(encoding="utf-8").splitlines(), 1):
-        try:
-            value = json.loads(line)
-        except ValueError as exc:
-            raise ReviewEvidenceError(f"Invalid {log}:{number}: {exc}") from exc
-        _require(isinstance(value, dict), f"Non-object log entry: {log}:{number}")
-        rows.append(value)
-
-    def one(kind: str) -> dict[str, Any]:
-        found = [row for row in rows if row.get("kind") == kind]
-        _require(len(found) == 1, f"Expected one {kind} record: {log}")
-        return found[0]
-
-    scope, result, manifest_ref = (one(k) for k in ("scope", "service_result", "attempt_manifest"))
+    rows = _attempt_events(log)
+    scope = _one_event(rows, "scope", log)
+    result = _one_event(rows, "service_result", log)
+    manifest_ref = _one_event(rows, "attempt_manifest", log)
     _require(scope.get("case") == case and scope.get("service") == service, f"Scope mismatch: {log}")
-    submissions = [row for row in rows if row.get("kind") == "submission"]
+    submissions = [event for event in rows if event.get("kind") == "submission"]
     _require(bool(submissions), f"Missing submission record: {log}")
-    # An observed service outcome may follow more than one retained submission/retry.
     for submission in submissions:
         _require(submission.get("target") == target, f"Workflow target mismatch: {log}")
         _require(submission.get("upload_plan") == plan, f"Upload plan mismatch: {log}")
@@ -269,97 +317,84 @@ def _validate_attempt(
     ):
         _require(str(result.get(key)) == str(feedback.get(other)), f"Service outcome mismatch: {log}:{key}")
     raw_ref = manifest_ref.get("path")
-    rel = _relative(raw_ref)
+    relative = _relative(raw_ref)
     _require(
-        len(rel.parts) >= MIN_ATTEMPT_MANIFEST_PARTS and rel.parts[:2] == ("outputs", service),
+        len(relative.parts) >= MIN_ATTEMPT_MANIFEST_PARTS and relative.parts[:2] == ("outputs", service),
         f"Invalid attempt manifest reference: {raw_ref}",
     )
     _require(raw_ref == feedback.get("attempt_manifest"), f"Manifest path mismatch: {log}")
-    manifest = _json(source / "cases" / case / rel)
-    _require(
-        manifest.get("case") == case and str(manifest.get("conversion_id")) == feedback["conversion_id"],
-        f"Attempt manifest mismatch: {raw_ref}",
-    )
-    _require(manifest.get("service") == service, f"Attempt service mismatch: {raw_ref}")
-    items = manifest.get("files")
-    _require(isinstance(items, list), f"Missing artifact file list: {raw_ref}")
-    seen: set[str] = set()
-    for file in items:
-        _require(isinstance(file, dict), f"Invalid artifact record: {raw_ref}")
-        local = file.get("path")
-        artifact = _relative(local)
-        _require(local not in seen, f"Duplicate artifact path: {raw_ref}/{local}")
-        seen.add(local)
-        sha = file.get("sha256")
-        size = file.get("bytes")
-        _require(
-            isinstance(sha, str) and HEX64.fullmatch(sha) is not None,
-            f"Invalid artifact digest: {raw_ref}/{local}",
-        )
-        _require(isinstance(size, int) and size >= 0, f"Invalid artifact size: {raw_ref}/{local}")
-        actual_size, actual_sha = _digest((source / "cases" / case / rel).parent / artifact)
-        _require((actual_size, actual_sha) == (size, sha), f"Artifact hash mismatch: {case}/{service}/{local}")
+    _validate_artifact_manifest(source / "cases" / case / relative, case, service, feedback["conversion_id"])
     for raw in feedback.get("raw_response_refs", []):
         _require(_relative(raw).parts[:2] == ("outputs", service), f"Cross-service feedback path: {case}/{raw}")
         _regular(source / "cases" / case / _relative(raw))
 
 
-def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tuple[int, str]]]:
-    catalog, coverage, inventory_data = _load_records(records)
-    by_id = _cases(catalog)
-    immutable = _inventory(inventory_data)
-    case_ids = catalog["case_order"]
-    generated: dict[str, bytes] = {}
-    index_rows: list[list[str]] = []
-    result_rows: list[list[str]] = []
-    for case in case_ids:
-        record = by_id[case]
-        provenance, submission, feedback = _case_metadata(records, case)
-        plan = submission["upload_plan"]
-        source_inputs = provenance.get("inputs")
+def _validate_packet_inputs(
+    source: Path,
+    case: str,
+    provenance: dict[str, Any],
+    submission: dict[str, Any],
+) -> None:
+    plan = submission["upload_plan"]
+    source_inputs = provenance.get("inputs")
+    _require(
+        isinstance(source_inputs, list) and len(source_inputs) == len(plan),
+        f"Source/packet file count mismatch: {case}",
+    )
+    mapped = {row.get("path"): row for row in source_inputs}
+    _require(len(mapped) == len(plan), f"Duplicated source path: {case}")
+    for item in plan:
+        path = item["path"]
+        _require(path in mapped, f"Source missing from packet: {case}/{path}")
+        source_record = mapped[path]
+        for key in ("role", "selector", "sha256"):
+            _require(item.get(key) == source_record.get(key), f"Source/packet {key} mismatch: {case}/{path}")
+        size, digest = _digest(source / "cases" / case / _relative(path))
         _require(
-            isinstance(source_inputs, list) and len(source_inputs) == len(plan),
-            f"Source/packet file count mismatch: {case}",
+            digest == item.get("sha256") and size == source_record.get("bytes"),
+            f"Input hash mismatch: {case}/{path}",
         )
-        mapped = {row.get("path"): row for row in source_inputs}
-        _require(len(mapped) == len(plan), f"Duplicated source path: {case}")
-        for row in plan:
-            path = row["path"]
-            _require(path in mapped, f"Source missing from packet: {case}/{path}")
-            prov = mapped[path]
-            for key in ("role", "selector", "sha256"):
-                _require(row.get(key) == prov.get(key), f"Source/packet {key} mismatch: {case}/{path}")
-            size, digest = _digest(source / "cases" / case / _relative(path))
-            _require(digest == row.get("sha256") and size == prov.get("bytes"), f"Input hash mismatch: {case}/{path}")
-        for service in SERVICES:
-            feedback_row = _service_result(feedback, case, service)
-            _validate_attempt(source, case, service, feedback_row, plan, submission["target"])
-        generated[f"cases/{case}/README.md"] = _render_case(case, record, submission, feedback)
-        index = record["index"]
-        index_rows.append([case, *(index[field] for field in INDEX_COLUMNS[1:])])
-        result_row = [case]
-        for service in SERVICES:
-            value = feedback["services"][service]
-            status = value["status"]
-            _require(status.startswith("conversion_"), f"Unexpected execution status: {case}/{service}")
-            result_row.extend([value["conversion_id"], status.removeprefix("conversion_"), value["retrieval_status"]])
-        result_rows.append(result_row)
-    generated["review-index.csv"] = _csv(INDEX_COLUMNS, index_rows)
-    generated["hosted-results.csv"] = _csv(SUMMARY_COLUMNS, result_rows)
-    coverage_rows = coverage.get("rows")
-    _require(isinstance(coverage_rows, list), "Invalid coverage rows")
-    for row in coverage_rows:
+
+
+def _render_review_case(
+    source: Path,
+    records: Path,
+    case: str,
+    record: dict[str, Any],
+) -> tuple[bytes, list[str], list[str]]:
+    provenance, submission, feedback = _case_metadata(records, case)
+    _validate_packet_inputs(source, case, provenance, submission)
+    for service in SERVICES:
+        outcome = _service_result(feedback, case, service)
+        _validate_attempt(source, case, service, outcome, submission["upload_plan"], submission["target"])
+    review_index = record["index"]
+    index_row = [case, *(review_index[field] for field in INDEX_COLUMNS[1:])]
+    result_row = [case]
+    for service in SERVICES:
+        outcome = feedback["services"][service]
+        status = outcome["status"]
+        _require(status.startswith("conversion_"), f"Unexpected execution status: {case}/{service}")
+        result_row.extend((outcome["conversion_id"], status.removeprefix("conversion_"), outcome["retrieval_status"]))
+    return _render_case(case, record, submission, feedback), index_row, result_row
+
+
+def _validate_coverage(coverage: dict[str, Any], cases: dict[str, dict[str, Any]]) -> list[list[str]]:
+    rows = coverage.get("rows")
+    _require(isinstance(rows, list), "Invalid coverage rows")
+    for row in rows:
         _require(
-            isinstance(row, list) and len(row) == len(COVERAGE_COLUMNS) and all(isinstance(cell, str) for cell in row),
+            isinstance(row, list)
+            and len(row) == len(COVERAGE_COLUMNS)
+            and all(isinstance(cell, str) for cell in row),
             "Malformed coverage row",
         )
         for listed_case in filter(None, row[3].split(";")):
-            _require(listed_case in by_id, f"Unknown case in coverage: {listed_case}")
-    generated["coverage-matrix.csv"] = _csv(COVERAGE_COLUMNS, coverage_rows)
+            _require(listed_case in cases, f"Unknown case in coverage: {listed_case}")
+    return rows
+
+
+def _verify_inventory(source: Path, immutable: dict[str, tuple[int, str]], generated: dict[str, bytes]) -> None:
     expected = set(immutable) | set(generated)
-    # Finder writes untracked metadata into otherwise immutable dossier directories.
-    # Ignore only regular .DS_Store files; reject all other unregistered paths,
-    # including unexpected symlinks (even those named .DS_Store).
     actual: set[str] = set()
     for path in source.rglob("*"):
         if path.is_dir() and not path.is_symlink():
@@ -373,8 +408,28 @@ def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tu
         f"extra={sorted(actual - expected)[:8]}",
     )
     for relative, (size, sha) in immutable.items():
-        found = _digest(source / _relative(relative), git_blob=True)
-        _require(found == (size, sha), f"Immutable file drift: {relative}")
+        _require(
+            _digest(source / _relative(relative), git_blob=True) == (size, sha),
+            f"Immutable file drift: {relative}",
+        )
+
+
+def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tuple[int, str]]]:
+    catalog, coverage, inventory_data = _load_records(records)
+    cases = _cases(catalog)
+    immutable = _inventory(inventory_data)
+    generated: dict[str, bytes] = {}
+    index_rows: list[list[str]] = []
+    result_rows: list[list[str]] = []
+    for case in catalog["case_order"]:
+        readme, index_row, result_row = _render_review_case(source, records, case, cases[case])
+        generated[f"cases/{case}/README.md"] = readme
+        index_rows.append(index_row)
+        result_rows.append(result_row)
+    generated["review-index.csv"] = _csv(INDEX_COLUMNS, index_rows)
+    generated["hosted-results.csv"] = _csv(SUMMARY_COLUMNS, result_rows)
+    generated["coverage-matrix.csv"] = _csv(COVERAGE_COLUMNS, _validate_coverage(coverage, cases))
+    _verify_inventory(source, immutable, generated)
     return generated, immutable
 
 
@@ -424,6 +479,17 @@ def build(source: Path, records: Path, destination: Path) -> dict[str, int | str
     }
 
 
+def _run_command(args: argparse.Namespace) -> dict[str, int | str]:
+    root = args.root.resolve()
+    source = (args.source or root / "scientific-review").resolve()
+    records = (args.records or root / "supporting-records").resolve()
+    if args.action == "build":
+        _require(args.out is not None, "build requires --out")
+        return build(source, records, args.out)
+    _require(args.out is None, "verify does not accept --out; use --source")
+    return verify(source, records)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("build", "verify"))
@@ -432,16 +498,8 @@ def main() -> None:
     parser.add_argument("--records", type=Path, help="Canonical metadata (default: ROOT/supporting-records)")
     parser.add_argument("--out", type=Path, help="New build destination; never replaces an existing directory")
     args = parser.parse_args()
-    root = args.root.resolve()
-    source = (args.source or root / "scientific-review").resolve()
-    records = (args.records or root / "supporting-records").resolve()
     try:
-        if args.action == "build":
-            _require(args.out is not None, "build requires --out")
-            summary = build(source, records, args.out)
-        else:
-            _require(args.out is None, "verify does not accept --out; use --source")
-            summary = verify(source, records)
+        summary = _run_command(args)
     except (OSError, ReviewEvidenceError) as exc:
         parser.exit(1, f"review {args.action}: {exc}\n")
     print(json.dumps(summary, sort_keys=True))

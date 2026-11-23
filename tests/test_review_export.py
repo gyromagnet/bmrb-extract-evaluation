@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from pathlib import Path
+from typing import TYPE_CHECKING
 
 import pytest
 
@@ -21,10 +21,67 @@ from bmrb_extract_evaluation.review_export import (
     verify,
 )
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 
 def write_json(path: Path, payload: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(payload, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+
+
+def _write_case_service(
+    source: Path,
+    case: str,
+    service: str,
+    conversion_id: str,
+    status: str,
+    retrieval: str,
+    upload_plan: list[dict[str, str]],
+    *,
+    multiple_submissions: bool,
+) -> dict[str, object]:
+    root = source / "cases" / case / "outputs" / service / f"C_{conversion_id}"
+    diagnostic = root / "diagnostics" / "observation.json"
+    diagnostic.parent.mkdir(parents=True)
+    diagnostic.write_text('{"ok":true}\n', encoding="utf-8")
+    manifest = {
+        "case": case,
+        "service": service,
+        "conversion_id": conversion_id,
+        "files": [
+            {
+                "path": "diagnostics/observation.json",
+                "bytes": diagnostic.stat().st_size,
+                "sha256": hashlib.sha256(diagnostic.read_bytes()).hexdigest(),
+            }
+        ],
+    }
+    write_json(root / "manifest.json", manifest)
+    manifest_name = f"outputs/{service}/C_{conversion_id}/manifest.json"
+    rows = [
+        {"kind": "scope", "case": case, "service": service},
+        {"kind": "submission", "target": "onedep", "upload_plan": upload_plan},
+        {"kind": "service_result", "conversion_id": conversion_id, "execution": status, "retrieval": retrieval},
+        {
+            "kind": "raw_service_response",
+            "path": f"outputs/{service}/C_{conversion_id}/diagnostics/observation.json",
+        },
+        {"kind": "attempt_manifest", "path": manifest_name},
+    ]
+    if service == "pdbj" and multiple_submissions:
+        rows.insert(2, {**rows[1], "started_at": "2026-11-19T17:00:00Z"})
+    (source / "cases" / case / f"{service}-conversion.jsonl").write_text(
+        "".join(json.dumps(row) + "\n" for row in rows),
+        encoding="utf-8",
+    )
+    return {
+        "conversion_id": conversion_id,
+        "status": status,
+        "retrieval_status": retrieval,
+        "attempt_manifest": manifest_name,
+        "raw_response_refs": [f"outputs/{service}/C_{conversion_id}/diagnostics/observation.json"],
+    }
 
 
 def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path, Path]:
@@ -49,46 +106,15 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
         ("bmrb", "202", "conversion_failed", "unavailable"),
     )
     for service, conversion_id, status, retrieval in services:
-        root = source / "cases" / case / "outputs" / service / f"C_{conversion_id}"
-        diagnostic = root / "diagnostics" / "observation.json"
-        diagnostic.parent.mkdir(parents=True)
-        diagnostic.write_text('{"ok":true}\n', encoding="utf-8")
-        manifest = {
-            "case": case,
-            "service": service,
-            "conversion_id": conversion_id,
-            "files": [
-                {
-                    "path": "diagnostics/observation.json",
-                    "bytes": diagnostic.stat().st_size,
-                    "sha256": hashlib.sha256(diagnostic.read_bytes()).hexdigest(),
-                }
-            ],
-        }
-        write_json(root / "manifest.json", manifest)
-        manifest_name = f"outputs/{service}/C_{conversion_id}/manifest.json"
-        feedback["services"][service] = {
-            "conversion_id": conversion_id,
-            "status": status,
-            "retrieval_status": retrieval,
-            "attempt_manifest": manifest_name,
-            "raw_response_refs": [f"outputs/{service}/C_{conversion_id}/diagnostics/observation.json"],
-        }
-        rows = [
-            {"kind": "scope", "case": case, "service": service},
-            {"kind": "submission", "target": "onedep", "upload_plan": upload_plan},
-            {"kind": "service_result", "conversion_id": conversion_id, "execution": status, "retrieval": retrieval},
-            {
-                "kind": "raw_service_response",
-                "path": f"outputs/{service}/C_{conversion_id}/diagnostics/observation.json",
-            },
-            {"kind": "attempt_manifest", "path": manifest_name},
-        ]
-        if service == "pdbj" and multiple_submissions:
-            rows.insert(2, {**rows[1], "started_at": "2026-11-19T17:00:00Z"})
-        (source / "cases" / case / f"{service}-conversion.jsonl").write_text(
-            "".join(json.dumps(row) + "\n" for row in rows),
-            encoding="utf-8",
+        feedback["services"][service] = _write_case_service(
+            source,
+            case,
+            service,
+            conversion_id,
+            status,
+            retrieval,
+            upload_plan,
+            multiple_submissions=multiple_submissions,
         )
     for name, body in (("provenance", provenance), ("submission", submission), ("feedback", feedback)):
         write_json(records / case / f"{name}.json", body)
