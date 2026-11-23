@@ -9,7 +9,7 @@ The evaluation repository distinguishes **four independent records**. The scient
 | **Attempt** | `supporting-records/<case>/feedback.json`, `scientific-review/cases/<case>/{pdbj,bmrb}-conversion.jsonl`, and per-attempt `outputs/<service>/<conversion>/manifest.json` | What one specific deployed service reported and which raw artifacts were retained |
 | **Assessment** | `supporting-records/review-catalog.json` | Separately authored review narrative, evidence-class/limitation, review status and independent scientific verdict |
 
-The source record must agree with the packet upload plan on ordered input identities, roles, selectors and SHA-256 hashes. The attempt record references a packet and an environment and reports observed execution and retrieval outcomes. The assessment references the evidence but **cannot be derived from a successful service status**. `not_reviewed` with `not_evaluated` is the initial scientific state for all 26 archived cases.
+The source record must agree with the packet upload plan on ordered input identities, roles, selectors and SHA-256 hashes. The attempt record references a packet and an environment and reports observed execution and retrieval outcomes. Multiple recorded submissions (including a retry) can belong to one case/service log; every one must match the declared packet, and the selected service outcome remains separately identified. The assessment references the evidence but **cannot be derived from a successful service status**. `not_reviewed` with `not_evaluated` is the initial scientific state for all 26 archived cases.
 
 ## Derived views and authoritative bytes
 

@@ -72,7 +72,7 @@ def _regular(path: Path) -> None:
 def _digest(path: Path, *, git_blob: bool = False) -> tuple[int, str]:
     _regular(path)
     size = path.stat().st_size
-    hasher = hashlib.sha1() if git_blob else hashlib.sha256()
+    hasher = hashlib.sha1(usedforsecurity=False) if git_blob else hashlib.sha256()
     if git_blob:
         hasher.update(f"blob {size}\0".encode("ascii"))
     count = 0
@@ -118,6 +118,8 @@ def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
             value = record.get(field)
             _require(isinstance(value, str) and bool(value) and "\n" not in value, f"Invalid {case}.{field}")
         _require(record.get("review_status") in ("not_reviewed", "under_review", "reviewed"), f"Invalid review status: {case}")
+        _require(record.get("scientific_verdict") in ("not_evaluated", "pass", "fail", "inconclusive"), f"Invalid scientific verdict: {case}")
+        _require(record.get("review_status") != "not_reviewed" or record["scientific_verdict"] == "not_evaluated", f"Unreviewed case has verdict: {case}")
         index = record.get("index")
         _require(isinstance(index, dict), f"Missing review index: {case}")
         for field in INDEX_COLUMNS[1:]:
@@ -203,10 +205,14 @@ def _validate_attempt(source: Path, case: str, service: str, feedback: dict[str,
         found = [row for row in rows if row.get("kind") == kind]
         _require(len(found) == 1, f"Expected one {kind} record: {log}")
         return found[0]
-    scope, submission, result, manifest_ref = (one(k) for k in ("scope", "submission", "service_result", "attempt_manifest"))
+    scope, result, manifest_ref = (one(k) for k in ("scope", "service_result", "attempt_manifest"))
     _require(scope.get("case") == case and scope.get("service") == service, f"Scope mismatch: {log}")
-    _require(submission.get("target") == target, f"Workflow target mismatch: {log}")
-    _require(submission.get("upload_plan") == plan, f"Upload plan mismatch: {log}")
+    submissions = [row for row in rows if row.get("kind") == "submission"]
+    _require(bool(submissions), f"Missing submission record: {log}")
+    # An observed service outcome may follow more than one retained submission/retry.
+    for submission in submissions:
+        _require(submission.get("target") == target, f"Workflow target mismatch: {log}")
+        _require(submission.get("upload_plan") == plan, f"Upload plan mismatch: {log}")
     for key, other in (("conversion_id", "conversion_id"), ("execution", "status"), ("retrieval", "retrieval_status")):
         _require(str(result.get(key)) == str(feedback.get(other)), f"Service outcome mismatch: {log}:{key}")
     raw_ref = manifest_ref.get("path")

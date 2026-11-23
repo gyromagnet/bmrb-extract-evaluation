@@ -27,7 +27,7 @@ def write_json(path: Path, payload: object) -> None:
     path.write_text(json.dumps(payload, sort_keys=True, indent=2) + "\n", encoding="utf-8")
 
 
-def corpus(tmp_path: Path) -> tuple[Path, Path]:
+def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path, Path]:
     source, records = tmp_path / "scientific-review", tmp_path / "supporting-records"
     case = "test-one"
     input_path = source / "cases" / case / "inputs" / "test.cif"
@@ -64,10 +64,12 @@ def corpus(tmp_path: Path) -> tuple[Path, Path]:
             {"kind": "raw_service_response", "path": f"outputs/{service}/C_{conversion_id}/diagnostics/observation.json"},
             {"kind": "attempt_manifest", "path": manifest_name},
         ]
+        if service == "pdbj" and multiple_submissions:
+            rows.insert(2, {**rows[1], "started_at": "2026-11-19T17:00:00Z"})
         (source / "cases" / case / f"{service}-conversion.jsonl").write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
     for name, body in (("provenance", provenance), ("submission", submission), ("feedback", feedback)):
         write_json(records / case / f"{name}.json", body)
-    assessment = {"case": case, "title": "1ABC · test", "summary": "A test case.", "evidence_limits": "Unreviewed.", "review_status": "not_reviewed", "index": {"format": "test", "study": "1ABC", "evidence_class": "constructed", "limitation": "Unreviewed."}}
+    assessment = {"case": case, "title": "1ABC · test", "summary": "A test case.", "evidence_limits": "Unreviewed.", "review_status": "not_reviewed", "scientific_verdict": "not_evaluated", "index": {"format": "test", "study": "1ABC", "evidence_class": "constructed", "limitation": "Unreviewed."}}
     write_json(records / "review-catalog.json", {"schema_version": 1, "case_order": [case], "cases": [assessment]})
     write_json(records / "review-coverage.json", {"schema_version": 1, "columns": list(COVERAGE_COLUMNS), "rows": [["coordinates", "CIF", "co-cif", case]]})
     (source / "README.md").write_text("Review snapshot.\n", encoding="utf-8")
@@ -134,3 +136,8 @@ def test_detect_wrong_attempt_result(tmp_path: Path) -> None:
     write_json(feedback_path, feedback)
     with pytest.raises(ReviewEvidenceError, match="Service outcome mismatch"):
         verify(source, records)
+
+
+def test_all_recorded_retries_are_preserved(tmp_path: Path) -> None:
+    source, records = corpus(tmp_path, multiple_submissions=True)
+    assert verify(source, records)["status"] == "verified"

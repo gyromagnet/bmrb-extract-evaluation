@@ -7,7 +7,7 @@ This evaluation repository's primary purpose is to **independently assess the sc
 The three systems under observation are:
 
 1. **PDBj (primary)** — the service at https://bmrb-extract.pdbj.org, whose upstream implementation is maintained across repositories under https://github.com/yokochi47.
-2. **BMRB (secondary)** — the hosted service at https://dev.extract.bmrb.io (the currently observed BMRB endpoint).
+2. **BMRB (secondary)** — the production service at https://extract.bmrb.io used for the November 19 paired review; https://dev.extract.bmrb.io is a separate historical/development target. The two must not be conflated.
 3. **Local** — the independently controlled reference/test implementation in this repository, executing the same underlying conversion utilities where possible.
 
 These terms are **PDBj**, **BMRB**, and **local** throughout user-facing material. A software version match does not imply identical deployments, and agreement among these systems does not constitute scientific proof of correctness.
