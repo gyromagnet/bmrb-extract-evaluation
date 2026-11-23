@@ -1,13 +1,24 @@
 # Evaluation status
 
-As of 2026-11-23, the reviewer-facing corpus is `scientific-review/`: 26 cases with the exact submitted inputs, paired PDBj/BMRB production conversion JSONL, retained service outputs and case-level limitations. All 26 PDBj conversions reported completion; 25 output bundles were downloaded and the 5LG9 ARIA capture is partial. All 26 BMRB production conversions failed at the model/dictionary stage. Neither execution completion nor a download is proof of scientific preservation.
+Updated: 2026-11-23. Current focus: independently qualified source-to-output scientific preservation, rather than additional evidence-export infrastructure.
 
-The existing `bmrb-evaluate` and `bmrb-packets` tooling supports typed submissions, local/hosted execution, version snapshots, redacted HTTP capture, output downloads, hashes and append-only evidence ledgers. The separate offline `review_export` tool now regenerates the reviewer-facing layout from canonical source, packet, attempt and assessment records and the pinned original 695-file evidence inventory. `just review-check` verifies the dossier; `just review-build` writes a new dossier without hosted submissions. The original execution client has not been changed.
+## Integrated engineering baseline
 
-Current experimental priorities remain matched original-source correspondence, independent preservation checks and regressions for reported upstream bugs. The official scope and scientific qualification obligations remain in `src/bmrb_extract_evaluation/data/`; see `docs/CORPUS_QUALIFICATION_V9.md`, `docs/MATCHED_CNS_BASELINE.md` and `docs/SHIFT_CORE_QUALIFICATION.md` for historical local results. No new scientific validation is implied by repository housekeeping.
+- PR #1 (repository cleanup) and PR #2 (canonical review records and deterministic export) are merged into `main`. The superseded packet trees and P0 runner are archived at `archive/review-evidence-before-cleanup-20261123`; unique original acquisitions remain under `test_files/original_sources/`.
+- The active `scientific-review/` dossier contains 26 paired PDBj/BMRB production cases. Source, packet, attempt and independent assessment records live in `supporting-records/`. The exporter regenerates 26 case READMEs and three CSV views and verifies 695 immutable evidence files without network operations.
+- The clean macOS checkout at feature commit `7fa1326a` passed `just check`: formatting, lint, typing, architecture, 137 scope obligations, 355 tests passed and one skipped, and review integrity. `just review-check` verified all 26 cases and 695 immutable files; an earlier `just build` and dossier export also passed. No separate post-merge local test run is documented.
 
-Obsolete November 5 reviewer packets and the November 19 acquisition staging tree were removed from the active checkout after retaining unique source originals and an immutable pre-cleanup archive branch. See `docs/HISTORICAL_EVIDENCE.md`. Historical PDBj runs remain available in that archived Git ref for longitudinal comparison, not as current case outcomes.
+## Observed outcomes and limits
 
-Hosted submissions remain opt-in. Current deployed versions and whether upstream changes resolve existing defects require fresh service observations. The review-export module passed thirteen self-contained synthetic regression tests in a separate environment; source/packet metadata for all 26 cases was cross-checked through GitHub. The full corpus `just review-check`, repository-wide `just check` and `just build` must still be executed from a checkout. No new hosted runs occurred.
+- PDBj reported completion for all 26 cases. Output bundles were captured for 25; the 5LG9 ARIA capture is partial.
+- All 26 recorded BMRB *production* attempts failed at the model/dictionary stage with a chemical-component dictionary path error. These observations do not describe the distinct BMRB development service or establish its current state.
+- All 26 curated scientific assessments remain `not_reviewed` / `not_evaluated`. Successful execution, an output download, or matching converter reports do not establish scientific validity.
+- Historical local source-audit results include 38 coordinate/restraint consistency failures, including one deliberately malformed XML input; these are not 38 newly established upstream converter bugs. The deployed versions and persistence of reported hosted defects require new observations.
 
-All 26 case packet plans were checked against their source records. The 52 service conversion logs were cross-checked against the corresponding feedback records; CCPN's second PDBj submission is deliberately retained. The recorded 695-file immutable review inventory agrees with the Git tree. The full local corpus digest pass remains pending.
+## Next decision and blockers
+
+The immediate scientific priority is one independently verified matched-source baseline, including original/derived file provenance, atom and residue correspondence, restraints, shifts and coordinates. Public PDB native-format files may help, but public archived bytes are not automatically identical to original OneDep uploads; see [deposition source availability](docs/DEPOSITION_SOURCE_AVAILABILITY.md).
+
+Then expand reader-specific positive/negative controls, topology-dependent mappings, and independent preservation checks before executing the required interaction matrix. Keep all blocked and unobserved requirements visible. Hosted submissions remain explicitly opt-in.
+
+Execution order is in [PLAN.md](PLAN.md); immediate tasks are in [TODO.md](TODO.md). The evidence contract is in [docs/EVIDENCE_MODEL.md](docs/EVIDENCE_MODEL.md).

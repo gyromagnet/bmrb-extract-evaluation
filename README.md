@@ -34,4 +34,4 @@ The offline review exporter regenerates the 26 case READMEs, three summary table
 
 The superseded November 5 `review-packets/`, November 19 `source-packets/`, and P0 browser runner are preserved at Git branch `archive/review-evidence-before-cleanup-20261123` (pre-cleanup commit `ee0e5b56dc0f32e4b090df61a0e348f4edc8402b`). Unique original acquisitions were also retained in `test_files/original_sources/`, with provenance in `supporting-records/acquisition-20261119/`.
 
-See [docs/HISTORICAL_EVIDENCE.md](docs/HISTORICAL_EVIDENCE.md), [DESIGN.md](DESIGN.md), [PLAN.md](PLAN.md), and [POLICY.md](POLICY.md).
+For archived native NMR restraints versus exact original OneDep uploads, see [docs/DEPOSITION_SOURCE_AVAILABILITY.md](docs/DEPOSITION_SOURCE_AVAILABILITY.md). Current development state and next actions are in [STATUS.md](STATUS.md) and [TODO.md](TODO.md). See also [docs/HISTORICAL_EVIDENCE.md](docs/HISTORICAL_EVIDENCE.md), [DESIGN.md](DESIGN.md), [PLAN.md](PLAN.md), [CHANGELOG.md](CHANGELOG.md), and [POLICY.md](POLICY.md).
