@@ -1,3 +1,5 @@
+> Historical acquisition campaign (November 5, 2026). The `review-packets/` tree described here is preserved at `archive/review-evidence-before-cleanup-20261123` and is no longer part of the active checkout. The current reviewer-facing corpus is `scientific-review/`. See [HISTORICAL_EVIDENCE.md](HISTORICAL_EVIDENCE.md).
+
 # Real-source packets for manual scientific review
 
 The current acquisition campaign prioritizes exact real inputs and PDBj outputs

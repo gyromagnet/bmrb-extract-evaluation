@@ -1,6 +1,6 @@
 # Test packet corpus scope
 
-The normative scope is [scope-v1.toml](../coverage/scope-v1.toml), with explicit
+The normative scope is [scope-v1.toml](../src/bmrb_extract_evaluation/data/scope-v1.toml), with explicit
 case bindings in [official-cases.json](../src/bmrb_extract_evaluation/data/official-cases.json). It defines
 required workflow, reader, interaction and scientific-content coverage. The
 builder defaults to the official selection and the readiness audit retains every
