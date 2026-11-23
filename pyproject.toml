@@ -21,6 +21,7 @@ bmrb-corpus-audit = "bmrb_extract_evaluation.official_set:main"
 bmrb-evaluate = "bmrb_extract_evaluation.corpus_evidence:main"
 bmrb-packets = "bmrb_extract_evaluation.build_nmr_submission_suite:main"
 bmrb-collect-packets = "bmrb_extract_evaluation.collect_bmrb_packets:main"
+bmrb-review = "bmrb_extract_evaluation.review_export:main"
 
 [build-system]
 requires = ["uv_build>=0.12.0,<0.13.0"]

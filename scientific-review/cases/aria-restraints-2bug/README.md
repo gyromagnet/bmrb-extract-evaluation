@@ -19,4 +19,4 @@ Native ARIA text containing p/a/c crosspeaks, assignments and contribution group
 | PDBj | 8000329 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900030 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/aria-restraints-2bug/provenance.json) · [Captured service feedback](../../supporting-records/aria-restraints-2bug/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/aria-restraints-2bug/provenance.json) · [Captured service feedback](../../../supporting-records/aria-restraints-2bug/feedback.json) · [Hosted artifacts](outputs/)

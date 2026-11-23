@@ -19,4 +19,4 @@ Native ARIA restraint XML representing assignment groups, contributions and dist
 | PDBj | 8000332 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900032 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/aria-restraint-xml-2n7h/provenance.json) · [Captured service feedback](../../supporting-records/aria-restraint-xml-2n7h/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/aria-restraint-xml-2n7h/provenance.json) · [Captured service feedback](../../../supporting-records/aria-restraint-xml-2n7h/feedback.json) · [Hosted artifacts](outputs/)

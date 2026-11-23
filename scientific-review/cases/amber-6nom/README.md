@@ -20,4 +20,4 @@ Derivative AMBER control: 1-based atom indices, r1–r4 bounds in Å, and rk2/rk
 | PDBj | 8000321 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900029 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/amber-6nom/provenance.json) · [Captured service feedback](../../supporting-records/amber-6nom/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/amber-6nom/provenance.json) · [Captured service feedback](../../../supporting-records/amber-6nom/feedback.json) · [Hosted artifacts](outputs/)

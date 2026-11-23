@@ -19,4 +19,4 @@ Native CYANA NOA contribution and ambiguity records, distinct from the CYANA UPL
 | PDBj | 8000331 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900038 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/cyana-noa-6bjf/provenance.json) · [Captured service feedback](../../supporting-records/cyana-noa-6bjf/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/cyana-noa-6bjf/provenance.json) · [Captured service feedback](../../../supporting-records/cyana-noa-6bjf/feedback.json) · [Hosted artifacts](outputs/)

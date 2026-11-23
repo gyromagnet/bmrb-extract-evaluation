@@ -20,4 +20,4 @@ Native PONDEROSA 3D peak list with CHh axis order, numeric precision, assignment
 | PDBj | 8000324 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900026 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/ponderosa-7uv4/provenance.json) · [Captured service feedback](../../supporting-records/ponderosa-7uv4/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/ponderosa-7uv4/provenance.json) · [Captured service feedback](../../../supporting-records/ponderosa-7uv4/feedback.json) · [Hosted artifacts](outputs/)

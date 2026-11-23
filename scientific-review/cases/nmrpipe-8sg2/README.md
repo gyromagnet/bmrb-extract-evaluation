@@ -20,4 +20,4 @@ Native NMRPipe 375-row 3D peak table with a CYANA restraint companion.
 | PDBj | 8000326 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900027 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/nmrpipe-8sg2/provenance.json) · [Captured service feedback](../../supporting-records/nmrpipe-8sg2/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/nmrpipe-8sg2/provenance.json) · [Captured service feedback](../../../supporting-records/nmrpipe-8sg2/feedback.json) · [Hosted artifacts](outputs/)

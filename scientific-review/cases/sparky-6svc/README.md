@@ -20,4 +20,4 @@ Derivative SPARKY peak list with positions, assignment text and volumes reattach
 | PDBj | 8000327 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900035 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/sparky-6svc/provenance.json) · [Captured service feedback](../../supporting-records/sparky-6svc/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/sparky-6svc/provenance.json) · [Captured service feedback](../../../supporting-records/sparky-6svc/feedback.json) · [Hosted artifacts](outputs/)

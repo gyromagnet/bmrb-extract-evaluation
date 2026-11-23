@@ -7,7 +7,7 @@ This evaluation repository's primary purpose is to **independently assess the sc
 The three systems under observation are:
 
 1. **PDBj (primary)** — the service at https://bmrb-extract.pdbj.org, whose upstream implementation is maintained across repositories under https://github.com/yokochi47.
-2. **BMRB (secondary)** — the hosted service at https://dev.extract.bmrb.io (the currently observed BMRB endpoint).
+2. **BMRB (secondary)** — the production service at https://extract.bmrb.io used for the November 19 paired review; https://dev.extract.bmrb.io is a separate historical/development target. The two must not be conflated.
 3. **Local** — the independently controlled reference/test implementation in this repository, executing the same underlying conversion utilities where possible.
 
 These terms are **PDBj**, **BMRB**, and **local** throughout user-facing material. A software version match does not imply identical deployments, and agreement among these systems does not constitute scientific proof of correctness.
@@ -108,9 +108,13 @@ The independent shift checker remains an evaluation oracle with explicitly
 bounded semantics. Moving it into the converter or substituting converter
 acceptance for independent expectations would weaken its evidentiary role.
 
+## Review evidence ownership
+
+The evaluation owns four distinct record classes: source provenance, packet definition, executed attempt and independently authored scientific assessment. Their v1 canonical paths, invariants and read-only export process are specified in [the evidence model](docs/EVIDENCE_MODEL.md). Original hosted inputs/outputs and protocol records remain immutable. Case descriptions and summary CSVs are generated from source/packet/attempt/assessment records; success reported by a service cannot create a passing scientific assessment.
+
 ## Test corpus scope
 
-[Corpus scope](docs/CORPUS_SCOPE.md) and [scope-v1.toml](coverage/scope-v1.toml)
+[Corpus scope](docs/CORPUS_SCOPE.md) and [scope-v1.toml](src/bmrb_extract_evaluation/data/scope-v1.toml)
 define required workflows, reader coverage, selected interactions and explicit
 exclusions. Every required case retains its place in the denominator while
 prerequisites are blocked. Historical marginal frequencies prioritize tests;

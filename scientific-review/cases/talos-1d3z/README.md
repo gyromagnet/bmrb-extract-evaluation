@@ -19,4 +19,4 @@ TALOS+ 3.80F1 predictions for ubiquitin backbone PHI/PSI angles, uncertainty, S2
 | PDBj | 8000335 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900040 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/talos-1d3z/provenance.json) · [Captured service feedback](../../supporting-records/talos-1d3z/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/talos-1d3z/provenance.json) · [Captured service feedback](../../../supporting-records/talos-1d3z/feedback.json) · [Hosted artifacts](outputs/)

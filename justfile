@@ -22,6 +22,7 @@ check:
     just test
     just architecture
     just scope-check
+    just review-check
 
 typecheck:
     uv run ty check src tests
@@ -44,6 +45,13 @@ collect-packets *args:
 
 evidence *args:
     uv run bmrb-evaluate {{args}}
+
+# Offline dossier export: hashes are checked, no remote jobs are permitted.
+review-check:
+    uv run python -m bmrb_extract_evaluation.review_export verify --root .
+
+review-build out="analysis/scientific-review-export":
+    uv run python -m bmrb_extract_evaluation.review_export build --root . --out "{{out}}"
 
 # Exercise wheels with an isolated environment outside either source checkout.
 # corpus_root is the evaluation repository root containing test_files/, not test_files/ itself.

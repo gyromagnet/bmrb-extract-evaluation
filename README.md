@@ -22,11 +22,13 @@ The 26-case review corpus is an evidence snapshot, not a passing qualification s
 - `just build` — build the evaluation wheel
 - `just corpus-build` — build the official packet candidate suite (offline)
 - `just corpus-audit` — read-only corpus readiness report
+- `just review-check` — verify all 26 review cases, original evidence hashes, and derived views
+- `just review-build analysis/scientific-review-export` — export a new, verified, offline dossier
 - `just packets --help`, `just evidence --help` — explicit packet and evidence clients
 
 Run evidence belongs under `analysis/` and is untracked. Hosted submissions require an explicit `--remote` selection and `BMRB_EXTRACT_ALLOW_REMOTE=1`; no hosted submissions are performed by packet construction or review export.
 
-The reusable capture client does **not** currently regenerate the exact curated `scientific-review/` layout. The review export and independent scientific judgments remain separate responsibilities.
+The offline review exporter regenerates the 26 case READMEs, three summary tables, and the complete retained evidence tree from canonical supporting records and hash-checked immutable bytes. It does not submit new conversions. See [docs/EVIDENCE_MODEL.md](docs/EVIDENCE_MODEL.md).
 
 ## Historical material
 
