@@ -254,6 +254,56 @@ def test_reject_unsafe_paths(bad: str) -> None:
         _relative(bad)
 
 
+@pytest.mark.parametrize(
+    ("filename", "field", "expected_error"),
+    [
+        ("review-catalog.json", "cases", "Invalid case catalog"),
+        ("review-catalog.json", "case_order", "Invalid case catalog"),
+        ("review-inventory.json", "files", "Missing evidence inventory"),
+        ("review-coverage.json", "rows", "Invalid coverage rows"),
+    ],
+)
+def test_reject_missing_record_collections(
+    tmp_path: Path,
+    filename: str,
+    field: str,
+    expected_error: str,
+) -> None:
+    source, records = corpus(tmp_path)
+    record_path = records / filename
+    record = json.loads(record_path.read_text(encoding="utf-8"))
+    record[field] = None
+    write_json(record_path, record)
+    with pytest.raises(ReviewEvidenceError, match=expected_error):
+        verify(source, records)
+
+
+def test_reject_missing_provenance_inputs(tmp_path: Path) -> None:
+    source, records = corpus(tmp_path)
+    record_path = records / "test-one" / "provenance.json"
+    record = json.loads(record_path.read_text(encoding="utf-8"))
+    record["inputs"] = None
+    write_json(record_path, record)
+    with pytest.raises(ReviewEvidenceError, match="Source/packet file count mismatch"):
+        verify(source, records)
+
+
+def test_reject_missing_manifest_artifact_list(tmp_path: Path) -> None:
+    source, records = corpus(tmp_path)
+    manifest_path = source / "cases" / "test-one" / "outputs" / "pdbj" / "C_101" / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest["files"] = None
+    write_json(manifest_path, manifest)
+    with pytest.raises(ReviewEvidenceError, match="Missing artifact file list"):
+        verify(source, records)
+
+
+@pytest.mark.parametrize("bad_path", [None, 0, [], {}])
+def test_reject_non_string_evidence_path(bad_path: object) -> None:
+    with pytest.raises(ReviewEvidenceError, match="Empty or non-string evidence path"):
+        _relative(bad_path)
+
+
 def test_detect_wrong_attempt_result(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     feedback_path = records / "test-one/feedback.json"

@@ -51,9 +51,10 @@ def _require(condition: object, message: str) -> None:
         raise ReviewEvidenceError(message)
 
 
-def _relative(raw: str) -> Path:
+def _relative(raw: object) -> Path:
     """Reject traversal, alternate separators and normalization of evidence paths."""
-    _require(isinstance(raw, str) and bool(raw), "Empty or non-string evidence path")
+    if not isinstance(raw, str) or not raw:
+        raise ReviewEvidenceError("Empty or non-string evidence path")
     _require("\\" not in raw and "\x00" not in raw, f"Unsafe evidence path: {raw!r}")
     posix = PurePosixPath(raw)
     _require(not posix.is_absolute(), f"Absolute evidence path: {raw!r}")
@@ -117,7 +118,8 @@ def _load_records(records: Path) -> tuple[dict[str, Any], dict[str, Any], dict[s
 def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
     rows = catalog.get("cases")
     order = catalog.get("case_order")
-    _require(isinstance(rows, list) and isinstance(order, list), "Invalid case catalog")
+    if not isinstance(rows, list) or not isinstance(order, list):
+        raise ReviewEvidenceError("Invalid case catalog")
     _require(all(isinstance(c, dict) for c in rows), "Invalid case entry")
     by_id = {c.get("case"): c for c in rows}
     _require(len(by_id) == len(rows) == len(order) and len(rows) > 0, "Duplicate or empty case catalog")
@@ -149,7 +151,8 @@ def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
 
 def _inventory(inventory: dict[str, Any]) -> dict[str, tuple[int, str]]:
     rows = inventory.get("files")
-    _require(isinstance(rows, list) and len(rows) > 0, "Missing evidence inventory")
+    if not isinstance(rows, list) or not rows:
+        raise ReviewEvidenceError("Missing evidence inventory")
     result: dict[str, tuple[int, str]] = {}
     for row in rows:
         _require(isinstance(row, dict), "Invalid evidence inventory entry")
@@ -281,7 +284,9 @@ def _validate_artifact_manifest(manifest_path: Path, case: str, service: str, co
     )
     _require(manifest.get("service") == service, f"Attempt service mismatch: {manifest_path}")
     items = manifest.get("files")
-    _require(isinstance(items, list), f"Missing artifact file list: {manifest_path}")
+    if not isinstance(items, list):
+        message = f"Missing artifact file list: {manifest_path}"
+        raise ReviewEvidenceError(message)
     seen: set[str] = set()
     for item in items:
         _require(isinstance(item, dict), f"Invalid artifact record: {manifest_path}")
@@ -337,10 +342,9 @@ def _validate_packet_inputs(
 ) -> None:
     plan = submission["upload_plan"]
     source_inputs = provenance.get("inputs")
-    _require(
-        isinstance(source_inputs, list) and len(source_inputs) == len(plan),
-        f"Source/packet file count mismatch: {case}",
-    )
+    if not isinstance(source_inputs, list) or len(source_inputs) != len(plan):
+        message = f"Source/packet file count mismatch: {case}"
+        raise ReviewEvidenceError(message)
     mapped = {row.get("path"): row for row in source_inputs}
     _require(len(mapped) == len(plan), f"Duplicated source path: {case}")
     for item in plan:
@@ -380,7 +384,8 @@ def _render_review_case(
 
 def _validate_coverage(coverage: dict[str, Any], cases: dict[str, dict[str, Any]]) -> list[list[str]]:
     rows = coverage.get("rows")
-    _require(isinstance(rows, list), "Invalid coverage rows")
+    if not isinstance(rows, list):
+        raise ReviewEvidenceError("Invalid coverage rows")
     for row in rows:
         _require(
             isinstance(row, list)
