@@ -20,4 +20,4 @@ Native 5JYV PIPP 3D/4D tables for CikA and KaiB with distinct numbering and isot
 | PDBj | 8000339 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900043 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/pipp-30093/provenance.json) · [Captured service feedback](../../supporting-records/pipp-30093/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/pipp-30093/provenance.json) · [Captured service feedback](../../../supporting-records/pipp-30093/feedback.json) · [Hosted artifacts](outputs/)

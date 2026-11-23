@@ -19,4 +19,4 @@ Native BIOSYM distance restraints with pseudoatoms, limits and geometry or avera
 | PDBj | 8000330 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900037 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/biosym-2mtx/provenance.json) · [Captured service feedback](../../supporting-records/biosym-2mtx/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/biosym-2mtx/provenance.json) · [Captured service feedback](../../../supporting-records/biosym-2mtx/feedback.json) · [Hosted artifacts](outputs/)

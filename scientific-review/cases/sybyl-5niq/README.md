@@ -19,4 +19,4 @@ Native SYBYL restraint subset illustrating atom naming, modified residues and se
 | PDBj | 8000336 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900041 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/sybyl-5niq/provenance.json) · [Captured service feedback](../../supporting-records/sybyl-5niq/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/sybyl-5niq/provenance.json) · [Captured service feedback](../../../supporting-records/sybyl-5niq/feedback.json) · [Hosted artifacts](outputs/)

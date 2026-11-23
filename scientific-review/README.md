@@ -39,3 +39,7 @@ The service-specific JSONL files contain executed submission commands, ordered r
 A reported **completed conversion** denotes service-reported execution status, not preservation of scientific information. **Downloaded** denotes captured hosted files; **partially downloaded** denotes incomplete capture. The BMRB production failures are observed service errors and do not, by themselves, establish defects in the submitted scientific data.
 
 The collection includes native source extracts, derivative controls, intentionally unmatched diagnostics, and cases with incomplete same-study companions. These distinctions are documented in the case descriptions and index. No local scientific tests or new hosted submissions were performed during the dossier restructuring.
+
+## Reproducibility
+
+The case READMEs and three summary CSV files are derived views of the canonical metadata described in [the evidence ownership specification](../docs/EVIDENCE_MODEL.md). All other files in this dossier are checksum-pinned retained evidence or informative source documentation. `just review-check` verifies the recorded source, packet, attempt and assessment relationships; `just review-build analysis/scientific-review-export` reproduces the dossier without submitting jobs or modifying the original evidence. Scientific verdicts are not inferred from service completion.

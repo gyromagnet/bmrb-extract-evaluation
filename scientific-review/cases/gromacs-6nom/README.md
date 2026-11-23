@@ -20,4 +20,4 @@ Derivative GROMACS control with 1-based atom indices and low/up1/up2 distance bo
 | PDBj | 8000323 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900031 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/gromacs-6nom/provenance.json) · [Captured service feedback](../../supporting-records/gromacs-6nom/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/gromacs-6nom/provenance.json) · [Captured service feedback](../../../supporting-records/gromacs-6nom/feedback.json) · [Hosted artifacts](outputs/)

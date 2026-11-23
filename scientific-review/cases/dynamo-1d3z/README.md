@@ -19,4 +19,4 @@ Native DYNAMO distance limits (D_LO/D_HI), ambiguity, nomenclature and grouping.
 | PDBj | 8000333 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900039 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/dynamo-1d3z/provenance.json) · [Captured service feedback](../../supporting-records/dynamo-1d3z/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/dynamo-1d3z/provenance.json) · [Captured service feedback](../../../supporting-records/dynamo-1d3z/feedback.json) · [Hosted artifacts](outputs/)

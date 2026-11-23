@@ -21,4 +21,4 @@ Native XEASY 3D peaks with ppm axis order, signed volumes, assignments and a PRO
 | PDBj | 8000318 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900022 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/xeasy-6svc/provenance.json) · [Captured service feedback](../../supporting-records/xeasy-6svc/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/xeasy-6svc/provenance.json) · [Captured service feedback](../../../supporting-records/xeasy-6svc/feedback.json) · [Hosted artifacts](outputs/)

@@ -19,4 +19,4 @@ Native ARIA peak XML with assignments, alternative assignments, positions, volum
 | PDBj | 8000337 | conversion_completed | partially_downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900034 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/aria-peaks-5lg9/provenance.json) · [Captured service feedback](../../supporting-records/aria-peaks-5lg9/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/aria-peaks-5lg9/provenance.json) · [Captured service feedback](../../../supporting-records/aria-peaks-5lg9/feedback.json) · [Hosted artifacts](outputs/)

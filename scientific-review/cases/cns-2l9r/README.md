@@ -19,4 +19,4 @@ Archival excerpt of 38 hydrogen-bond restraints, 806 shifts and a 20-model ensem
 | PDBj | 8000315 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900019 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/cns-2l9r/provenance.json) · [Captured service feedback](../../supporting-records/cns-2l9r/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/cns-2l9r/provenance.json) · [Captured service feedback](../../../supporting-records/cns-2l9r/feedback.json) · [Hosted artifacts](outputs/)

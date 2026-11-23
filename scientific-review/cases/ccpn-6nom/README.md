@@ -20,4 +20,4 @@ Native CCPN peak positions, volumes, nullable heights and stereochemical assignm
 | PDBj | 8000334 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900028 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/ccpn-6nom/provenance.json) · [Captured service feedback](../../supporting-records/ccpn-6nom/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/ccpn-6nom/provenance.json) · [Captured service feedback](../../../supporting-records/ccpn-6nom/feedback.json) · [Hosted artifacts](outputs/)

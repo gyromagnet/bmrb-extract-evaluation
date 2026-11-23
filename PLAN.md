@@ -27,7 +27,7 @@ Reconcile branch differences by content before retiring history or evidence.
 
 ## Scope-based qualification
 
-Use coverage/scope-v1.toml to order individual reader and no-peak workflow
+Use src/bmrb_extract_evaluation/data/scope-v1.toml to order individual reader and no-peak workflow
 qualification before selected interactions and optional stress. Reconcile its
 reader obligations with each pinned target's capabilities. The corpus readiness audit binds requirements and packet identities to client
 results; native/scientific qualification must be incorporated independently

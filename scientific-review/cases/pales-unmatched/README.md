@@ -19,4 +19,4 @@ Intentional negative control for RDC signs, values in Hz, alignment media, weigh
 | PDBj | 8000340 | conversion_completed | downloaded | [log](pdbj-conversion.jsonl) |
 | BMRB | 8900044 | conversion_failed | unavailable | [log](bmrb-conversion.jsonl) |
 
-[Source provenance](../../supporting-records/pales-unmatched/provenance.json) · [Captured service feedback](../../supporting-records/pales-unmatched/feedback.json) · [Hosted artifacts](outputs/)
+[Source provenance](../../../supporting-records/pales-unmatched/provenance.json) · [Captured service feedback](../../../supporting-records/pales-unmatched/feedback.json) · [Hosted artifacts](outputs/)
