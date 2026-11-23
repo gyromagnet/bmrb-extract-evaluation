@@ -1,20 +1,23 @@
-# Credentials and local execution artifacts
+# Local credentials and execution artifacts
 .env
 .env.*
 *token*
 *.secret
 .artifacts/
 .cache/
-__pycache__/
-.DS_Store
-templates
-
 .venv/
 __pycache__/
 *.pyc
 .coverage*
 .pytest_cache/
 .ruff_cache/
+.DS_Store
 dist/
 analysis/
-source-packets
+templates/
+
+# Retired staging layouts and exported runner bundles.
+source-packets/
+review-packets/
+p0_suite/
+p0_scientific_review_runner.zip

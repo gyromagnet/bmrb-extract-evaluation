@@ -1,9 +1,0 @@
-{
-  "path": "5lg9.mr.gz",
-  "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/lg/5lg9.mr.gz",
-  "sha256": "a7a0d386d85dfb05743a437d5b9c74af649caa268467a1b25573d296990fb946",
-  "bytes": 477308,
-  "acquired_on": "2026-11-19",
-  "method": "HTTPS GET with curl",
-  "evidence": "Decompressed bytes [1922,730936) match staged nnoesy_xpk.xml exactly. Second spectrum malformed. No experimental distance table in this archive."
-}

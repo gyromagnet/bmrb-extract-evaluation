@@ -1,9 +1,0 @@
-{
-  "topology_atoms": 632,
-  "coordinate_shape": [
-    632,
-    3
-  ],
-  "source_relationship": "Official Run.nmr uses default prmtop, gcg.old.x and DISANG=RST.allang",
-  "qualification": "Matching developer regression inputs; not a complete experimental deposition packet; no scientific-validity claim"
-}
