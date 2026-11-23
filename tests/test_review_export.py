@@ -157,6 +157,31 @@ def test_detect_generated_index_drift(tmp_path: Path) -> None:
         verify(source, records)
 
 
+def test_ignore_finder_metadata_without_exporting_it(tmp_path: Path) -> None:
+    source, records = corpus(tmp_path)
+    directories = (
+        source,
+        source / "cases",
+        source / "cases/test-one",
+        source / "cases/test-one/outputs",
+        source / "cases/test-one/outputs/pdbj/C_101/diagnostics",
+    )
+    for directory in directories:
+        (directory / ".DS_Store").write_bytes(b"macOS Finder metadata")
+    assert verify(source, records)["status"] == "verified"
+    destination = tmp_path / "export"
+    assert build(source, records, destination)["status"] == "built"
+    assert verify(destination, records)["status"] == "verified"
+    assert not any(path.name == ".DS_Store" for path in destination.rglob("*"))
+
+
+def test_reject_finder_named_symlink(tmp_path: Path) -> None:
+    source, records = corpus(tmp_path)
+    (source / ".DS_Store").symlink_to("README.md")
+    with pytest.raises(ReviewEvidenceError, match="Review inventory disagrees"):
+        verify(source, records)
+
+
 def test_detect_unexpected_artifact(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     (source / "surprise.txt").write_text("oops", encoding="utf-8")

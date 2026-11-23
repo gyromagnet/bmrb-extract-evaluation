@@ -20,6 +20,8 @@ The source record must agree with the packet upload plan on ordered input identi
 - Per-input and per-attempt manifests additionally contain SHA-256 content hashes. Git blob SHA-1 is a repository-object identifier, not a substitute for these independent checks.
 - The 26 case READMEs and three summary CSVs are the only generated files. The scientific-review root README and SOURCES remain curated explanatory records, pinned by the inventory.
 
+macOS Finder may create untracked `.DS_Store` files anywhere inside the dossier. They are ignored during verification and excluded from exported copies. Other unregistered files and all unexpected symlinks remain errors; `.gitignore` does not relax the evidence checks.
+
 The current exporter uses the checked-in `scientific-review/` as the **immutable blob source** for its retained hosted outputs and logs. A future content-addressed store could relocate those blobs without changing these record types. This export stage does not reconstruct historical HTTP bodies, absent results, or lost session tokens. No new hosted submission is made.
 
 ## Commands

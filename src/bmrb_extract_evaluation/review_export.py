@@ -328,7 +328,16 @@ def _render(source: Path, records: Path) -> tuple[dict[str, bytes], dict[str, tu
             _require(listed_case in by_id, f"Unknown case in coverage: {listed_case}")
     generated["coverage-matrix.csv"] = _csv(COVERAGE_COLUMNS, coverage_rows)
     expected = set(immutable) | set(generated)
-    actual = {p.relative_to(source).as_posix() for p in source.rglob("*") if not p.is_dir()}
+    # Finder writes untracked metadata into otherwise immutable dossier directories.
+    # Ignore only regular .DS_Store files; reject all other unregistered paths,
+    # including unexpected symlinks (even those named .DS_Store).
+    actual: set[str] = set()
+    for path in source.rglob("*"):
+        if path.is_dir() and not path.is_symlink():
+            continue
+        if path.name == ".DS_Store" and path.is_file() and not path.is_symlink():
+            continue
+        actual.add(path.relative_to(source).as_posix())
     _require(
         actual == expected,
         f"Review inventory disagrees with tree: missing={sorted(expected - actual)[:8]}, "
