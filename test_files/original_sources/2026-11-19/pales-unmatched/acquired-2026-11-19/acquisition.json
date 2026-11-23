@@ -1,0 +1,9 @@
+{
+  "path": "1p7f.mr.gz",
+  "url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/p7/1p7f.mr.gz",
+  "sha256": "ab1d05a94faa9f95aee63e40bb79a12d0ce019a05bffb8bfc8153144f44d4602",
+  "bytes": 17962,
+  "acquired_on": "2026-11-19",
+  "method": "HTTPS GET with curl",
+  "evidence": "GB3 measured RDCs in five media in an archive text layout without native PALES VARS/FORMAT. Scientific acquisition lead only."
+}

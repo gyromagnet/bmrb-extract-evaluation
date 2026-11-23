@@ -1,0 +1,65 @@
+{
+  "accession": "30091",
+  "pdb": "5JYT",
+  "parents": [
+    {
+      "name": "bmr30091_3.str",
+      "direct_url": "https://bmrb.io/ftp/pub/bmrb/entry_directories/bmr30091/bmr30091_3.str",
+      "size": 478115,
+      "sha256": "3e4a4551b3ef8feebd7c469fb18442d85a7cb71bed5bc31e639373546e73017f",
+      "role": "unchanged_original"
+    },
+    {
+      "name": "5JYT.cif",
+      "direct_url": "https://files.rcsb.org/download/5JYT.cif",
+      "size": 3128264,
+      "sha256": "cebfb1d5afcbf41600367d20ae210de53a373beb2d75b2737810c4e2016c6d29",
+      "role": "unchanged_original"
+    },
+    {
+      "name": "5jyt.mr.gz",
+      "direct_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/jy/5jyt.mr.gz",
+      "size": 363617,
+      "sha256": "0d2b86521484bd357570569ed6f655fd732ea445ed7e610974f8ed92314f91fa",
+      "role": "unchanged_original"
+    }
+  ],
+  "peak_lists": [
+    {
+      "filename": "spectral_peak_list_1--n15noesy_V24.PCK",
+      "producer_filename": "n15noesy_V24.PCK",
+      "saveframe": "spectral_peak_list_1",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30091_3.str",
+      "byte_range_half_open": [
+        240334,
+        340375
+      ],
+      "dimensions": 3,
+      "sha256": "114549c3e4fa2409b3705b7d3d5a950e451fa2360276ec49ffc539075fee2558",
+      "size": 100041,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    },
+    {
+      "filename": "spectral_peak_list_2--c13noesy_v25.PCK",
+      "producer_filename": "c13noesy_v25.PCK",
+      "saveframe": "spectral_peak_list_2",
+      "field": "_Spectral_peak_list.Text_data",
+      "source_parent": "bmr30091_3.str",
+      "byte_range_half_open": [
+        343188,
+        476655
+      ],
+      "dimensions": 3,
+      "sha256": "c7be8148cb5a4e43333e676f338c3ca73ea5d376bc1d33221b08c55f906561ae",
+      "size": 133467,
+      "warning": "Extracted exact STAR field span; not proven identical to original depositor filesystem bytes"
+    }
+  ],
+  "status": "acquired / study correspondence not yet validated",
+  "duplicate_warning": "Full parent STAR also contains these peaks. Do not upload parent and extracted peak redundantly without controlled intention.",
+  "known_numbering_offset": {},
+  "acquired_on": "2026-11-19",
+  "acquisition_method": "HTTPS GET with system CA trust, using ../acquire_pipp_sources.py",
+  "pipp_extraction_boundary": "Field payload excludes the STAR semicolon delimiter lines and the separator line ending; byte offsets address unmodified full STAR bytes."
+}
