@@ -176,6 +176,7 @@ def corpus(tmp_path: Path, *, multiple_submissions: bool = False) -> tuple[Path,
     return source, records
 
 
+@pytest.mark.medium
 def test_offline_roundtrip(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     assert verify(source, records)["cases"] == 1
@@ -192,6 +193,7 @@ def test_offline_roundtrip(tmp_path: Path) -> None:
         build(source, records, out)
 
 
+@pytest.mark.medium
 def test_detect_modified_evidence(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     (source / "cases/test-one/inputs/test.cif").write_bytes(b"data_broken\n")
@@ -199,6 +201,7 @@ def test_detect_modified_evidence(tmp_path: Path) -> None:
         verify(source, records)
 
 
+@pytest.mark.medium
 def test_generated_csv_views_have_final_newline(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     for name in ("review-index.csv", "coverage-matrix.csv", "hosted-results.csv"):
@@ -206,6 +209,7 @@ def test_generated_csv_views_have_final_newline(tmp_path: Path) -> None:
     assert verify(source, records)["status"] == "verified"
 
 
+@pytest.mark.medium
 def test_detect_generated_index_drift(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     (source / "review-index.csv").write_text("invalid\n", encoding="utf-8")
@@ -213,6 +217,7 @@ def test_detect_generated_index_drift(tmp_path: Path) -> None:
         verify(source, records)
 
 
+@pytest.mark.medium
 def test_ignore_finder_metadata_without_exporting_it(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     directories = (
@@ -231,6 +236,7 @@ def test_ignore_finder_metadata_without_exporting_it(tmp_path: Path) -> None:
     assert not any(path.name == ".DS_Store" for path in destination.rglob("*"))
 
 
+@pytest.mark.medium
 def test_reject_finder_named_symlink(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     (source / ".DS_Store").symlink_to("README.md")
@@ -238,6 +244,7 @@ def test_reject_finder_named_symlink(tmp_path: Path) -> None:
         verify(source, records)
 
 
+@pytest.mark.medium
 def test_detect_unexpected_artifact(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     (source / "surprise.txt").write_text("oops", encoding="utf-8")
@@ -249,6 +256,7 @@ def test_detect_unexpected_artifact(tmp_path: Path) -> None:
     "bad",
     ["../bad", "/root/bad", "inputs/../bad", "inputs//bad", "inputs/./bad", "bad\\name", ""],
 )
+@pytest.mark.small
 def test_reject_unsafe_paths(bad: str) -> None:
     with pytest.raises(ReviewEvidenceError):
         _relative(bad)
@@ -263,6 +271,7 @@ def test_reject_unsafe_paths(bad: str) -> None:
         ("review-coverage.json", "rows", "Invalid coverage rows"),
     ],
 )
+@pytest.mark.medium
 def test_reject_missing_record_collections(
     tmp_path: Path,
     filename: str,
@@ -278,6 +287,7 @@ def test_reject_missing_record_collections(
         verify(source, records)
 
 
+@pytest.mark.medium
 def test_reject_missing_provenance_inputs(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     record_path = records / "test-one" / "provenance.json"
@@ -288,6 +298,7 @@ def test_reject_missing_provenance_inputs(tmp_path: Path) -> None:
         verify(source, records)
 
 
+@pytest.mark.medium
 def test_reject_missing_manifest_artifact_list(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     manifest_path = source / "cases" / "test-one" / "outputs" / "pdbj" / "C_101" / "manifest.json"
@@ -299,11 +310,13 @@ def test_reject_missing_manifest_artifact_list(tmp_path: Path) -> None:
 
 
 @pytest.mark.parametrize("bad_path", [None, 0, [], {}])
+@pytest.mark.small
 def test_reject_non_string_evidence_path(bad_path: object) -> None:
     with pytest.raises(ReviewEvidenceError, match="Empty or non-string evidence path"):
         _relative(bad_path)
 
 
+@pytest.mark.medium
 def test_detect_wrong_attempt_result(tmp_path: Path) -> None:
     source, records = corpus(tmp_path)
     feedback_path = records / "test-one/feedback.json"
@@ -314,6 +327,7 @@ def test_detect_wrong_attempt_result(tmp_path: Path) -> None:
         verify(source, records)
 
 
+@pytest.mark.medium
 def test_all_recorded_retries_are_preserved(tmp_path: Path) -> None:
     source, records = corpus(tmp_path, multiple_submissions=True)
     assert verify(source, records)["status"] == "verified"

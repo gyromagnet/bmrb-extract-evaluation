@@ -54,7 +54,8 @@ def _require(condition: object, message: str) -> None:
 def _relative(raw: object) -> Path:
     """Reject traversal, alternate separators and normalization of evidence paths."""
     if not isinstance(raw, str) or not raw:
-        raise ReviewEvidenceError("Empty or non-string evidence path")
+        message = "Empty or non-string evidence path"
+        raise ReviewEvidenceError(message)
     _require("\\" not in raw and "\x00" not in raw, f"Unsafe evidence path: {raw!r}")
     posix = PurePosixPath(raw)
     _require(not posix.is_absolute(), f"Absolute evidence path: {raw!r}")
@@ -119,7 +120,8 @@ def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
     rows = catalog.get("cases")
     order = catalog.get("case_order")
     if not isinstance(rows, list) or not isinstance(order, list):
-        raise ReviewEvidenceError("Invalid case catalog")
+        message = "Invalid case catalog"
+        raise ReviewEvidenceError(message)
     _require(all(isinstance(c, dict) for c in rows), "Invalid case entry")
     by_id = {c.get("case"): c for c in rows}
     _require(len(by_id) == len(rows) == len(order) and len(rows) > 0, "Duplicate or empty case catalog")
@@ -152,7 +154,8 @@ def _cases(catalog: dict[str, Any]) -> dict[str, dict[str, Any]]:
 def _inventory(inventory: dict[str, Any]) -> dict[str, tuple[int, str]]:
     rows = inventory.get("files")
     if not isinstance(rows, list) or not rows:
-        raise ReviewEvidenceError("Missing evidence inventory")
+        message = "Missing evidence inventory"
+        raise ReviewEvidenceError(message)
     result: dict[str, tuple[int, str]] = {}
     for row in rows:
         _require(isinstance(row, dict), "Invalid evidence inventory entry")
@@ -213,15 +216,13 @@ def _render_case(case: str, record: dict[str, Any], submission: dict[str, Any], 
         _require(isinstance(selector, str) and isinstance(role, str), f"Missing selector/role: {case}/{path}")
         _require("|" not in selector and "|" not in role and "|" not in path, f"Markdown-unsafe upload: {case}/{path}")
         lines.append(f"| [\x60{relative.name}\x60]({path}) | \x60{selector}\x60 | {role} |")
-    lines.extend(
-        (
-            "",
-            "## Hosted results",
-            "",
-            "| Service | Conversion ID | Execution | Retrieval | Record |",
-            "| --- | --- | --- | --- | --- |",
-        )
-    )
+    lines.extend((
+        "",
+        "## Hosted results",
+        "",
+        "| Service | Conversion ID | Execution | Retrieval | Record |",
+        "| --- | --- | --- | --- | --- |",
+    ))
     for service, label in (("pdbj", "PDBj"), ("bmrb", "BMRB")):
         outcome = _service_result(feedback, case, service)
         lines.append(
@@ -385,7 +386,8 @@ def _render_review_case(
 def _validate_coverage(coverage: dict[str, Any], cases: dict[str, dict[str, Any]]) -> list[list[str]]:
     rows = coverage.get("rows")
     if not isinstance(rows, list):
-        raise ReviewEvidenceError("Invalid coverage rows")
+        message = "Invalid coverage rows"
+        raise ReviewEvidenceError(message)
     for row in rows:
         _require(
             isinstance(row, list)
