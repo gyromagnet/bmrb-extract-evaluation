@@ -390,9 +390,7 @@ def _validate_coverage(coverage: dict[str, Any], cases: dict[str, dict[str, Any]
         raise ReviewEvidenceError(message)
     for row in rows:
         _require(
-            isinstance(row, list)
-            and len(row) == len(COVERAGE_COLUMNS)
-            and all(isinstance(cell, str) for cell in row),
+            isinstance(row, list) and len(row) == len(COVERAGE_COLUMNS) and all(isinstance(cell, str) for cell in row),
             "Malformed coverage row",
         )
         for listed_case in filter(None, row[3].split(";")):
