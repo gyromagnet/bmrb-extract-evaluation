@@ -1,6 +1,6 @@
 # Evaluation status
 
-Updated: 2026-11-23. Current focus: independently qualified source-to-output scientific preservation, rather than additional evidence-export infrastructure.
+Updated: 2026-11-24. Current focus: independently qualified source-to-output scientific preservation, rather than additional evidence-export infrastructure.
 
 ## Integrated engineering baseline
 
@@ -17,7 +17,7 @@ Updated: 2026-11-23. Current focus: independently qualified source-to-output sci
 
 ## Reviewed archive acquisition
 
-The local November 23 run on `edef9f0` plus Ruff formatting passed `just fix`, `just check` and `just build` (365 tests passed, one skipped, 695 immutable files verified). The official wwPDB endpoint provided all six V1 archives and four V2 archives (2L9R, 2MTX, 6SVC, 2BUG); 2N7H V2 returned HTTP 404 on both endpoints and 7UV4 V2 was not listed. The corrected inventory parsed all ten available STAR files. Independent inspection verified eight uploaded archive files against the manifest and established 2L9R's 38 direct hydrogen-bond facts in both V2 and PDBj, and 6SVC's 603 upper-limit author-pair/value facts in PDBj. The historical 6SVC V2 encodes all 690 original lower-limit facts as upper bounds; 2BUG V2 contains no converted distance restraints. These results are scoped observations, not full-deposition qualifications. The latest local lint run stopped at one ambiguous regex diagnostic, corrected on the branch; the two comparisons now have an offline hash-bound witness command and targeted corruption controls. Local execution of the new command and full acceptance remain pending. See [archive pair methods](docs/WWPDB_REVIEW_PAIRS.md).
+The local November 23 run on `edef9f0` plus Ruff formatting passed `just fix`, `just check` and `just build` (365 tests passed, one skipped, 695 immutable files verified). The official wwPDB endpoint provided all six V1 archives and four V2 archives (2L9R, 2MTX, 6SVC, 2BUG); 2N7H V2 returned HTTP 404 on both endpoints and 7UV4 V2 was not listed. The corrected inventory parsed all ten available STAR files. Independent inspection verified eight uploaded archive files against the manifest and established 2L9R's 38 direct hydrogen-bond facts in both V2 and PDBj, and 6SVC's 603 upper-limit author-pair/value facts in PDBj. The historical 6SVC V2 encodes all 690 original lower-limit facts as upper bounds; 2BUG V2 contains no converted distance restraints. These results are scoped observations, not full-deposition qualifications. PR #4 was locally qualified (382 passed, one skipped, formatting/lint/typing, architecture, 137 scope obligations, 695 immutable files, package build), both hash-bound witnesses reproduced, and the formatted head `3d4f464` was merged at `b92317b`. The 6SVC UPL-only, LOL-only and combined local converter experiment is now prepared; its fresh conversion results are pending. See [archive pair methods](docs/WWPDB_REVIEW_PAIRS.md).
 
 ## Next decision and blockers
 

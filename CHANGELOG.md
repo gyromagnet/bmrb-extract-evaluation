@@ -6,6 +6,8 @@ Notable changes to the evaluation tools and evidence artifacts. Detailed impleme
 
 ### Added
 
+- Matched 6SVC local CYANA upper/lower/combined-input experiment with pinned source slices, fresh conversion evidence, and exact directional bound-fact comparison.
+
 - Offline hash-bound 2L9R CNS and 6SVC CYANA restraint witnesses, with exact multiplicity and bound-direction comparison and explicit reproduction of historical archive loss.
 
 - Public wwPDB Version 1/Version 2 archive-pair acquisition and descriptive STAR-loop triage for six accession-linked studies, with immutable download checksums and explicit unavailable-file records. These comparisons do not certify scientific preservation.

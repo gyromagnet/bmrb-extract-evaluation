@@ -137,3 +137,8 @@ wwpdb-pairs *args:
 # Offline, hash-bound scientific witnesses; no network or fresh submissions.
 wwpdb-witness *args:
     uv run python -m bmrb_extract_evaluation.wwpdb_restraint_witness {{args}}
+
+# Matched CYANA bound-direction experiment against an explicitly local image.
+[positional-arguments]
+cyana-6svc *args:
+    uv run python -m bmrb_extract_evaluation.cyana_6svc "$@"

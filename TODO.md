@@ -4,8 +4,7 @@ Only outstanding execution-level work appears here. See [PLAN.md](PLAN.md) for s
 
 ## Establish one matched positive baseline
 
-- [ ] Re-run `just fix`, `just check`, and `just build` after the test-regex correction; commit formatting changes if any.
-- [ ] Run `just wwpdb-witness > analysis/wwpdb-archive-pairs/witness.json` against the existing downloaded archives and retain the report. Require both known observations to reproduce; the historical 6SVC archive must remain a scientific failure for bound direction, not a pass.
+- [ ] Execute the matched 6SVC UPL-only, LOL-only and combined experiments on the explicit local upstream image; retain the versioned attempt and bound-fact assessments. Distinguish missing, flipped, or added bounds from conversion failure; test the local fork separately if needed.
 - [ ] Resolve 2MTX member/averaging semantics and establish an independent ARIA oracle for 2BUG; its V2 file has no converted distance rows.
 - [ ] Time-box the 2MTX BIOSYM wildcard/averaging and chirality semantics; if unresolved, select a complete CNS/CYANA bundle with independently defensible producer settings.
 - [ ] Verify chain/residue/atom identity, author numbering, shifts, coordinate ensembles, restraint values and geometry with explicit tolerances and original-source correspondence. Record all residual violations and native warnings.
