@@ -44,10 +44,10 @@ class Probe:
 
 
 PROBES = (
-    Probe("lol-annotated", "lol", True),
-    Probe("lol-clean", "lol", False),
-    Probe("upl-annotated", "upl", True),
-    Probe("upl-clean", "upl", False),
+    Probe("lol-annotated", "lol", annotated=True),
+    Probe("lol-clean", "lol", annotated=False),
+    Probe("upl-annotated", "upl", annotated=True),
+    Probe("upl-clean", "upl", annotated=False),
 )
 
 
