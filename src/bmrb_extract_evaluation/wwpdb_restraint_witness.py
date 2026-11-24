@@ -56,7 +56,7 @@ class Bound:
     target: Decimal | None = None
 
 
-def require(condition: bool, message: str) -> None:
+def require(*, condition: bool, message: str) -> None:
     if not condition:
         raise ValueError(message)
 
@@ -69,13 +69,13 @@ def number(value: str) -> Decimal | None:
     if value in MISSING:
         return None
     result = Decimal(value)
-    require(result.is_finite(), "Nonfinite distance")
+    require(condition=result.is_finite(), message="Nonfinite distance")
     return result
 
 
 def checked_bytes(path: Path, sha256: str) -> bytes:
     raw = path.read_bytes()
-    require(digest(raw) == sha256, f"Changed evidence: {path}")
+    require(condition=digest(raw) == sha256, message=f"Changed evidence: {path}")
     return raw
 
 
@@ -85,9 +85,9 @@ def archived(root: Path, pdb: str, version: str) -> bytes:
     raw = checked_bytes(path, PINS[pdb][version])
     manifest = json.loads((root / "manifest.json").read_text())
     record = manifest["cases"][pdb][version]
-    require(record["status"] == "present", f"Archive is not acquired: {path}")
+    require(condition=record["status"] == "present", message=f"Archive is not acquired: {path}")
     for key, value in gzip_inventory(raw).items():
-        require(record[key] == value, f"Manifest identity mismatch: {path}: {key}")
+        require(condition=record[key] == value, message=f"Manifest identity mismatch: {path}: {key}")
     return gzip.decompress(raw)
 
 
@@ -105,14 +105,14 @@ def distance_rows(text: str, path: Path) -> tuple[Row, ...]:
         if token.bare and token.value.casefold() == "loop_":
             table, end = _star_loop(tokens, index, path)
             require(
-                end < len(tokens) and tokens[end].bare and tokens[end].value.casefold() == "stop_",
-                f"Unterminated loop at line {token.line}",
+                condition=end < len(tokens) and tokens[end].bare and tokens[end].value.casefold() == "stop_",
+                message=f"Unterminated loop at line {token.line}",
             )
             if table.category == "gen_dist_constraint":
                 rows.extend(table.rows)
             index = end
         index += 1
-    require(bool(rows), "No distance restraint rows")
+    require(condition=bool(rows), message="No distance restraint rows")
     return tuple(rows)
 
 
@@ -121,7 +121,7 @@ def groups(rows: tuple[Row, ...]) -> dict[tuple[str, str], list[Row]]:
     result: dict[tuple[str, str], list[Row]] = defaultdict(list)
     for row in rows:
         key = row["gen_dist_constraint_list_id"], row["id"]
-        require(not MISSING.intersection(key), "Missing logical restraint identity")
+        require(condition=not MISSING.intersection(key), message="Missing logical restraint identity")
         result[key].append(row)
     return dict(result)
 
@@ -135,7 +135,7 @@ def author_pair(row: Row, atom_field: str) -> Pair:
             row[f"auth_comp_id_{suffix}"],
             row[f"{atom_field}_{suffix}"],
         )
-        require(not MISSING.intersection(atom), "Missing author endpoint")
+        require(condition=not MISSING.intersection(atom), message="Missing author endpoint")
         atoms.append(atom)
     return unordered(atoms[0], atoms[1])
 
@@ -147,9 +147,9 @@ def cyana_native(raw: bytes, *, lower: bool) -> Counter[Bound]:
         fields = line.partition("#")[0].split()
         if not fields:
             continue
-        require(len(fields) == CYANA_FIELDS, f"Unsupported CYANA record: {line}")
+        require(condition=len(fields) == CYANA_FIELDS, message=f"Unsupported CYANA record: {line}")
         value = number(fields[6])
-        require(value is not None and value > 0, f"Invalid CYANA bound: {line}")
+        require(condition=value is not None and value > 0, message=f"Invalid CYANA bound: {line}")
         pair = unordered((fields[0], fields[1], fields[2]), (fields[3], fields[4], fields[5]))
         result[Bound(pair, value if lower else None, None if lower else value)] += 1
     return result
@@ -167,7 +167,7 @@ def cyana_star(rows: tuple[Row, ...], atom_field: str) -> Counter[Bound]:
             )
             for row in members
         }
-        require(len(facts) == 1, "Members disagree on their original CYANA fact")
+        require(condition=len(facts) == 1, message="Members disagree on their original CYANA fact")
         result[next(iter(facts))] += 1
     return result
 
@@ -176,7 +176,7 @@ def as_upper(facts: Counter[Bound]) -> Counter[Bound]:
     """Model the observed lower-to-upper loss; not a scientific normalization."""
     result: Counter[Bound] = Counter()
     for fact, count in facts.items():
-        require(fact.lower is not None and fact.upper is None, "Not a lower-only native bound")
+        require(condition=fact.lower is not None and fact.upper is None, message="Not a lower-only native bound")
         result[Bound(fact.pair, None, fact.lower)] += count
     return result
 
@@ -198,12 +198,12 @@ def cns_endpoint(row: Row, side: int, atom_field: str) -> Atom:
     if chain in MISSING:
         chain = row[f"pdb_strand_id_{suffix}"]
     require(
-        native_atom in {"O", "HN", "N"}
+        condition=native_atom in {"O", "HN", "N"}
         and row[f"atom_id_{suffix}"] == standardized
         and row[f"auth_seq_id_{suffix}"] == sequence
         and row[f"entity_assembly_id_{suffix}"] == row[f"entity_id_{suffix}"] == "1"
         and chain == "A",
-        "Unresolved CNS atom/assembly correspondence",
+        message="Unresolved CNS atom/assembly correspondence",
     )
     return sequence, chain, native_atom
 
@@ -211,9 +211,9 @@ def cns_endpoint(row: Row, side: int, atom_field: str) -> Atom:
 def cns_star(rows: tuple[Row, ...], atom_field: str, target_field: str) -> Counter[Bound]:
     result: Counter[Bound] = Counter()
     for members in groups(rows).values():
-        require(len(members) == 1, "Expected one member per direct CNS restraint")
+        require(condition=len(members) == 1, message="Expected one member per direct CNS restraint")
         row = members[0]
-        require(row["member_logic_code"] in MISSING, "Unexpected CNS member logic")
+        require(condition=row["member_logic_code"] in MISSING, message="Unexpected CNS member logic")
         pair = unordered(cns_endpoint(row, 1, atom_field), cns_endpoint(row, 2, atom_field))
         result[
             Bound(
@@ -249,7 +249,7 @@ def check_cns(root: Path, repository: Path) -> dict:
     pdb = "2l9r"
     input_path, output_path = case_paths(repository, "cns-2l9r", "02_hbonds.tbl", "C_8000315")
     native = section(archived(root, pdb, "v1"), CNS_START, CNS_END)
-    require(native == checked_bytes(input_path, PINS[pdb]["input"]), "CNS slice differs from submitted input")
+    require(condition=native == checked_bytes(input_path, PINS[pdb]["input"]), message="CNS slice differs from submitted input")
     expected = cns_native(native)
     v2 = distance_rows(archived(root, pdb, "v2").decode("utf-8"), root / pdb)
     hbond = tuple(row for row in v2 if row["gen_dist_constraint_list_id"] == "2")
@@ -272,7 +272,7 @@ def check_cyana(root: Path, repository: Path) -> dict:
     native = archived(root, pdb, "v1")
     lol = cyana_native(section(native, LOL_START, LOL_END), lower=True)
     upl_bytes = section(native, UPL_START, UPL_END)
-    require(upl_bytes == checked_bytes(input_path, PINS[pdb]["input"]), "UPL slice differs from submitted input")
+    require(condition=upl_bytes == checked_bytes(input_path, PINS[pdb]["input"]), message="UPL slice differs from submitted input")
     upl = cyana_native(upl_bytes, lower=False)
     v2 = distance_rows(archived(root, pdb, "v2").decode("utf-8"), root / pdb)
     archive = cyana_star(v2, "auth_atom_id")
