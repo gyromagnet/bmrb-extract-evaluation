@@ -249,7 +249,10 @@ def check_cns(root: Path, repository: Path) -> dict:
     pdb = "2l9r"
     input_path, output_path = case_paths(repository, "cns-2l9r", "02_hbonds.tbl", "C_8000315")
     native = section(archived(root, pdb, "v1"), CNS_START, CNS_END)
-    require(condition=native == checked_bytes(input_path, PINS[pdb]["input"]), message="CNS slice differs from submitted input")
+    require(
+        condition=native == checked_bytes(input_path, PINS[pdb]["input"]),
+        message="CNS slice differs from submitted input",
+    )
     expected = cns_native(native)
     v2 = distance_rows(archived(root, pdb, "v2").decode("utf-8"), root / pdb)
     hbond = tuple(row for row in v2 if row["gen_dist_constraint_list_id"] == "2")
@@ -272,7 +275,10 @@ def check_cyana(root: Path, repository: Path) -> dict:
     native = archived(root, pdb, "v1")
     lol = cyana_native(section(native, LOL_START, LOL_END), lower=True)
     upl_bytes = section(native, UPL_START, UPL_END)
-    require(condition=upl_bytes == checked_bytes(input_path, PINS[pdb]["input"]), message="UPL slice differs from submitted input")
+    require(
+        condition=upl_bytes == checked_bytes(input_path, PINS[pdb]["input"]),
+        message="UPL slice differs from submitted input",
+    )
     upl = cyana_native(upl_bytes, lower=False)
     v2 = distance_rows(archived(root, pdb, "v2").decode("utf-8"), root / pdb)
     archive = cyana_star(v2, "auth_atom_id")

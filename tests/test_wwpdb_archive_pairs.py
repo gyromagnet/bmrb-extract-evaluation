@@ -187,8 +187,15 @@ def test_retained_pdbj_star_inventory(candidate: pairs.Candidate) -> None:
     root = Path(__file__).resolve().parents[1]
     conversion = f"C_{candidate.pdbj_conversion}"
     path = (
-        root / "scientific-review" / "cases" / candidate.review_case / "outputs" / "pdbj"
-        / conversion / "download" / f"{conversion}_nmr-data.str"
+        root
+        / "scientific-review"
+        / "cases"
+        / candidate.review_case
+        / "outputs"
+        / "pdbj"
+        / conversion
+        / "download"
+        / f"{conversion}_nmr-data.str"
     )
     inventory = pairs.star_inventory(path)
     assert inventory["data_blocks"] == 1

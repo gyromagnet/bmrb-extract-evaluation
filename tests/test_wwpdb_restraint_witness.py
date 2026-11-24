@@ -94,9 +94,16 @@ def test_hash_binding_rejects_altered_bytes(tmp_path) -> None:
 
 @pytest.mark.small
 def test_cns_alias_and_unordered_endpoint_mapping() -> None:
-    row = {"auth_atom_id_1": "HN", "atom_id_1": "H", "comp_index_id_1": "16",
-           "auth_seq_id_1": "16", "auth_asym_id_1": ".", "pdb_strand_id_1": "A",
-           "entity_assembly_id_1": "1", "entity_id_1": "1"}
+    row = {
+        "auth_atom_id_1": "HN",
+        "atom_id_1": "H",
+        "comp_index_id_1": "16",
+        "auth_seq_id_1": "16",
+        "auth_asym_id_1": ".",
+        "pdb_strand_id_1": "A",
+        "entity_assembly_id_1": "1",
+        "entity_id_1": "1",
+    }
     assert witness.cns_endpoint(row, 1, "auth_atom_id") == ("16", "A", "HN")
     row["atom_id_1"] = "HA"
     with pytest.raises(ValueError, match="Unresolved CNS atom/assembly"):

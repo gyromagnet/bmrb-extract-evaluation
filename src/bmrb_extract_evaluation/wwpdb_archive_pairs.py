@@ -160,7 +160,8 @@ def _entry(path: Path, url: str, previous: dict | None) -> dict:
         "source_url": url,
         "file": path.name,
         "retrieved_at": (
-            previous.get("retrieved_at") if previous and previous.get("status") == "present"
+            previous.get("retrieved_at")
+            if previous and previous.get("status") == "present"
             else datetime.now(UTC).isoformat()
         ),
         **identity,
@@ -287,8 +288,15 @@ def audit(root: Path, repository: Path, selected: tuple[Candidate, ...]) -> dict
         v2 = root / candidate.pdb_id / f"{candidate.pdb_id}_mr.str.gz"
         conversion = f"C_{candidate.pdbj_conversion}"
         output = (
-            repository / "scientific-review" / "cases" / candidate.review_case / "outputs" / "pdbj"
-            / conversion / "download" / f"{conversion}_nmr-data.str"
+            repository
+            / "scientific-review"
+            / "cases"
+            / candidate.review_case
+            / "outputs"
+            / "pdbj"
+            / conversion
+            / "download"
+            / f"{conversion}_nmr-data.str"
         )
         for label, path in (("archive", v2), ("pdbj", output)):
             if path.exists() and path.is_file() and not path.is_symlink():
@@ -335,10 +343,7 @@ def main(argv: list[str] | None = None) -> int:
     exit_code = 0
     result: object
     if args.action == "list":
-        result = [
-            dict(asdict(c), version1_url=source_url(c, "v1"), version2_url=source_url(c, "v2"))
-            for c in selected
-        ]
+        result = [dict(asdict(c), version1_url=source_url(c, "v1"), version2_url=source_url(c, "v2")) for c in selected]
     elif args.action == "acquire":
         acquisition = acquire(args.out, selected)
         result = acquisition
