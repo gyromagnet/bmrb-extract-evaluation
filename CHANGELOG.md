@@ -6,7 +6,7 @@ Notable changes to the evaluation tools and evidence artifacts. Detailed impleme
 
 ### Added
 
-- Matched 6SVC local CYANA upper/lower/combined-input experiment with pinned source slices, fresh conversion evidence, and exact directional bound-fact comparison.
+- Matched 6SVC local CYANA upper/lower/combined-input experiment with pinned source slices, fresh conversion evidence, and exact directional bound-fact comparison; recorded the local 5.4.6 reproduction of the lower-bound reversal defect.
 
 - Offline hash-bound 2L9R CNS and 6SVC CYANA restraint witnesses, with exact multiplicity and bound-direction comparison and explicit reproduction of historical archive loss.
 
