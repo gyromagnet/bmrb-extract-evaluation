@@ -15,8 +15,8 @@ import tempfile
 import zlib
 from dataclasses import asdict, dataclass
 from datetime import UTC, datetime
-from pathlib import Path
 from http import HTTPStatus
+from pathlib import Path
 
 import gemmi
 import httpx
@@ -165,46 +165,48 @@ def _entry(path: Path, url: str, previous: dict | None) -> dict:
     }
 
 
+def _acquire_archive(candidate: Candidate, folder: Path, version: str, prior: dict | None) -> dict:
+    """Acquire or revalidate one archive, preserving its actual source URL."""
+    url = source_url(candidate, version)
+    if version == "v2" and not candidate.v2_listed:
+        return {"status": "not_listed", "source_url": url}
+    filename = f"{candidate.pdb_id}.mr.gz" if version == "v1" else f"{candidate.pdb_id}_mr.str.gz"
+    path = folder / filename
+    if path.is_symlink() or (path.exists() and not path.is_file()):
+        message = f"Unsafe archive path: {path}"
+        raise ValueError(message)
+    if path.exists():
+        if not prior or prior.get("status") != "present":
+            message = f"Existing archive has no acquisition provenance: {path}"
+            raise ValueError(message)
+        entry = _entry(path, prior["source_url"], prior)
+        if "attempts" in prior:
+            entry["attempts"] = prior["attempts"]
+        return entry
+
+    data, retrieved_url, attempts = _download_from_mirrors(url)
+    if data is None:
+        missing = all(item["status"] == "http_404" for item in attempts)
+        status = "http_404" if missing else "acquisition_failed"
+        return {"status": status, "source_url": url, "attempts": attempts}
+    _write_new(path, data)
+    entry = _entry(path, retrieved_url, prior)
+    entry["attempts"] = attempts
+    return entry
+
+
 def acquire(root: Path, selected: tuple[Candidate, ...]) -> dict:
     """Fetch only published public archives, retaining missingness explicitly."""
     root.mkdir(parents=True, exist_ok=True)
     manifest_path = root / "manifest.json"
     old = json.loads(manifest_path.read_text()) if manifest_path.is_file() else {}
-    old_cases = old.get("cases", {})
-    cases = dict(old_cases)
+    cases = dict(old.get("cases", {}))
     for candidate in selected:
-        folder = root / candidate.pdb_id
-        previous = old_cases.get(candidate.pdb_id, {})
-        items = {}
-        for version in ("v1", "v2"):
-            url = source_url(candidate, version)
-            if version == "v2" and not candidate.v2_listed:
-                items[version] = {"status": "not_listed", "source_url": url}
-                continue
-            path = folder / (
-                f"{candidate.pdb_id}.mr.gz" if version == "v1" else f"{candidate.pdb_id}_mr.str.gz"
-            )
-            prior = previous.get(version)
-            if not path.exists():
-                data, retrieved_url, attempts = _download_from_mirrors(url)
-                if data is None:
-                    missing = all(item["status"] == "http_404" for item in attempts)
-                    status = "http_404" if missing else "acquisition_failed"
-                    items[version] = {"status": status, "source_url": url, "attempts": attempts}
-                    continue
-                _write_new(path, data)
-                items[version] = _entry(path, retrieved_url, prior)
-                items[version]["attempts"] = attempts
-            else:
-                if not path.is_file() or path.is_symlink():
-                    message = f"Unsafe archive path: {path}"
-                    raise ValueError(message)
-                if not prior or prior.get("status") != "present":
-                    message = f"Existing archive has no acquisition provenance: {path}"
-                    raise ValueError(message)
-                items[version] = _entry(path, prior["source_url"], prior)
-                if "attempts" in prior:
-                    items[version]["attempts"] = prior["attempts"]
+        previous = cases.get(candidate.pdb_id, {})
+        items = {
+            version: _acquire_archive(candidate, root / candidate.pdb_id, version, previous.get(version))
+            for version in ("v1", "v2")
+        }
         cases[candidate.pdb_id] = {
             "bmrb_id": candidate.bmrb_id,
             "review_case": candidate.review_case,
@@ -318,23 +320,26 @@ def main(argv: list[str] | None = None) -> int:
     if unknown:
         parser.error(f"Unknown PDB IDs: {', '.join(sorted(unknown))}")
     selected = tuple(c for c in CANDIDATES if not args.only or c.pdb_id in args.only)
+    exit_code = 0
+    result: object
     if args.action == "list":
         result = [
             dict(asdict(c), version1_url=source_url(c, "v1"), version2_url=source_url(c, "v2"))
             for c in selected
         ]
     elif args.action == "acquire":
-        result = acquire(args.out, selected)
+        acquisition = acquire(args.out, selected)
+        result = acquisition
+        if any(
+            acquisition["cases"][candidate.pdb_id][version]["status"] == "acquisition_failed"
+            for candidate in selected
+            for version in ("v1", "v2")
+        ):
+            exit_code = 1
     else:
         result = audit(args.out, args.repository, selected)
     print(json.dumps(result, indent=2, sort_keys=True))
-    if args.action == "acquire" and any(
-        result["cases"][candidate.pdb_id][version]["status"] == "acquisition_failed"
-        for candidate in selected
-        for version in ("v1", "v2")
-    ):
-        return 1
-    return 0
+    return exit_code
 
 
 if __name__ == "__main__":
