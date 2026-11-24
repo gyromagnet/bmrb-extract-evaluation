@@ -62,9 +62,7 @@ The experiment exited 1 because two independent scientific assessments failed.
 The LOL output's eight lower facts match the original lower facts and all
 678 upper facts match the counterfactual upper-only transformation. Thus the
 aggregate multiset accounts for 678 direction-reversed output facts, eight
-correctly directed facts and a net shortfall of four records. Whether any
-source fact appears in both directions, and the exact missing source identities,
-require the output bytes. The combined output matches the
+correctly directed facts and a net shortfall of four records. The independent record-level comparison below resolves the missing identities and confirms no duplication across bound directions. The combined output matches the
 same loss counts after including the upper-only source. The all-upper model
 matches 678/690 in LOL and 1,281/1,293 in both; each has 12 missing and eight
 excess facts relative to that counterfactual. Identical aggregate counts do
@@ -76,10 +74,7 @@ not establish identity of the discrepant records across arms.
 | LOL | b86c1356-8046-497e-9bdd-bcc8bdcec0f2 | `d03fcd490d296af21a5bdbac58fbf007655eb15a79a95b98c99f2fa4cb3ab59f` |
 | Both | 3a0910d7-54b7-4379-bbcd-f8ddfdcf2923 | `0e4e79469b9d29aef661cab222d07274fdc2a028b5d04c12963514a6225070ad` |
 
-These are transcribed from the operator's local execution report; the fresh
-STAR output bytes, validation warning details and converter subtype reports
-have not been supplied for separate inspection. The output hashes bind the
-next inspection. Generated attempt artifacts remain outside Git.
+The three fresh STAR outputs, three merge reports and three stdout logs were supplied for independent inspection. All nine files matched the SHA-256 and size entries in their corresponding run ledgers; all STAR hashes match the table above. Generated attempt artifacts remain outside Git.
 
 ## Root-cause lead (unconfirmed)
 
@@ -96,3 +91,101 @@ actual image's reader and classify the source-to-output mismatches. The
 inspected public commit has not been established as the image's source revision.
 The historical archive result and the new local result do not establish
 whether any present hosted instance reproduces this defect.
+
+
+## Independent output inspection
+
+The supplied archive `6svc-cyana-upstream-evidence.tar.gz` was inspected
+against the pinned native V1 bytes (decompressed SHA-256
+`b7d0972767a959e057aa3e9a610fb233234be76649726c93cb744618d1b574ba`).
+For each STAR distance loop, group by list and logical restraint ID,
+verify all members agree on author endpoint pair and bound direction/value,
+and retain the file name, constraint type and potential declared in the
+saveframe. The native LOL contains 690 unique unordered author-pair/value
+facts; the native UPL contains 603 unique facts. Comparing the per-source
+multisets confirms the two individual arms exactly equal their corresponding
+lists in the combined arm. The LOL output has no extra pair/value facts
+after stripping bound direction, and precisely four omitted source facts.
+
+| Native archive line | Endpoint 1 | Endpoint 2 | Bound (Å) |
+| ---: | --- | --- | ---: |
+| 678 | 13 LYS HD3 | 24 TYR QE | 1.26 |
+| 686 | 15 MET HG3 | 22 VAL HA | 1.22 |
+| 689 | 17 ARG HG3 | 18 ASN H | 0.92 |
+| 699 | 25 PHE QD | 32 SER HB3 | 0.51 |
+
+Each omitted explicit endpoint pair occurs in another retained pseudoatom
+group, with the same numeric value but wrong upper-bound direction: LYS
+QD / TYR QE (list 1 ID 637), MET QG / VAL HA (644), ARG QG / ASN H
+(646), PHE QD / SER QB (655). The omitted records' original meaning
+is not proved redundant by this membership. IDs refer to the LOL-only
+output, not the input line numbers. No claim about correct OR logic or
+averaging follows.
+
+| Source | Output constraint type | Potential | Logical IDs | Members |
+| --- | --- | --- | ---: | ---: |
+| LOL | NOE | upper-bound-parabolic | 678 | 1,046 |
+| LOL | NOE (lower bound) | lower-bound-parabolic | 8 | 13 |
+| UPL | NOE | upper-bound-parabolic | 570 | 890 |
+| UPL | general distance | upper-bound-parabolic | 33 | 79 |
+
+The merge reports preserve the original LOL name `bundleShort.lol` and
+its staged name `2_bundleShort.lol` (LOL-only) or `3_bundleShort.lol`
+(combined), with type nm-res-cya, subtype dist_restraint. Thus upload
+filename stripping is not established. Merge reports contain nine
+chemical-shift warnings each (five unusual shifts/rotamer observations,
+four unusual/rare assignments), no errors, and no direction/omission
+warnings. The aggregate backend summary counts 18 warnings; other
+stage reports were not supplied. The stdout logs do not expose effective
+extension or direction state.
+
+| Arm | Merge JSON SHA-256 | Stdout SHA-256 |
+| --- | --- | --- |
+| UPL | `d0d68ccb34c201c2ed8bb7e45d607dd8069f10a554f96a43db0c9155584c8653` | `37f1e09dfc6ecef729776d77218c9b55c6f3874b50cb1f36bc9f0f784d70cd58` |
+| LOL | `b2f25d624697497b5c08bbed58ce5cc8d789d6daceff1d6636953d95b7e69e0d` | `950a56dda48544e64a33a0c62aebd75eb3bbbaa9e5d7b9348c83d50a41870b02` |
+| Both | `92e76ac1c5046b10745f420ba3086c4fbd3677945cfe4fc4e35c924af3bb0581` | `429fdd371b8173f90f2404e9bf124f72682cf2968d5045ab3a3b012b147bf6a4` |
+
+### Direction-state boundary
+
+The first occurrence of the inline annotation `UPL SET TO 8A` is
+native archive line 317; it occurs on 35 source lines. The low-distance
+classification before and after that boundary is exact:
+
+| Source region | Values ≤ 1.8 Å | Correct lower | Wrong upper | Omitted |
+| --- | ---: | ---: | ---: | ---: |
+| 33–316 | 8 | 8 | 0 | 0 |
+| 317–722 | 23 | 0 | 19 | 4 |
+
+All 659 values greater than 1.8 Å are upper bounds. The eight preserved
+lower-limit source lines are 56, 156, 225, 252, 254, 274, 308, 315.
+This pattern is consistent with magnitude fallback before the first
+annotation and an upper-bound state persisting thereafter. Correlation
+does not prove the parser's runtime state.
+
+At the inspected public source revision, the listener's
+[comment classifier](https://github.com/wwPDB/py-wwpdb_utils_nmr/blob/21e68d4611d22242cb2f7714f323cfbf0ec37fbf/wwpdb/utils/nmr/mr/CyanaMRParserListener.py#L150-L205)
+sets `cur_dist_type` to upl or lol when it recognizes those tokens,
+unless its inline-comment guard or explicit opposite extension applies.
+The [remediation dispatch](https://github.com/wwPDB/py-wwpdb_utils_nmr/blob/21e68d4611d22242cb2f7714f323cfbf0ec37fbf/wwpdb/utils/nmr/NmrDpRemediationLegacyMr.py#L1473-L1504)
+has the per-file original name but derives `cya_file_ext` from the
+splitter's [mutable current-original-filename state](https://github.com/wwPDB/py-wwpdb_utils_nmr/blob/21e68d4611d22242cb2f7714f323cfbf0ec37fbf/wwpdb/utils/nmr/NmrDpMrSplitter.py#L8695-L8755)
+rather than from that argument. This is a plausible extension-propagation
+defect, not yet a demonstrated execution trace in the tested image.
+An effective explicit LOL extension should suppress upper inference.
+
+### Minimal causal probe (not yet run)
+
+Use original native lines 33, 315, 317 and 333 in that order, retaining
+their exact records and inline comments. Make separate derived packets:
+the four rows as a .lol, the same rows with only the phrase UPL SET TO 8A
+removed, and the unmodified four rows as a .upl control. Keep the original
+coordinates, shifts and reader selector constant. For the first two arms
+all four bounds must remain lower; for the .upl all four must be upper.
+These are derived diagnostic fixtures, not full-deposition inputs. A
+four-row reduction might not reproduce the full file's classification;
+if not, retain the full LOL as a control. Inspect the installed image
+revision and trace effective file_ext, upl_or_lol, cur_dist_type and
+cur_comment_inlined before assigning the numeric bounds. A patch must
+preserve per-file explicit direction and prevent incidental inline
+annotations from changing it; the deduplication issue requires a separate
+scientific decision.
