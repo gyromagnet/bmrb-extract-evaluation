@@ -297,7 +297,49 @@ normalization a pure helper. It does not change parser comment handling,
 restraint deduplication or archive extraction classification fallback.
 It has passed clean application to the extracted source, syntax
 compilation of both modified modules and nine isolated extension-helper
-cases using a representative extension whitelist; actual converter
-execution remains outstanding. No claim is made that the patch
+cases using a representative extension whitelist; the subsequent reduced
+end-to-end qualification passed. No claim is made that the patch
 resolves the four omitted logical restraints or every direction issue
 in other formats. See the [candidate qualification procedure](../issues/CYANA-LOWER-BOUND/README.md).
+
+
+## Patched image reduced qualification — 2026-11-24
+
+Evaluation commit `a9b9e75254342b307a16fe542bee3becc0ea608b`,
+clean. The original image ID was verified before patch application and
+a separate image was built with both patched modules:
+
+`bmrb-extract/utils-nmr:cyana-filename-fix`
+(image ID `sha256:a3383103385210114eb5bc2bf99c18f4ff286cd610c9f97118f1cbefcd134992`).
+
+The initial attempt before image build produced no conversion outputs.
+The subsequent run in `analysis/6svc-cyana-probe-filename-fix-retry`
+completed all four arms and exited 0 with `all_preserved: true`.
+
+| Arm | Expected | Matched | Missing | Excess | Lower | Upper | Warnings |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| LOL annotated | 4 | 4 | 0 | 0 | 4 | 0 | 18 |
+| LOL clean | 4 | 4 | 0 | 0 | 4 | 0 | 18 |
+| UPL annotated | 4 | 4 | 0 | 0 | 0 | 4 | 19 |
+| UPL clean | 4 | 4 | 0 | 0 | 0 | 4 | 19 |
+
+All four conversions report zero validation errors and five member rows.
+The patched outputs preserve the original author-pair/value identities,
+multiplicity and direction (expansion and averaging not qualified).
+For each suffix, the annotated and clean variants have identical reported
+STAR hashes. Restoring filename propagation alone corrects the observed
+magnitude-based and annotation-dependent direction defects in the reduced
+case without editing the parser listener.
+
+| Arm | Attempt UUID | Output SHA-256 |
+| --- | --- | --- |
+| LOL annotated | `d3539b15-2f87-430a-94cc-1716e3ccc492` | `378a42af9edb51b20b54f92a314abb2ca336807f86a5956ba5160cb8ddea39bc` |
+| LOL clean | `e0fb2b94-9f9e-4b4f-97ea-0737ee6795d3` | `378a42af9edb51b20b54f92a314abb2ca336807f86a5956ba5160cb8ddea39bc` |
+| UPL annotated | `d7e6e454-e80f-48d0-810c-6720ca5b495c` | `9ebe7596c8c28c4e1da9d2d8fb2425297cd3621c592007b6fa278f662f53e9f9` |
+| UPL clean | `df0e7fea-0952-4fb2-95c7-a5f5d2b388d5` | `9ebe7596c8c28c4e1da9d2d8fb2425297cd3621c592007b6fa278f662f53e9f9` |
+
+Operator-supplied build and execution transcript SHA-256:
+`753b907901d94ac29a7d77936352801000efcfb92d7c0e85265964bf431396a5`.
+The transcript's structured assessment was inspected; the raw patched
+STAR bytes have not been separately re-read. Full-source experiments
+remain outstanding; this is not qualification of all CYANA conversions.

@@ -112,6 +112,13 @@ BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE=bmrb-extract/utils-nmr:cyana-filename-fix \
   just cyana-6svc --out analysis/6svc-cyana-full-filename-fix
 ```
 
+The candidate image with ID
+`sha256:a3383103385210114eb5bc2bf99c18f4ff286cd610c9f97118f1cbefcd134992`
+passed all four reduced arms (16/16 facts, exit 0) on 2026-11-24.
+Annotated and clean STAR hashes are identical within each suffix. See the
+[patched qualification record](../../docs/6SVC_CYANA_EXPERIMENT.md#patched-image-reduced-qualification--2026-11-24)
+for reported hashes and scope. The full-source candidate is not yet tested.
+
 The full experiment may still exit 1 if the independent omission issue
 persists. The candidate must not reverse any bounds or regress the UPL
 control; complete scientific preservation additionally requires resolving
