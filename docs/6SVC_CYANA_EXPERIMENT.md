@@ -173,7 +173,7 @@ rather than from that argument. This is a plausible extension-propagation
 defect, not yet a demonstrated execution trace in the tested image.
 An effective explicit LOL extension should suppress upper inference.
 
-### Minimal causal probe (not yet run)
+### Minimal causal probe
 
 Use original native lines 33, 315, 317 and 333 in that order, retaining
 their exact records and inline comments. Make separate derived packets:
@@ -202,11 +202,57 @@ directory retains the existing collector's image identities, input
 manifests, output hashes, reports and logs. A scientific failure exits 1
 after recording all four outcomes. `--prepare-only` stages but does
 not convert; use a different new output directory for the actual run.
-These are derived diagnostic fixtures, not full-deposition inputs. A
-four-row reduction might not reproduce the full file's classification;
-if not, retain the full LOL as a control. Inspect the installed image
-revision and trace effective file_ext, upl_or_lol, cur_dist_type and
-cur_comment_inlined before assigning the numeric bounds. A patch must
-preserve per-file explicit direction and prevent incidental inline
-annotations from changing it; the deduplication issue requires a separate
-scientific decision.
+These are derived diagnostic fixtures, not full-deposition inputs.
+
+### Observed causal probe results — 2026-11-24
+
+The clean evaluation commit `5e4aeaac4a32112be89d14dc7c3f30289d21eb40`
+passed `just fix`, `just check` and `just build` (390 passed, one skipped;
+137 scope requirements; 695 immutable files). The same utils-nmr 5.4.6
+image ID as the full-source experiment was reported in all four arms.
+Each conversion completed with zero errors and 19 warnings. The scientific
+command exited 1 as intended because all four arms failed. All four
+undirected source pair/value facts and their multiplicities are preserved
+in each arm (five member rows); only direction differs.
+
+| Arm | Lower | Upper | Correct | Wrong |
+| --- | ---: | ---: | ---: | ---: |
+| LOL annotated | 1 | 3 | 1 | 3 |
+| LOL clean | 2 | 2 | 2 | 2 |
+| UPL annotated | 1 | 3 | 3 | 1 |
+| UPL clean | 2 | 2 | 2 | 2 |
+
+| Native line | Author pair | Distance (Å) | LOL annotated | LOL clean | UPL annotated | UPL clean |
+| ---: | --- | ---: | --- | --- | --- | --- |
+| 33 | 6 LYS HA – 6 LYS HD2 | 4.34 | Upper | Upper | Upper | Upper |
+| 315 | 23 TYR HB2 – 34 PHE HA | 1.80 | Lower | Lower | Lower | Lower |
+| 317 | 22 VAL HA – 23 TYR QD | 2.91 | Upper | Upper | Upper | Upper |
+| 333 | 11 TRP HE3 – 24 TYR HB3 | 1.66 | Upper | Lower | Upper | Lower |
+
+Changing only the filename suffix has no effect on the directional facts
+for either payload. Removing only the literal annotation changes the
+subsequent 1.66 Å fact from upper to lower for both suffixes. The clean
+payload exactly follows magnitude-based inference at 1.8 Å. These paired
+observations demonstrate the ineffective suffix and causal effect of the
+annotation in the tested conversion pathway, including the reverse error
+for deliberately relabelled UPL inputs. They do not identify the internal
+state variable or function at which the extension ceases to be effective.
+
+| Arm | Attempt UUID | Output SHA-256 |
+| --- | --- | --- |
+| LOL annotated | `7a873e9b-17fd-46d0-97dc-c6aaa2f3f788` | `c0a1d0d111c41d4811066d2fd8198150a5fca8bc352c1cfb29d3016b7c3bf5dd` |
+| LOL clean | `f43b290a-25c7-4080-b47e-00b4b533f2a2` | `cbc60c54f0072c1eeab8700df28f1451f15b0a08e55e32ad6e9c3df772ee40b2` |
+| UPL annotated | `6f9d44ec-4a5d-4c83-a08f-f53154ac97f8` | `a195433042b24ca12fcac61ee933aab52c459fe215aabe55d5611826b006d851` |
+| UPL clean | `a72119fd-7169-4335-a11f-e78e931aa55f` | `bcaae1e6f45b32279a36d9608e777442c2e7754196bec4a0f63455a06f7c953a` |
+
+The operator's supplied `result.json` has SHA-256
+`24a9e27f9537caca532f50e7290470eb6a4e14ae689159c07da80c184cdc5726`.
+The per-fact outcomes and input/image identities were reviewed from that
+report; fresh reduced STAR bytes have not been separately checked.
+
+The next diagnostic is the installed image revision and reader/parser
+trace (`file_ext`, `upl_or_lol`, `cur_dist_type`, `cur_comment_inlined`).
+A candidate fix must make explicit per-file direction authoritative and
+prevent incidental inline annotations from changing it. The separate
+four-record omission in the full file still requires scientific review.
+

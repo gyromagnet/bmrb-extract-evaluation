@@ -1,4 +1,4 @@
-# CYANA LOL lower bounds are silently converted into upper bounds
+# CYANA distance-bound direction is silently misclassified
 
 ## Confirmed report (local converter only)
 
@@ -37,15 +37,33 @@ Expected: the 690 source lower bounds retain their direction, atom
 identities, and exact values. Actual: eight lower and 678 direction-reversed
 upper facts, plus four omitted logical records.
 
-## Minimal candidate and causal lead
+## Verified four-record reproduction
 
-The four-row derived probe described in
-[the experiment record](../../docs/6SVC_CYANA_EXPERIMENT.md) controls
-the filename and the incidental inline annotation UPL SET TO 8A.
-It is not yet a verified minimal reproduction. The full-source failure
-is verified. The probable code path involves per-file extension
-propagation and comment-induced direction state, but the exact runtime
-cause is not yet established. The four omitted restraints must be
-investigated independently of the reversal.
+Run `just cyana-6svc-probe` with the same image and a fresh output directory
+as described in [the experiment record](../../docs/6SVC_CYANA_EXPERIMENT.md).
+The four source records are derived from native archive lines 33, 315,
+317 and 333, with numeric distances 4.34, 1.80, 2.91 and 1.66 Å. The
+annotated and clean inputs differ only by removal of ` UPL SET TO 8A`
+on the third line. The UPL variants deliberately reuse the LOL bytes
+under a different extension to exercise filename semantics.
+
+| Input | Expected directions | Observed directions (source order) |
+| --- | --- | --- |
+| LOL annotated | L L L L | U L U U |
+| LOL clean | L L L L | U L U L |
+| UPL annotated | U U U U | U L U U |
+| UPL clean | U U U U | U L U L |
+
+L = lower; U = upper. All four conversions completed with zero errors
+and 19 warnings, preserving every author-pair/value identity without
+preserving the intended directions. The evaluation checkout `5e4aeaa`
+passed all engineering gates. The per-fact report is hash-bound in the
+experiment record; the reduced output files have not been re-read here.
+
+The extension has no observed effect; the annotation causally changes
+the subsequent restraint direction. The probable code path involves
+per-file extension propagation and comment-induced direction state,
+but the exact runtime mechanism is not yet established. The four omitted
+restraints from the original full source are a separate question.
 
 No upstream issue has been filed and no upstream patch has been applied.

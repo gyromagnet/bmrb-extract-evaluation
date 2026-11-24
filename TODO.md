@@ -4,8 +4,8 @@ Only outstanding execution-level work appears here. See [PLAN.md](PLAN.md) for s
 
 ## Establish one matched positive baseline
 
-- [ ] Qualify PR #5 with `just fix`, `just check`, and `just build`.
-- [ ] Run `just cyana-6svc-probe` against the same pinned image and inspect each exact bound fact; compare explicit extension propagation, comment classification and parser state in the tested image. Determine whether omitted explicit restraints are scientifically redundant under the original producer semantics. Compare the local fork separately.
+- [ ] Capture the installed converter source revision and effective reader extension/direction/comment state for the four-record probes; distinguish missing extension propagation from later override. Record any candidate upstream patch as unqualified until both extension controls and the full-source runs preserve the intended facts.
+- [ ] Determine whether the four omitted explicit restraints are scientifically redundant under original producer semantics; investigate separately from direction inversion. Compare the local fork if needed.
 - [ ] Resolve 2MTX member/averaging semantics and establish an independent ARIA oracle for 2BUG; its V2 file has no converted distance rows.
 - [ ] Time-box the 2MTX BIOSYM wildcard/averaging and chirality semantics; if unresolved, select a complete CNS/CYANA bundle with independently defensible producer settings.
 - [ ] Verify chain/residue/atom identity, author numbering, shifts, coordinate ensembles, restraint values and geometry with explicit tolerances and original-source correspondence. Record all residual violations and native warnings.

@@ -6,7 +6,7 @@ Notable changes to the evaluation tools and evidence artifacts. Detailed impleme
 
 ### Added
 
-- Four hash-bound factorial 6SVC filename/comment causal probes with per-fact expected and observed records.
+- Four hash-bound factorial 6SVC filename/comment causal probes with per-fact expected and observed records; observed bidirectional misclassification and annotation-dependent direction changes on utils-nmr 5.4.6.
 - Matched 6SVC local CYANA upper/lower/combined-input experiment with pinned source slices, fresh conversion evidence, and exact directional bound-fact comparison; recorded the local 5.4.6 reproduction of the lower-bound reversal defect.
 
 - Offline hash-bound 2L9R CNS and 6SVC CYANA restraint witnesses, with exact multiplicity and bound-direction comparison and explicit reproduction of historical archive loss.
