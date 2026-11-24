@@ -4,15 +4,12 @@ from __future__ import annotations
 
 import gzip
 import json
-from typing import TYPE_CHECKING
+from pathlib import Path
 
 import httpx
 import pytest
 
 from bmrb_extract_evaluation import wwpdb_archive_pairs as pairs
-
-if TYPE_CHECKING:
-    from pathlib import Path
 
 
 @pytest.mark.small
@@ -154,3 +151,45 @@ def test_transport_failures_preserve_manifest(tmp_path: Path, monkeypatch: pytes
 def test_audit_without_manifest_reports_not_acquired(tmp_path: Path) -> None:
     report = pairs.audit(tmp_path, tmp_path, (pairs.CANDIDATES[0],))
     assert report["cases"]["2l9r"]["archive_v2"] == "not_acquired"
+
+
+@pytest.mark.medium
+def test_inventory_saveframe_references_and_multiline_rows(tmp_path: Path) -> None:
+    text = (
+        "data_example\nsave_assembly\nloop_\n"
+        "_Entity_assembly.ID\n_Entity_assembly.Entity_label\n_Entity_assembly.Details\n"
+        "1 $entity_1 ?\n2 $entity_2\n;description\ncontinued\n;\nstop_\nsave_\n"
+        "save_empty\nloop_\n_Gen_dist_constraint.ID\n_Gen_dist_constraint.Distance_val\n"
+        "stop_\nsave_\n"
+    )
+    path = tmp_path / "archive.str.gz"
+    path.write_bytes(gzip.compress(text.encode()))
+    result = pairs.star_inventory(path)["categories"]
+    assert result["_entity_assembly"]["rows"] == 2
+    assert result["_gen_dist_constraint"]["rows"] == 0
+    assert result["_gen_dist_constraint"]["column_sets"] == [
+        ["_gen_dist_constraint.id", "_gen_dist_constraint.distance_val"]
+    ]
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("body", ["1\nstop_", "1 $entity_1\nsave_"])
+def test_inventory_rejects_incomplete_or_unterminated_loop(tmp_path: Path, body: str) -> None:
+    path = tmp_path / "bad.str"
+    path.write_text("data_x\nsave_a\nloop_\n_Entity_assembly.ID\n_Entity_assembly.Entity_label\n" + body + "\n")
+    with pytest.raises(ValueError, match="Unaligned STAR loop|Missing STAR loop stop"):
+        pairs.star_inventory(path)
+
+
+@pytest.mark.medium
+@pytest.mark.parametrize("candidate", pairs.CANDIDATES, ids=lambda candidate: candidate.pdb_id)
+def test_retained_pdbj_star_inventory(candidate: pairs.Candidate) -> None:
+    root = Path(__file__).resolve().parents[1]
+    conversion = f"C_{candidate.pdbj_conversion}"
+    path = (
+        root / "scientific-review" / "cases" / candidate.review_case / "outputs" / "pdbj"
+        / conversion / "download" / f"{conversion}_nmr-data.str"
+    )
+    inventory = pairs.star_inventory(path)
+    assert inventory["data_blocks"] == 1
+    assert inventory["categories"]["_entity_assembly"]["rows"] > 0

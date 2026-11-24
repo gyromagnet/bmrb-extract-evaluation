@@ -18,8 +18,10 @@ from datetime import UTC, datetime
 from http import HTTPStatus
 from pathlib import Path
 
-import gemmi
 import httpx
+
+from bmrb_extract_evaluation.corpus_shift_preservation import Token, _Lexer
+from bmrb_extract_evaluation.packet_semantics import _star_loop
 
 MAX_COMPRESSED_BYTES = 32 * 1024 * 1024
 MAX_UNCOMPRESSED_BYTES = 256 * 1024 * 1024
@@ -223,40 +225,50 @@ def acquire(root: Path, selected: tuple[Candidate, ...]) -> dict:
     return result
 
 
-def _walk_items(block: gemmi.cif.Block, tables: dict[str, dict]) -> None:
-    """Collect exact STAR loop shape, retaining each saveframe separately."""
-    for item in block:
-        if item.frame is not None:
-            _walk_items(item.frame, tables)
-        elif item.loop is not None:
-            loop = item.loop
-            if not loop.tags:
-                continue
-            category = loop.tags[0].split(".", maxsplit=1)[0].lower()
-            cols = [tag.lower() for tag in loop.tags]
-            if any(not tag.startswith(category + ".") for tag in cols):
-                message = f"Mixed-category STAR loop: {cols}"
-                raise ValueError(message)
-            rows = len(loop.values) // len(cols)
-            if len(loop.values) % len(cols):
-                message = f"Incomplete STAR loop: {category}"
-                raise ValueError(message)
-            entry = tables.setdefault(category, {"rows": 0, "loops": 0, "column_sets": []})
-            entry["rows"] += rows
-            entry["loops"] += 1
-            if cols not in entry["column_sets"]:
-                entry["column_sets"].append(cols)
+def _loop_columns(tokens: list[Token], start: int) -> list[str]:
+    """Retain the full declared column list, even for a zero-row loop."""
+    columns = []
+    for token in tokens[start + 1 :]:
+        if not token.bare or not token.value.startswith("_"):
+            break
+        columns.append(token.value.casefold())
+    return columns
 
 
 def star_inventory(path: Path) -> dict:
-    """Inventory parsed STAR loop categories; counts are not semantic matches."""
+    """Inventory NMR-STAR loops, including native saveframe references."""
     raw = path.read_bytes()
-    text = gzip.decompress(raw).decode("utf-8") if path.suffix == ".gz" else raw.decode("utf-8")
-    document = gemmi.cif.read_string(text)
+    if path.suffix == ".gz":
+        gzip_inventory(raw)
+        raw_text = gzip.decompress(raw)
+    else:
+        raw_text = raw
+    tokens = _Lexer(raw_text.decode("utf-8")).tokenize()
+    blocks = 0
     tables: dict[str, dict] = {}
-    for block in document:
-        _walk_items(block, tables)
-    return {"sha256": digest(raw), "data_blocks": len(document), "categories": dict(sorted(tables.items()))}
+    index = 0
+    while index < len(tokens):
+        token = tokens[index]
+        if token.bare and token.value.casefold().startswith("data_"):
+            blocks += 1
+        if token.bare and token.value.casefold() == "loop_":
+            table, end = _star_loop(tokens, index, path)
+            if end >= len(tokens) or not tokens[end].bare or tokens[end].value.casefold() != "stop_":
+                message = f"Missing STAR loop stop at line {token.line}"
+                raise ValueError(message)
+            category = "_" + table.category
+            columns = _loop_columns(tokens, index)
+            entry = tables.setdefault(category, {"rows": 0, "loops": 0, "column_sets": []})
+            entry["rows"] += len(table.rows)
+            entry["loops"] += 1
+            if columns not in entry["column_sets"]:
+                entry["column_sets"].append(columns)
+            index = end
+        index += 1
+    if not blocks:
+        message = "No STAR data block found"
+        raise ValueError(message)
+    return {"sha256": digest(raw), "data_blocks": blocks, "categories": dict(sorted(tables.items()))}
 
 
 def audit(root: Path, repository: Path, selected: tuple[Candidate, ...]) -> dict:

@@ -17,7 +17,7 @@ Updated: 2026-11-23. Current focus: independently qualified source-to-output sci
 
 ## Reviewed archive acquisition
 
-A source-backed six-entry wwPDB Version 1/Version 2 investigation is prepared. Public Version 2 restraint files are listed for 2L9R, 2MTX, 6SVC, 2N7H and 2BUG; 7UV4 has no entry in the legacy Version 2 shard. The `wwpdb-pairs` CLI and tests permit public-only download, immutable hash capture and descriptive category comparison with PDBj outputs. Live downloads and full semantic correspondence have not yet been executed on the user's local checkout. See [archive pair methods](docs/WWPDB_REVIEW_PAIRS.md).
+The local November 23 run on `edef9f0` plus Ruff formatting passed `just fix`, `just check` and `just build` (365 tests passed, one skipped, 695 immutable files verified). The official wwPDB endpoint provided all six V1 archives and four V2 archives (2L9R, 2MTX, 6SVC, 2BUG); 2N7H V2 returned HTTP 404 on both endpoints and 7UV4 V2 was not listed. The first inventory failed on all ten STAR files because the CIF parser rejects STAR saveframe references. The inventory now uses the existing independent STAR tokenizer; the corrected real-file audit and scientific correspondence remain pending. See [archive pair methods](docs/WWPDB_REVIEW_PAIRS.md).
 
 ## Next decision and blockers
 
