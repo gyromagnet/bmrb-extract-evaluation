@@ -129,3 +129,7 @@ protocol-compare har trace output="analysis/protocol-comparison.json":
 
 protocol-test:
     uv run --group dev --with 'pytest>=9' python -m pytest -q tests/test_protocol_parity.py
+
+# Public wwPDB archive downloads; never calls the BMRB-Extract hosted services.
+wwpdb-pairs *args:
+    uv run python -m bmrb_extract_evaluation.wwpdb_archive_pairs {{args}}

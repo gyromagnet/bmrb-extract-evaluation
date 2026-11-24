@@ -15,6 +15,10 @@ Updated: 2026-11-23. Current focus: independently qualified source-to-output sci
 - All 26 curated scientific assessments remain `not_reviewed` / `not_evaluated`. Successful execution, an output download, or matching converter reports do not establish scientific validity.
 - Historical local source-audit results include 38 coordinate/restraint consistency failures, including one deliberately malformed XML input; these are not 38 newly established upstream converter bugs. The deployed versions and persistence of reported hosted defects require new observations.
 
+## Reviewed archive acquisition
+
+A source-backed six-entry wwPDB Version 1/Version 2 investigation is prepared. Public Version 2 restraint files are listed for 2L9R, 2MTX, 6SVC, 2N7H and 2BUG; 7UV4 has no entry in the legacy Version 2 shard. The `wwpdb-pairs` CLI and tests permit public-only download, immutable hash capture and descriptive category comparison with PDBj outputs. Live downloads and full semantic correspondence have not yet been executed on the user's local checkout. See [archive pair methods](docs/WWPDB_REVIEW_PAIRS.md).
+
 ## Next decision and blockers
 
 The immediate scientific priority is one independently verified matched-source baseline, including original/derived file provenance, atom and residue correspondence, restraints, shifts and coordinates. Public PDB native-format files may help, but public archived bytes are not automatically identical to original OneDep uploads; see [deposition source availability](docs/DEPOSITION_SOURCE_AVAILABILITY.md).
