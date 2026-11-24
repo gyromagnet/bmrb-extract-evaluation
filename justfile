@@ -142,3 +142,8 @@ wwpdb-witness *args:
 [positional-arguments]
 cyana-6svc *args:
     uv run python -m bmrb_extract_evaluation.cyana_6svc "$@"
+
+# Four paired local CYANA filename/comment causal probes.
+[positional-arguments]
+cyana-6svc-probe *args:
+    uv run python -m bmrb_extract_evaluation.cyana_6svc_probe "$@"

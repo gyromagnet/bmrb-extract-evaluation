@@ -126,7 +126,25 @@ def _observed_star(folder: Path, observation: dict) -> Path | None:
     return path
 
 
-def assess_output(expected: Counter[Bound], output: Path) -> dict:
+def fact_details(expected: Counter[Bound], observed: Counter[Bound]) -> list[dict]:
+    """Expose exact projected facts and counts for small causal probes."""
+    projected = projected_bounds(observed)
+    return [
+        {
+            "pair": fact.pair,
+            "lower": str(fact.lower) if fact.lower is not None else None,
+            "upper": str(fact.upper) if fact.upper is not None else None,
+            "expected": expected[fact],
+            "observed": projected[fact],
+        }
+        for fact in sorted(
+            expected.keys() | projected.keys(),
+            key=lambda fact: (fact.pair, str(fact.lower), str(fact.upper)),
+        )
+    ]
+
+
+def assess_output(expected: Counter[Bound], output: Path, *, detail: bool = False) -> dict:
     """Treat a valid STAR file without restraints as a missing-data failure."""
     inventory = star_inventory(output)
     table = inventory["categories"].get("_gen_dist_constraint", {})
@@ -137,19 +155,27 @@ def assess_output(expected: Counter[Bound], output: Path) -> dict:
         "member_rows": len(rows),
         "output": str(output),
         "output_sha256": inventory["sha256"],
+        **({"facts": fact_details(expected, observed)} if detail else {}),
     }
 
 
-def run_case(out: Path, scenario: str, instance: str) -> dict:
-    """Reuse the explicit collector, restricted to one local image profile."""
-    inputs = out / "inputs"
-    expected = expected_facts(inputs, scenario)
+def run_bundle(
+    inputs: Path,
+    case_out: Path,
+    instance: str,
+    restraints: tuple[Path, ...],
+    hashes: dict[str, str],
+    expected: Counter[Bound],
+    *,
+    detail: bool = False,
+) -> dict:
+    """Run an explicitly hash-bound local bundle; never reuse an attempt."""
+    case_out.mkdir(parents=True, exist_ok=False)
     specs = [f"coordinates:co-cif={inputs / MODEL}", f"chemical_shifts:nm-shi={inputs / SHIFTS}"]
-    specs.extend(f"restraints:nm-res-cya={inputs / name}" for name in SCENARIOS[scenario])
+    specs.extend(f"restraints:nm-res-cya={path}" for path in restraints)
     submission = parse_files(specs, "onedep")
     for item in submission.record()["files"]:
-        require(condition=item["sha256"] == INPUT_HASHES[item["name"]], message="Submission identity changed")
-    case_out = out / scenario
+        require(condition=item["sha256"] == hashes[item["name"]], message="Submission identity changed")
     summary = collect(
         submission,
         out=case_out,
@@ -167,11 +193,24 @@ def run_case(out: Path, scenario: str, instance: str) -> dict:
     try:
         output = _observed_star(Path(run["artifacts_root"]), observation)
         if output is not None:
-            result["scientific"] = assess_output(expected, output)
+            result["scientific"] = assess_output(expected, output, detail=detail)
     except (OSError, ValueError, KeyError, ArithmeticError) as exc:
         result["assessment_error"] = str(exc)
     (case_out / "assessment.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     return result
+
+
+def run_case(out: Path, scenario: str, instance: str) -> dict:
+    """Run one arm of the original full-source experiment."""
+    inputs = out / "inputs"
+    return run_bundle(
+        inputs,
+        out / scenario,
+        instance,
+        tuple(inputs / name for name in SCENARIOS[scenario]),
+        INPUT_HASHES,
+        expected_facts(inputs, scenario),
+    )
 
 
 def main() -> int:

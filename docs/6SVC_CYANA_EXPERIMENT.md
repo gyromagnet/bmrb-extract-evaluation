@@ -177,10 +177,31 @@ An effective explicit LOL extension should suppress upper inference.
 
 Use original native lines 33, 315, 317 and 333 in that order, retaining
 their exact records and inline comments. Make separate derived packets:
-the four rows as a .lol, the same rows with only the phrase UPL SET TO 8A
-removed, and the unmodified four rows as a .upl control. Keep the original
-coordinates, shifts and reader selector constant. For the first two arms
-all four bounds must remain lower; for the .upl all four must be upper.
+the four rows as a .lol or .upl, each with and without the one literal
+annotation. The four-arm factorial design isolates filename and annotation
+effects while preserving the same restraint facts, coordinates, shifts
+and reader selector. Both LOL arms must yield four lower bounds; both
+UPL arms must yield four upper bounds. The UPL arms are deliberately
+relabelled diagnostic controls, not archived UPL data.
+
+The raw four-row payload is 483 bytes, SHA-256
+`03eb8ff11f904bdca5efb1ca0da96c1d7f2db037260df3a145451fc5cab463e2`.
+Removing only the leading space and phrase yields 469 bytes, SHA-256
+`89d17b18cb57a1aec311ebd88773a80fded0cca221b94f13ba1c645968a3354f`.
+Each case uses the same basename with its controlled extension.
+
+```sh
+DOCKER_DEFAULT_PLATFORM=linux/amd64 \
+BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE=bmrb-extract/utils-nmr:upstream-merged \
+  just cyana-6svc-probe --out analysis/6svc-cyana-probe-20261124
+```
+
+The command records the exact expected and observed directional facts,
+including omitted and extra facts, not just totals. Each new case
+directory retains the existing collector's image identities, input
+manifests, output hashes, reports and logs. A scientific failure exits 1
+after recording all four outcomes. `--prepare-only` stages but does
+not convert; use a different new output directory for the actual run.
 These are derived diagnostic fixtures, not full-deposition inputs. A
 four-row reduction might not reproduce the full file's classification;
 if not, retain the full LOL as a control. Inspect the installed image
