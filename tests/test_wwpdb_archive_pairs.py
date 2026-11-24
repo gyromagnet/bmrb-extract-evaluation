@@ -4,11 +4,15 @@ from __future__ import annotations
 
 import gzip
 import json
-from pathlib import Path
+from typing import TYPE_CHECKING
 
+import httpx
 import pytest
 
 from bmrb_extract_evaluation import wwpdb_archive_pairs as pairs
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 
 @pytest.mark.small
@@ -68,7 +72,7 @@ def test_7uv4_unlisted_v2_is_not_falsely_fetched(tmp_path: Path, monkeypatch: py
     assert len(urls) == 1
 
 
-@pytest.mark.small
+@pytest.mark.medium
 def test_nmrstar_inventory_counts_loops_without_verdict(tmp_path: Path) -> None:
     text = """data_2l9r
 save_dist
@@ -89,7 +93,10 @@ save_
 
 @pytest.mark.medium
 def test_audit_does_not_promote_unequal_scope(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    raw = b"data_2l9r\nsave_test\nloop_\n_Gen_dist_constraint.ID\n_Gen_dist_constraint.Distance_val\n1 3.2\nstop_\nsave_\n"
+    raw = (
+        b"data_2l9r\nsave_test\nloop_\n_Gen_dist_constraint.ID\n"
+        b"_Gen_dist_constraint.Distance_val\n1 3.2\nstop_\nsave_\n"
+    )
     monkeypatch.setattr(pairs, "_download", lambda url: gzip.compress(raw))
     pairs.acquire(tmp_path / "archive", (pairs.CANDIDATES[0],))
     out = tmp_path / "repo/scientific-review/cases/cns-2l9r/outputs/pdbj/C_8000315/download"
@@ -101,10 +108,49 @@ def test_audit_does_not_promote_unequal_scope(tmp_path: Path, monkeypatch: pytes
     assert "NOT independent proof" in result["warning"]
 
 
-@pytest.mark.small
+@pytest.mark.medium
 def test_manifest_schema_includes_exact_hashes(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(pairs, "_download", lambda url: gzip.compress(b"archived"))
     pairs.acquire(tmp_path, (pairs.CANDIDATES[0],))
     manifest = json.loads((tmp_path / "manifest.json").read_text())
     assert manifest["schema_version"] == 1
     assert len(manifest["cases"]["2l9r"]["v1"]["compressed_sha256"]) == 64
+
+
+@pytest.mark.medium
+def test_mirror_fallback_retains_actual_source_url(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    def download(url: str) -> bytes:
+        if "files.wwpdb.org" in url:
+            message = "certificate verification failed"
+            raise httpx.ConnectError(message)
+        return gzip.compress(b"native")
+
+    monkeypatch.setattr(pairs, "_download", download)
+    result = pairs.acquire(tmp_path, (pairs.CANDIDATES[0],))
+    record = result["cases"]["2l9r"]["v1"]
+    assert record["status"] == "present"
+    assert "files.pdbj.org" in record["source_url"]
+    assert record["attempts"][0]["status"] == "acquisition_failed"
+    assert pairs.acquire(tmp_path, (pairs.CANDIDATES[0],)) == result
+
+
+@pytest.mark.medium
+def test_transport_failures_preserve_manifest(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    def download(url: str) -> bytes:
+        message = "certificate verification failed"
+        raise httpx.ConnectError(message)
+
+    monkeypatch.setattr(pairs, "_download", download)
+    result = pairs.acquire(tmp_path, (pairs.CANDIDATES[0], pairs.CANDIDATES[1]))
+    assert result["cases"]["2l9r"]["v1"]["status"] == "acquisition_failed"
+    assert len(result["cases"]["2l9r"]["v1"]["attempts"]) == 2
+    assert result["cases"]["2mtx"]["v2"]["status"] == "acquisition_failed"
+    assert (tmp_path / "manifest.json").is_file()
+    report = pairs.audit(tmp_path, tmp_path, (pairs.CANDIDATES[0],))
+    assert report["cases"]["2l9r"]["archive_v2"] == "acquisition_failed"
+
+
+@pytest.mark.medium
+def test_audit_without_manifest_reports_not_acquired(tmp_path: Path) -> None:
+    report = pairs.audit(tmp_path, tmp_path, (pairs.CANDIDATES[0],))
+    assert report["cases"]["2l9r"]["archive_v2"] == "not_acquired"

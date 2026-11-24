@@ -49,8 +49,11 @@ just wwpdb-pairs acquire
 just wwpdb-pairs audit > analysis/wwpdb-archive-pairs/triage.json
 ```
 
-The script accesses only the public wwPDB file mirror via HTTPS, not any
-BMRB-Extract service. It reads two archive versions for five cases and the
+The script accesses only the public wwPDB archive via HTTPS, not any
+BMRB-Extract service. It tries files.wwpdb.org first and the official PDBj mirror
+second. TLS certificate verification is never disabled. A transport or certificate
+failure is recorded for each attempted mirror; the manifest is still published
+and acquisition exits nonzero if any selected archive has a transport failure. It reads two archive versions for five cases and the
 Version 1 file for 7UV4. Each complete download is checked for gzip integrity,
 compressed and decompressed length and SHA-256, and published without
 overwriting existing files. Missing Version 2 archives are explicitly tracked.
