@@ -76,6 +76,95 @@ The local manifest records exact compressed and decompressed SHA-256 identities.
 | 6SVC | `504b3b0d49add491856cd151238f38a2b22206022a91c7b5e38a843429304217` | `b4e85bd5c669ed47a61e4737bfb41c83b27d14990d256ed85407986f1e1fbc03` |
 | 2BUG | `f1e010ad94e1324d16ae8d83720db6b9bb3ea87aa8c4400af0b2973326b78499` | `7d2c210104fb0fba21b5eff3e005cd7a9001c481bce6dedaa409ad7057bc614b` |
 
+## First restraint-level observations
+
+The 2026-11-23 local audit after the STAR parser correction produced category
+inventories for all ten available STAR files (four archive, six PDBj). All
+eight compressed archive files supplied for inspection matched both their
+compressed and decompressed SHA-256 manifest entries. The absence of a parse
+error is a bounded inventory result, not full NMR-STAR conformance.
+
+### 2L9R: direct CNS hydrogen-bond positive control
+
+The exact V1 lines 1856–1893 form the 3,420-byte input
+`02_hbonds.tbl` (Git blob `18063950af1fc20c8236c12272879646499d5afc`,
+SHA-256 `3b742481f2e4b0ce4269856c15632c5c81b60d29701f389eef435067f4674fd2`).
+The V2 saveframe `CNS/XPLOR_distance_constraints_5` has Block_ID 5 and
+Constraint_type hydrogen bond. The PDBj capture `C_8000315_nmr-data.str`
+(Git blob `5fbc9266ebf13675e029830d2c389509b18ebe5a`,
+SHA-256 `bae31628225b36f364198f4812f9174db73e738c11519f00311ab386c359a18a`)
+has a separate 38-row list, `CNS_distance_restraints_1`.
+
+Independent direct comparison of the original CNS selections with each output
+found a bijection for all 38 pairs and all target/lower/upper decimal values:
+19 O–HN pairs with 1.90 / 1.80 / 2.09 Å and 19 O–N pairs with
+2.85 / 2.70 / 3.13 Å. Map native HN to H, use chain A and compare unordered
+endpoints by residue index and atom name. V2 reverses all 19 O–HN pairs,
+retains original HN author labels, and gives one member per logical restraint.
+The recent PDBj file retains O-first order, original author names and unit
+weights. V2 stores targets in Distance_val while PDBj uses Target_val.
+Compare numerical values rather than raw decimal spelling.
+
+This establishes preservation of these direct distance facts, not of the
+remaining source restraint classes, a complete OneDep packet, or the original
+force function. The existing [independent 2L9R profile](MATCHED_CNS_BASELINE.md)
+describes the separate coordinate and shift controls and remaining caveats.
+
+### 6SVC: historical bound-direction loss; recent upper-limit coverage
+
+The V1 archive names the four original sections explicitly. Lines 33–722
+are 690 `bundleShort.lol` lower-limit records; lines 787–1389 are 603
+`bundleShort.upl` upper-limit records. The exact latter byte slice is the
+existing 69,460-byte PDBj input `4_bundleShort.upl` (Git blob
+`cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be`, SHA-256
+`5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c`).
+The [CYANA manual](https://cyana.org/wiki/CYANA_Command%3A_distances_make)
+distinguishes upl upper and lol lower bounds.
+
+In V2 `DYANA/DIANA_distance_constraints_3`, 1,482 member rows represent
+1,293 logical restraint IDs. Group by list ID and restraint ID, reconstruct
+unordered author endpoint triples (Auth_seq_ID, Auth_comp_ID, Auth_atom_ID),
+and require every member in a group to carry the same original pair/value.
+The multiset of 1,293 resulting pair/value facts equals the combined native
+LOL and UPL multiset exactly, including 130 cross-file duplicates. Yet all
+1,482 member rows have an upper bound and none has a lower bound. Thus
+690 source lower-limit facts lose their inequality direction, even though
+the original numeric values and author atom pairs are retained. The 62 V2
+parse-error rows also correspond to records from the CCO section; their
+scientific interpretation is outside this check.
+
+The PDBj output `C_8000316_nmr-data.str` (SHA-256
+`e3cf3f2d8e110a2ce77bb65d5eacf3d085118caca274cd9281c5eb00e3f50927`)
+contains two distance lists with 570 and 33 logical IDs (890 and 79 member
+rows). Compare each (list ID, restraint ID) group by unordered author
+endpoint triples using Auth_atom_name and upper-limit decimal value.
+All 603 source UPL facts match exactly, with no missing or excess groups.
+This is bounded author-pair/upper-bound preservation, not qualification
+of pseudoatom expansion, averaging or assignment logic. The PDBj packet
+did not include LOL, CCO or ACO; no claim about its handling of those
+sections follows from this comparison.
+
+V2 is a negative reference for direction preservation, not a gold standard.
+
+### 2BUG and 2MTX: limits of archival reference
+
+2BUG V2 has only three Constraint_file rows: comment, distance (unknown
+software, zero restraints), and nomenclature mapping. No general-distance
+constraint loop exists. The PDBj file has 15,545 member rows, not yet qualified.
+The V2 file is an example of historical data loss and cannot adjudicate
+individual ARIA restraints.
+
+2MTX V2 has 100 logical NOE restraints (120 members) and two hydrogen-bond
+restraints. PDBj has the same logical counts but 154 NOE members and two
+hydrogen-bond members. Both have 19 torsion members. Different member counts
+are not by themselves a defect: inspect pseudoatom expansions, bounds,
+averaging and logic before judging equivalence.
+
+These observations were made from the downloaded archive bytes, retained
+repository source and PDBj output, with independent exact source-slice
+and row-level comparisons. They have not yet been encoded as regression
+assertions in the archive-pair CLI. No full-deposition verdict is promoted.
+
 ## Admission criteria
 
 A case can become a *bounded* scientific benchmark only after:

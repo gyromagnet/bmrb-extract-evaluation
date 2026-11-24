@@ -4,7 +4,9 @@ Only outstanding execution-level work appears here. See [PLAN.md](PLAN.md) for s
 
 ## Establish one matched positive baseline
 
-- [ ] Re-run `just check` and `just wwpdb-pairs audit` with the STAR-aware inventory on the existing downloaded archives; resolve any remaining parser limitations. Compare 2L9R's independently checked 38 CNS hydrogen-bond rows to the V2 archive and PDBj output by mapped atom identities and original bounds, then expand to the other three archived pairs. Keep source scope and scientific verdicts separate.
+- [ ] Re-run `just fix`, `just check`, and `just build` after the test-regex correction; commit formatting changes if any.
+- [ ] Encode the observed 2L9R three-way direct-pair comparison and the 6SVC LOL/UPL bound-direction and PDBj UPL preservation comparisons as reproducible, hash-bound regression checks. Preserve the V2 evidence as archived references, not as automatically valid outputs.
+- [ ] Resolve 2MTX member/averaging semantics and establish an independent ARIA oracle for 2BUG; its V2 file has no converted distance rows.
 - [ ] Time-box the 2MTX BIOSYM wildcard/averaging and chirality semantics; if unresolved, select a complete CNS/CYANA bundle with independently defensible producer settings.
 - [ ] Verify chain/residue/atom identity, author numbering, shifts, coordinate ensembles, restraint values and geometry with explicit tolerances and original-source correspondence. Record all residual violations and native warnings.
 - [ ] Produce a no-peak positive submission with provenance-bound source/packet hashes and a separate shifts-only view when necessary; do not modify originals or reuse unrelated topology.

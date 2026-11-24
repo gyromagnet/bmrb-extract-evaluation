@@ -177,7 +177,7 @@ def test_inventory_saveframe_references_and_multiline_rows(tmp_path: Path) -> No
 def test_inventory_rejects_incomplete_or_unterminated_loop(tmp_path: Path, body: str) -> None:
     path = tmp_path / "bad.str"
     path.write_text("data_x\nsave_a\nloop_\n_Entity_assembly.ID\n_Entity_assembly.Entity_label\n" + body + "\n")
-    with pytest.raises(ValueError, match="Unaligned STAR loop|Missing STAR loop stop"):
+    with pytest.raises(ValueError, match=r"Unaligned STAR loop|Missing STAR loop stop"):
         pairs.star_inventory(path)
 
 
