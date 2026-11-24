@@ -61,8 +61,10 @@ The experiment exited 1 because two independent scientific assessments failed.
 
 The LOL output's eight lower facts match the original lower facts and all
 678 upper facts match the counterfactual upper-only transformation. Thus the
-aggregate multiset accounts for 678 reversed bounds, eight correctly directed
-bounds and four unmatched original facts. The combined output matches the
+aggregate multiset accounts for 678 direction-reversed output facts, eight
+correctly directed facts and a net shortfall of four records. Whether any
+source fact appears in both directions, and the exact missing source identities,
+require the output bytes. The combined output matches the
 same loss counts after including the upper-only source. The all-upper model
 matches 678/690 in LOL and 1,281/1,293 in both; each has 12 missing and eight
 excess facts relative to that counterfactual. Identical aggregate counts do
