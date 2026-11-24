@@ -256,3 +256,48 @@ A candidate fix must make explicit per-file direction authoritative and
 prevent incidental inline annotations from changing it. The separate
 four-record omission in the full file still requires scientific review.
 
+
+## Installed-source inspection — 2026-11-24
+
+The source archive extracted from the tested image has SHA-256
+`dd983c9a82e0506811269f8d7b6344068d937c4b444488bc71c5fcbf2fd07b3f`.
+The files reside beneath `/opt/py-wwpdb_utils_nmr/wwpdb/utils/nmr/`.
+
+| File | Declared version | SHA-256 |
+| --- | --- | --- |
+| NmrDpMrSplitter.py | 5.4.6 | `71bbb992c2a24c6ac87cd43bf455d7104e61b5c37aa6c76971b289a59af36987` |
+| NmrDpRemediationLegacyMr.py | 5.4.6 | `7730c2a9a6c38c70a1bb121036214629dcdd079f3126b535078f0ccc8d62be1d` |
+| mr/CyanaMRReader.py | 1.2.0 | `8a1b1d9f959fa12a08ef9cce4b00dae0bc7e5b9e3f1ec4c586b2fd96114a808e` |
+| mr/CyanaMRParserListener.py | 1.1.1 | `735e47aba8865063e5cdf0833f3c69d0fbc2c512a122a737a7f3e2edf1ef0979` |
+
+The splitter initializes its archive filename field to None (1615).
+Only the public MR extraction path assigns it from an input filename
+(3273), after ordinary native files have been skipped (3249–3262).
+Native subtype detection separately reads the actual original filename
+(2807–2813), then drops that argument before constructing the reader
+(2838–2840, 2377–2387, 5862–5865). Remediation likewise reads the
+per-file original name (1026–1033) but uses the splitter's archive-state
+extension (1484–1492). The reader passes the constructor extension
+into the listener (222–228); its separate original filename parameter
+only labels saveframe output (232–236).
+
+With no explicit effective extension, the single-value listener
+branches use inferred direction or the 1.8 Å threshold (444–482).
+The comment classifier (156–205) recognizes UPL and sets direction
+state unless the inline guard or explicit opposite extension applies.
+The paired probes demonstrate that the inline annotation is effective
+in this pathway. The exact dynamic grammar route and parser state
+have not been traced. An explicit LOL extension prevents this
+particular UPL classifier from setting the wrong state.
+
+The [candidate patch](../issues/CYANA-LOWER-BOUND/filename-propagation.patch)
+passes the per-file original name through initial detection and retry,
+uses that name during remediation, and makes existing extension
+normalization a pure helper. It does not change parser comment handling,
+restraint deduplication or archive extraction classification fallback.
+It has passed clean application to the extracted source, syntax
+compilation of both modified modules and nine isolated extension-helper
+cases using a representative extension whitelist; actual converter
+execution remains outstanding. No claim is made that the patch
+resolves the four omitted logical restraints or every direction issue
+in other formats. See the [candidate qualification procedure](../issues/CYANA-LOWER-BOUND/README.md).

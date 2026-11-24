@@ -61,9 +61,59 @@ passed all engineering gates. The per-fact report is hash-bound in the
 experiment record; the reduced output files have not been re-read here.
 
 The extension has no observed effect; the annotation causally changes
-the subsequent restraint direction. The probable code path involves
-per-file extension propagation and comment-induced direction state,
-but the exact runtime mechanism is not yet established. The four omitted
+the subsequent restraint direction. Installed-source inspection identifies the wrong source of the extension:
+archive-only mutable filename state is used in native subtype detection
+and remediation. See the [installed-source inspection](../../docs/6SVC_CYANA_EXPERIMENT.md#installed-source-inspection--2026-11-24).
+The annotation classifier is consistent with the causal result; the exact
+dynamic grammar path has not been traced. The four omitted
 restraints from the original full source are a separate question.
 
-No upstream issue has been filed and no upstream patch has been applied.
+## Candidate patch qualification
+
+The two-module [filename-propagation.patch](filename-propagation.patch)
+is a local candidate only. It passes patch application and Python syntax
+compilation against the supplied image source; the extension helper also
+passes nine isolated cases with a representative whitelist. Build a
+separate image from the exact tested base, without overwriting it. From the
+evaluation repository, with the original source archive retained locally:
+
+```sh
+(
+  set -eu
+  repo=$PWD
+  base=bmrb-extract/utils-nmr:upstream-merged
+  candidate=bmrb-extract/utils-nmr:cyana-filename-fix
+  test "$(docker image inspect --format '{{.Id}}' "$base")" = \
+    sha256:4e73d8051dfd98adcca5511b839ffb15ff1d6c0e1f5d242eb35f3f8fa67a8300
+  work=$(mktemp -d "$repo/analysis/cyana-fix.XXXXXX")
+  tar -xzf analysis/cyana-installed-source.tar.gz -C "$work"
+  cd "$work/opt/py-wwpdb_utils_nmr"
+  git apply --check "$repo/issues/CYANA-LOWER-BOUND/filename-propagation.patch"
+  git apply "$repo/issues/CYANA-LOWER-BOUND/filename-propagation.patch"
+  docker build --platform linux/amd64 --network none --pull=false \
+    -t "$candidate" -f - . <<'DOCKERFILE'
+FROM bmrb-extract/utils-nmr:upstream-merged
+COPY wwpdb/utils/nmr/NmrDpMrSplitter.py /opt/py-wwpdb_utils_nmr/wwpdb/utils/nmr/NmrDpMrSplitter.py
+COPY wwpdb/utils/nmr/NmrDpRemediationLegacyMr.py /opt/py-wwpdb_utils_nmr/wwpdb/utils/nmr/NmrDpRemediationLegacyMr.py
+DOCKERFILE
+)
+
+DOCKER_DEFAULT_PLATFORM=linux/amd64 \
+BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE=bmrb-extract/utils-nmr:cyana-filename-fix \
+  just cyana-6svc-probe --out analysis/6svc-cyana-probe-filename-fix
+```
+
+If all four probes preserve the intended direction, run the full source
+experiment against the same candidate image:
+
+```sh
+DOCKER_DEFAULT_PLATFORM=linux/amd64 \
+BMRB_EXTRACT_BMRB_UTILS_NMR_IMAGE=bmrb-extract/utils-nmr:cyana-filename-fix \
+  just cyana-6svc --out analysis/6svc-cyana-full-filename-fix
+```
+
+The full experiment may still exit 1 if the independent omission issue
+persists. The candidate must not reverse any bounds or regress the UPL
+control; complete scientific preservation additionally requires resolving
+all omissions. No upstream issue has been filed and no upstream checkout
+or hosted service has been modified.

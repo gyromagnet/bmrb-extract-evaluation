@@ -4,7 +4,7 @@ Only outstanding execution-level work appears here. See [PLAN.md](PLAN.md) for s
 
 ## Establish one matched positive baseline
 
-- [ ] Capture the installed converter source revision and effective reader extension/direction/comment state for the four-record probes; distinguish missing extension propagation from later override. Record any candidate upstream patch as unqualified until both extension controls and the full-source runs preserve the intended facts.
+- [ ] Build a separate image using the source-bound [candidate patch](issues/CYANA-LOWER-BOUND/filename-propagation.patch) and qualify all four causal probes, followed by the full UPL, LOL and combined experiments. Distinguish remaining direction failures from omissions; trace reader state if the fix fails. Establish the upstream Git revision if available.
 - [ ] Determine whether the four omitted explicit restraints are scientifically redundant under original producer semantics; investigate separately from direction inversion. Compare the local fork if needed.
 - [ ] Resolve 2MTX member/averaging semantics and establish an independent ARIA oracle for 2BUG; its V2 file has no converted distance rows.
 - [ ] Time-box the 2MTX BIOSYM wildcard/averaging and chirality semantics; if unresolved, select a complete CNS/CYANA bundle with independently defensible producer settings.

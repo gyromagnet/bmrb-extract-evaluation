@@ -1,0 +1,132 @@
+--- a/wwpdb/utils/nmr/NmrDpMrSplitter.py
++++ b/wwpdb/utils/nmr/NmrDpMrSplitter.py
+@@ -2358,7 +2358,7 @@
+ 
+     def __parseLegacyMrWithAntlr(self, ar: dict, file_path: str, file_type: str, file_name: str,
+                                  a_mr_format_name: str, valid: bool, remediation_loop_count: int,
+-                                 flags: MrContentFlags) -> Tuple[Optional[dict], bool, bool]:
++                                 flags: MrContentFlags, original_file_name: str) -> Tuple[Optional[dict], bool, bool]:
+         """ Parse a legacy restraint file with its format reader and report any syntax or data issue.
+             @return: (content subtype, whether the file is valid, whether the file has been rewritten)
+         """
+@@ -2374,7 +2374,8 @@
+ 
+                 sll_pred = self.__useSllPrediction(file_path, file_type)
+ 
+-                reader = self.getSimpleFileReader(file_type, self.__reg.verbose, sll_pred=sll_pred)
++                reader = self.getSimpleFileReader(file_type, self.__reg.verbose, sll_pred=sll_pred,
++                                                  original_file_name=original_file_name)
+ 
+                 listener, parser_err_listener, lexer_err_listener = reader.parse(file_path, None)
+ 
+@@ -2382,7 +2383,8 @@
+                     reasons = listener.getReasonsForReparsing()
+ 
+                     if reasons is not None:
+-                        reader = self.getSimpleFileReader(file_type, self.__reg.verbose, sll_pred=sll_pred, reasons=reasons)
++                        reader = self.getSimpleFileReader(file_type, self.__reg.verbose, sll_pred=sll_pred, reasons=reasons,
++                                                          original_file_name=original_file_name)
+ 
+                         listener, parser_err_listener, lexer_err_listener = reader.parse(file_path, None)
+ 
+@@ -2837,7 +2839,7 @@
+ 
+             content_subtype, valid, fixed =\
+                 self.__parseLegacyMrWithAntlr(ar, file_path, file_type, file_name, a_mr_format_name,
+-                                              valid, remediation_loop_count, flags)
++                                              valid, remediation_loop_count, flags, original_file_name or file_name)
+             corrected |= fixed
+ 
+             self.__reportContentMismatch(file_type, file_name, mr_format_name, valid, flags)
+@@ -5811,7 +5813,8 @@
+ 
+         return None, False
+ 
+-    def getSimpleFileReader(self, file_type: str, verbose: bool, sll_pred: bool = True, reasons: Optional[dict] = None) -> Any:
++    def getSimpleFileReader(self, file_type: str, verbose: bool, sll_pred: bool = True, reasons: Optional[dict] = None,
++                            *, original_file_name: Optional[str] = None) -> Any:
+         """ Return simple file reader for a given format.
+         """
+ 
+@@ -5862,7 +5865,8 @@
+             reader = CyanaMRReader(verbose, self.__reg.log, None, None, None, None, None,
+                                    self.__reg.ccU, self.__reg.csStat, self.__reg.nefT,
+                                    reasons,
+-                                   file_ext=self.retrieveOriginalFileExtensionOfCyanaMrFile())
++                                   file_ext=self.retrieveOriginalFileExtensionOfCyanaMrFile() if original_file_name is None
++                                   else self.getCyanaMrFileExtension(original_file_name))
+             reader.setRemediateMode(self.__reg.remediation_mode)
+             # do not use SLL prediction mode for CyanaMRReader
+             # reader.setSllPredMode(sll_pred)
+@@ -8497,31 +8501,38 @@
+         """ Retrieve original file extension of CYANA MR file.
+         """
+ 
+-        if self.__cur_original_ar_file_name is None:
++        return self.getCyanaMrFileExtension(self.__cur_original_ar_file_name)
++
++    @staticmethod
++    def getCyanaMrFileExtension(original_file_name: Optional[str]) -> Optional[str]:
++        """ Retrieve the CYANA extension from a specific source filename.
++        """
++
++        if original_file_name is None:
+             return None
+ 
+-        if self.__cur_original_ar_file_name.endswith('.gz'):
+-            self.__cur_original_ar_file_name = os.path.splitext(self.__cur_original_ar_file_name)[0]
+-
+-        if self.__cur_original_ar_file_name.endswith('.mr'):
++        if original_file_name.endswith('.gz'):
++            original_file_name = os.path.splitext(original_file_name)[0]
++
++        if original_file_name.endswith('.mr'):
+             return None
+ 
+-        if self.__cur_original_ar_file_name.endswith('-corrected'):
+-            self.__cur_original_ar_file_name = self.__cur_original_ar_file_name.replace('-corrected', '')
+-
+-        if self.__cur_original_ar_file_name.endswith('.txt'):
+-            self.__cur_original_ar_file_name = self.__cur_original_ar_file_name.replace('.txt', '')
+-
+-        if self.__cur_original_ar_file_name.endswith('.tbl'):
+-            self.__cur_original_ar_file_name = self.__cur_original_ar_file_name.replace('.tbl', '')
+-
+-        if self.__cur_original_ar_file_name.endswith('.dat'):
+-            self.__cur_original_ar_file_name = self.__cur_original_ar_file_name.replace('.dat', '')
+-
+-        if self.__cur_original_ar_file_name.endswith('.10'):
+-            self.__cur_original_ar_file_name = self.__cur_original_ar_file_name.replace('.10', '')
+-
+-        split_ext = os.path.splitext(self.__cur_original_ar_file_name)
++        if original_file_name.endswith('-corrected'):
++            original_file_name = original_file_name.replace('-corrected', '')
++
++        if original_file_name.endswith('.txt'):
++            original_file_name = original_file_name.replace('.txt', '')
++
++        if original_file_name.endswith('.tbl'):
++            original_file_name = original_file_name.replace('.tbl', '')
++
++        if original_file_name.endswith('.dat'):
++            original_file_name = original_file_name.replace('.dat', '')
++
++        if original_file_name.endswith('.10'):
++            original_file_name = original_file_name.replace('.10', '')
++
++        split_ext = os.path.splitext(original_file_name)
+ 
+         if len(split_ext) != 2 or len(split_ext[1]) == 0:
+ 
+--- a/wwpdb/utils/nmr/NmrDpRemediationLegacyMr.py
++++ b/wwpdb/utils/nmr/NmrDpRemediationLegacyMr.py
+@@ -1481,7 +1481,8 @@
+                     else:
+                         upl_or_lol = None
+ 
+-                cya_file_ext = self._reg.dpS.retrieveOriginalFileExtensionOfCyanaMrFile() if self._reg.dpS is not None else None
++                cya_file_ext = self._reg.dpS.getCyanaMrFileExtension(original_file_name or file_name)\
++                    if self._reg.dpS is not None else None
+ 
+                 reader = CyanaMRReader(self._reg.verbose, self._reg.log,
+                                        self._reg.representative_model_id,
