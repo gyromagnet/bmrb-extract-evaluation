@@ -6,6 +6,10 @@ Notable changes to the evaluation tools and evidence artifacts. Detailed impleme
 
 ### Added
 
+- Offline hash-bound 2L9R CNS and 6SVC CYANA restraint witnesses, with exact multiplicity and bound-direction comparison and explicit reproduction of historical archive loss.
+
+- Public wwPDB Version 1/Version 2 archive-pair acquisition and descriptive STAR-loop triage for six accession-linked studies, with immutable download checksums and explicit unavailable-file records. These comparisons do not certify scientific preservation.
+
 - Canonical source, packet, conversion-attempt and independent scientific-assessment records, a 26-case review catalog, a 72-row coverage catalog and a 695-file immutable evidence inventory.
 - Deterministic, offline `bmrb-review` export and verification commands, with checks for source/packet associations, submitted roles, conversion logs, download manifests, hashes, generated views and unexpected files.
 - Reviewer-facing paired PDBj/BMRB production dossier with exact submitted inputs, redacted conversion logs, hosted outputs and explicit limitations.

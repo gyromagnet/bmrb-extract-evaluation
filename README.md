@@ -25,6 +25,7 @@ The 26-case review corpus is an evidence snapshot, not a passing qualification s
 - `just review-check` — verify all 26 review cases, original evidence hashes, and derived views
 - `just review-build analysis/scientific-review-export` — export a new, verified, offline dossier
 - `just packets --help`, `just evidence --help` — explicit packet and evidence clients
+- `just wwpdb-pairs list`, `just wwpdb-pairs acquire`, `just wwpdb-pairs audit` — public archive source pairing and descriptive comparison
 
 Run evidence belongs under `analysis/` and is untracked. Hosted submissions require an explicit `--remote` selection and `BMRB_EXTRACT_ALLOW_REMOTE=1`; no hosted submissions are performed by packet construction or review export.
 

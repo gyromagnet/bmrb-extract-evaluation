@@ -20,3 +20,5 @@ For each candidate study, search the relevant PDB/BMRB accession's public experi
 Archived `.mr.gz` material is especially valuable for reader tests, but it cannot by itself establish that the original OneDep packet contained every required coordinate, chemical-shift, peak, topology or parameter file. Some original files and session artifacts may be unavailable publicly. Do not silently synthesize missing companions or label normalized NMR-STAR reconstructions as native originals.
 
 The [source records](../supporting-records/) distinguish original bytes, derived views, assumptions and evidence limitations. The [scientific qualification plan](../PLAN.md) requires independently verified matched bundles before a positive control counts toward scientific coverage.
+
+The executable public archive-pair investigation and its limitations are described in [wwPDB reviewed-restraint archive pairs](WWPDB_REVIEW_PAIRS.md).
