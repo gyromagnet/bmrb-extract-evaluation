@@ -133,3 +133,7 @@ protocol-test:
 # Public wwPDB archive downloads; never calls the BMRB-Extract hosted services.
 wwpdb-pairs *args:
     uv run python -m bmrb_extract_evaluation.wwpdb_archive_pairs {{args}}
+
+# Offline, hash-bound scientific witnesses; no network or fresh submissions.
+wwpdb-witness *args:
+    uv run python -m bmrb_extract_evaluation.wwpdb_restraint_witness {{args}}

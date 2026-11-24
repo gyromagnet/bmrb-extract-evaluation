@@ -162,8 +162,13 @@ averaging and logic before judging equivalence.
 
 These observations were made from the downloaded archive bytes, retained
 repository source and PDBj output, with independent exact source-slice
-and row-level comparisons. They have not yet been encoded as regression
-assertions in the archive-pair CLI. No full-deposition verdict is promoted.
+and row-level comparisons. The offline witness command now encodes the 2L9R and 6SVC observations as exact multiset comparisons. No full-deposition verdict is promoted.
+
+```sh
+just wwpdb-witness > analysis/wwpdb-archive-pairs/witness.json
+```
+
+The command binds V1/V2 compressed hashes and their acquisition manifest, both native input slices, and retained PDBj output hashes. It exits nonzero if the known comparisons do not reproduce. The historical 6SVC scientific comparison must report `preserved: false` while the separately labeled upper-only loss model reproduces the archive. The recent UPL-only output must preserve the native facts. The command checks author identities and bounds, not expansion, averaging, or physical validity. For changed archive bytes or a newly generated conversion, establish a new identity and assessment instead of editing the pins.
 
 ## Admission criteria
 
