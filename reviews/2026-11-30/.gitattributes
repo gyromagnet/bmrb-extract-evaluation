@@ -1,0 +1,3 @@
+# Preserve byte-identical evidence across checkouts.
+scientific-review/** -text
+supporting-records/** -text

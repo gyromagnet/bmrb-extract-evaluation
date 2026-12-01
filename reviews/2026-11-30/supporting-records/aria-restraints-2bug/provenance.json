@@ -1,0 +1,101 @@
+{
+  "case": "aria-restraints-2bug",
+  "evidence_class": "native extract",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 3882114,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/2bug-aria/inputs/2BUG.cif",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/2bug-aria/inputs/2BUG.cif",
+      "operation": "byte_copy",
+      "original_source_url": "https://files.rcsb.org/download/2BUG.cif",
+      "path": "inputs/2BUG.cif",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "cffdd340a2accbd4610a1042bd41f508b7f6c4471ee71446c042f434b5cff279",
+      "source": "source-packets/2026-11-19/aria-restraints-2bug/inputs/2BUG.cif",
+      "source_kind": "archive_copy",
+      "source_sha256": "cffdd340a2accbd4610a1042bd41f508b7f6c4471ee71446c042f434b5cff279",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 218376,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/2bug-aria/inputs/bmr6696_3.str",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/2bug-aria/inputs/bmr6696_3.str",
+      "operation": "byte_copy",
+      "original_source_url": "https://bmrb.io/rest/bmrb/6696/nmr-star3",
+      "path": "inputs/bmr6696_3.str",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "60f4e3f1418bc258c421379239396469c34d22fdef8f83934b7116ff994d6085",
+      "source": "source-packets/2026-11-19/aria-restraints-2bug/inputs/bmr6696_3.str",
+      "source_kind": "archive_copy",
+      "source_sha256": "60f4e3f1418bc258c421379239396469c34d22fdef8f83934b7116ff994d6085",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": "native ARIA p/a/c text payload",
+      "bytes": 2537302,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/2bug-aria/inputs/2bug-aria-native.mr",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/2bug-aria/inputs/2bug-aria-native.mr",
+      "operation": "byte_copy",
+      "original_source_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/bu/2bug.mr.gz",
+      "path": "inputs/2bug-aria-native.mr",
+      "producer": "ARIA restraint text",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-ari",
+      "sha256": "ead709d534a4b9b164f801977ab2958dba4ead101414c012b738e991fc98a94e",
+      "source": "source-packets/2026-11-19/aria-restraints-2bug/inputs/2bug-aria-native.mr",
+      "source_kind": "extracted",
+      "source_sha256": "ead709d534a4b9b164f801977ab2958dba4ead101414c012b738e991fc98a94e",
+      "transformations": "Byte copy of the staged archive extraction. See parent and linked historical packet for original extraction details.",
+      "verified_archive_extraction": {
+        "decompressed_byte_range_half_open": [
+          1420,
+          2538722
+        ],
+        "parent": "source-packets/2026-11-19/aria-restraints-2bug/acquired-2026-11-19/2bug.mr.gz"
+      }
+    }
+  ],
+  "references": [
+    {
+      "bytes": 511,
+      "sha256": "5c5ad6c085232a44b7efc7b774a1ef156a28276c166deae583c24f2536812bf5",
+      "source": "source-packets/2026-11-19/aria-restraints-2bug/parents/sources/extraction-provenance.json"
+    },
+    {
+      "acquired_on": "2026-11-19",
+      "acquisition_method": "HTTPS GET with curl",
+      "bytes": 596100,
+      "original_source_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/bu/2bug.mr.gz",
+      "sha256": "f1e010ad94e1324d16ae8d83720db6b9bb3ea87aa8c4400af0b2973326b78499",
+      "source": "source-packets/2026-11-19/aria-restraints-2bug/acquired-2026-11-19/2bug.mr.gz"
+    }
+  ],
+  "study": "2BUG/6696"
+}

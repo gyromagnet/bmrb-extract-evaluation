@@ -1,0 +1,67 @@
+{
+  "available": true,
+  "errors": [],
+  "status": "Warning",
+  "warnings": [
+    {
+      "color": "orange",
+      "corrected": false,
+      "count": 10,
+      "level": 4,
+      "rows": [
+        {
+          "active": true,
+          "description": "Verify chemical shift value for A:35:ASP:CB (46.385 ppm, 3.51 sigma), which is outside of expected range (48.73 ~ 33.00 ppm, avg 40.865, std 1.573, min 26.5008, max 58.51). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;35, <b>residue_name:</b>&nbsp;ASP, <b>atom_name:</b>&nbsp;CB, \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for A:65:LYS:HDy (e.g. HD3) (-1.016 ppm, 12.52 sigma), which is outside of expected range (2.65 ~ 0.56 ppm, avg 1.6, std 0.209, min -0.534, max 3.193). The nearest aromatic ring (A:71:TRP:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CE3&#x27;, &#x27;CZ3&#x27;, &#x27;CH2&#x27;, &#x27;CZ2&#x27;]) is located at a distance of 2.9Å, and has an elevation angle of 23.1° with the ring plane.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;65, <b>residue_name:</b>&nbsp;LYS, <b>atom_name:</b>&nbsp;HDy (e.g. HD3), \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for A:65:LYS:HDx (e.g. HD2) (0.173 ppm, 6.96 sigma), which is outside of expected range (2.64 ~ 0.58 ppm, avg 1.607, std 0.206, min -1.68, max 3.19). The nearest aromatic ring (A:71:TRP:[&#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;NE1&#x27;, &#x27;CE2&#x27;]) is located at a distance of 4.4Å, and has an elevation angle of 15.3° with the ring plane.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;65, <b>residue_name:</b>&nbsp;LYS, <b>atom_name:</b>&nbsp;HDx (e.g. HD2), \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for A:64:ASP:HA (6.215 ppm, 5.32 sigma), which is outside of expected range (6.12 ~ 3.05 ppm, avg 4.581, std 0.307, min 2.171, max 6.93). The nearest aromatic ring (A:71:TRP:[&#x27;CZ2&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CE3&#x27;, &#x27;CZ3&#x27;, &#x27;CH2&#x27;]) is located at a distance of 5.6Å, and has an elevation angle of 74.6° with the ring plane.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;64, <b>residue_name:</b>&nbsp;ASP, <b>atom_name:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for A:16:LYS:HEx (e.g. HE2) (2.033 ppm, 4.56 sigma), which is outside of expected range (3.88 ~ 1.95 ppm, avg 2.914, std 0.193, min 0.75, max 4.43). The nearest aromatic ring (A:60:PHE:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 4.9Å, and has an elevation angle of 9.0° with the ring plane.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;16, <b>residue_name:</b>&nbsp;LYS, <b>atom_name:</b>&nbsp;HEx (e.g. HE2), \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for A:29:ASP:CB (47.234 ppm, 4.05 sigma), which is outside of expected range (48.73 ~ 33.00 ppm, avg 40.865, std 1.573, min 26.5008, max 58.51). The nearest aromatic ring (A:31:TYR:[&#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;]) is located at a distance of 4.6Å, and has an elevation angle of 53.2° with the ring plane.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;29, <b>residue_name:</b>&nbsp;ASP, <b>atom_name:</b>&nbsp;CB, \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for A:42:ILE:H (5.614 ppm, 3.94 sigma), which is outside of expected range (11.61 ~ 4.91 ppm, avg 8.255, std 0.67, min 3.344, max 11.871). The nearest aromatic ring (A:41:PHE:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 5.4Å, and has an elevation angle of 59.5° with the ring plane.",
+          "location": "<b>chain_code:</b>&nbsp;A, <b>sequence_code:</b>&nbsp;42, <b>residue_name:</b>&nbsp;ILE, <b>atom_name:</b>&nbsp;H, \n<b>Category:</b>&nbsp;nef_chemical_shift, \n<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of A:57:VAL can not be verified with the assigned chemical shift values (CG1 21.368 ppm, CG2 22.132 ppm, rotameric_state_pred gauche+ 37.2%, trans 45.2%, gauche- 17.6%).",
+          "location": "<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of A:75:LEU can not be verified with the assigned chemical shift values (CD1 23.644 ppm, CD2 24.254 ppm, rotameric_state_pred gauche+ 56.1%, trans 43.9%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of A:81:VAL can not be verified with the assigned chemical shift values (CG1 21.069 ppm, CG2 21.805 ppm, rotameric_state_pred gauche+ 41.5%, trans 39.6%, gauche- 18.9%).",
+          "location": "<b>Saveframe:</b>&nbsp;nef_chemical_shift_list_bmr5844.str"
+        }
+      ],
+      "title": "Anomalous chemical shift",
+      "type": "anomalous_chemical_shift"
+    }
+  ]
+}

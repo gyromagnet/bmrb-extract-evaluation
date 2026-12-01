@@ -1,0 +1,326 @@
+{
+  "available": true,
+  "metrics": [
+    {
+      "columns": [
+        "Model #",
+        "Atom 1",
+        "Atom 2",
+        "Distance (Å)"
+      ],
+      "count": 7,
+      "description": "The following atoms were found to be less than 2.2 Å apart and are considered too close unless they are covalently bonded.",
+      "key": "close_contact",
+      "label": "Close contacts",
+      "rows": [
+        [
+          "1",
+          "A:ASP:9:OD2",
+          "A:LYS:12:HZ3",
+          "1.59"
+        ],
+        [
+          "4",
+          "A:ASP:9:OD2",
+          "A:LYS:12:HZ2",
+          "1.60"
+        ],
+        [
+          "5",
+          "A:GLU:24:OE1",
+          "A:LYS:27:HZ3",
+          "1.60"
+        ],
+        [
+          "7",
+          "A:GLU:24:OE2",
+          "A:LYS:27:HZ1",
+          "1.58"
+        ],
+        [
+          "8",
+          "A:ASP:9:OD2",
+          "A:LYS:12:HZ2",
+          "1.59"
+        ],
+        [
+          "9",
+          "A:GLU:24:OE2",
+          "A:LYS:27:HZ1",
+          "1.58"
+        ],
+        [
+          "9",
+          "A:ARG:18:HH21",
+          "A:ASP:21:OD1",
+          "1.59"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "Atoms",
+        "Value (°)",
+        "Deviation (°)"
+      ],
+      "count": 17,
+      "description": "The following bond angles were found to be significantly different from the expected bond angle.",
+      "key": "rmsd_angle",
+      "label": "Bond angle outliers",
+      "rows": [
+        [
+          "1",
+          "A",
+          "ARG:18",
+          "NE-CZ-NH2",
+          "123.64",
+          "3.34"
+        ],
+        [
+          "1",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "102.29",
+          "-5.01"
+        ],
+        [
+          "2",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "101.99",
+          "-5.31"
+        ],
+        [
+          "3",
+          "A",
+          "ARG:17",
+          "NE-CZ-NH2",
+          "123.51",
+          "3.21"
+        ],
+        [
+          "3",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "102.35",
+          "-4.95"
+        ],
+        [
+          "4",
+          "A",
+          "ARG:18",
+          "NE-CZ-NH2",
+          "123.73",
+          "3.43"
+        ],
+        [
+          "4",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "102.45",
+          "-4.85"
+        ],
+        [
+          "5",
+          "A",
+          "ARG:17",
+          "NE-CZ-NH2",
+          "123.33",
+          "3.03"
+        ],
+        [
+          "5",
+          "A",
+          "ARG:18",
+          "NE-CZ-NH2",
+          "123.40",
+          "3.10"
+        ],
+        [
+          "5",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "101.35",
+          "-5.95"
+        ],
+        [
+          "6",
+          "A",
+          "ARG:18",
+          "NE-CZ-NH2",
+          "124.04",
+          "3.74"
+        ],
+        [
+          "6",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "102.47",
+          "-4.83"
+        ],
+        [
+          "8",
+          "A",
+          "ARG:18",
+          "NE-CZ-NH2",
+          "123.39",
+          "3.09"
+        ],
+        [
+          "8",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "102.41",
+          "-4.89"
+        ],
+        [
+          "9",
+          "A",
+          "ARG:17",
+          "NE-CZ-NH2",
+          "123.52",
+          "3.22"
+        ],
+        [
+          "9",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "102.03",
+          "-5.27"
+        ],
+        [
+          "10",
+          "A",
+          "TRP:25",
+          "CE2-CD2-CG",
+          "101.99",
+          "-5.31"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "Phi (°)",
+        "Psi (°)"
+      ],
+      "count": 14,
+      "description": "The following backbone torsion (Ramachandran) outliers were identified.",
+      "key": "torsion",
+      "label": "Torsion (Ramachandran) outliers",
+      "rows": [
+        [
+          "1",
+          "A",
+          "GLN:3",
+          "62.36",
+          "172.89"
+        ],
+        [
+          "2",
+          "A",
+          "THR:5",
+          "38.71",
+          "39.90"
+        ],
+        [
+          "4",
+          "A",
+          "THR:5",
+          "48.31",
+          "26.97"
+        ],
+        [
+          "6",
+          "A",
+          "GLN:3",
+          "66.04",
+          "98.99"
+        ],
+        [
+          "7",
+          "A",
+          "THR:5",
+          "70.08",
+          "-57.81"
+        ],
+        [
+          "7",
+          "A",
+          "PHE:6",
+          "65.25",
+          "-62.68"
+        ],
+        [
+          "8",
+          "A",
+          "DSN:2",
+          "75.61",
+          "169.96"
+        ],
+        [
+          "8",
+          "A",
+          "GLN:3",
+          "65.65",
+          "-65.97"
+        ],
+        [
+          "8",
+          "A",
+          "PHE:6",
+          "65.45",
+          "-62.10"
+        ],
+        [
+          "8",
+          "A",
+          "PRO:38",
+          "-68.37",
+          "91.93"
+        ],
+        [
+          "9",
+          "A",
+          "GLN:3",
+          "65.86",
+          "-69.48"
+        ],
+        [
+          "9",
+          "A",
+          "PHE:6",
+          "87.73",
+          "-51.58"
+        ],
+        [
+          "9",
+          "A",
+          "PRO:38",
+          "-50.73",
+          "88.27"
+        ],
+        [
+          "10",
+          "A",
+          "THR:5",
+          "38.71",
+          "39.90"
+        ]
+      ]
+    }
+  ]
+}

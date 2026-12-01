@@ -1,0 +1,1191 @@
+[
+  {
+    "conversion_id": 8900019,
+    "instance": "bmrb_development",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:23:46.763721+00:00",
+    "case": "6nom-study-gromacs-atom-map",
+    "audit": {
+      "source_rows": 263,
+      "output_rows": 263,
+      "exact_triples": 263,
+      "example_expected": [
+        "1.7040",
+        "3.2220",
+        "3.7220"
+      ],
+      "example_observed": [
+        "1.704",
+        "3.222",
+        "3.722"
+      ]
+    }
+  },
+  {
+    "conversion_id": 8900072,
+    "instance": "bmrb_production",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:31.698209+00:00",
+    "case": "6nom-study-gromacs-atom-map",
+    "audit": {
+      "source_rows": 263,
+      "output_rows": 263,
+      "exact_triples": 263,
+      "example_expected": [
+        "1.7040",
+        "3.2220",
+        "3.7220"
+      ],
+      "example_observed": [
+        "1.704",
+        "3.222",
+        "3.722"
+      ]
+    }
+  },
+  {
+    "conversion_id": 8000374,
+    "instance": "pdbj_hosted",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:39.655987+00:00",
+    "case": "6nom-study-gromacs-atom-map",
+    "audit": {
+      "source_rows": 263,
+      "output_rows": 263,
+      "exact_triples": 263,
+      "example_expected": [
+        "1.7040",
+        "3.2220",
+        "3.7220"
+      ],
+      "example_observed": [
+        "1.704",
+        "3.222",
+        "3.722"
+      ]
+    }
+  },
+  {
+    "conversion_id": null,
+    "instance": "bmrb_development",
+    "session_status": null,
+    "download": {
+      "status": "unavailable",
+      "reason": "ReadTimeout"
+    },
+    "captured_at": "2026-12-01T04:20:29.371992+00:00",
+    "case": "6svc-lol"
+  },
+  {
+    "conversion_id": 8900070,
+    "instance": "bmrb_production",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:31.806398+00:00",
+    "case": "6svc-lol",
+    "audit": {
+      "logical_records": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 686,
+        "missing": 4,
+        "excess": 0,
+        "preserved": false
+      },
+      "bound_facts": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 686,
+        "missing": 4,
+        "excess": 0,
+        "preserved": false
+      },
+      "all_upper_loss_model": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 0,
+        "missing": 690,
+        "excess": 686,
+        "preserved": false
+      },
+      "lower_facts": 686,
+      "upper_facts": 0,
+      "scope": "author endpoints, exact decimals, bound direction and multiplicity; expansion/averaging unchecked",
+      "member_rows": 1059,
+      "output_sha256": "acb863d45401067072fe17a211201140f2d9ce7035bdb838b02aeb6798081394",
+      "differences": [
+        {
+          "pair": [
+            [
+              "13",
+              "LYS",
+              "HD3"
+            ],
+            [
+              "24",
+              "TYR",
+              "QE"
+            ]
+          ],
+          "lower": "1.26",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "15",
+              "MET",
+              "HG3"
+            ],
+            [
+              "22",
+              "VAL",
+              "HA"
+            ]
+          ],
+          "lower": "1.22",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "17",
+              "ARG",
+              "HG3"
+            ],
+            [
+              "18",
+              "ASN",
+              "H"
+            ]
+          ],
+          "lower": "0.92",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "25",
+              "PHE",
+              "QD"
+            ],
+            [
+              "32",
+              "SER",
+              "HB3"
+            ]
+          ],
+          "lower": "0.51",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        }
+      ],
+      "expanded_overlap": [
+        {
+          "pair": [
+            [
+              "13",
+              "LYS",
+              "HD3"
+            ],
+            [
+              "24",
+              "TYR",
+              "QE"
+            ]
+          ],
+          "lower": "1.26",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "645"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "15",
+              "MET",
+              "HG3"
+            ],
+            [
+              "22",
+              "VAL",
+              "HA"
+            ]
+          ],
+          "lower": "1.22",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "652"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "17",
+              "ARG",
+              "HG3"
+            ],
+            [
+              "18",
+              "ASN",
+              "H"
+            ]
+          ],
+          "lower": "0.92",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "654"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "25",
+              "PHE",
+              "QD"
+            ],
+            [
+              "32",
+              "SER",
+              "HB3"
+            ]
+          ],
+          "lower": "0.51",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "663"
+            ]
+          ]
+        }
+      ],
+      "output_filename": "C_8900070_nmr-data.str"
+    }
+  },
+  {
+    "conversion_id": 8000372,
+    "instance": "pdbj_hosted",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:41.648284+00:00",
+    "case": "6svc-lol",
+    "audit": {
+      "logical_records": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 686,
+        "missing": 4,
+        "excess": 0,
+        "preserved": false
+      },
+      "bound_facts": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 686,
+        "missing": 4,
+        "excess": 0,
+        "preserved": false
+      },
+      "all_upper_loss_model": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 0,
+        "missing": 690,
+        "excess": 686,
+        "preserved": false
+      },
+      "lower_facts": 686,
+      "upper_facts": 0,
+      "scope": "author endpoints, exact decimals, bound direction and multiplicity; expansion/averaging unchecked",
+      "member_rows": 1059,
+      "output_sha256": "dfb655d1f9a095a14d2ae879877d6767c2e20b65f8f7e150224622fd0f77f1af",
+      "differences": [
+        {
+          "pair": [
+            [
+              "13",
+              "LYS",
+              "HD3"
+            ],
+            [
+              "24",
+              "TYR",
+              "QE"
+            ]
+          ],
+          "lower": "1.26",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "15",
+              "MET",
+              "HG3"
+            ],
+            [
+              "22",
+              "VAL",
+              "HA"
+            ]
+          ],
+          "lower": "1.22",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "17",
+              "ARG",
+              "HG3"
+            ],
+            [
+              "18",
+              "ASN",
+              "H"
+            ]
+          ],
+          "lower": "0.92",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "25",
+              "PHE",
+              "QD"
+            ],
+            [
+              "32",
+              "SER",
+              "HB3"
+            ]
+          ],
+          "lower": "0.51",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        }
+      ],
+      "expanded_overlap": [
+        {
+          "pair": [
+            [
+              "13",
+              "LYS",
+              "HD3"
+            ],
+            [
+              "24",
+              "TYR",
+              "QE"
+            ]
+          ],
+          "lower": "1.26",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "645"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "15",
+              "MET",
+              "HG3"
+            ],
+            [
+              "22",
+              "VAL",
+              "HA"
+            ]
+          ],
+          "lower": "1.22",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "652"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "17",
+              "ARG",
+              "HG3"
+            ],
+            [
+              "18",
+              "ASN",
+              "H"
+            ]
+          ],
+          "lower": "0.92",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "654"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "25",
+              "PHE",
+              "QD"
+            ],
+            [
+              "32",
+              "SER",
+              "HB3"
+            ]
+          ],
+          "lower": "0.51",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "663"
+            ]
+          ]
+        }
+      ],
+      "output_filename": "C_8000372_nmr-data.str"
+    }
+  },
+  {
+    "conversion_id": null,
+    "instance": "bmrb_development",
+    "session_status": null,
+    "download": {
+      "status": "unavailable",
+      "reason": "ReadTimeout"
+    },
+    "captured_at": "2026-12-01T04:20:31.608554+00:00",
+    "case": "8sg2-native-nmrpipe-peaks"
+  },
+  {
+    "conversion_id": 8900071,
+    "instance": "bmrb_production",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:34.327289+00:00",
+    "case": "8sg2-native-nmrpipe-peaks",
+    "audit": {
+      "logical_restraints": 3124,
+      "zero_upper_bounds": [
+        {
+          "list": "1",
+          "id": "1426",
+          "members": 3,
+          "author_atoms": [
+            [
+              "157",
+              "HIS",
+              "H"
+            ],
+            [
+              "159",
+              "ILE",
+              "QD1"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2864",
+          "members": 2,
+          "author_atoms": [
+            [
+              "112",
+              "ASP",
+              "H"
+            ],
+            [
+              "662",
+              "NH2",
+              "QH"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2865",
+          "members": 2,
+          "author_atoms": [
+            [
+              "113",
+              "CYS",
+              "H"
+            ],
+            [
+              "662",
+              "NH2",
+              "QH"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2874",
+          "members": 3,
+          "author_atoms": [
+            [
+              "129",
+              "GLN",
+              "HE21"
+            ],
+            [
+              "651",
+              "ILE",
+              "QG2"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2877",
+          "members": 2,
+          "author_atoms": [
+            [
+              "131",
+              "GLN",
+              "QG"
+            ],
+            [
+              "652",
+              "ASP",
+              "HA"
+            ]
+          ]
+        }
+      ],
+      "unparsed_data_details": []
+    }
+  },
+  {
+    "conversion_id": 8000373,
+    "instance": "pdbj_hosted",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:28:30.253354+00:00",
+    "case": "8sg2-native-nmrpipe-peaks",
+    "audit": {
+      "logical_restraints": 3124,
+      "zero_upper_bounds": [
+        {
+          "list": "1",
+          "id": "1426",
+          "members": 3,
+          "author_atoms": [
+            [
+              "157",
+              "HIS",
+              "H"
+            ],
+            [
+              "159",
+              "ILE",
+              "QD1"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2864",
+          "members": 2,
+          "author_atoms": [
+            [
+              "112",
+              "ASP",
+              "H"
+            ],
+            [
+              "662",
+              "NH2",
+              "QH"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2865",
+          "members": 2,
+          "author_atoms": [
+            [
+              "113",
+              "CYS",
+              "H"
+            ],
+            [
+              "662",
+              "NH2",
+              "QH"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2874",
+          "members": 3,
+          "author_atoms": [
+            [
+              "129",
+              "GLN",
+              "HE21"
+            ],
+            [
+              "651",
+              "ILE",
+              "QG2"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2877",
+          "members": 2,
+          "author_atoms": [
+            [
+              "131",
+              "GLN",
+              "QG"
+            ],
+            [
+              "652",
+              "ASP",
+              "HA"
+            ]
+          ]
+        }
+      ],
+      "unparsed_data_details": []
+    }
+  },
+  {
+    "conversion_id": null,
+    "instance": "bmrb_development",
+    "session_status": null,
+    "download": {
+      "status": "unavailable",
+      "reason": "ReadTimeout"
+    },
+    "captured_at": "2026-12-01T04:20:31.703117+00:00",
+    "case": "legacy-shift"
+  },
+  {
+    "conversion_id": null,
+    "instance": "bmrb_production",
+    "session_status": "uploading",
+    "download": {
+      "status": "unavailable",
+      "reason": "HTTP 500"
+    },
+    "captured_at": "2026-12-01T04:20:31.908065+00:00",
+    "case": "legacy-shift"
+  },
+  {
+    "conversion_id": 8000370,
+    "instance": "pdbj_hosted",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:42.508658+00:00",
+    "case": "legacy-shift",
+    "audit": {
+      "shift_rows": 6,
+      "entity_ids": {
+        "1": 6
+      },
+      "saveframe_categories": [
+        "deposited_data_files",
+        "entry_information",
+        "assigned_chemical_shifts"
+      ],
+      "links": {
+        "Sample_condition_list_ID": "?",
+        "Chem_shift_reference_ID": "?"
+      }
+    }
+  },
+  {
+    "conversion_id": null,
+    "instance": "bmrb_development",
+    "session_status": null,
+    "download": {
+      "status": "unavailable",
+      "reason": "ReadTimeout"
+    },
+    "captured_at": "2026-12-01T04:20:31.910060+00:00",
+    "case": "positive-shifts"
+  },
+  {
+    "conversion_id": 8900069,
+    "instance": "bmrb_production",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:33.814085+00:00",
+    "case": "positive-shifts",
+    "audit": {
+      "shift_rows": 6,
+      "entity_ids": {
+        "1": 6
+      },
+      "saveframe_categories": [
+        "deposited_data_files",
+        "entry_information",
+        "assigned_chemical_shifts"
+      ],
+      "links": {
+        "Sample_condition_list_ID": "?",
+        "Chem_shift_reference_ID": "?"
+      }
+    }
+  },
+  {
+    "conversion_id": 8000371,
+    "instance": "pdbj_hosted",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:20:44.026520+00:00",
+    "case": "positive-shifts",
+    "audit": {
+      "shift_rows": 6,
+      "entity_ids": {
+        "1": 6
+      },
+      "saveframe_categories": [
+        "deposited_data_files",
+        "entry_information",
+        "assigned_chemical_shifts"
+      ],
+      "links": {
+        "Sample_condition_list_ID": "?",
+        "Chem_shift_reference_ID": "?"
+      }
+    }
+  },
+  {
+    "conversion_id": 8900021,
+    "instance": "bmrb_development",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:27:39.699801+00:00",
+    "case": "6svc-lol",
+    "audit": {
+      "logical_records": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 686,
+        "missing": 4,
+        "excess": 0,
+        "preserved": false
+      },
+      "bound_facts": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 686,
+        "missing": 4,
+        "excess": 0,
+        "preserved": false
+      },
+      "all_upper_loss_model": {
+        "expected": 690,
+        "observed": 686,
+        "matched": 0,
+        "missing": 690,
+        "excess": 686,
+        "preserved": false
+      },
+      "lower_facts": 686,
+      "upper_facts": 0,
+      "scope": "author endpoints, exact decimals, bound direction and multiplicity; expansion/averaging unchecked",
+      "member_rows": 1059,
+      "output_sha256": "342b29248827db061ef6b28fc722db41b587f4f749aea6a1e8dedb8e3e2a47d7",
+      "differences": [
+        {
+          "pair": [
+            [
+              "13",
+              "LYS",
+              "HD3"
+            ],
+            [
+              "24",
+              "TYR",
+              "QE"
+            ]
+          ],
+          "lower": "1.26",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "15",
+              "MET",
+              "HG3"
+            ],
+            [
+              "22",
+              "VAL",
+              "HA"
+            ]
+          ],
+          "lower": "1.22",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "17",
+              "ARG",
+              "HG3"
+            ],
+            [
+              "18",
+              "ASN",
+              "H"
+            ]
+          ],
+          "lower": "0.92",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        },
+        {
+          "pair": [
+            [
+              "25",
+              "PHE",
+              "QD"
+            ],
+            [
+              "32",
+              "SER",
+              "HB3"
+            ]
+          ],
+          "lower": "0.51",
+          "upper": null,
+          "expected": 1,
+          "observed": 0
+        }
+      ],
+      "expanded_overlap": [
+        {
+          "pair": [
+            [
+              "13",
+              "LYS",
+              "HD3"
+            ],
+            [
+              "24",
+              "TYR",
+              "QE"
+            ]
+          ],
+          "lower": "1.26",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "645"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "15",
+              "MET",
+              "HG3"
+            ],
+            [
+              "22",
+              "VAL",
+              "HA"
+            ]
+          ],
+          "lower": "1.22",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "652"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "17",
+              "ARG",
+              "HG3"
+            ],
+            [
+              "18",
+              "ASN",
+              "H"
+            ]
+          ],
+          "lower": "0.92",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "654"
+            ]
+          ]
+        },
+        {
+          "pair": [
+            [
+              "25",
+              "PHE",
+              "QD"
+            ],
+            [
+              "32",
+              "SER",
+              "HB3"
+            ]
+          ],
+          "lower": "0.51",
+          "matching_expanded_groups": [
+            [
+              "1",
+              "663"
+            ]
+          ]
+        }
+      ],
+      "output_filename": "C_8900021_nmr-data.str"
+    }
+  },
+  {
+    "conversion_id": 8900023,
+    "instance": "bmrb_development",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:30:24.441626+00:00",
+    "case": "8sg2-native-nmrpipe-peaks",
+    "audit": {
+      "logical_restraints": 3124,
+      "zero_upper_bounds": [
+        {
+          "list": "1",
+          "id": "1426",
+          "members": 3,
+          "author_atoms": [
+            [
+              "157",
+              "HIS",
+              "H"
+            ],
+            [
+              "159",
+              "ILE",
+              "QD1"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2864",
+          "members": 2,
+          "author_atoms": [
+            [
+              "112",
+              "ASP",
+              "H"
+            ],
+            [
+              "662",
+              "NH2",
+              "QH"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2865",
+          "members": 2,
+          "author_atoms": [
+            [
+              "113",
+              "CYS",
+              "H"
+            ],
+            [
+              "662",
+              "NH2",
+              "QH"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2874",
+          "members": 3,
+          "author_atoms": [
+            [
+              "129",
+              "GLN",
+              "HE21"
+            ],
+            [
+              "651",
+              "ILE",
+              "QG2"
+            ]
+          ]
+        },
+        {
+          "list": "1",
+          "id": "2877",
+          "members": 2,
+          "author_atoms": [
+            [
+              "131",
+              "GLN",
+              "QG"
+            ],
+            [
+              "652",
+              "ASP",
+              "HA"
+            ]
+          ]
+        }
+      ],
+      "unparsed_data_details": []
+    }
+  },
+  {
+    "conversion_id": 8900020,
+    "instance": "bmrb_development",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:23:38.117453+00:00",
+    "case": "legacy-shift",
+    "audit": {
+      "shift_rows": 6,
+      "entity_ids": {
+        "1": 6
+      },
+      "saveframe_categories": [
+        "deposited_data_files",
+        "entry_information",
+        "assigned_chemical_shifts"
+      ],
+      "links": {
+        "Sample_condition_list_ID": "?",
+        "Chem_shift_reference_ID": "?"
+      }
+    }
+  },
+  {
+    "conversion_id": 8900078,
+    "instance": "bmrb_production",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:23:40.090238+00:00",
+    "case": "legacy-shift",
+    "audit": {
+      "shift_rows": 6,
+      "entity_ids": {
+        "1": 6
+      },
+      "saveframe_categories": [
+        "deposited_data_files",
+        "entry_information",
+        "assigned_chemical_shifts"
+      ],
+      "links": {
+        "Sample_condition_list_ID": "?",
+        "Chem_shift_reference_ID": "?"
+      }
+    }
+  },
+  {
+    "conversion_id": 8900022,
+    "instance": "bmrb_development",
+    "session_status": "completed",
+    "download": {
+      "status": "downloaded"
+    },
+    "captured_at": "2026-12-01T04:27:39.302925+00:00",
+    "case": "positive-shifts",
+    "audit": {
+      "shift_rows": 6,
+      "entity_ids": {
+        "1": 6
+      },
+      "saveframe_categories": [
+        "deposited_data_files",
+        "entry_information",
+        "assigned_chemical_shifts"
+      ],
+      "links": {
+        "Sample_condition_list_ID": "?",
+        "Chem_shift_reference_ID": "?"
+      }
+    }
+  }
+]

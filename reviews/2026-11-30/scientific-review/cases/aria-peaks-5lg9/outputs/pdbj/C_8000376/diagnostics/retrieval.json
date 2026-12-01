@@ -1,0 +1,10 @@
+{
+  "conversion_id": 8000376,
+  "instance": "pdbj_hosted",
+  "session_status": "failed",
+  "download": {
+    "status": "unavailable",
+    "reason": "ConversionNotCompleted"
+  },
+  "captured_at": "2026-12-01T04:23:37.945615+00:00"
+}

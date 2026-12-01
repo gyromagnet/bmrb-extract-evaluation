@@ -1,0 +1,81 @@
+{"kind": "scope", "case": "pipp-30091", "service": "bmrb", "service_url": "https://extract.bmrb.io/", "limitations": "HTTP metadata and captured, redacted server responses. Conversion status reflects hosted execution."}
+{"kind": "submission", "argv": [".venv/bin/python", "-m", "bmrb_extract_evaluation.corpus_evidence", "--target", "onedep", "--file", "coordinates:co-cif=scientific-review/cases/pipp-30091/inputs/5JYT.cif", "--file", "chemical_shifts:nm-shi=scientific-review/cases/pipp-30091/inputs/bmr30091_3-without-peaks.str", "--file", "restraints:nm-res-xpl=scientific-review/cases/pipp-30091/inputs/n15c13noe-square.tbl", "--file", "peaks:nm-pea-pip=scientific-review/cases/pipp-30091/inputs/c13noesy_v25.PCK", "--remote", "--instances", "bmrb_production", "--timeout", "600", "--capture-http", "--progress-json", "--out", "analysis/hosted-refresh-20261130/dossier/pipp-30091/bmrb_production/run"], "instance": "bmrb_production", "started_at": "2026-12-01T04:25:27.997180+00:00", "environment": {"BMRB_EXTRACT_ALLOW_REMOTE": "1"}, "exit_code": 0, "target": "onedep", "upload_plan": [{"path": "inputs/5JYT.cif", "role": "coordinates", "selector": "co-cif", "sha256": "cebfb1d5afcbf41600367d20ae210de53a373beb2d75b2737810c4e2016c6d29"}, {"path": "inputs/bmr30091_3-without-peaks.str", "role": "assigned_chemical_shifts", "selector": "nm-shi", "sha256": "dac61e0c7ab7caa8051162f5f70133cd991d37a1c6577336fa5d829b2bd85732"}, {"path": "inputs/n15c13noe-square.tbl", "role": "restraints_or_prediction", "selector": "nm-res-xpl", "sha256": "1ef309aeb846ad1ad630bfb59c1359bc567214a51bfb1987e45a4c723d587a21"}, {"path": "inputs/c13noesy_v25.PCK", "role": "spectral_peak_list", "selector": "nm-pea-pip", "sha256": "c7be8148cb5a4e43333e676f338c3ca73ea5d376bc1d33221b08c55f906561ae"}]}
+{"kind": "request", "method": "POST", "path": "/api/new_consent", "payload": {}, "query": {}, "sequence": 1, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/new_consent", "status": 200, "sequence": 2, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 3, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 4, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "PATCH", "path": "/api/session", "payload": {"related_bmrb_id": null, "target_depsys": "onedep"}, "query": {}, "sequence": 5, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "PATCH", "path": "/api/session", "status": 200, "sequence": 6, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "co-cif", "uploads": [{"field": "file", "name": "5JYT.cif", "sha256": "cebfb1d5afcbf41600367d20ae210de53a373beb2d75b2737810c4e2016c6d29", "size": 3128264}]}, "query": {}, "sequence": 7, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 8, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-shi", "uploads": [{"field": "file", "name": "bmr30091_3-without-peaks.str", "sha256": "dac61e0c7ab7caa8051162f5f70133cd991d37a1c6577336fa5d829b2bd85732", "size": 238971}]}, "query": {}, "sequence": 9, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 10, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-res-xpl", "uploads": [{"field": "file", "name": "n15c13noe-square.tbl", "sha256": "1ef309aeb846ad1ad630bfb59c1359bc567214a51bfb1987e45a4c723d587a21", "size": 196167}]}, "query": {}, "sequence": 11, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 12, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-pea-pip", "uploads": [{"field": "file", "name": "c13noesy_v25.PCK", "sha256": "c7be8148cb5a4e43333e676f338c3ca73ea5d376bc1d33221b08c55f906561ae", "size": 133467}]}, "query": {}, "sequence": 13, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 14, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "POST", "path": "/api/process", "payload": {}, "query": {}, "sequence": 15, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/process", "status": 202, "sequence": 16, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 17, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 18, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 19, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 20, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 21, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 22, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 23, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 24, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 25, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 26, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 27, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 28, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 29, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 30, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 31, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 32, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 33, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 34, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 35, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 36, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/output_statistics", "payload": {}, "query": {}, "sequence": 37, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/output_statistics", "status": 200, "sequence": 38, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/nmr_preview", "payload": {}, "query": {}, "sequence": 39, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/nmr_preview", "status": 200, "sequence": 40, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}, "sequence": 41, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200, "sequence": 42, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 43, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 44, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 45, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 46, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 47, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 48, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}, "sequence": 49, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200, "sequence": 50, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}, "sequence": 51, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200, "sequence": 52, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}, "sequence": 53, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200, "sequence": 54, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}, "sequence": 55, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 56, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}, "sequence": 57, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 58, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 59, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 60, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "POST", "path": "/api/approve", "payload": {"approved": true}, "query": {}, "sequence": 61, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "POST", "path": "/api/approve", "status": 200, "sequence": 62, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 63, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 64, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}, "sequence": 65, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 200, "sequence": 66, "attempt": "ed0e7412-2bfc-4afd-b843-0fb792e3277b"}
+{"kind": "service_result", "conversion_id": "8900088", "execution": "conversion_completed", "retrieval": "downloaded", "validation": "warning", "task_execution": "completed", "session_status": "completed", "retrieval_reason": null, "conversion_messages": ["Found total 20 warnings in NMR data<br /><ul><li>Total of 17 Unusual chemical shift found.</li><li>Total of 2 Anomalous data found.</li><li>Total of 1 Conflicted peak list found.</li></ul>"]}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/coordinate_validation.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/http-redacted.jsonl"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/log-convert_model.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/log-convert_nmr_data.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/nmr_validation.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/observation.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/output_files.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/progress.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/retrieval-http-redacted.jsonl"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/retrieval.json"}
+{"kind": "raw_service_response", "path": "outputs/bmrb/C_8900088/diagnostics/session.json"}
+{"kind": "attempt_manifest", "path": "outputs/bmrb/C_8900088/manifest.json"}

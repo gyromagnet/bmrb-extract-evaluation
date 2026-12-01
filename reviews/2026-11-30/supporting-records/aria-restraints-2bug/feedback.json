@@ -1,0 +1,346 @@
+{
+  "services": {
+    "pdbj": {
+      "attempt_manifest": "outputs/pdbj/C_8000378/manifest.json",
+      "conversion_id": "8000378",
+      "conversion_messages": [
+        "Found total 18 warnings in NMR data<br /><ul><li>Total of 14 Anomalous chemical shift found.</li><li>Total of 1 Incompletely assigned chemical shift found.</li><li>Total of 3 Unusual/rare data found.</li></ul>"
+      ],
+      "errors": [],
+      "omitted_records": [],
+      "warnings": [
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 1,
+          "level": 4,
+          "rows": [
+            {
+              "active": false,
+              "description": "Assignment of distance restraint 1:82:ILE:HG13 was not found in assigned chemical shifts. In contrast, 1:82:ILE:HG12 is in the assigned chemical shifts of &#x27;chem_shift_list_1&#x27; saveframe.",
+              "location": "<b>ID:</b>&nbsp;647, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ARIA_distance_restraints_1"
+            }
+          ],
+          "title": "Missing data",
+          "type": "missing_data"
+        },
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 14,
+          "level": 4,
+          "rows": [
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:67:ARG:NE (113.3 ppm, 17.79 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). The nearest aromatic ring (1:32:PHE:[&#x27;CZ&#x27;, &#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;]) is located at a distance of 5.0Å, and has an elevation angle of 82.8° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;67, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:20:ARG:NE (112.9 ppm, 17.54 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity. Please check for folded/aliased signals.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;20, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:80:ARG:NE (112.6 ppm, 17.36 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). The nearest aromatic ring (1:58:TYR:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;]) is located at a distance of 5.6Å, and has an elevation angle of 34.9° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;80, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:61:ARG:CG (12.17 ppm, 12.61 sigma), which is outside of expected range (33.18 ~ 21.25 ppm, avg 27.214, std 1.193, min 18.22, max 49.39). The nearest aromatic ring (1:65:TYR:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;]) is located at a distance of 4.1Å, and has an elevation angle of 51.3° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CG, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:99:ASN:C (168.9 ppm, 3.67 sigma), which is outside of expected range (183.96 ~ 166.60 ppm, avg 175.276, std 1.736, min 166.8, max 187.551). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;99, <b>Comp_ID:</b>&nbsp;ASN, <b>Atom_ID:</b>&nbsp;C, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:22:GLU:C (170.2 ppm, 3.60 sigma), which is outside of expected range (186.26 ~ 167.58 ppm, avg 176.92, std 1.868, min 166.8, max 183.598). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;22, <b>Comp_ID:</b>&nbsp;GLU, <b>Atom_ID:</b>&nbsp;C, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Verify chemical shift value for 1:64:ALA:C (170.1 ppm, 3.83 sigma), which is outside of expected range (187.87 ~ 167.75 ppm, avg 177.809, std 2.012, min 164.477, max 187.2). The nearest aromatic ring (1:65:TYR:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 5.3Å, and has an elevation angle of 43.0° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;64, <b>Comp_ID:</b>&nbsp;ALA, <b>Atom_ID:</b>&nbsp;C, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Verify chemical shift value for 1:101:ALA:HB1 (0.427 ppm, 3.82 sigma), which is outside of expected range (2.57 ~ 0.14 ppm, avg 1.356, std 0.243, min -0.83, max 3.4106). The nearest aromatic ring (1:71:TYR:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 4.3Å, and has an elevation angle of 16.9° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;101, <b>Comp_ID:</b>&nbsp;ALA, <b>Atom_ID:</b>&nbsp;HB1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:18:LEU can not be verified with the assigned chemical shift values (CD1 23.31 ppm, CD2 24.94 ppm, rotameric_state_pred gauche+ 66.3%, trans 33.7%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:48:ILE can not be verified with the assigned chemical shift values (CD1 11.85 ppm, rotameric_state_pred gauche+ 2.2%, trans 44.2%, gauche- 53.6%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche- of 1:56:ILE can not be verified with the assigned chemical shift values (CD1 13.4 ppm, rotameric_state_pred gauche+ 3.5%, trans 71.0%, gauche- 25.5%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche- of 1:63:LEU can not be verified with the assigned chemical shift values (CD1 26.2 ppm, CD2 23.29 ppm, rotameric_state_pred gauche+ 20.9%, trans 79.1%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:66:LEU can not be verified with the assigned chemical shift values (CD1 25.31 ppm, CD2 25.78 ppm, rotameric_state_pred gauche+ 54.7%, trans 45.3%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche- of 1:75:LEU can not be verified with the assigned chemical shift values (CD1 23.7 ppm, CD2 25.6 ppm, rotameric_state_pred gauche+ 69.0%, trans 31.0%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            }
+          ],
+          "title": "Anomalous chemical shift",
+          "type": "anomalous_chemical_shift"
+        },
+        {
+          "color": "lightyellow",
+          "corrected": false,
+          "count": 3,
+          "level": 1,
+          "rows": [
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 10.0 is an unusual/rare assignment. Occurrence of HH in TYR is 0.8% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;44, <b>Comp_ID:</b>&nbsp;TYR, <b>Atom_ID:</b>&nbsp;HH, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 5.195 is an unusual/rare assignment. Occurrence of HG in SER is 1.0% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;45, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HG, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 4.92 is an unusual/rare assignment. Occurrence of HG1 in THR is 1.8% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;79, <b>Comp_ID:</b>&nbsp;THR, <b>Atom_ID:</b>&nbsp;HG1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            }
+          ],
+          "title": "Unusual/rare data",
+          "type": "unusual/rare_data"
+        }
+      ],
+      "raw_response_refs": [
+        "outputs/pdbj/C_8000378/diagnostics/coordinate_validation.json",
+        "outputs/pdbj/C_8000378/diagnostics/http-redacted.jsonl",
+        "outputs/pdbj/C_8000378/diagnostics/log-convert_model.json",
+        "outputs/pdbj/C_8000378/diagnostics/log-convert_nmr_data.json",
+        "outputs/pdbj/C_8000378/diagnostics/nmr_validation.json",
+        "outputs/pdbj/C_8000378/diagnostics/observation.json",
+        "outputs/pdbj/C_8000378/diagnostics/output_files.json",
+        "outputs/pdbj/C_8000378/diagnostics/progress.json",
+        "outputs/pdbj/C_8000378/diagnostics/retrieval-http-redacted.jsonl",
+        "outputs/pdbj/C_8000378/diagnostics/retrieval.json",
+        "outputs/pdbj/C_8000378/diagnostics/session.json"
+      ],
+      "retrieval_status": "downloaded",
+      "service_url": "https://bmrb-extract.pdbj.org/",
+      "session_id": null,
+      "software_version": {
+        "data": {
+          "resource": {
+            "ccd_co": "2026-11-21",
+            "ccd_nmr": "2026-11-21",
+            "cs_stat": "2026-11-25",
+            "pdbx_dict": "5.419"
+          },
+          "software": {
+            "maxit": "11.400",
+            "utils_nmr": "5.4.9"
+          }
+        },
+        "endpoint": "https://bmrb-extract.pdbj.org/api/versions",
+        "observed_at": "2026-12-01T04:19:52.875720+00:00",
+        "status": "reported"
+      },
+      "status": "conversion_completed",
+      "timestamp": "2026-12-01T04:33:37.625383+00:00",
+      "retrieval_reason": null,
+      "validation_status": "warning",
+      "task_execution": "completed",
+      "session_status": "completed",
+      "other_attempts": []
+    },
+    "bmrb": {
+      "attempt_manifest": "outputs/bmrb/C_8900076/manifest.json",
+      "conversion_id": "8900076",
+      "conversion_messages": [
+        "Found total 18 warnings in NMR data<br /><ul><li>Total of 14 Anomalous chemical shift found.</li><li>Total of 1 Incompletely assigned chemical shift found.</li><li>Total of 3 Unusual/rare data found.</li></ul>"
+      ],
+      "errors": [],
+      "omitted_records": [],
+      "warnings": [
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 1,
+          "level": 4,
+          "rows": [
+            {
+              "active": false,
+              "description": "Assignment of distance restraint 1:82:ILE:HG13 was not found in assigned chemical shifts. In contrast, 1:82:ILE:HG12 is in the assigned chemical shifts of &#x27;chem_shift_list_1&#x27; saveframe.",
+              "location": "<b>ID:</b>&nbsp;647, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;ARIA_distance_restraints_1"
+            }
+          ],
+          "title": "Missing data",
+          "type": "missing_data"
+        },
+        {
+          "color": "orange",
+          "corrected": false,
+          "count": 14,
+          "level": 4,
+          "rows": [
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:67:ARG:NE (113.3 ppm, 17.79 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). The nearest aromatic ring (1:32:PHE:[&#x27;CZ&#x27;, &#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;]) is located at a distance of 5.0Å, and has an elevation angle of 82.8° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;67, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:20:ARG:NE (112.9 ppm, 17.54 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity. Please check for folded/aliased signals.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;20, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:80:ARG:NE (112.6 ppm, 17.36 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). The nearest aromatic ring (1:58:TYR:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;]) is located at a distance of 5.6Å, and has an elevation angle of 34.9° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;80, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:61:ARG:CG (12.17 ppm, 12.61 sigma), which is outside of expected range (33.18 ~ 21.25 ppm, avg 27.214, std 1.193, min 18.22, max 49.39). The nearest aromatic ring (1:65:TYR:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;]) is located at a distance of 4.1Å, and has an elevation angle of 51.3° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CG, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:99:ASN:C (168.9 ppm, 3.67 sigma), which is outside of expected range (183.96 ~ 166.60 ppm, avg 175.276, std 1.736, min 166.8, max 187.551). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;99, <b>Comp_ID:</b>&nbsp;ASN, <b>Atom_ID:</b>&nbsp;C, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": true,
+              "description": "Verify chemical shift value for 1:22:GLU:C (170.2 ppm, 3.60 sigma), which is outside of expected range (186.26 ~ 167.58 ppm, avg 176.92, std 1.868, min 166.8, max 183.598). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;22, <b>Comp_ID:</b>&nbsp;GLU, <b>Atom_ID:</b>&nbsp;C, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Verify chemical shift value for 1:64:ALA:C (170.1 ppm, 3.83 sigma), which is outside of expected range (187.87 ~ 167.75 ppm, avg 177.809, std 2.012, min 164.477, max 187.2). The nearest aromatic ring (1:65:TYR:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 5.3Å, and has an elevation angle of 43.0° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;64, <b>Comp_ID:</b>&nbsp;ALA, <b>Atom_ID:</b>&nbsp;C, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Verify chemical shift value for 1:101:ALA:HB1 (0.427 ppm, 3.82 sigma), which is outside of expected range (2.57 ~ 0.14 ppm, avg 1.356, std 0.243, min -0.83, max 3.4106). The nearest aromatic ring (1:71:TYR:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 4.3Å, and has an elevation angle of 16.9° with the ring plane.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;101, <b>Comp_ID:</b>&nbsp;ALA, <b>Atom_ID:</b>&nbsp;HB1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:18:LEU can not be verified with the assigned chemical shift values (CD1 23.31 ppm, CD2 24.94 ppm, rotameric_state_pred gauche+ 66.3%, trans 33.7%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:48:ILE can not be verified with the assigned chemical shift values (CD1 11.85 ppm, rotameric_state_pred gauche+ 2.2%, trans 44.2%, gauche- 53.6%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche- of 1:56:ILE can not be verified with the assigned chemical shift values (CD1 13.4 ppm, rotameric_state_pred gauche+ 3.5%, trans 71.0%, gauche- 25.5%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche- of 1:63:LEU can not be verified with the assigned chemical shift values (CD1 26.2 ppm, CD2 23.29 ppm, rotameric_state_pred gauche+ 20.9%, trans 79.1%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state trans of 1:66:LEU can not be verified with the assigned chemical shift values (CD1 25.31 ppm, CD2 25.78 ppm, rotameric_state_pred gauche+ 54.7%, trans 45.3%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "Rotameric state gauche- of 1:75:LEU can not be verified with the assigned chemical shift values (CD1 23.7 ppm, CD2 25.6 ppm, rotameric_state_pred gauche+ 69.0%, trans 31.0%, gauche- 0.0%).",
+              "location": "<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            }
+          ],
+          "title": "Anomalous chemical shift",
+          "type": "anomalous_chemical_shift"
+        },
+        {
+          "color": "lightyellow",
+          "corrected": false,
+          "count": 3,
+          "level": 1,
+          "rows": [
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 10.0 is an unusual/rare assignment. Occurrence of HH in TYR is 0.8% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;44, <b>Comp_ID:</b>&nbsp;TYR, <b>Atom_ID:</b>&nbsp;HH, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 5.195 is an unusual/rare assignment. Occurrence of HG in SER is 1.0% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;45, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HG, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            },
+            {
+              "active": false,
+              "description": "_Atom_chem_shift.Val 4.92 is an unusual/rare assignment. Occurrence of HG1 in THR is 1.8% in BMRB archive.",
+              "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;79, <b>Comp_ID:</b>&nbsp;THR, <b>Atom_ID:</b>&nbsp;HG1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;chem_shift_list_1"
+            }
+          ],
+          "title": "Unusual/rare data",
+          "type": "unusual/rare_data"
+        }
+      ],
+      "raw_response_refs": [
+        "outputs/bmrb/C_8900076/diagnostics/coordinate_validation.json",
+        "outputs/bmrb/C_8900076/diagnostics/http-redacted.jsonl",
+        "outputs/bmrb/C_8900076/diagnostics/log-convert_model.json",
+        "outputs/bmrb/C_8900076/diagnostics/log-convert_nmr_data.json",
+        "outputs/bmrb/C_8900076/diagnostics/nmr_validation.json",
+        "outputs/bmrb/C_8900076/diagnostics/observation.json",
+        "outputs/bmrb/C_8900076/diagnostics/output_files.json",
+        "outputs/bmrb/C_8900076/diagnostics/progress.json",
+        "outputs/bmrb/C_8900076/diagnostics/retrieval-http-redacted.jsonl",
+        "outputs/bmrb/C_8900076/diagnostics/retrieval.json",
+        "outputs/bmrb/C_8900076/diagnostics/session.json"
+      ],
+      "retrieval_status": "downloaded",
+      "service_url": "https://extract.bmrb.io/",
+      "session_id": null,
+      "software_version": {
+        "data": {
+          "resource": {
+            "ccd_co": "2026-11-21",
+            "ccd_nmr": "2026-11-21",
+            "cs_stat": "2026-11-25",
+            "pdbx_dict": "5.419"
+          },
+          "software": {
+            "maxit": "11.400",
+            "utils_nmr": "5.4.9"
+          }
+        },
+        "endpoint": "https://extract.bmrb.io/api/versions",
+        "observed_at": "2026-12-01T04:19:52.847625+00:00",
+        "status": "reported"
+      },
+      "status": "conversion_completed",
+      "timestamp": "2026-12-01T04:23:27.915066+00:00",
+      "retrieval_reason": null,
+      "validation_status": "warning",
+      "task_execution": "completed",
+      "session_status": "completed",
+      "other_attempts": []
+    }
+  }
+}

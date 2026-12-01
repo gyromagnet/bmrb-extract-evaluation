@@ -1,0 +1,67 @@
+{
+  "available": true,
+  "metrics": [
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "Atoms",
+        "Value (°)",
+        "Deviation (°)"
+      ],
+      "count": 3,
+      "description": "The following bond angles were found to be significantly different from the expected bond angle.",
+      "key": "rmsd_angle",
+      "label": "Bond angle outliers",
+      "rows": [
+        [
+          "1",
+          "A",
+          "ASP:15",
+          "CB-CG-OD2",
+          "112.14",
+          "-6.16"
+        ],
+        [
+          "1",
+          "A",
+          "ARG:16",
+          "NE-CZ-NH1",
+          "123.97",
+          "3.67"
+        ],
+        [
+          "1",
+          "A",
+          "HIS:20",
+          "ND1-CE1-NE2",
+          "120.33",
+          "8.83"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "Phi (°)",
+        "Psi (°)"
+      ],
+      "count": 1,
+      "description": "The following backbone torsion (Ramachandran) outliers were identified.",
+      "key": "torsion",
+      "label": "Torsion (Ramachandran) outliers",
+      "rows": [
+        [
+          "1",
+          "A",
+          "ASP:15",
+          "65.06",
+          "82.12"
+        ]
+      ]
+    }
+  ]
+}

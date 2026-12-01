@@ -9,12 +9,13 @@ Independent assessment of the correctness, completeness, diagnostics and reprodu
 | `src/bmrb_extract_evaluation/` | Corpus assembly, hosted/local clients, evidence collection and scientific checks |
 | `tests/` | Tests for the evaluation tools |
 | `test_files/` | Test fixtures and original scientific source material |
-| `scientific-review/` | Current reviewer-facing set of 26 two-service cases, exact submissions, captured outputs, and conversion logs |
+| `scientific-review/` | November 19 baseline with 26 cases, exact submissions, captured outputs, and conversion logs |
+| [`reviews/2026-11-30/`](reviews/2026-11-30/README.md) | November 30 hosted reruns, upstream findings, and scientific review packets |
 | `supporting-records/` | Machine-readable provenance, acquisition records, submission metadata and service feedback |
 | `docs/` | Qualification methods, findings, historic experiment reports and source limitations |
 | `examples/` | Small documented input examples |
 
-The 26-case review corpus is an evidence snapshot, not a passing qualification suite. Its PDBj conversions were reported complete; all recorded BMRB production attempts failed at the model/dictionary stage. Interpret these outcomes using the specific case records and the limits in [scientific-review/README.md](scientific-review/README.md).
+The [November 19 baseline](scientific-review/README.md) records the BMRB production dictionary failure. In the [November 30 rerun](reviews/2026-11-30/README.md), each production host supplied 25 of 26 output bundles. The case records describe the scientific limits of each submission.
 
 ## Development and experiments
 
@@ -27,7 +28,7 @@ The 26-case review corpus is an evidence snapshot, not a passing qualification s
 - `just packets --help`, `just evidence --help` — explicit packet and evidence clients
 - `just wwpdb-pairs list`, `just wwpdb-pairs acquire`, `just wwpdb-pairs audit` — public archive source pairing and descriptive comparison
 
-Run evidence belongs under `analysis/` and is untracked. Hosted submissions require an explicit `--remote` selection and `BMRB_EXTRACT_ALLOW_REMOTE=1`; no hosted submissions are performed by packet construction or review export.
+Raw run evidence belongs under `analysis/` and is untracked. Dated folders under `reviews/` hold curated evidence for sharing. Hosted submissions require an explicit `--remote` selection and `BMRB_EXTRACT_ALLOW_REMOTE=1`; no hosted submissions are performed by packet construction or review export.
 
 The offline review exporter regenerates the 26 case READMEs, three summary tables, and the complete retained evidence tree from canonical supporting records and hash-checked immutable bytes. It does not submit new conversions. See [docs/EVIDENCE_MODEL.md](docs/EVIDENCE_MODEL.md).
 

@@ -1,0 +1,107 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Native AMBER restraint and exact prmtop or depositor atom-order map are unavailable. The generated topology and restraint subset only support a derivative control."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/amber-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/amber-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "topology:nm-aux-amb=scientific-review/cases/amber-6nom/inputs/6nom-amber14.prmtop",
+        "--file",
+        "restraints:nm-res-amb=scientific-review/cases/amber-6nom/inputs/6nom-study-distance-subset.RST",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/amber-6nom/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:18:47.377305+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/amber-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/amber-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "topology:nm-aux-amb=scientific-review/cases/amber-6nom/inputs/6nom-amber14.prmtop",
+        "--file",
+        "restraints:nm-res-amb=scientific-review/cases/amber-6nom/inputs/6nom-study-distance-subset.RST",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/amber-6nom/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:18:47.582118+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Native AMBER restraint and exact prmtop or depositor atom-order map are unavailable. The generated topology and restraint subset only support a derivative control.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6NOM.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e"
+    },
+    {
+      "path": "inputs/bmr30561_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100"
+    },
+    {
+      "path": "inputs/6nom-amber14.prmtop",
+      "role": "auxiliary_assignment_or_topology",
+      "selector": "nm-aux-amb",
+      "sha256": "081a57bcef8b2105f39fd30d9beffe3c34fe2ad4298af29ca733bc2e12227ef5"
+    },
+    {
+      "path": "inputs/6nom-study-distance-subset.RST",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-amb",
+      "sha256": "82abf50f6f95af437e47e8d39683d9f95285ea72928eeb47e9d5626ab53275c8"
+    }
+  ]
+}

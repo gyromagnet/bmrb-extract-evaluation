@@ -1,0 +1,13 @@
+{
+  "approved": false,
+  "claimable": false,
+  "consented": true,
+  "conversion_id": 8000382,
+  "downloaded": false,
+  "expired": false,
+  "owned": false,
+  "related_bmrb_id": null,
+  "status": "completed",
+  "target_depsys": "onedep",
+  "token_expiry": "2028-01-25"
+}

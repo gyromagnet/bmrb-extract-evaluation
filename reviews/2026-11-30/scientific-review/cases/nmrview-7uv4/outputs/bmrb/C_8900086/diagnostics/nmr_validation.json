@@ -1,0 +1,272 @@
+{
+  "available": true,
+  "errors": [],
+  "status": "Warning",
+  "warnings": [
+    {
+      "color": "orange",
+      "corrected": false,
+      "count": 30,
+      "level": 4,
+      "rows": [
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:2:ARG:HD3 was not found in assigned chemical shifts. In contrast, 1:2:ARG:HD2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;1, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:14:LYS:HD3 was not found in assigned chemical shifts. In contrast, 1:14:LYS:HD2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;7, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:14:LYS:HD3 was not found in assigned chemical shifts. In contrast, 1:14:LYS:HD2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;9, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:13:GLU:HG3 was not found in assigned chemical shifts. In contrast, 1:13:GLU:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;11, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:15:ARG:HG3 was not found in assigned chemical shifts. In contrast, 1:15:ARG:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;13, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:14:LYS:HB3 was not found in assigned chemical shifts. In contrast, 1:14:LYS:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;13, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:15:ARG:HG3 was not found in assigned chemical shifts. In contrast, 1:15:ARG:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;14, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:15:ARG:HG3 was not found in assigned chemical shifts. In contrast, 1:15:ARG:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;15, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:20:MET:HG3 was not found in assigned chemical shifts. In contrast, 1:20:MET:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;21, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:40:GLN:HG3 was not found in assigned chemical shifts. In contrast, 1:40:GLN:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;22, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:18:GLN:HB3 was not found in assigned chemical shifts. In contrast, 1:18:GLN:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;28, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:21:LYS:HG3 was not found in assigned chemical shifts. In contrast, 1:21:LYS:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;29, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:21:LYS:HB3 was not found in assigned chemical shifts. In contrast, 1:21:LYS:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;31, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:36:ARG:HD3 was not found in assigned chemical shifts. In contrast, 1:36:ARG:HD2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;32, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:20:MET:HG3 was not found in assigned chemical shifts. In contrast, 1:20:MET:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;32, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:21:LYS:HB3 was not found in assigned chemical shifts. In contrast, 1:21:LYS:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;33, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:22:GLN:HB3 was not found in assigned chemical shifts. In contrast, 1:22:GLN:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;34, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:32:LYS:HB3 was not found in assigned chemical shifts. In contrast, 1:32:LYS:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;43, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:33:GLN:HG3 was not found in assigned chemical shifts. In contrast, 1:33:GLN:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;44, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:36:ARG:HD3 was not found in assigned chemical shifts. In contrast, 1:36:ARG:HD2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;46, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:37:PHE:HB3 was not found in assigned chemical shifts. In contrast, 1:37:PHE:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;47, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:40:GLN:HG3 was not found in assigned chemical shifts. In contrast, 1:40:GLN:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;50, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:44:LYS:HE3 was not found in assigned chemical shifts. In contrast, 1:44:LYS:HE2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;52, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:44:LYS:HB3 was not found in assigned chemical shifts. In contrast, 1:44:LYS:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;55, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:44:LYS:HG3 was not found in assigned chemical shifts. In contrast, 1:44:LYS:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;59, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:44:LYS:HE3 was not found in assigned chemical shifts. In contrast, 1:44:LYS:HE2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;62, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:45:LYS:HB3 was not found in assigned chemical shifts. In contrast, 1:45:LYS:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;63, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:46:GLU:HB3 was not found in assigned chemical shifts. In contrast, 1:46:GLU:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;65, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:47:ARG:HB3 was not found in assigned chemical shifts. In contrast, 1:47:ARG:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;67, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:56:GLU:HG3 was not found in assigned chemical shifts. In contrast, 1:56:GLU:HG2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;70, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_1"
+        }
+      ],
+      "title": "Missing data",
+      "type": "missing_data"
+    },
+    {
+      "color": "gold",
+      "corrected": false,
+      "count": 1,
+      "level": 3,
+      "rows": [
+        {
+          "active": false,
+          "description": "You have uploaded spectral peak list(s) classified into &#x27;onebond&#x27;, respectively. However, none of spectral peak list(s) appears to be derived from expected spectra such as the NOESY or ROESY. The wwPDB NMR Validation Task Force strongly encourages the submission of spectral peak lists, in particular those generated from the NOESY or ROESY spectra.",
+          "location": "<b>NMR&nbsp;data&nbsp;file:</b>&nbsp;C_8900086_nmr-data.str"
+        }
+      ],
+      "title": "Encouragement",
+      "type": "encouragement"
+    },
+    {
+      "color": "khaki",
+      "corrected": false,
+      "count": 16,
+      "level": 2,
+      "rows": [
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:14:LYS:O, 1:18:GLN:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:15:ARG:O, 1:19:CYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:16:LEU:O, 1:20:MET:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:17:SER:O, 1:21:LYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:18:GLN:O, 1:22:GLN:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:19:CYS:O, 1:23:CYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:30:GLN:O, 1:34:LEU:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:31:GLN:O, 1:35:CYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:32:LYS:O, 1:36:ARG:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:33:GLN:O, 1:37:PHE:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:34:LEU:O, 1:38:ARG:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:35:CYS:O, 1:39:CYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:38:ARG:O, 1:42:LYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:39:CYS:O, 1:43:TYR:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:40:GLN:O, 1:44:LYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:41:GLU:O, 1:45:LYS:N) is too far apart (Target_val 3.6, Distance_lower_bound_val 2.8, Distance_upper_bound_val 3.6).",
+          "location": "<b>Saveframe:</b>&nbsp;XPLOR-NIH_distance_restraints_2"
+        }
+      ],
+      "title": "Unusual data",
+      "type": "unusual_data"
+    }
+  ]
+}

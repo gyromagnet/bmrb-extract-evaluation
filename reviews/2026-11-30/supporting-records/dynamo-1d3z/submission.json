@@ -1,0 +1,97 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "The 76-residue sequence is consistent. The STAR lacks explicit reciprocal links and chain identifiers for the strict check. Reconcile historical atom-name findings before upload."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/dynamo-1d3z/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/dynamo-1d3z/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/dynamo-1d3z/inputs/noes.tab",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/dynamo-1d3z/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:22:15.500946+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/dynamo-1d3z/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/dynamo-1d3z/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/dynamo-1d3z/inputs/noes.tab",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/dynamo-1d3z/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:22:27.274582+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "The 76-residue sequence is consistent. The STAR lacks explicit reciprocal links and chain identifiers for the strict check. Reconcile historical atom-name findings before upload.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/1D3Z.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407"
+    },
+    {
+      "path": "inputs/bmr5387_3.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54"
+    },
+    {
+      "path": "inputs/noes.tab",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-dyn",
+      "sha256": "991225abe66f29f991997714f31baab21f71df32ed87e85cf8f5e0f96b484458"
+    }
+  ]
+}

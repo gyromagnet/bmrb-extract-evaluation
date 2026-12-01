@@ -1,0 +1,85 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/star-6r28/inputs/6R28.cif",
+        "--file",
+        "nmr_star:nm-uni-str=scientific-review/cases/star-6r28/inputs/6R28_nmr-data.str",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/star-6r28/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:29:01.253410+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/star-6r28/inputs/6R28.cif",
+        "--file",
+        "nmr_star:nm-uni-str=scientific-review/cases/star-6r28/inputs/6R28_nmr-data.str",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/star-6r28/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:29:48.356249+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "combined",
+  "readiness": "ready",
+  "scope_note": "Original wwPDB unified example. Same PDB data identifier replaces the reciprocal cross-reference pattern expected for a BMRB accession.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6R28.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee"
+    },
+    {
+      "path": "inputs/6R28_nmr-data.str",
+      "role": "unified_data",
+      "selector": "nm-uni-str",
+      "sha256": "43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795"
+    }
+  ]
+}

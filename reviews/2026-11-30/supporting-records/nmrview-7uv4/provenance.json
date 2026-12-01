@@ -1,0 +1,179 @@
+{
+  "case": "nmrview-7uv4",
+  "evidence_class": "native extract",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 1765292,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/7uv4.cif",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/7uv4.cif",
+      "operation": "byte_copy",
+      "original_source_url": "https://files.rcsb.org/download/7UV4.cif",
+      "path": "inputs/7uv4.cif",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac",
+      "source": "source-packets/2026-11-19/nmrview-7uv4/inputs/7uv4.cif",
+      "source_kind": "archive_copy",
+      "source_sha256": "179f148fa252ae0452299b0f610e2aef2af0fc24813f67c17b1c40a3f86f20ac",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 114949,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/bmr31016_3.str",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/bmr31016_3.str",
+      "operation": "remove_spectral_peak_saveframes",
+      "original_source_url": "https://bmrb.io/rest/bmrb/31016/nmr-star3",
+      "path": "inputs/bmr31016_3-without-peaks.str",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [
+        {
+          "inclusive_lines": [
+            1591,
+            1662
+          ],
+          "saveframe": "spectral_peak_list_1"
+        },
+        {
+          "inclusive_lines": [
+            1664,
+            2024
+          ],
+          "saveframe": "spectral_peak_list_2"
+        },
+        {
+          "inclusive_lines": [
+            2026,
+            2389
+          ],
+          "saveframe": "spectral_peak_list_3"
+        },
+        {
+          "inclusive_lines": [
+            2391,
+            2694
+          ],
+          "saveframe": "spectral_peak_list_4"
+        },
+        {
+          "inclusive_lines": [
+            2696,
+            3352
+          ],
+          "saveframe": "spectral_peak_list_5"
+        },
+        {
+          "inclusive_lines": [
+            3354,
+            4078
+          ],
+          "saveframe": "spectral_peak_list_6"
+        },
+        {
+          "inclusive_lines": [
+            4080,
+            4294
+          ],
+          "saveframe": "spectral_peak_list_7"
+        },
+        {
+          "inclusive_lines": [
+            4296,
+            4361
+          ],
+          "saveframe": "spectral_peak_list_8"
+        },
+        {
+          "inclusive_lines": [
+            4363,
+            4471
+          ],
+          "saveframe": "spectral_peak_list_9"
+        }
+      ],
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "d1a9bf447530b3e4e18785122bd7a51a0c81d6d60aa2ef75f39cdd490c20bb1a",
+      "source": "source-packets/2026-11-19/nmrview-7uv4/inputs/bmr31016_3.str",
+      "source_kind": "transformed",
+      "source_sha256": "6bd546c3fcecaf03c163e6fb617268507bc34cbdb1a08d143104fce278fd4982",
+      "transformations": "Deleted only the enumerated whole spectral peak saveframes to isolate the intended upload. Retained bytes and shift fields are unchanged."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 8632,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/noe.tbl",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/noe.tbl",
+      "operation": "byte_copy",
+      "original_source_url": null,
+      "path": "inputs/noe.tbl",
+      "producer": "NMRView peak",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-xpl",
+      "sha256": "0076d409bceea5668bc26e7b4bc0b43a8b5b9d7b83420a16bddb1fbd7e7a4226",
+      "source": "source-packets/2026-11-19/nmrview-7uv4/inputs/noe.tbl",
+      "source_kind": "extracted",
+      "source_sha256": "0076d409bceea5668bc26e7b4bc0b43a8b5b9d7b83420a16bddb1fbd7e7a4226",
+      "transformations": "Byte copy of the staged archive extraction. See parent and linked historical packet for original extraction details."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": "BMRB31016 spectral_peak_list_1.Text_data",
+      "bytes": 1960,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/spectral_peak_list_1.txt",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/7uv4-nmrview/inputs/spectral_peak_list_1.txt",
+      "operation": "byte_copy",
+      "original_source_url": null,
+      "path": "inputs/spectral_peak_list_1.txt",
+      "producer": "NMRView peak",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-vie",
+      "sha256": "1eaa9e8d6f777e6dff188a7fd4f4ca063c958c75b22202e4daeecab41c9c968e",
+      "source": "source-packets/2026-11-19/nmrview-7uv4/inputs/spectral_peak_list_1.txt",
+      "source_kind": "extracted",
+      "source_sha256": "1eaa9e8d6f777e6dff188a7fd4f4ca063c958c75b22202e4daeecab41c9c968e",
+      "transformations": "Byte copy of the staged archive extraction. See parent and linked historical packet for original extraction details."
+    }
+  ],
+  "references": [
+    {
+      "bytes": 184623,
+      "sha256": "095a0eedb7c0956d4aaff89e31c043af90cf63df09d928debb5e240c1559d3ff",
+      "source": "source-packets/2026-11-19/nmrview-7uv4/parents/7uv4.mr.gz"
+    },
+    {
+      "bytes": 884,
+      "sha256": "1e55b137b3054cdecfc505a5b171b05316584fcc762652be111404e024bf0e0d",
+      "source": "source-packets/2026-11-19/nmrview-7uv4/parents/extracted-peak-provenance.json"
+    }
+  ],
+  "study": "7UV4/31016"
+}

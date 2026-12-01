@@ -1,0 +1,70 @@
+{"kind": "request", "method": "POST", "path": "/api/new_consent", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/new_consent", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "PATCH", "path": "/api/session", "payload": {"related_bmrb_id": null, "target_depsys": "onedep"}, "query": {}}
+{"kind": "response", "method": "PATCH", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "co-cif", "uploads": [{"field": "file", "name": "00_2l9r.cif", "sha256": "4e13d378fe02448f751009b9e9ea1a4193c872e50169f7b2b3ac6e0597e43c02", "size": 2138902}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-shi", "uploads": [{"field": "file", "name": "01_shift-view.str", "sha256": "e613b0b90b8408738eb2309c8f10f5af4dfb44d0abc283d63c52f4bf1c13012f", "size": 131329}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-res-cns", "uploads": [{"field": "file", "name": "02_hbonds.tbl", "sha256": "3b742481f2e4b0ce4269856c15632c5c81b60d29701f389eef435067f4674fd2", "size": 3420}]}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201}
+{"kind": "request", "method": "POST", "path": "/api/process", "payload": {}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/process", "status": 202}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_statistics", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_statistics", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_preview", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_preview", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}

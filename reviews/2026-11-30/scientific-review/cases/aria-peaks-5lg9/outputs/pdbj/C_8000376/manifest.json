@@ -1,0 +1,85 @@
+{
+  "case": "aria-peaks-5lg9",
+  "service": "pdbj",
+  "conversion_id": "8000376",
+  "captured_at": "2026-12-01T04:23:37.945615+00:00",
+  "files": [
+    {
+      "path": "diagnostics/coordinate_validation.json",
+      "bytes": 10458,
+      "sha256": "0afe242b604d1b4fd1e07beb150558076a6f521204202e90a39057a3d5c8c01d",
+      "original_filename": "coordinate_validation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/http-redacted.jsonl",
+      "bytes": 6146,
+      "sha256": "1fddf901aa3fcf1ee894dcb676e30f5e66fb44b8f22f34d7f8f1e9ecdee2983c",
+      "original_filename": "http-redacted.jsonl",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/log-convert_model.json",
+      "bytes": 28,
+      "sha256": "d5ae6c002299ce46634377c2ee62177fb1f9a0f3ffca180a605e27bbef30ba9b",
+      "original_filename": "log-convert_model.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/log-convert_nmr_data.json",
+      "bytes": 65683,
+      "sha256": "6a58f16d255c477c7980ef31a9784a788418542ce02ab56d24d5590cabe70050",
+      "original_filename": "log-convert_nmr_data.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/nmr_validation.json",
+      "bytes": 171013,
+      "sha256": "57080d94aea03035e126622c0d414240c544ca9490e019cd21af524aa93a0f67",
+      "original_filename": "nmr_validation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/observation.json",
+      "bytes": 334662,
+      "sha256": "27c9eb022ce85326b20f88c3eba4fc7fa5f6665ed933523a133f86ee182cbb14",
+      "original_filename": "observation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/output_files.json",
+      "bytes": 400,
+      "sha256": "2e61dbb47b614b1a488e9f864733a13ff81d8f749ba0381a25e7823f10880cc5",
+      "original_filename": "output_files.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/progress.json",
+      "bytes": 847,
+      "sha256": "09210b1a664f7e613a478be744fbf795753ec7904bcef6e3daf87c3597133a6f",
+      "original_filename": "progress.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/retrieval-http-redacted.jsonl",
+      "bytes": 1415,
+      "sha256": "c7d2cba13ab739d3041408674b22f06b3a34b2105baf14c2db5f8deca300fd5d",
+      "original_filename": "retrieval-http-redacted.jsonl",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/retrieval.json",
+      "bytes": 232,
+      "sha256": "d627f105b3106ea60ec0babf991b694ba7a3d4fe4bb39dfb084d5d20871daf1e",
+      "original_filename": "retrieval.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/session.json",
+      "bytes": 266,
+      "sha256": "972d687325bf89aaa0494cb4143437512608b0f2c87b91964cf9e8f079d46fa2",
+      "original_filename": "session.json",
+      "role": "server_response_or_capture_metadata"
+    }
+  ]
+}

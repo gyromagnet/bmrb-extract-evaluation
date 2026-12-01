@@ -1,0 +1,67 @@
+{
+  "case": "star-6r28",
+  "evidence_class": "original unified exchange",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 854725,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28.cif",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28.cif",
+      "operation": "byte_copy",
+      "original_source_url": "https://raw.githubusercontent.com/wwPDB/backbone-extension/5fa917028d5c2a8e4ac563e1826961fcaf8f1a13/examples/6R28/6R28.cif",
+      "path": "inputs/6R28.cif",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee",
+      "source": "source-packets/2026-11-19/star-6r28/inputs/6R28.cif",
+      "source_kind": "archive_copy",
+      "source_sha256": "982beab95e1f8ea64a5fffe2a0fd4bba3fa440453d028825a70bb7d5087f95ee",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 109044,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28_nmr-data.str",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/6r28-unified/inputs/6R28_nmr-data.str",
+      "operation": "byte_copy",
+      "original_source_url": "https://raw.githubusercontent.com/wwPDB/backbone-extension/5fa917028d5c2a8e4ac563e1826961fcaf8f1a13/examples/6R28/6R28_nmr-data.str",
+      "path": "inputs/6R28_nmr-data.str",
+      "producer": "Unified NMR-STAR",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "unified_data",
+      "selector": "nm-uni-str",
+      "sha256": "43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795",
+      "source": "source-packets/2026-11-19/star-6r28/inputs/6R28_nmr-data.str",
+      "source_kind": "archive_copy",
+      "source_sha256": "43bb543bf052d7fd1dfa18e4e5de9e6a04bfca967196199fba367790c9ba5795",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    }
+  ],
+  "references": [
+    {
+      "bytes": 459849,
+      "sha256": "da65fe25dd91980c47655b58192baa76e0d54cb5f2bd99fabd03efef7c24883d",
+      "source": "source-packets/2026-11-19/star-6r28/parents/6R28.mr"
+    },
+    {
+      "bytes": 12039,
+      "sha256": "71acc1f0ba77b9c6b171c569067c16062ba2fd189c066365b6ce465370d44f18",
+      "source": "source-packets/2026-11-19/star-6r28/parents/6R28_cs.str"
+    }
+  ],
+  "study": "6R28"
+}

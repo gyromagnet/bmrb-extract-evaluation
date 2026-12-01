@@ -1,0 +1,107 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/nmrpipe-8sg2/inputs/8SG2.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/nmrpipe-8sg2/inputs/bmr31080_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-distance_H-bond.upl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-nmrpipe-peaks.tab",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/nmrpipe-8sg2/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:23:50.979363+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/nmrpipe-8sg2/inputs/8SG2.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/nmrpipe-8sg2/inputs/bmr31080_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-distance_H-bond.upl",
+        "--file",
+        "peaks:nm-pea-pip=scientific-review/cases/nmrpipe-8sg2/inputs/8sg2-nmrpipe-peaks.tab",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/nmrpipe-8sg2/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:23:55.036640+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/8SG2.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "4cdefbe45bc480196df39abf97e69e05851f693b1b78aec26932b59f12c59351"
+    },
+    {
+      "path": "inputs/bmr31080_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "2981954d3ff6e3c3a321413e6eaff4225818edea9686f17ea30af2e23f1743bd"
+    },
+    {
+      "path": "inputs/8sg2-distance_H-bond.upl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-cya",
+      "sha256": "341452ab645d8fb7d84f35139c99c9c76b5ce3d43b63987e1ec3e78fb90e89d7"
+    },
+    {
+      "path": "inputs/8sg2-nmrpipe-peaks.tab",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-pip",
+      "sha256": "b9b8b528eb03fe60b5b508ea6a87cd0b95553499472f5eff9cc175d3be62fe60"
+    }
+  ]
+}

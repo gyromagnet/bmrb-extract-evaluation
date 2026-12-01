@@ -1,0 +1,77 @@
+{
+  "case": "pales-unmatched",
+  "evidence_class": "unmatched diagnostic",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "existing retained source",
+        "staged_on": "2026-11-19"
+      },
+      "bytes": 1116383,
+      "operation": "byte_copy",
+      "path": "inputs/1D3Z.cif",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+      "source": "source-packets/2026-11-19/dynamo-1d3z/inputs/1D3Z.cif",
+      "source_sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407",
+      "transformation": "Exact copy of retained source."
+    },
+    {
+      "acquisition": {
+        "method": "existing retained source",
+        "staged_on": "2026-11-19"
+      },
+      "bytes": 194606,
+      "operation": "byte_copy",
+      "path": "inputs/bmr5387_3.str",
+      "removed_saveframes": [],
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+      "source": "source-packets/2026-11-19/dynamo-1d3z/inputs/bmr5387_3.str",
+      "source_sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54",
+      "transformation": "Exact copy of retained source."
+    },
+    {
+      "acquisition": {
+        "method": "existing retained source",
+        "staged_on": "2026-11-19"
+      },
+      "bytes": 3318,
+      "operation": "byte_copy",
+      "path": "inputs/ubiquitin_rdc.tbl",
+      "removed_saveframes": [],
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-dyn",
+      "sha256": "c6f2c342a574785e98b508645396978993ec93b8d3459a31db838526bc0dfc90",
+      "source": "source-packets/2026-11-19/pales-unmatched/diagnostics/ubiquitin_rdc.tbl",
+      "source_sha256": "c6f2c342a574785e98b508645396978993ec93b8d3459a31db838526bc0dfc90",
+      "transformation": "Exact copy of retained source."
+    }
+  ],
+  "references": [
+    {
+      "bytes": 8837,
+      "sha256": "12a0f75a956f8d6fce1989f7853c6852d890d3889a996295b205a88d3846bc11",
+      "source": "source-packets/2026-11-19/pales-unmatched/diagnostics/asyn_PALES.in"
+    },
+    {
+      "bytes": 3318,
+      "sha256": "c6f2c342a574785e98b508645396978993ec93b8d3459a31db838526bc0dfc90",
+      "source": "source-packets/2026-11-19/pales-unmatched/diagnostics/ubiquitin_rdc.tbl"
+    },
+    {
+      "bytes": 17962,
+      "sha256": "ab1d05a94faa9f95aee63e40bb79a12d0ce019a05bffb8bfc8153144f44d4602",
+      "source": "source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/1p7f.mr.gz"
+    },
+    {
+      "bytes": 431,
+      "sha256": "0c7810e957709a7f5708a6456c0a575024cd44d02a84e3305ef3201d1c930836",
+      "source": "source-packets/2026-11-19/pales-unmatched/acquired-2026-11-19/acquisition.json"
+    }
+  ],
+  "study": "unmatched"
+}

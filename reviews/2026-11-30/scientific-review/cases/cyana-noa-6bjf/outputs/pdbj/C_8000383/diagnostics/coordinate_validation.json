@@ -1,0 +1,48 @@
+{
+  "available": true,
+  "metrics": [
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "Phi (°)",
+        "Psi (°)"
+      ],
+      "count": 4,
+      "description": "The following backbone torsion (Ramachandran) outliers were identified.",
+      "key": "torsion",
+      "label": "Torsion (Ramachandran) outliers",
+      "rows": [
+        [
+          "1",
+          "A",
+          "PHE:5",
+          "-51.81",
+          "-70.98"
+        ],
+        [
+          "7",
+          "A",
+          "LEU:2",
+          "-82.41",
+          "-72.86"
+        ],
+        [
+          "9",
+          "A",
+          "PHE:5",
+          "-51.42",
+          "-72.87"
+        ],
+        [
+          "16",
+          "A",
+          "PHE:5",
+          "-51.61",
+          "-70.46"
+        ]
+      ]
+    }
+  ]
+}

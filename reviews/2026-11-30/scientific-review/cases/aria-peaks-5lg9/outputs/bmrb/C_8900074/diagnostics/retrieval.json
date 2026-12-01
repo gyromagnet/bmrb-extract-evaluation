@@ -1,0 +1,10 @@
+{
+  "conversion_id": 8900074,
+  "instance": "bmrb_production",
+  "session_status": "failed",
+  "download": {
+    "status": "unavailable",
+    "reason": "ConversionNotCompleted"
+  },
+  "captured_at": "2026-12-01T04:20:30.794866+00:00"
+}

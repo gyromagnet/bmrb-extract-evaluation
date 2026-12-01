@@ -1,0 +1,107 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Original topol.top, all ITP includes and producer atom mapping are unavailable. Historical output rounded Å bounds. The generated map is a derivative."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/gromacs-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/gromacs-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "topology:nm-aux-gro=scientific-review/cases/gromacs-6nom/inputs/6nom-atom-map.top",
+        "--file",
+        "restraints:nm-res-gro=scientific-review/cases/gromacs-6nom/inputs/6nom-study-distance-subset.itp",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/gromacs-6nom/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:22:28.887965+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/gromacs-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/gromacs-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "topology:nm-aux-gro=scientific-review/cases/gromacs-6nom/inputs/6nom-atom-map.top",
+        "--file",
+        "restraints:nm-res-gro=scientific-review/cases/gromacs-6nom/inputs/6nom-study-distance-subset.itp",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/gromacs-6nom/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:23:17.308033+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Original topol.top, all ITP includes and producer atom mapping are unavailable. Historical output rounded Å bounds. The generated map is a derivative.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6NOM.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e"
+    },
+    {
+      "path": "inputs/bmr30561_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100"
+    },
+    {
+      "path": "inputs/6nom-atom-map.top",
+      "role": "auxiliary_assignment_or_topology",
+      "selector": "nm-aux-gro",
+      "sha256": "098a2d3c2cc4203b5e61a8c9dcd85054383f2271e6549f419d7638965664392c"
+    },
+    {
+      "path": "inputs/6nom-study-distance-subset.itp",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-gro",
+      "sha256": "2f40702a0b3b92744cc2567b3ff3b5a75fb0984251c2b084ada3a67ee7aaf99f"
+    }
+  ]
+}

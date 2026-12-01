@@ -1,0 +1,97 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/talos-1d3z/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/talos-1d3z/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/talos-1d3z/inputs/1d3z_pred.tab",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/talos-1d3z/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:31:37.155323+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/talos-1d3z/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/talos-1d3z/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/talos-1d3z/inputs/1d3z_pred.tab",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/talos-1d3z/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:31:41.836211+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "blocked",
+  "scope_note": "The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/1D3Z.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407"
+    },
+    {
+      "path": "inputs/bmr5387_3.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54"
+    },
+    {
+      "path": "inputs/1d3z_pred.tab",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-dyn",
+      "sha256": "e3e69682c4ecb468a510b0bf5e95d60f93fdf3619b38cd1d5dbda5aefb914c4d"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{"kind": "scope", "case": "sparky-save-6svc", "service": "pdbj", "service_url": "https://bmrb-extract.pdbj.org/", "limitations": "HTTP metadata and captured, redacted server responses. Conversion status reflects hosted execution."}
+{"kind": "submission", "argv": [".venv/bin/python", "-m", "bmrb_extract_evaluation.corpus_evidence", "--target", "onedep", "--file", "coordinates:co-cif=scientific-review/cases/sparky-save-6svc/inputs/6SVC.cif", "--file", "chemical_shifts:nm-shi=scientific-review/cases/sparky-save-6svc/inputs/bmr34432_3.str", "--file", "restraints:nm-res-cya=scientific-review/cases/sparky-save-6svc/inputs/4_bundleShort.upl", "--file", "peaks:nm-pea-sps=scientific-review/cases/sparky-save-6svc/inputs/6svc-C13NOESY-position-only.save", "--remote", "--instances", "pdbj_hosted", "--timeout", "600", "--capture-http", "--progress-json", "--out", "analysis/hosted-refresh-20261130/dossier/sparky-save-6svc/pdbj_hosted/run"], "instance": "pdbj_hosted", "started_at": "2026-12-01T04:28:21.398113+00:00", "environment": {"BMRB_EXTRACT_ALLOW_REMOTE": "1"}, "exit_code": 0, "target": "onedep", "upload_plan": [{"path": "inputs/6SVC.cif", "role": "coordinates", "selector": "co-cif", "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb"}, {"path": "inputs/bmr34432_3.str", "role": "assigned_chemical_shifts", "selector": "nm-shi", "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791"}, {"path": "inputs/4_bundleShort.upl", "role": "restraints_or_prediction", "selector": "nm-res-cya", "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c"}, {"path": "inputs/6svc-C13NOESY-position-only.save", "role": "spectral_peak_list", "selector": "nm-pea-sps", "sha256": "88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099"}]}
+{"kind": "request", "method": "POST", "path": "/api/new_consent", "payload": {}, "query": {}, "sequence": 1, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/new_consent", "status": 200, "sequence": 2, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 3, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 4, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "PATCH", "path": "/api/session", "payload": {"related_bmrb_id": null, "target_depsys": "onedep"}, "query": {}, "sequence": 5, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "PATCH", "path": "/api/session", "status": 200, "sequence": 6, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "co-cif", "uploads": [{"field": "file", "name": "6SVC.cif", "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb", "size": 2040680}]}, "query": {}, "sequence": 7, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 8, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-shi", "uploads": [{"field": "file", "name": "bmr34432_3.str", "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791", "size": 86280}]}, "query": {}, "sequence": 9, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 10, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-res-cya", "uploads": [{"field": "file", "name": "4_bundleShort.upl", "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c", "size": 69460}]}, "query": {}, "sequence": 11, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 12, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "POST", "path": "/api/upload", "payload": {"file_type": "nm-pea-sps", "uploads": [{"field": "file", "name": "6svc-C13NOESY-position-only.save", "sha256": "88bee414c96c2172b43333cdae59fb7939d5f4829d4b93b4d7918f394dbdd099", "size": 57086}]}, "query": {}, "sequence": 13, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/upload", "status": 201, "sequence": 14, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "POST", "path": "/api/process", "payload": {}, "query": {}, "sequence": 15, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/process", "status": 202, "sequence": 16, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 17, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 18, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 19, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 20, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 21, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 22, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 23, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 24, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 25, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 26, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 27, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 28, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 29, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 30, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 31, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 32, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 33, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 34, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 35, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 36, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 37, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 38, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 39, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 40, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 41, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 42, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 43, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 44, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 45, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 46, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 47, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 48, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 49, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 50, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 51, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 52, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 53, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 54, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 55, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 56, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 57, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 58, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 59, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 60, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 61, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 62, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 63, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 64, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 65, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 66, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 67, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 68, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 69, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 70, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 71, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 72, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 73, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 74, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 75, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 76, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 77, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 78, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/output_statistics", "payload": {}, "query": {}, "sequence": 79, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/output_statistics", "status": 200, "sequence": 80, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/nmr_preview", "payload": {}, "query": {}, "sequence": 81, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/nmr_preview", "status": 200, "sequence": 82, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}, "sequence": 83, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200, "sequence": 84, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 85, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 86, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 87, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 88, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 89, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 90, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}, "sequence": 91, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200, "sequence": 92, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}, "sequence": 93, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200, "sequence": 94, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}, "sequence": 95, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200, "sequence": 96, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}, "sequence": 97, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 98, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}, "sequence": 99, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 100, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 101, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 102, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "POST", "path": "/api/approve", "payload": {"approved": true}, "query": {}, "sequence": 103, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "POST", "path": "/api/approve", "status": 200, "sequence": 104, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 105, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 106, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}, "sequence": 107, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 409, "sequence": 108, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 109, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 110, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 111, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 112, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}, "sequence": 113, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200, "sequence": 114, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}, "sequence": 115, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200, "sequence": 116, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}, "sequence": 117, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200, "sequence": 118, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}, "sequence": 119, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 120, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}, "sequence": 121, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 122, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 123, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 124, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}, "sequence": 125, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 409, "sequence": 126, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 127, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 128, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}, "sequence": 129, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200, "sequence": 130, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}, "sequence": 131, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200, "sequence": 132, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}, "sequence": 133, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200, "sequence": 134, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}, "sequence": 135, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200, "sequence": 136, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}, "sequence": 137, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 138, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}, "sequence": 139, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200, "sequence": 140, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}, "sequence": 141, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200, "sequence": 142, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}, "sequence": 143, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 200, "sequence": 144, "attempt": "3351482c-1935-4420-87a5-5af088654197"}
+{"kind": "service_result", "conversion_id": "8000397", "execution": "conversion_completed", "retrieval": "downloaded", "validation": "warning", "task_execution": "completed", "session_status": "completed", "retrieval_reason": null, "conversion_messages": ["Found total 9 warnings in NMR data<br /><ul><li>Total of 5 Unusual chemical shift found.</li><li>Total of 4 Unusual/rare data found.</li></ul>"]}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/coordinate_validation.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/http-redacted.jsonl"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/log-convert_model.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/log-convert_nmr_data.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/nmr_validation.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/observation.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/output_files.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/progress.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/retrieval-http-redacted.jsonl"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/retrieval.json"}
+{"kind": "raw_service_response", "path": "outputs/pdbj/C_8000397/diagnostics/session.json"}
+{"kind": "attempt_manifest", "path": "outputs/pdbj/C_8000397/manifest.json"}

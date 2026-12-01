@@ -1,0 +1,73 @@
+category,format_or_obligation,selector,cases
+coordinates,PDBx/mmCIF,co-cif,star-6r28;cns-2l9r
+coordinates,PDB,co-pdb,nef-1pqx
+auxiliary,AMBER topology,nm-aux-amb,amber-6nom
+auxiliary,Topology (CHARMM format),nm-aux-cha,
+auxiliary,GROMACS topology,nm-aux-gro,gromacs-6nom
+auxiliary,Topology (PDB format),nm-aux-pdb,
+auxiliary,XEASY PROT as topology,nm-aux-xea,xeasy-6svc
+perturbed shifts,Perturbed chemical shifts (ARIA format),nm-csp-ari,
+perturbed shifts,"Perturbed chemical shifts (WSV/TSV/CSV; Residue per line, Atom per line, or SPARKY's list)",nm-csp-bar,
+perturbed shifts,Perturbed chemical shifts (GARRET format),nm-csp-gar,
+perturbed shifts,Perturbed chemical shifts (NMRPIPE format),nm-csp-npi,
+perturbed shifts,Perturbed chemical shifts (OLIVIA format),nm-csp-oli,
+perturbed shifts,Perturbed chemical shifts (PIPP format),nm-csp-pip,
+perturbed shifts,Perturbed chemical shifts (PPM/CAMRA format),nm-csp-ppm,
+perturbed shifts,"Perturbed chemical shifts (NMR-STAR V2 format, seq+cs loop)",nm-csp-st2,
+perturbed shifts,"Perturbed chemical shifts (XEASY format, aka. prot)",nm-csp-xea,
+peak lists,"Spectral peak list (any plain text format, auto format detection)",nm-pea-any,
+peak lists,ARIA,nm-pea-ari,aria-peaks-5lg9
+peak lists,Spectral peak list (WSV/TSV with a header),nm-pea-bar,
+peak lists,CCPN,nm-pea-ccp,ccpn-6nom
+peak lists,Spectral peak list (OLIVIA format),nm-pea-oli,
+peak lists,NMRPipe,nm-pea-pip,nmrpipe-8sg2
+peak lists,PIPP,nm-pea-pip,pipp-30091;pipp-30093
+peak lists,PONDEROSA,nm-pea-pon,ponderosa-7uv4
+peak lists,SPARKY,nm-pea-spa,sparky-6svc
+peak lists,SPARKY save,nm-pea-sps,sparky-save-6svc
+peak lists,Spectral peak list (TOPSPIN format),nm-pea-top,
+peak lists,NMRView,nm-pea-vie,nmrview-7uv4
+peak lists,Spectral peak list (VNMR format),nm-pea-vnm,
+peak lists,XEASY,nm-pea-xea,xeasy-6svc
+peak lists,Spectral peak list (XWINNMR format),nm-pea-xwi,
+restraints,AMBER,nm-res-amb,amber-6nom
+restraints,ARIA,nm-res-ari,aria-restraints-2bug
+restraints,ARIA XML,nm-res-arx,aria-restraint-xml-2n7h
+restraints,"NMR restraints (WSV/TSV/CSV with a header; MARDIGAS, AQUA's noe, or User-defined)",nm-res-bar,
+restraints,BIOSYM,nm-res-bio,biosym-2mtx
+restraints,NMR restraints (CHARMM format),nm-res-cha,
+restraints,CNS,nm-res-cns,cns-2l9r
+restraints,CYANA,nm-res-cya,cyana-6svc
+restraints,DYNAMO,nm-res-dyn,dynamo-1d3z
+restraints,TALOS,nm-res-dyn,talos-1d3z
+restraints,PALES,nm-res-dyn,pales-unmatched
+restraints,GROMACS,nm-res-gro,gromacs-6nom
+restraints,NMR restraints (ISD format),nm-res-isd,
+restraints,CYANA NOA,nm-res-noa,cyana-noa-6bjf
+restraints,NMR restraints (other plain text format),nm-res-oth,
+restraints,ROSETTA,nm-res-ros,rosetta-6nom
+restraints,"NMR restraints (SAXS profile containing columns for q, I(q), \u03C3(I))",nm-res-sax,
+restraints,NMR restraints (Schr\xF6dinger/ASL format),nm-res-sch,
+restraints,SYBYL,nm-res-syb,sybyl-5niq
+restraints,XPLOR-NIH,nm-res-xpl,xplor-7uv4
+assigned shifts,NMR-STAR V3 companion,nm-shi,cns-2l9r
+assigned shifts,Assigned chemical shifts (ARIA format),nm-shi-ari,
+assigned shifts,"Assigned chemical shifts (WSV/TSV/CSV; Residue per line, Atom per line, or SPARKY's list)",nm-shi-bar,
+assigned shifts,Assigned chemical shifts (DIANA format),nm-shi-dia,
+assigned shifts,Assigned chemical shifts (GARRET format),nm-shi-gar,
+assigned shifts,Assigned chemical shifts (NMRPIPE format),nm-shi-npi,
+assigned shifts,Assigned chemical shifts (OLIVIA format),nm-shi-oli,
+assigned shifts,Assigned chemical shifts (PIPP format),nm-shi-pip,
+assigned shifts,Assigned chemical shifts (PPM/CAMRA format),nm-shi-ppm,
+assigned shifts,"Assigned chemical shifts (NMR-STAR V2, seq+cs loop)",nm-shi-st2,
+assigned shifts,XEASY PROT as shifts,nm-shi-xea,
+unified,NEF,nm-uni-nef,nef-1pqx
+unified,NMR-STAR V3,nm-uni-str,star-6r28
+restraints,XPLOR-NIH/CNS alias,nm-res-xpl,xplor-7uv4
+restraints,Unknown historical producer,,
+peak lists,Unknown historical producer,,
+semantic,Topology indexed equivalence,,amber-6nom;gromacs-6nom
+semantic,Deployment parity,,cns-2l9r;star-6r28;nef-1pqx
+semantic,Peak representation projection,,xeasy-6svc;sparky-6svc;sparky-save-6svc
+semantic,Molecular numbering and isotope labeling,,pipp-30091;pipp-30093;xeasy-6svc
+semantic,Coverage beyond the selected workflows,,

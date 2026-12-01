@@ -1,0 +1,41 @@
+{
+  "conversion_id": 8900085,
+  "instance": "bmrb_production",
+  "session_status": "completed",
+  "download": {
+    "status": "downloaded",
+    "files": [
+      {
+        "path": "C_8900085_model.cif",
+        "sha256": "532df3c37e545963e41e49dead52972456af7266108adb21c4ae1c1dce6f2fc9",
+        "size": 5252910
+      },
+      {
+        "path": "C_8900085_nmr-data.str",
+        "sha256": "16d0a41d054fc0568f3cf987d25e4d6444a499b10dfb298c014df730806bb512",
+        "size": 1737661
+      },
+      {
+        "path": "C_8900085_nmr-data.nef",
+        "sha256": "1da2a319266d093504a07a18a30ac3aabf5ec9039c015ca0f17ac4c83d4e7e46",
+        "size": 520228
+      },
+      {
+        "path": "C_8900085_report.pdf",
+        "sha256": "0a5d932d87bb57c495569941a8a9c5cb6bfe7b6a440ee55550c844cb47e12deb",
+        "size": 326443
+      },
+      {
+        "path": "C_8900085_report.json",
+        "sha256": "c0e41b98e11b896abe97ec6f7a715e892d30315caa5d22defaf9136bc07dfa10",
+        "size": 4031651
+      }
+    ],
+    "archive": {
+      "path": "download.zip",
+      "sha256": "22270325c1ae58abe649bfa1b0ca2fe65ce1ac5c53ac339cef9313f033e47bac",
+      "size": 1825488
+    }
+  },
+  "captured_at": "2026-12-01T04:27:34.165254+00:00"
+}
