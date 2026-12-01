@@ -1,0 +1,137 @@
+{
+  "available": true,
+  "errors": [],
+  "status": "Warning",
+  "warnings": [
+    {
+      "color": "orange",
+      "corrected": false,
+      "count": 1,
+      "level": 4,
+      "rows": [
+        {
+          "active": false,
+          "description": "Missing ambiguity code for the following residues [&#x27;ARG&#x27;, &#x27;ASN&#x27;, &#x27;GLN&#x27;, &#x27;GLU&#x27;, &#x27;GLY&#x27;, &#x27;HIS&#x27;, &#x27;ILE&#x27;, &#x27;LEU&#x27;, &#x27;LYS&#x27;, &#x27;MET&#x27;, &#x27;PHE&#x27;, &#x27;PRO&#x27;, &#x27;SER&#x27;, &#x27;TRP&#x27;, &#x27;TYR&#x27;, &#x27;VAL&#x27;].",
+          "location": "<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        }
+      ],
+      "title": "Missing data",
+      "type": "missing_data"
+    },
+    {
+      "color": "lightyellow",
+      "corrected": false,
+      "count": 10,
+      "level": 1,
+      "rows": [
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:22:ASN:HB2 (-0.763 ppm, 11.65 sigma), which is outside of expected range (4.33 ~ 1.27 ppm, avg 2.802, std 0.306, min 0.18, max 4.47). The nearest aromatic ring (1:7:TRP:[&#x27;CH2&#x27;, &#x27;CZ2&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CE3&#x27;, &#x27;CZ3&#x27;]) is located at a distance of 2.4Å, and has an elevation angle of 10.7° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;22, <b>Comp_ID:</b>&nbsp;ASN, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:17:ARG:NE (96.93 ppm, 7.64 sigma), which is outside of expected range (92.67 ~ 76.54 ppm, avg 84.601, std 1.613, min 67.0, max 99.808). The nearest aromatic ring (1:30:PHE:[&#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;]) is located at a distance of 5.2Å, and has an elevation angle of 84.4° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NE, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:33:PRO:HG2 (0.45 ppm, 4.91 sigma), which is outside of expected range (3.43 ~ 0.42 ppm, avg 1.927, std 0.301, min -0.78, max 4.418). The nearest aromatic ring (1:7:TRP:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;NE1&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 4.3Å, and has an elevation angle of 15.5° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HG2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:33:PRO:HG2 (0.473 ppm, 4.83 sigma), which is outside of expected range (3.43 ~ 0.42 ppm, avg 1.927, std 0.301, min -0.78, max 4.418). The nearest aromatic ring (1:7:TRP:[&#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;NE1&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;]) is located at a distance of 4.3Å, and has an elevation angle of 15.5° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;33, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HG2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:28:SER:HA (6.063 ppm, 4.08 sigma), which is outside of expected range (6.42 ~ 2.51 ppm, avg 4.466, std 0.391, min 1.277, max 6.853). The nearest aromatic ring (1:7:TRP:[&#x27;CZ3&#x27;, &#x27;CE3&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ2&#x27;, &#x27;CH2&#x27;]) is located at a distance of 5.4Å, and has an elevation angle of 78.5° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;28, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:28:SER:HA (6.06 ppm, 4.08 sigma), which is outside of expected range (6.42 ~ 2.51 ppm, avg 4.466, std 0.391, min 1.277, max 6.853). The nearest aromatic ring (1:7:TRP:[&#x27;CZ3&#x27;, &#x27;CE3&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ2&#x27;, &#x27;CH2&#x27;]) is located at a distance of 5.4Å, and has an elevation angle of 78.5° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;28, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:32:ARG:HA (2.698 ppm, 3.58 sigma), which is outside of expected range (6.50 ~ 2.07 ppm, avg 4.285, std 0.443, min 1.291, max 6.618). The nearest aromatic ring (1:20:TYR:[&#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;]) is located at a distance of 4.1Å, and has an elevation angle of 54.9° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;32, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:32:ARG:HA (2.707 ppm, 3.56 sigma), which is outside of expected range (6.50 ~ 2.07 ppm, avg 4.285, std 0.443, min 1.291, max 6.618). The nearest aromatic ring (1:20:TYR:[&#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;]) is located at a distance of 4.1Å, and has an elevation angle of 54.9° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;32, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:3:LEU can not be verified with the assigned chemical shift values (CD1 26.598 ppm, CD2 24.031 ppm, rotameric_state_pred gauche+ 24.3%, trans 75.7%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:3:LEU can not be verified with the assigned chemical shift values (CD1 26.646 ppm, CD2 25.69 ppm, rotameric_state_pred gauche+ 40.4%, trans 59.6%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        }
+      ],
+      "title": "Unusual chemical shift",
+      "type": "unusual_chemical_shift"
+    },
+    {
+      "color": "lightyellow",
+      "corrected": false,
+      "count": 6,
+      "level": 1,
+      "rows": [
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 6.357 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 6.133 is an unusual/rare assignment. Occurrence of HH22 in ARG is 0.8% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH22, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 69.934 is an unusual/rare assignment. Occurrence of NH2 in ARG is 0.2% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;17, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NH2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 5.104 is an unusual/rare assignment. Occurrence of HG1 in THR is 1.8% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;25, <b>Comp_ID:</b>&nbsp;THR, <b>Atom_ID:</b>&nbsp;HG1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 7.138 is an unusual/rare assignment. Occurrence of HD1 in HIS is 2.6% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;23, <b>Comp_ID:</b>&nbsp;HIS, <b>Atom_ID:</b>&nbsp;HD1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 133.341 is an unusual/rare assignment. Occurrence of ND1 in HIS is 1.6% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;23, <b>Comp_ID:</b>&nbsp;HIS, <b>Atom_ID:</b>&nbsp;ND1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        }
+      ],
+      "title": "Unusual/rare data",
+      "type": "unusual/rare_data"
+    },
+    {
+      "color": "lightgray",
+      "corrected": false,
+      "count": 1,
+      "level": 0,
+      "rows": [
+        {
+          "active": false,
+          "description": "Atom (1:1:SER:H) is not present in the coordinates. However, it is acceptable if corresponding atom name, H1, is given during biocuration because polymer sequence starts with the residue in the coordinates.",
+          "location": "<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;XEASY_assigned_chemical_shift_list_2"
+        }
+      ],
+      "title": "Auth atom nomenclature mismatch",
+      "type": "auth_atom_nomenclature_mismatch"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "case": "star-6r28",
+  "service": "bmrb",
+  "conversion_id": "8900097",
+  "captured_at": "2026-12-01T04:33:35.329558+00:00",
+  "files": [
+    {
+      "path": "diagnostics/coordinate_validation.json",
+      "bytes": 16582,
+      "sha256": "8cf8511d5ab5af74a33e115542548630280b191718a32c2b232d1c676b738ddd",
+      "original_filename": "coordinate_validation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/http-redacted.jsonl",
+      "bytes": 3455,
+      "sha256": "d502fec03fa55826c4608d36816bba0292ca836b6b1fdba636ce5599b0f83f55",
+      "original_filename": "http-redacted.jsonl",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/log-convert_model.json",
+      "bytes": 28,
+      "sha256": "d5ae6c002299ce46634377c2ee62177fb1f9a0f3ffca180a605e27bbef30ba9b",
+      "original_filename": "log-convert_model.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/log-convert_nmr_data.json",
+      "bytes": 31244,
+      "sha256": "b431adab1942b5f4f61bc03125465c1c5a27ef64d006c73ddcc6a34be51d01f2",
+      "original_filename": "log-convert_nmr_data.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/nmr_validation.json",
+      "bytes": 15420,
+      "sha256": "e7835a063c3ce410eb1ce90b8a52d9fbe7c0427b6675ddff9996d9512cc6ce55",
+      "original_filename": "nmr_validation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/observation.json",
+      "bytes": 807502,
+      "sha256": "c7e563361d9f72ca93c34fc2ccd2fce3a7fef351fd07f63f222b86a1e9512f6f",
+      "original_filename": "observation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/output_files.json",
+      "bytes": 613,
+      "sha256": "084adf5737805f0b13d4a32ade8afaff1d55e7a493581e101210e062efd5e6c1",
+      "original_filename": "output_files.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/progress.json",
+      "bytes": 625,
+      "sha256": "8df05015859a220a4ceabbfbb3518e8675f96023a853266c326db7fb51a210c9",
+      "original_filename": "progress.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/retrieval-http-redacted.jsonl",
+      "bytes": 1933,
+      "sha256": "01338617235f672bfac48c6d02c7eae64fbac04dc005b753b78c41b5c3f8c527",
+      "original_filename": "retrieval-http-redacted.jsonl",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/retrieval.json",
+      "bytes": 1211,
+      "sha256": "d3191554f95823631550a6db50b8fd720d8c5d5748c2dc228c9a09f028e1af15",
+      "original_filename": "retrieval.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/session.json",
+      "bytes": 269,
+      "sha256": "46dc25844715c866bcf30c0465b995650d05bdc62b185d68b7bf9389ec68fd11",
+      "original_filename": "session.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "download/C_8900097.zip",
+      "bytes": 450730,
+      "sha256": "01f22019bc4bdf347860cf1ef406a7f0d06683cea3372ac6a6c293af91336eb6",
+      "original_filename": "C_8900097.zip",
+      "role": "original_zip"
+    },
+    {
+      "path": "download/C_8900097_model.cif",
+      "bytes": 855213,
+      "sha256": "24a30b657c30eb60f53a124d68f34d2a4a85fa7006c05cdd955faf0fe31cc1d3",
+      "original_filename": "C_8900097_model.cif",
+      "role": "hosted_output"
+    },
+    {
+      "path": "download/C_8900097_nmr-data.nef",
+      "bytes": 61010,
+      "sha256": "9f6c764f83f610717ef9e399dd9800e320f123b8c5f7648bd8a32b19366c5a2c",
+      "original_filename": "C_8900097_nmr-data.nef",
+      "role": "hosted_output"
+    },
+    {
+      "path": "download/C_8900097_nmr-data.str",
+      "bytes": 175554,
+      "sha256": "07b4e22bb52eb30830a650f8b871ac7e65efbb688f4028d30129c757962994cc",
+      "original_filename": "C_8900097_nmr-data.str",
+      "role": "hosted_output"
+    },
+    {
+      "path": "download/C_8900097_report.json",
+      "bytes": 821546,
+      "sha256": "889a96c73af572423fb63cf44021fd861d41a3feb07485338551ca3181fc1b38",
+      "original_filename": "C_8900097_report.json",
+      "role": "hosted_output"
+    },
+    {
+      "path": "download/C_8900097_report.pdf",
+      "bytes": 285805,
+      "sha256": "f1c34ff5f185c72260df45062cf977b82c42a30ac1bfccac92d659f679f75579",
+      "original_filename": "C_8900097_report.pdf",
+      "role": "hosted_output"
+    }
+  ]
+}

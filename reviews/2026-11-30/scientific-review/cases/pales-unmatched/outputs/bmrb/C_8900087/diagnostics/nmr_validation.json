@@ -1,0 +1,107 @@
+{
+  "available": true,
+  "errors": [],
+  "status": "Warning",
+  "warnings": [
+    {
+      "color": "orange",
+      "corrected": false,
+      "count": 7,
+      "level": 4,
+      "rows": [
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:41:GLN:NE2 (104.5 ppm, 4.33 sigma), which is outside of expected range (120.38 ~ 103.37 ppm, avg 111.872, std 1.701, min 92.49, max 133.301). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;41, <b>Comp_ID:</b>&nbsp;GLN, <b>Atom_ID:</b>&nbsp;NE2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:20:SER:N (103.8 ppm, 3.73 sigma), which is outside of expected range (133.15 ~ 99.52 ppm, avg 116.338, std 3.363, min 95.97, max 133.684). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;20, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;N, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:61:ILE:HG13 (-0.4 ppm, 3.97 sigma), which is outside of expected range (3.22 ~ -0.82 ppm, avg 1.203, std 0.404, min -2.368, max 2.99). The nearest aromatic ring (1:45:PHE:[&#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;]) is located at a distance of 5.0Å, and has an elevation angle of 21.8° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;ILE, <b>Atom_ID:</b>&nbsp;HG13, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:44:ILE can not be verified with the assigned chemical shift values (CD1 14.2 ppm, rotameric_state_pred gauche+ 4.2%, trans 84.9%, gauche- 10.9%).",
+          "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:67:LEU can not be verified with the assigned chemical shift values (CD1 25.4 ppm, CD2 24.9 ppm, rotameric_state_pred gauche+ 45.0%, trans 55.0%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:69:LEU can not be verified with the assigned chemical shift values (CD1 25.9 ppm, CD2 23.5 ppm, rotameric_state_pred gauche+ 26.0%, trans 74.0%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of 1:70:VAL can not be verified with the assigned chemical shift values (CG1 21.4 ppm, CG2 21.4 ppm, rotameric_state_pred gauche+ 37.5%, trans 36.9%, gauche- 25.6%).",
+          "location": "<b>Saveframe:</b>&nbsp;shift_set_1"
+        }
+      ],
+      "title": "Anomalous chemical shift",
+      "type": "anomalous_chemical_shift"
+    },
+    {
+      "color": "lightyellow",
+      "corrected": false,
+      "count": 2,
+      "level": 1,
+      "rows": [
+        {
+          "active": false,
+          "description": "<b>Subtotal:</b> 32<br />[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (5:VAL) and data (5:GLU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (6:LYS) and data (6:ALA). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (7:THR) and data (7:ASP). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (9:THR) and data (9:ARG). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (10:GLY) and data (10:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (11:LYS) and data (11:ILE). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (12:THR) and data (12:GLU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (13:ILE) and data (13:SER). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (14:THR) and data (14:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (15:LEU) and data (15:SER). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (16:GLU) and data (16:GLN). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (17:VAL) and data (17:MET). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (18:GLU) and data (18:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (19:PRO) and data (19:SER). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (20:SER) and data (20:MET). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (21:ASP) and data (21:GLY). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (22:THR) and data (22:PHE). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (23:ILE) and data (23:SER). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (24:GLU) and data (24:ASP). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (25:ASN) and data (25:GLU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (27:LYS) and data (27:GLY). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (28:ALA) and data (28:TRP). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (29:LYS) and data (29:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (30:ILE) and data (30:THR). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (31:GLN) and data (31:ARG). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (32:ASP) and data (32:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (33:LYS) and data (33:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (34:GLU) and data (34:GLN). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (35:GLY) and data (35:THR). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (36:ILE) and data (36:LYS). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (37:PRO) and data (37:ASN). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 1th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (38:PRO) and data (38:TYR). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).",
+          "location": "<b>Saveframe:</b>&nbsp;None, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;ubiquitin_rdc.tbl (3_ubiquitin_rdc.tbl)"
+        },
+        {
+          "active": false,
+          "description": "<b>Subtotal:</b> 12<br />[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (40:GLN) and data (40:ILE). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (41:GLN) and data (41:GLY). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (42:ARG) and data (42:ALA). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (43:LEU) and data (43:ALA). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (44:ILE) and data (44:LEU). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (45:PHE) and data (45:ASP). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (47:GLY) and data (47:ILE). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (48:LYS) and data (48:GLN). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (49:GLN) and data (49:TYR). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (50:LEU) and data (50:SER). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (51:GLU) and data (51:LYS). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).\n[Sequence mismatch warning] [Check the 2th row of residual dipolar coupling restraints] Sequence alignment error between the sequence (52:ASP) and data (52:HIS). Please verify the consistency between the internally defined sequence and restraints and re-upload the restraint file(s).",
+          "location": "<b>Saveframe:</b>&nbsp;DYNAMO/PALES_residual_dipolar_coupling_restraints_1, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;ubiquitin_rdc.tbl (3_ubiquitin_rdc.tbl)"
+        }
+      ],
+      "title": "Sequence mismatch",
+      "type": "sequence_mismatch"
+    },
+    {
+      "color": "lightyellow",
+      "corrected": false,
+      "count": 5,
+      "level": 1,
+      "rows": [
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 159.3 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;42, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 159.5 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;54, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 5.97 is an unusual/rare assignment. Occurrence of HG in SER is 1.0% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;65, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HG, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 159.5 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;72, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 159.7 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;74, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;shift_set_1"
+        }
+      ],
+      "title": "Unusual/rare data",
+      "type": "unusual/rare_data"
+    }
+  ]
+}

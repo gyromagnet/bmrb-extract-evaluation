@@ -1,0 +1,97 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/aria-peaks-5lg9/inputs/5LG9.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/aria-peaks-5lg9/inputs/bmr34022_3.str",
+        "--file",
+        "peaks:nm-pea-ari=scientific-review/cases/aria-peaks-5lg9/inputs/1_nnoesy_xpk.xml",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/aria-peaks-5lg9/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:19:02.215466+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/aria-peaks-5lg9/inputs/5LG9.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/aria-peaks-5lg9/inputs/bmr34022_3.str",
+        "--file",
+        "peaks:nm-pea-ari=scientific-review/cases/aria-peaks-5lg9/inputs/1_nnoesy_xpk.xml",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/aria-peaks-5lg9/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:19:14.534802+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1
+    }
+  ],
+  "flow": "separated",
+  "readiness": "blocked",
+  "scope_note": "The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/5LG9.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487"
+    },
+    {
+      "path": "inputs/bmr34022_3.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360"
+    },
+    {
+      "path": "inputs/1_nnoesy_xpk.xml",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-ari",
+      "sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "case": "nef-1pqx",
+  "service": "pdbj",
+  "conversion_id": "8000386",
+  "captured_at": "2026-12-01T04:28:48.410617+00:00",
+  "files": [
+    {
+      "path": "diagnostics/coordinate_validation.json",
+      "bytes": 26227,
+      "sha256": "0ed7abc73489b6d024b7eb88b3db53f4311521cb2f3e5b34d53d7faf867f316f",
+      "original_filename": "coordinate_validation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/http-redacted.jsonl",
+      "bytes": 6303,
+      "sha256": "edf7be05bdae53dc666121ab2417b3ce82bb79eb61e872314c8a5cb96f8b116e",
+      "original_filename": "http-redacted.jsonl",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/log-convert_model.json",
+      "bytes": 28,
+      "sha256": "d5ae6c002299ce46634377c2ee62177fb1f9a0f3ffca180a605e27bbef30ba9b",
+      "original_filename": "log-convert_model.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/log-convert_nmr_data.json",
+      "bytes": 48997,
+      "sha256": "dd78d1f616cb694171f7d68001aea294831df2efa5ce805fc347d816a67f8256",
+      "original_filename": "log-convert_nmr_data.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/nmr_validation.json",
+      "bytes": 6299,
+      "sha256": "927c1d6d0c7ee0b73e5b8dd17784c16cb713948cb3546de662351fd3b33cd369",
+      "original_filename": "nmr_validation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/observation.json",
+      "bytes": 291392,
+      "sha256": "8d0e7d57c73b229869fa2dc4d0c483b3ff36742d4c4e5302652d856ac2d4505f",
+      "original_filename": "observation.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/output_files.json",
+      "bytes": 398,
+      "sha256": "2bae155ee9d0d015c1ac22d58abf07977868f1cb3b8663aac60c847f74fe368b",
+      "original_filename": "output_files.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/progress.json",
+      "bytes": 505,
+      "sha256": "96104c6d711b4c9264f961d0dc7689d142de9919cfa91a7d7323c11dd09398ff",
+      "original_filename": "progress.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/retrieval-http-redacted.jsonl",
+      "bytes": 1933,
+      "sha256": "01338617235f672bfac48c6d02c7eae64fbac04dc005b753b78c41b5c3f8c527",
+      "original_filename": "retrieval-http-redacted.jsonl",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/retrieval.json",
+      "bytes": 873,
+      "sha256": "aedaff6a40ddd15c0162dedc06e3cd9b0c47d44b26fcda51666b2f232b1dc720",
+      "original_filename": "retrieval.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "diagnostics/session.json",
+      "bytes": 269,
+      "sha256": "6b2caf88528dd674ddff8ad30bbc7d1c746dda59c45bd3a218a6cb27acba1e35",
+      "original_filename": "session.json",
+      "role": "server_response_or_capture_metadata"
+    },
+    {
+      "path": "download/C_8000386.zip",
+      "bytes": 311016,
+      "sha256": "e34543e721c03c6d7ec964f516a59ee6a647b0e0182128bcc87ad909f418431e",
+      "original_filename": "C_8000386.zip",
+      "role": "original_zip"
+    },
+    {
+      "path": "download/C_8000386_model.cif",
+      "bytes": 1292460,
+      "sha256": "75cd2afac61f03abbd19e3f97aae63326c144cd37ee4cfa153025b4fbf497c97",
+      "original_filename": "C_8000386_model.cif",
+      "role": "hosted_output"
+    },
+    {
+      "path": "download/C_8000386_nmr-data.str",
+      "bytes": 4667,
+      "sha256": "340ab623a9ccd02d3a9703043ec5831bb1a22f0da00b1c0b5c0d0b4deacf37c8",
+      "original_filename": "C_8000386_nmr-data.str",
+      "role": "hosted_output"
+    },
+    {
+      "path": "download/C_8000386_report.json",
+      "bytes": 196245,
+      "sha256": "ae34eba8862e2ac5809c30e1e2b90568c6a4e760b113af5f67e1ef753845b00a",
+      "original_filename": "C_8000386_report.json",
+      "role": "hosted_output"
+    }
+  ]
+}

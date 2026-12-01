@@ -1,0 +1,98 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. Retrieved 1P7F corrects the experimental lead to GB3 in five media, but its archive is not native PALES and lacks a verified same-study shift/PALES bundle."
+  ],
+  "diagnostic_scope": "Intentional mismatch test. The table declares ubiquitin but has contradictory measured-row residue labels. The 1D3Z/5387 companions are the ubiquitin reference for this negative test.",
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/pales-unmatched/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/pales-unmatched/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/pales-unmatched/inputs/ubiquitin_rdc.tbl",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/pales-unmatched/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:25:04.194168+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/pales-unmatched/inputs/1D3Z.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/pales-unmatched/inputs/bmr5387_3.str",
+        "--file",
+        "restraints:nm-res-dyn=scientific-review/cases/pales-unmatched/inputs/ubiquitin_rdc.tbl",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/pales-unmatched/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:25:09.162768+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "blocked",
+  "scope_note": "The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. Retrieved 1P7F corrects the experimental lead to GB3 in five media, but its archive is not native PALES and lacks a verified same-study shift/PALES bundle.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/1D3Z.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "7242859f3508ff1711e5b38a78b14c960f137c096f36302406223c93b909c407"
+    },
+    {
+      "path": "inputs/bmr5387_3.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "6a8202c0ea1a2a8b1ec7214bb1f96b5d90b70d2b4e60f4621b7c06e1305bef54"
+    },
+    {
+      "path": "inputs/ubiquitin_rdc.tbl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-dyn",
+      "sha256": "c6f2c342a574785e98b508645396978993ec93b8d3459a31db838526bc0dfc90"
+    }
+  ]
+}

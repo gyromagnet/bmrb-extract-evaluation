@@ -1,0 +1,20 @@
+{
+  "conversion_id": 8000396,
+  "done": true,
+  "run_number": 1,
+  "session_status": "completed",
+  "tasks": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Warning",
+      "report_summary": "Found total 9 warnings in NMR data<br /><ul><li>Total of 5 Unusual chemical shift found.</li><li>Total of 4 Unusual/rare data found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ]
+}

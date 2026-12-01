@@ -1,0 +1,20 @@
+{
+  "conversion_id": 8000376,
+  "done": true,
+  "run_number": 1,
+  "session_status": "failed",
+  "tasks": [
+    {
+      "label": "Coordinate conversion",
+      "status": "completed",
+      "task": "convert_model"
+    },
+    {
+      "label": "NMR data conversion",
+      "report_status": "Error",
+      "report_summary": "Found total 1 errors in NMR data<br /><ul><li>Missing mandatory content: Deposition of restraints used for the structure determination is mandatory. Please verify uploaded restraint file, &#x27;3_1_nnoesy_xpk.xml&#x27;, is consistent with the coordinates and re-upload valid restraint file(s).</li></ul>Found total 271 warnings in NMR data<br /><ul><li>Total of 270 Anomalous chemical shift found.</li><li>Total of 1 Conflicted data found.</li></ul>",
+      "status": "completed",
+      "task": "convert_nmr_data"
+    }
+  ]
+}

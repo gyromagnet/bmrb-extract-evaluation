@@ -1,0 +1,332 @@
+{
+  "available": true,
+  "errors": [],
+  "status": "Warning",
+  "warnings": [
+    {
+      "color": "orange",
+      "corrected": false,
+      "count": 2,
+      "level": 4,
+      "rows": [
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:153:ASP:HB3 was not found in assigned chemical shifts. In contrast, 1:153:ASP:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;1226, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_1"
+        },
+        {
+          "active": false,
+          "description": "Assignment of distance restraint 1:153:ASP:HB3 was not found in assigned chemical shifts. In contrast, 1:153:ASP:HB2 is in the assigned chemical shifts of &#x27;assigned_chemical_shifts_1&#x27; saveframe.",
+          "location": "<b>ID:</b>&nbsp;20, \n<b>Category:</b>&nbsp;Gen_dist_constraint, \n<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_2"
+        }
+      ],
+      "title": "Missing data",
+      "type": "missing_data"
+    },
+    {
+      "color": "orange",
+      "corrected": false,
+      "count": 29,
+      "level": 4,
+      "rows": [
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:74:ARG:HG3 (-0.551 ppm, 7.55 sigma), which is outside of expected range (2.94 ~ 0.16 ppm, avg 1.547, std 0.278, min -0.742, max 3.51). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;74, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HG3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 2:5:PRO:HG3 (0.148 ppm, 5.63 sigma), which is outside of expected range (3.47 ~ 0.35 ppm, avg 1.906, std 0.312, min -0.88, max 4.418). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;2, <b>Comp_index_ID:</b>&nbsp;5, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HG3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_2"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:109:GLN:HB2 (0.768 ppm, 5.15 sigma), which is outside of expected range (3.28 ~ 0.80 ppm, avg 2.044, std 0.248, min -0.216, max 4.025). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;109, <b>Comp_ID:</b>&nbsp;GLN, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:61:LEU:HD11 (-0.348 ppm, 4.02 sigma), which is outside of expected range (2.12 ~ -0.62 ppm, avg 0.754, std 0.274, min -1.76, max 3.434). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;LEU, <b>Atom_ID:</b>&nbsp;HD11, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:61:LEU:HD12 (-0.348 ppm, 4.02 sigma), which is outside of expected range (2.12 ~ -0.62 ppm, avg 0.754, std 0.274, min -1.76, max 3.434). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;LEU, <b>Atom_ID:</b>&nbsp;HD12, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:61:LEU:HD13 (-0.348 ppm, 4.02 sigma), which is outside of expected range (2.12 ~ -0.62 ppm, avg 0.754, std 0.274, min -1.76, max 3.434). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;61, <b>Comp_ID:</b>&nbsp;LEU, <b>Atom_ID:</b>&nbsp;HD13, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": true,
+          "description": "Verify chemical shift value for 1:37:PRO:HB2 (0.807 ppm, 3.75 sigma), which is outside of expected range (3.77 ~ 0.38 ppm, avg 2.079, std 0.339, min -0.75, max 4.59). Neither aromatic ring nor paramagnetic/ferromagnetic atom was found in the vicinity.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;37, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:26:ASN:HB2 (-0.66 ppm, 11.31 sigma), which is outside of expected range (4.33 ~ 1.27 ppm, avg 2.802, std 0.306, min 0.18, max 4.47). The nearest aromatic ring (1:11:TRP:[&#x27;CE3&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ2&#x27;, &#x27;CH2&#x27;, &#x27;CZ3&#x27;]) is located at a distance of 2.6Å, and has an elevation angle of 17.6° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;26, <b>Comp_ID:</b>&nbsp;ASN, <b>Atom_ID:</b>&nbsp;HB2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:74:ARG:HG2 (0.03 ppm, 5.91 sigma), which is outside of expected range (2.87 ~ 0.27 ppm, avg 1.566, std 0.26, min -0.688, max 3.51). The nearest aromatic ring (1:73:TRP:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CE3&#x27;, &#x27;CZ3&#x27;, &#x27;CH2&#x27;, &#x27;CZ2&#x27;]) is located at a distance of 5.3Å, and has an elevation angle of 29.8° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;74, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HG2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:55:VAL:HG21 (-0.584 ppm, 5.01 sigma), which is outside of expected range (2.19 ~ -0.58 ppm, avg 0.805, std 0.277, min -2.32, max 3.32). The nearest aromatic ring (1:139:PHE:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;]) is located at a distance of 5.6Å, and has an elevation angle of 56.1° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;55, <b>Comp_ID:</b>&nbsp;VAL, <b>Atom_ID:</b>&nbsp;HG21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:55:VAL:HG22 (-0.584 ppm, 5.01 sigma), which is outside of expected range (2.19 ~ -0.58 ppm, avg 0.805, std 0.277, min -2.32, max 3.32). The nearest aromatic ring (1:139:PHE:[&#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;]) is located at a distance of 3.9Å, and has an elevation angle of 61.8° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;55, <b>Comp_ID:</b>&nbsp;VAL, <b>Atom_ID:</b>&nbsp;HG22, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:55:VAL:HG23 (-0.584 ppm, 5.01 sigma), which is outside of expected range (2.19 ~ -0.58 ppm, avg 0.805, std 0.277, min -2.32, max 3.32). The nearest aromatic ring (1:139:PHE:[&#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;CD1&#x27;, &#x27;CE1&#x27;, &#x27;CZ&#x27;, &#x27;CE2&#x27;]) is located at a distance of 4.6Å, and has an elevation angle of 52.0° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;55, <b>Comp_ID:</b>&nbsp;VAL, <b>Atom_ID:</b>&nbsp;HG23, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:32:SER:HA (6.075 ppm, 4.12 sigma), which is outside of expected range (6.42 ~ 2.51 ppm, avg 4.466, std 0.391, min 1.277, max 6.853). The nearest aromatic ring (1:11:TRP:[&#x27;CZ3&#x27;, &#x27;CE3&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ2&#x27;, &#x27;CH2&#x27;]) is located at a distance of 5.4Å, and has an elevation angle of 71.6° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;32, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:74:ARG:HB3 (0.66 ppm, 4.12 sigma), which is outside of expected range (3.10 ~ 0.42 ppm, avg 1.765, std 0.268, min -0.74, max 3.74). The nearest aromatic ring (1:73:TRP:[&#x27;CZ3&#x27;, &#x27;CE3&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ2&#x27;, &#x27;CH2&#x27;]) is located at a distance of 4.2Å, and has an elevation angle of 21.3° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;74, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HB3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:37:PRO:HB3 (0.633 ppm, 3.94 sigma), which is outside of expected range (3.74 ~ 0.26 ppm, avg 2.003, std 0.348, min -0.785, max 3.79). The nearest aromatic ring (1:11:TRP:[&#x27;CZ2&#x27;, &#x27;CE2&#x27;, &#x27;CD2&#x27;, &#x27;CE3&#x27;, &#x27;CZ3&#x27;, &#x27;CH2&#x27;]) is located at a distance of 4.6Å, and has an elevation angle of 33.2° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;37, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HB3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:59:HIS:HA (6.211 ppm, 3.82 sigma), which is outside of expected range (6.71 ~ 2.49 ppm, avg 4.6, std 0.422, min 1.929, max 8.9). The nearest aromatic ring (1:103:PHE:[&#x27;CZ&#x27;, &#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;]) is located at a distance of 4.5Å, and has an elevation angle of 78.5° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;59, <b>Comp_ID:</b>&nbsp;HIS, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:58:SER:HA (5.884 ppm, 3.63 sigma), which is outside of expected range (6.42 ~ 2.51 ppm, avg 4.466, std 0.391, min 1.277, max 6.853). The nearest aromatic ring (1:59:HIS:[&#x27;CD2&#x27;, &#x27;CG&#x27;, &#x27;ND1&#x27;, &#x27;CE1&#x27;, &#x27;NE2&#x27;]) is located at a distance of 5.3Å, and has an elevation angle of 85.6° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;58, <b>Comp_ID:</b>&nbsp;SER, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:109:GLN:HB3 (1.076 ppm, 3.61 sigma), which is outside of expected range (3.32 ~ 0.72 ppm, avg 2.015, std 0.26, min -0.52, max 4.04). The nearest aromatic ring (1:110:PHE:[&#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;, &#x27;CE1&#x27;]) is located at a distance of 4.8Å, and has an elevation angle of 39.6° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;109, <b>Comp_ID:</b>&nbsp;GLN, <b>Atom_ID:</b>&nbsp;HB3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:37:PRO:HD3 (2.299 ppm, 3.57 sigma), which is outside of expected range (5.47 ~ 1.77 ppm, avg 3.619, std 0.37, min 0.1, max 5.357). The nearest aromatic ring (1:24:TYR:[&#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;, &#x27;CE1&#x27;]) is located at a distance of 4.2Å, and has an elevation angle of 47.7° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;37, <b>Comp_ID:</b>&nbsp;PRO, <b>Atom_ID:</b>&nbsp;HD3, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Verify chemical shift value for 1:36:ARG:HA (2.719 ppm, 3.53 sigma), which is outside of expected range (6.50 ~ 2.07 ppm, avg 4.285, std 0.443, min 1.291, max 6.618). The nearest aromatic ring (1:24:TYR:[&#x27;CE1&#x27;, &#x27;CD1&#x27;, &#x27;CG&#x27;, &#x27;CD2&#x27;, &#x27;CE2&#x27;, &#x27;CZ&#x27;]) is located at a distance of 4.0Å, and has an elevation angle of 58.5° with the ring plane.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;36, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HA, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche- of 1:28:ILE can not be verified with the assigned chemical shift values (CD1 12.157 ppm, rotameric_state_pred gauche+ 2.4%, trans 49.5%, gauche- 48.1%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche- of 1:61:LEU can not be verified with the assigned chemical shift values (CD1 19.948 ppm, CD2 27.135 ppm, rotameric_state_pred gauche+ 95.3%, trans 4.7%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:88:LEU can not be verified with the assigned chemical shift values (CD1 25.328 ppm, CD2 22.642 ppm, rotameric_state_pred gauche+ 23.1%, trans 76.9%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of 1:89:ILE can not be verified with the assigned chemical shift values (CD1 10.5 ppm, rotameric_state_pred gauche+ 1.0%, trans 20.8%, gauche- 78.2%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of 1:106:LEU can not be verified with the assigned chemical shift values (CD1 23.0 ppm, CD2 26.659 ppm, rotameric_state_pred gauche+ 86.6%, trans 13.4%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche+ of 1:122:LEU can not be verified with the assigned chemical shift values (CD1 26.504 ppm, CD2 23.012 ppm, rotameric_state_pred gauche+ 15.1%, trans 84.9%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of 1:141:LEU can not be verified with the assigned chemical shift values (CD1 22.152 ppm, CD2 26.247 ppm, rotameric_state_pred gauche+ 90.9%, trans 9.1%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state trans of 1:150:VAL can not be verified with the assigned chemical shift values (CG1 20.382 ppm, CG2 20.806 ppm, rotameric_state_pred gauche+ 50.6%, trans 25.6%, gauche- 23.8%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "Rotameric state gauche- of 1:160:LEU can not be verified with the assigned chemical shift values (CD1 22.617 ppm, CD2 25.808 ppm, rotameric_state_pred gauche+ 81.9%, trans 18.1%, gauche- 0.0%).",
+          "location": "<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        }
+      ],
+      "title": "Anomalous chemical shift",
+      "type": "anomalous_chemical_shift"
+    },
+    {
+      "color": "gold",
+      "corrected": false,
+      "count": 1,
+      "level": 3,
+      "rows": [
+        {
+          "active": false,
+          "description": "You have uploaded spectral peak list(s) classified into &#x27;onebond&#x27;, respectively. However, none of spectral peak list(s) appears to be derived from expected spectra such as the NOESY or ROESY. The wwPDB NMR Validation Task Force strongly encourages the submission of spectral peak lists, in particular those generated from the NOESY or ROESY spectra.",
+          "location": "<b>NMR&nbsp;data&nbsp;file:</b>&nbsp;C_8900085_nmr-data.str"
+        }
+      ],
+      "title": "Encouragement",
+      "type": "encouragement"
+    },
+    {
+      "color": "gold",
+      "corrected": false,
+      "count": 1,
+      "level": 3,
+      "rows": [
+        {
+          "active": false,
+          "description": "<b>Subtotal:</b> 31<br />[Conflicted peak assignment] [Check the 40th row of 3D spectral peaks (index=82)] Peak assignments &#x27;23.H;;23.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 61th row of 3D spectral peaks (index=113)] Peak assignments &#x27;69.H;;69.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 81th row of 3D spectral peaks (index=152)] Peak assignments &#x27;4.H;;4.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 110th row of 3D spectral peaks (index=211)] Peak assignments &#x27;41.H;;41.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 111th row of 3D spectral peaks (index=213)] Peak assignments &#x27;;40.CA;&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 112th row of 3D spectral peaks (index=214)] Peak assignments &#x27;;47.CA;&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 121th row of 3D spectral peaks (index=271)] Peak assignments &#x27;100.H;;&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 124th row of 3D spectral peaks (index=285)] Peak assignments &#x27;68.H;;68.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 128th row of 3D spectral peaks (index=296)] Peak assignments &#x27;131.H;;131.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 132th row of 3D spectral peaks (index=310)] Peak assignments &#x27;121.H;;121.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 149th row of 3D spectral peaks (index=367)] Peak assignments &#x27;36.H;;36.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 151th row of 3D spectral peaks (index=376)] Peak assignments &#x27;93.H;;93.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 153th row of 3D spectral peaks (index=384)] Peak assignments &#x27;23.H;;23.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 160th row of 3D spectral peaks (index=415)] Peak assignments &#x27;;40.CB;&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 196th row of 3D spectral peaks (index=515)] Peak assignments &#x27;4.H;;4.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 222th row of 3D spectral peaks (index=557)] Peak assignments &#x27;113.H;;113.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 250th row of 3D spectral peaks (index=594)] Peak assignments &#x27;4.H;;4.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 255th row of 3D spectral peaks (index=602)] Peak assignments &#x27;23.H;;23.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 259th row of 3D spectral peaks (index=609)] Peak assignments &#x27;151.H;;151.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 262th row of 3D spectral peaks (index=613)] Peak assignments &#x27;55.H;;55.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 280th row of 3D spectral peaks (index=650)] Peak assignments &#x27;68.H;;68.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 301th row of 3D spectral peaks (index=688)] Peak assignments &#x27;36.HE;;36.NE&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 307th row of 3D spectral peaks (index=703)] Peak assignments &#x27;109.H;;109.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 312th row of 3D spectral peaks (index=712)] Peak assignments &#x27;139.H;;139.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 347th row of 3D spectral peaks (index=767)] Peak assignments &#x27;56.H;;56.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 348th row of 3D spectral peaks (index=768)] Peak assignments &#x27;56.H;;56.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 350th row of 3D spectral peaks (index=770)] Peak assignments &#x27;61.H;;61.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 359th row of 3D spectral peaks (index=784)] Peak assignments &#x27;53.H;;53.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 361th row of 3D spectral peaks (index=789)] Peak assignments &#x27;87.H;;87.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 364th row of 3D spectral peaks (index=793)] Peak assignments &#x27;159.H;;159.N&#x27; could not map to the coordinates.\n[Conflicted peak assignment] [Check the 367th row of 3D spectral peaks (index=797)] Peak assignments &#x27;75.H;;75.N&#x27; could not map to the coordinates.",
+          "location": "<b>Saveframe:</b>&nbsp;NMRPIPE_3D_spectral_peak_list_1, <b>Uploaded&nbsp;exptl.&nbsp;file:</b>&nbsp;4_8sg2-nmrpipe-peaks.tab"
+        }
+      ],
+      "title": "Conflicted peak list",
+      "type": "conflicted_peak_list"
+    },
+    {
+      "color": "khaki",
+      "corrected": false,
+      "count": 11,
+      "level": 2,
+      "rows": [
+        {
+          "active": false,
+          "description": "Insufficient chemical shift statistics on comp_id NH2, atom_id HN1 is available to verify _Atom_chem_shift.Val 8.536 (avg 5.63).",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;2, <b>Comp_index_ID:</b>&nbsp;25, <b>Comp_ID:</b>&nbsp;NH2, <b>Atom_ID:</b>&nbsp;HN1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_2"
+        },
+        {
+          "active": false,
+          "description": "Insufficient chemical shift statistics on comp_id NH2, atom_id HN2 is available to verify _Atom_chem_shift.Val 7.387 (avg 6.78).",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;2, <b>Comp_index_ID:</b>&nbsp;25, <b>Comp_ID:</b>&nbsp;NH2, <b>Atom_ID:</b>&nbsp;HN2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_2"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:17:ARG:HE, 2:4:TPO:O3P) is too far apart (Distance_upper_bound_val 3.62).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:17:ARG:HE, 2:4:TPO:O2P) is too far apart (Distance_upper_bound_val 3.62).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:17:ARG:HE, 2:4:TPO:O1P) is too far apart (Distance_upper_bound_val 3.62).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:63:LYS:HZ1, 2:23:SEP:O3P) is too far apart (Distance_upper_bound_val 4.0).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:63:LYS:HZ1, 2:23:SEP:O2P) is too far apart (Distance_upper_bound_val 4.0).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:63:LYS:HZ1, 2:23:SEP:O1P) is too far apart (Distance_upper_bound_val 4.0).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:69:ARG:HE, 2:23:SEP:O3P) is too far apart (Distance_upper_bound_val 3.0).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:69:ARG:HE, 2:23:SEP:O2P) is too far apart (Distance_upper_bound_val 3.0).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        },
+        {
+          "active": false,
+          "description": "Hydrogen bond constraint (1:69:ARG:HE, 2:23:SEP:O1P) is too far apart (Distance_upper_bound_val 3.0).",
+          "location": "<b>Saveframe:</b>&nbsp;CYANA_distance_restraints_3"
+        }
+      ],
+      "title": "Unusual data",
+      "type": "unusual_data"
+    },
+    {
+      "color": "lightyellow",
+      "corrected": false,
+      "count": 9,
+      "level": 1,
+      "rows": [
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 6.4 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;14, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 159.102 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;14, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 71.869 is an unusual/rare assignment. Occurrence of NH2 in ARG is 0.2% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;14, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;NH2, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 6.111 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;21, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 158.885 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;21, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 7.02 is an unusual/rare assignment. Occurrence of HD1 in HIS is 2.6% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;27, <b>Comp_ID:</b>&nbsp;HIS, <b>Atom_ID:</b>&nbsp;HD1, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 159.487 is an unusual/rare assignment. Occurrence of CZ in ARG is 1.1% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;54, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;CZ, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 6.379 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;68, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        },
+        {
+          "active": false,
+          "description": "_Atom_chem_shift.Val 6.792 is an unusual/rare assignment. Occurrence of HH21 in ARG is 1.0% in BMRB archive.",
+          "location": "<b>Entity_assembly_ID:</b>&nbsp;1, <b>Comp_index_ID:</b>&nbsp;74, <b>Comp_ID:</b>&nbsp;ARG, <b>Atom_ID:</b>&nbsp;HH21, \n<b>Category:</b>&nbsp;Atom_chem_shift, \n<b>Saveframe:</b>&nbsp;assigned_chemical_shifts_1"
+        }
+      ],
+      "title": "Unusual/rare data",
+      "type": "unusual/rare_data"
+    }
+  ]
+}

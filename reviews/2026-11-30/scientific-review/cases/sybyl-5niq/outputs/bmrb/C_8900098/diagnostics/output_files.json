@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "file_size": 620033,
+      "file_type": "pdbx",
+      "name": "C_8900098_model.cif"
+    },
+    {
+      "file_size": 186748,
+      "file_type": "nmr-star",
+      "name": "C_8900098_nmr-data.str"
+    },
+    {
+      "file_size": 48138,
+      "file_type": "nef",
+      "name": "C_8900098_nmr-data.nef"
+    },
+    {
+      "file_size": 257758,
+      "file_type": "pdf_report",
+      "name": "C_8900098_report.pdf"
+    },
+    {
+      "file_size": 445974,
+      "file_type": "json_report",
+      "name": "C_8900098_report.json"
+    }
+  ],
+  "nef_generating": false,
+  "pdf_generating": false
+}

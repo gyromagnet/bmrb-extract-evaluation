@@ -1,0 +1,76 @@
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "POST", "path": "/api/approve", "payload": {"approved": true}, "query": {}}
+{"kind": "response", "method": "POST", "path": "/api/approve", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 409}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 409}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 409}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/progress", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/progress", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/coordinate_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/coordinate_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/nmr_validation", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/nmr_validation", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/output_files", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/output_files", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_model"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/log", "payload": {}, "query": {"task": "convert_nmr_data"}}
+{"kind": "response", "method": "GET", "path": "/api/log", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/session", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/session", "status": 200}
+{"kind": "request", "method": "GET", "path": "/api/download", "payload": {}, "query": {}}
+{"kind": "response", "method": "GET", "path": "/api/download", "status": 200}

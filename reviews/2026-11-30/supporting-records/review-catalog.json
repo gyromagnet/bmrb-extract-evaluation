@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "case_order": [
+    "xplor-7uv4",
+    "cyana-6svc",
+    "cns-2l9r",
+    "amber-6nom",
+    "gromacs-6nom",
+    "rosetta-6nom",
+    "aria-restraints-2bug",
+    "aria-restraint-xml-2n7h",
+    "aria-peaks-5lg9",
+    "biosym-2mtx",
+    "cyana-noa-6bjf",
+    "dynamo-1d3z",
+    "talos-1d3z",
+    "sybyl-5niq",
+    "xeasy-6svc",
+    "sparky-6svc",
+    "sparky-save-6svc",
+    "nmrview-7uv4",
+    "ponderosa-7uv4",
+    "nmrpipe-8sg2",
+    "ccpn-6nom",
+    "nef-1pqx",
+    "star-6r28",
+    "pales-unmatched",
+    "pipp-30091",
+    "pipp-30093"
+  ],
+  "cases": [
+    {
+      "case": "amber-6nom",
+      "title": "6NOM/30561 · AMBER",
+      "summary": "Derivative AMBER control: 1-based atom indices, r1–r4 bounds in Å, and rk2/rk3 force constants.",
+      "evidence_limits": "Native AMBER restraints and the depositor atom-order map are unavailable. The generated topology and subset do not establish native equivalence; correspondence with GROMACS bounds and force functions remains unverified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "AMBER",
+        "study": "6NOM/30561",
+        "evidence_class": "derivative control",
+        "limitation": "Native AMBER restraint and exact prmtop or depositor atom-order map are unavailable. The generated topology and restraint subset only support a derivative control."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "aria-peaks-5lg9",
+      "title": "5LG9/34022 · ARIA peak XML",
+      "summary": "Native ARIA peak XML with assignments, alternative assignments, positions, volumes and intensities.",
+      "evidence_limits": "The source XML and 1,925 mapped shift atoms are verified, but the archive lacks a usable restraint companion and a second XML payload is damaged. The paired spectrum and contribution semantics remain unresolved.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "ARIA peak XML",
+        "study": "5LG9/34022",
+        "evidence_class": "native extract",
+        "limitation": "The XML extraction and original archive are verified, and 1,925 shift atoms map exactly with the current CIF. The archive contains peak XML and no usable restraint companion. The second XML payload is damaged. Obtain the original paired spectrum and signed-off same-study restraints."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "aria-restraint-xml-2n7h",
+      "title": "2N7H/25334 · ARIA restraint XML",
+      "summary": "Native ARIA restraint XML representing assignment groups, contributions and distance bounds.",
+      "evidence_limits": "Coordinate and STAR sequence and shift-atom identities agree. A reciprocal PDB reference is missing; contribution identities, ambiguity and source bounds remain unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "ARIA restraint XML",
+        "study": "2N7H/25334",
+        "evidence_class": "native extract",
+        "limitation": "Coordinate-to-STAR sequence and shift atom identities agree. Resolve the missing reverse PDB reference and audit native contribution identities and source context."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "aria-restraints-2bug",
+      "title": "2BUG/6696 · ARIA restraint text",
+      "summary": "Native ARIA text containing p/a/c crosspeaks, assignments and contribution groups.",
+      "evidence_limits": "The archived payload is intact, but the separate hydrogen nomenclature map was not part of the submitted input. STAR chain mapping and preservation of contribution identities remain unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "ARIA restraint text",
+        "study": "2BUG/6696",
+        "evidence_class": "native extract",
+        "limitation": "Full native payload was extracted from the archive, excluding the separate hydrogen mapping. Establish explicit STAR chain mapping and use the archive nomenclature map for the contribution check."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "biosym-2mtx",
+      "title": "2MTX/25190 · BIOSYM",
+      "summary": "Native BIOSYM distance restraints with pseudoatoms, limits and geometry or averaging semantics.",
+      "evidence_limits": "The model matches 133 of 134 shift atoms. One atom name and the per-restraint name mapping and averaging interpretation remain unresolved.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "BIOSYM",
+        "study": "2MTX/25190",
+        "evidence_class": "native extract",
+        "limitation": "The model and 133 of 134 shift atoms match exactly. Missing atom naming and BIOSYM averaging must be resolved for scientific review."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "ccpn-6nom",
+      "title": "6NOM/30561 · CCPN peak",
+      "summary": "Native CCPN peak positions, volumes, nullable heights and stereochemical assignment labels, with a weighted XPLOR companion.",
+      "evidence_limits": "Peak ingestion is isolated from the shift companion. The meaning of `None`, Haa/Hab stereochemical aliases, and selected NOE and weight mappings remain scientifically unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "CCPN peak",
+        "study": "6NOM/30561",
+        "evidence_class": "native extract",
+        "limitation": "Separate peak ingest is isolated. Review CCPN stereochemical aliases and weighted XPLOR companion semantics."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "cns-2l9r",
+      "title": "2L9R/17484 · CNS",
+      "summary": "Archival excerpt of 38 hydrogen-bond restraints, 806 shifts and a 20-model ensemble.",
+      "evidence_limits": "The case covers only the 38-line restraint excerpt; the shift view excludes 91 RDCs. Pair identities, asymmetric intervals, author naming and ensemble geometry have not been independently qualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "CNS",
+        "study": "2L9R/17484",
+        "evidence_class": "archival subset",
+        "limitation": "Scope is the 38-line hydrogen-bond excerpt. The shifts-only view excludes 91 RDCs. Full refinement and deposition are outside this case."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "cyana-6svc",
+      "title": "6SVC/34432 · CYANA",
+      "summary": "Native CYANA upper-distance bounds in Å with residue and atom identities and NOE annotations.",
+      "evidence_limits": "Exact atom/group correspondence and bound precision remain unqualified. The restraint-only and XEASY submissions share the same UPL source bytes but differ in companion peak inputs.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "CYANA",
+        "study": "6SVC/34432",
+        "evidence_class": "native producer",
+        "limitation": "Pending exact atom and group review."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "cyana-noa-6bjf",
+      "title": "6BJF/30371 · CYANA NOA",
+      "summary": "Native CYANA NOA contribution and ambiguity records, distinct from the CYANA UPL format.",
+      "evidence_limits": "One shift atom is unmatched. Producer numbering and the relationships among peak IDs, accepted or rejected contributions, restraints, probabilities and weights remain unresolved.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "CYANA NOA",
+        "study": "6BJF/30371",
+        "evidence_class": "native extract",
+        "limitation": "One shift atom remains unresolved. Check the NOA numbering and producer semantics against the complete refinement archive."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "dynamo-1d3z",
+      "title": "1D3Z/5387 · DYNAMO",
+      "summary": "Native DYNAMO distance limits (D_LO/D_HI), ambiguity, nomenclature and grouping.",
+      "evidence_limits": "The 76-residue sequence is consistent, but the STAR lacks reciprocal links and explicit chain identifiers. Atom naming, group counts and repeated-anchor interpretation remain unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "DYNAMO",
+        "study": "1D3Z/5387",
+        "evidence_class": "native producer",
+        "limitation": "The 76-residue sequence is consistent. The STAR lacks explicit reciprocal links and chain identifiers for the strict check. Reconcile historical atom-name findings before upload."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "gromacs-6nom",
+      "title": "6NOM/30561 · GROMACS",
+      "summary": "Derivative GROMACS control with 1-based atom indices and low/up1/up2 distance bounds in nm.",
+      "evidence_limits": "The original topology, includes and producer atom mapping are unavailable. Historical outputs rounded Å bounds; equivalence with AMBER bounds, averaging, plateau and weights remains unverified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "GROMACS",
+        "study": "6NOM/30561",
+        "evidence_class": "derivative control",
+        "limitation": "Original topol.top, all ITP includes and producer atom mapping are unavailable. Historical output rounded Å bounds. The generated map is a derivative."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "nef-1pqx",
+      "title": "1PQX · Unified NEF",
+      "summary": "PDBStat-derived unified NEF containing 954 shifts, 1,544 distance rows and 178 torsion rows.",
+      "evidence_limits": "This is a derivative exchange fixture, not an original deposition. Chain codes, wildcard and ambiguity semantics, member grouping and any zero-loop output remain scientific review concerns.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "Unified NEF",
+        "study": "1PQX",
+        "evidence_class": "PDBStat regression",
+        "limitation": "Ready to reproduce the negative regression with the pinned source fixture. PDBStat NEF is a derivative exchange fixture. Review any ambiguous names against the NEF specification."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "nmrpipe-8sg2",
+      "title": "8SG2/31080 · NMRPipe peak",
+      "summary": "Native NMRPipe 375-row 3D peak table with a CYANA restraint companion.",
+      "evidence_limits": "The original peak column order, ppm values and signed volumes are retained. A historical hosted conversion reported five unparsed companion restraints among 2,910 parsed; the affected source rows remain unidentified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "NMRPipe peak",
+        "study": "8SG2/31080",
+        "evidence_class": "native extract",
+        "limitation": "Do not filter the companion UPL. Resolve its five historical parser findings or locate an independently matched cleaner companion."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "nmrview-7uv4",
+      "title": "7UV4/31016 · NMRView peak",
+      "summary": "Native aromatic NMRView 2D peak table with axis labels, assignments, volumes, intensities and status fields.",
+      "evidence_limits": "Peak ingestion uses a shift companion without embedded peak frames. XPLOR wildcard semantics and nullable fields remain unqualified; the PONDEROSA spectrum is a different experiment.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "NMRView peak",
+        "study": "7UV4/31016",
+        "evidence_class": "native extract",
+        "limitation": "Separate peak ingest is isolated by removing embedded peak frames from the shift companion. Review XPLOR companion wildcard names and bounds."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "pales-unmatched",
+      "title": "unmatched · PALES diagnostic",
+      "summary": "Intentional negative control for RDC signs, values in Hz, alignment media, weights and uncertainties.",
+      "evidence_limits": "The supplied table declares ubiquitin but has contradictory residue labels at positions 5–7; 1D3Z/5387 provides the ubiquitin companion reference. The independent 1P7F GB3 archive is not a native PALES input or verified same-study shift bundle. Construct, bond vectors, media and measured-versus-calculated identity are unresolved.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "PALES diagnostic",
+        "study": "unmatched",
+        "evidence_class": "unmatched diagnostic",
+        "limitation": "The ubiquitin syntax specimen contradicts its own sequence at positions 5–7. Retrieved 1P7F corrects the experimental lead to GB3 in five media, but its archive is not native PALES and lacks a verified same-study shift/PALES bundle."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "pipp-30091",
+      "title": "5JYT/30091 · PIPP native peak",
+      "summary": "Native KaiB PIPP 3D peak table with header fields, signed intensity, ambiguity and peak IDs.",
+      "evidence_limits": "The original 5JYT STAR, CIF and restraint archive are retained, with 1,324 shifts mapping to the 106-residue construct. Native PIPP grammar support and complete assignment-group mapping remain unverified; the hosted diagnostic used the NMRPipe-shared selector.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "PIPP native peak",
+        "study": "5JYT/30091",
+        "evidence_class": "native extract",
+        "limitation": "Original STAR, CIF and restraint MR are retained. The advertised selector is shared with NMRPipe. Confirm actual PIPP grammar support and complete the native assignment mapping."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "pipp-30093",
+      "title": "5JYV/30093 · PIPP native peak",
+      "summary": "Native 5JYV PIPP 3D/4D tables for CikA and KaiB with distinct numbering and isotope schemes.",
+      "evidence_limits": "Eight source tables and the original STAR, CIF and restraint archive are retained. The diagnostic submission contains one 3D table via the NMRPipe-shared selector. CikA PIPP 1–117 maps to author 613–729; KaiB PIPP 201–306 maps to author 1–106 under the deposited offset. Frame-specific chain, sample and assignment semantics remain unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "PIPP native peak",
+        "study": "5JYV/30093",
+        "evidence_class": "native extract",
+        "limitation": "All eight native tables and original STAR, CIF and MR are retained. Confirm actual PIPP grammar support and resolve spectrum-specific chain and atom notation before choosing upload files."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "ponderosa-7uv4",
+      "title": "7UV4/31016 · PONDEROSA peak",
+      "summary": "Native PONDEROSA 3D peak list with CHh axis order, numeric precision, assignments and signed volumes.",
+      "evidence_limits": "Peak ingestion is isolated from embedded STAR peaks. XPLOR wildcard semantics and atom assignments remain unqualified. This is not the aromatic NMRView spectrum from the same study.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "PONDEROSA peak",
+        "study": "7UV4/31016",
+        "evidence_class": "native extract",
+        "limitation": "Separate peak ingest is isolated. Review assignments and XPLOR companion wildcard names and bounds."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "rosetta-6nom",
+      "title": "6NOM/30561 · ROSETTA",
+      "summary": "Derivative ROSETTA atom-pair restraints with function and distance-bound representations.",
+      "evidence_limits": "The candidate was generated from 6NOM; an original ROSETTA producer constraint and matched experimental source were not verified. Pair and function correspondence to XPLOR source semantics remains unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "ROSETTA",
+        "study": "6NOM/30561",
+        "evidence_class": "derivative control",
+        "limitation": "No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "sparky-6svc",
+      "title": "6SVC/34432 · SPARKY peak",
+      "summary": "Derivative SPARKY peak list with positions, assignment text and volumes reattached from ARTINA.",
+      "evidence_limits": "The file is a transformed representation without native SPARKY producer evidence. Comparisons with XEASY are limited to shared position, assignment and signed-volume fields; missing metadata is intrinsic to the derivative.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "SPARKY peak",
+        "study": "6SVC/34432",
+        "evidence_class": "derivative control",
+        "limitation": "SPARKY list is a transformed representation. Native SPARKY producer evidence is missing."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "sparky-save-6svc",
+      "title": "6SVC/34432 · SPARKY save",
+      "summary": "Derivative SPARKY save/ornament grammar fixture containing ordered ppm axes and peak positions.",
+      "evidence_limits": "The save file was generated from 6SVC for the ornament reader; a native saved project is unavailable. Assignments, heights and volumes are absent rather than zero.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "SPARKY save",
+        "study": "6SVC/34432",
+        "evidence_class": "derivative control",
+        "limitation": "The save file was generated from 6SVC data for the ornament reader. Native saved-project evidence is missing."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "star-6r28",
+      "title": "6R28 · Unified NMR-STAR",
+      "summary": "Original wwPDB unified NMR-STAR example with sequence, 112 shifts, three distance lists and 701 distance-member rows.",
+      "evidence_limits": "The unified file uses the PDB identifier in place of the reciprocal BMRB accession pattern. Logical restraint grouping, list cross-references, naming normalization and category completeness have not been independently qualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "Unified NMR-STAR",
+        "study": "6R28",
+        "evidence_class": "original unified exchange",
+        "limitation": "Original wwPDB unified example. Same PDB data identifier replaces the reciprocal cross-reference pattern expected for a BMRB accession."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "sybyl-5niq",
+      "title": "5NIQ/34119 · SYBYL",
+      "summary": "Native SYBYL restraint subset illustrating atom naming, modified residues and selection loss.",
+      "evidence_limits": "Literal atom matching retained 311 of 455 source lines; the archived selection identifies all 144 omitted records. Prime-marked names, two unmatched STAR shift atoms and an entity-sequence mismatch remain unresolved. This is not a complete native restraint submission.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "SYBYL",
+        "study": "5NIQ/34119",
+        "evidence_class": "native subset",
+        "limitation": "Only 311 of 455 parent records were selected by literal atom matching. The archived selection lists all 144 omitted lines. Resolve GLU1 prime names and other unmatched source names, two STAR shift atoms and the entity sequence mismatch before a complete upload."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "talos-1d3z",
+      "title": "1D3Z/5387 · TALOS",
+      "summary": "TALOS+ 3.80F1 predictions for ubiquitin backbone PHI/PSI angles, uncertainty, S2 and prediction classes.",
+      "evidence_limits": "The 76-residue prediction table refers to `../1d3z.talos`; the exact chemical-shift precursor and evidence of use during refinement are unavailable. Predictions are not experimental angle measurements.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "TALOS",
+        "study": "1D3Z/5387",
+        "evidence_class": "prediction with unknown precursor",
+        "limitation": "The 76-residue ubiquitin prediction table references ../1d3z.talos. That exact precursor and evidence of refinement use are missing."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "xeasy-6svc",
+      "title": "6SVC/34432 · XEASY peak",
+      "summary": "Native XEASY 3D peaks with ppm axis order, signed volumes, assignments and a PROT mapping file.",
+      "evidence_limits": "The atom.residue assignment convention, assignment indices and restraint correspondence remain unqualified. SPARKY derivatives contain only subsets of the XEASY information.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "XEASY peak",
+        "study": "6SVC/34432",
+        "evidence_class": "native producer",
+        "limitation": "Pending exact atom/assignment and restraint checks."
+      },
+      "scientific_verdict": "not_evaluated"
+    },
+    {
+      "case": "xplor-7uv4",
+      "title": "7UV4/31016 · XPLOR-NIH",
+      "summary": "Native XPLOR-NIH restraints with wildcard selections, ambiguous assignment groups and target-minus/plus distance intervals in Å.",
+      "evidence_limits": "The existing bounded CNS parser does not cover this wildcard dialect. Producer pseudoatom conventions, expansion and preservation of every assignment group and interval remain unqualified.",
+      "review_status": "not_reviewed",
+      "index": {
+        "format": "XPLOR-NIH",
+        "study": "7UV4/31016",
+        "evidence_class": "native extract",
+        "limitation": "Document wildcard and pseudoatom expansion before submission. The current bounded CNS parser cannot interpret the native wildcard dialect."
+      },
+      "scientific_verdict": "not_evaluated"
+    }
+  ]
+}

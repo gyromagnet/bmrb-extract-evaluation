@@ -1,0 +1,202 @@
+{
+  "collection_status": "error",
+  "environment": {
+    "data": {
+      "resource": {
+        "ccd_co": "2026-11-21",
+        "ccd_nmr": "2026-11-21",
+        "cs_stat": "2026-11-25",
+        "pdbx_dict": "5.419"
+      },
+      "software": {
+        "maxit": "11.400",
+        "utils_nmr": "5.4.9"
+      }
+    },
+    "endpoint": "https://extract.bmrb.io/api/versions",
+    "observed_at": "2026-12-01T04:20:58.837049+00:00",
+    "status": "reported"
+  },
+  "failed_stage": "submission.process",
+  "input_bundle": {
+    "files": [
+      {
+        "file_type": "co-cif",
+        "name": "6NOM.cif",
+        "purpose": "coordinates",
+        "role": "coordinates",
+        "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e",
+        "size": 1293747
+      },
+      {
+        "file_type": "nm-shi",
+        "name": "bmr30561_3-without-peaks.str",
+        "purpose": "chemical_shifts",
+        "role": "chemical_shifts",
+        "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100",
+        "size": 109618
+      },
+      {
+        "file_type": "nm-res-xpl",
+        "name": "6nom-unambig.tbl",
+        "purpose": "restraints",
+        "role": "restraints",
+        "sha256": "a5f6fa2ce170a2be13fb99d6f37956ead2e7e150a50aec9bb2309ee5329eff7e",
+        "size": 135787
+      },
+      {
+        "file_type": "nm-pea-ccp",
+        "name": "6nom-ccpn.txt",
+        "purpose": "peaks",
+        "role": "peaks",
+        "sha256": "f1c88b707b9fd5dc1e4aaa6ac7eaee18f237890a82900c5f55e3b3949d14758c",
+        "size": 70103
+      }
+    ],
+    "target_depsys": "onedep"
+  },
+  "reason": "HTTP 500",
+  "stage_events": [
+    {
+      "at": "2026-12-01T04:20:58.956003+00:00",
+      "detail": "production",
+      "instance": "bmrb_production",
+      "stage": "session.create",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:20:59.398527+00:00",
+      "detail": "Saving private recovery token",
+      "instance": "bmrb_production",
+      "stage": "session.checkpoint",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:20:59.399257+00:00",
+      "detail": "Recovery token secured",
+      "instance": "bmrb_production",
+      "stage": "session.checkpoint",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:20:59.399372+00:00",
+      "detail": "Consented session created",
+      "instance": "bmrb_production",
+      "stage": "session.create",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:20:59.399530+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "session.check",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:20:59.567225+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "session.check",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:20:59.567636+00:00",
+      "detail": "Fresh consented session",
+      "instance": "bmrb_production",
+      "stage": "session.validate",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:20:59.567771+00:00",
+      "detail": "onedep",
+      "instance": "bmrb_production",
+      "stage": "session.configure",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:20:59.778234+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "session.configure",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:20:59.778601+00:00",
+      "detail": "6NOM.cif (co-cif)",
+      "instance": "bmrb_production",
+      "stage": "upload.1",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:21:01.890542+00:00",
+      "detail": "6NOM.cif",
+      "instance": "bmrb_production",
+      "stage": "upload.1",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:21:01.890865+00:00",
+      "detail": "bmr30561_3-without-peaks.str (nm-shi)",
+      "instance": "bmrb_production",
+      "stage": "upload.2",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:21:02.191027+00:00",
+      "detail": "bmr30561_3-without-peaks.str",
+      "instance": "bmrb_production",
+      "stage": "upload.2",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:21:02.191214+00:00",
+      "detail": "6nom-unambig.tbl (nm-res-xpl)",
+      "instance": "bmrb_production",
+      "stage": "upload.3",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:21:02.520094+00:00",
+      "detail": "6nom-unambig.tbl",
+      "instance": "bmrb_production",
+      "stage": "upload.3",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:21:02.520252+00:00",
+      "detail": "6nom-ccpn.txt (nm-pea-ccp)",
+      "instance": "bmrb_production",
+      "stage": "upload.4",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:21:02.808799+00:00",
+      "detail": "6nom-ccpn.txt",
+      "instance": "bmrb_production",
+      "stage": "upload.4",
+      "state": "completed"
+    },
+    {
+      "at": "2026-12-01T04:21:02.808991+00:00",
+      "detail": "",
+      "instance": "bmrb_production",
+      "stage": "submission.process",
+      "state": "started"
+    },
+    {
+      "at": "2026-12-01T04:21:03.617908+00:00",
+      "detail": "HTTP 500",
+      "instance": "bmrb_production",
+      "stage": "submission.process",
+      "state": "failed"
+    },
+    {
+      "at": "2026-12-01T04:21:03.618368+00:00",
+      "detail": "HTTP 500",
+      "instance": "bmrb_production",
+      "stage": "submission.process",
+      "state": "failed"
+    }
+  ],
+  "status": "error"
+}

@@ -1,0 +1,139 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "Separate peak ingest is isolated. Review CCPN stereochemical aliases and weighted XPLOR companion semantics."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/ccpn-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/ccpn-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/ccpn-6nom/inputs/6nom-unambig.tbl",
+        "--file",
+        "peaks:nm-pea-ccp=scientific-review/cases/ccpn-6nom/inputs/6nom-ccpn.txt",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/ccpn-6nom/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:20:53.034138+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/ccpn-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/ccpn-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/ccpn-6nom/inputs/6nom-unambig.tbl",
+        "--file",
+        "peaks:nm-pea-ccp=scientific-review/cases/ccpn-6nom/inputs/6nom-ccpn.txt",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/ccpn-6nom/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:20:58.210755+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 1
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/ccpn-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/ccpn-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-xpl=scientific-review/cases/ccpn-6nom/inputs/6nom-unambig.tbl",
+        "--file",
+        "peaks:nm-pea-ccp=scientific-review/cases/ccpn-6nom/inputs/6nom-ccpn.txt",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier-retry/ccpn-6nom/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:27:25.255527+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "Separate peak ingest is isolated. Review CCPN stereochemical aliases and weighted XPLOR companion semantics.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6NOM.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e"
+    },
+    {
+      "path": "inputs/bmr30561_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100"
+    },
+    {
+      "path": "inputs/6nom-unambig.tbl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-xpl",
+      "sha256": "a5f6fa2ce170a2be13fb99d6f37956ead2e7e150a50aec9bb2309ee5329eff7e"
+    },
+    {
+      "path": "inputs/6nom-ccpn.txt",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-ccp",
+      "sha256": "f1c88b707b9fd5dc1e4aaa6ac7eaee18f237890a82900c5f55e3b3949d14758c"
+    }
+  ]
+}

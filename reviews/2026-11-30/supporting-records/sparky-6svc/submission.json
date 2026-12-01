@@ -1,0 +1,107 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "SPARKY list is a transformed representation. Native SPARKY producer evidence is missing."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/sparky-6svc/inputs/6SVC.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/sparky-6svc/inputs/bmr34432_3.str",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/sparky-6svc/inputs/4_bundleShort.upl",
+        "--file",
+        "peaks:nm-pea-spa=scientific-review/cases/sparky-6svc/inputs/C13NOESY_with_ARTINA_volumes.list",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/sparky-6svc/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:27:59.006649+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/sparky-6svc/inputs/6SVC.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/sparky-6svc/inputs/bmr34432_3.str",
+        "--file",
+        "restraints:nm-res-cya=scientific-review/cases/sparky-6svc/inputs/4_bundleShort.upl",
+        "--file",
+        "peaks:nm-pea-spa=scientific-review/cases/sparky-6svc/inputs/C13NOESY_with_ARTINA_volumes.list",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/sparky-6svc/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:28:18.028969+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "SPARKY list is a transformed representation. Native SPARKY producer evidence is missing.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6SVC.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "3c8f60e573b521373164e76d4b6d4e86ef676134b1f52fc85251eef83ff06ceb"
+    },
+    {
+      "path": "inputs/bmr34432_3.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "288a6e69bc55199dd2216b0ee3aa30bd8c09fae5e1f63f5cbc81b649b2279791"
+    },
+    {
+      "path": "inputs/4_bundleShort.upl",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-cya",
+      "sha256": "5649c9dcd8812835a03b6788c8c67f8d54ad1bd50e9a4bf47700fc2c8ca23a2c"
+    },
+    {
+      "path": "inputs/C13NOESY_with_ARTINA_volumes.list",
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-spa",
+      "sha256": "6439326e9c5738951984db19a2e36fb7124714c7c513062e0cc922f16f88180c"
+    }
+  ]
+}

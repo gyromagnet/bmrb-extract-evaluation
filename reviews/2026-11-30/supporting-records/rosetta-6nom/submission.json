@@ -1,0 +1,97 @@
+{
+  "auxiliary_order": "Use listing order. Select every listed file in the same session.",
+  "blockers": [
+    "No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM."
+  ],
+  "executed_commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/rosetta-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/rosetta-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-ros=scientific-review/cases/rosetta-6nom/inputs/6nom-study-distance-subset.cst",
+        "--remote",
+        "--instances",
+        "pdbj_hosted",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/rosetta-6nom/pdbj_hosted/run"
+      ],
+      "instance": "pdbj_hosted",
+      "started_at": "2026-12-01T04:27:42.320188+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "bmrb_extract_evaluation.corpus_evidence",
+        "--target",
+        "onedep",
+        "--file",
+        "coordinates:co-cif=scientific-review/cases/rosetta-6nom/inputs/6NOM.cif",
+        "--file",
+        "chemical_shifts:nm-shi=scientific-review/cases/rosetta-6nom/inputs/bmr30561_3-without-peaks.str",
+        "--file",
+        "restraints:nm-res-ros=scientific-review/cases/rosetta-6nom/inputs/6nom-study-distance-subset.cst",
+        "--remote",
+        "--instances",
+        "bmrb_production",
+        "--timeout",
+        "600",
+        "--capture-http",
+        "--progress-json",
+        "--out",
+        "analysis/hosted-refresh-20261130/dossier/rosetta-6nom/bmrb_production/run"
+      ],
+      "instance": "bmrb_production",
+      "started_at": "2026-12-01T04:27:49.373485+00:00",
+      "environment": {
+        "BMRB_EXTRACT_ALLOW_REMOTE": "1"
+      },
+      "exit_code": 0
+    }
+  ],
+  "flow": "separated",
+  "readiness": "partial",
+  "scope_note": "No original ROSETTA producer constraint and matched study were verified. The candidate is converted from 6NOM.",
+  "services": {
+    "bmrb": "https://extract.bmrb.io/",
+    "pdbj": "https://bmrb-extract.pdbj.org/"
+  },
+  "status": "submitted",
+  "target": "onedep",
+  "upload_plan": [
+    {
+      "path": "inputs/6NOM.cif",
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "efd884fede3de9140c2195f3bdcbf5a44ce8ab38a47cfe3246bbea52e9a98d3e"
+    },
+    {
+      "path": "inputs/bmr30561_3-without-peaks.str",
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "41c5c66350969cc2cc02167f1c8d1371986ffc2b30a5a33dc9b83dafc23a4100"
+    },
+    {
+      "path": "inputs/6nom-study-distance-subset.cst",
+      "role": "restraints_or_prediction",
+      "selector": "nm-res-ros",
+      "sha256": "57222165780db69db4fb1c64a544094d969db7f827bcee1d41de50e354313785"
+    }
+  ]
+}

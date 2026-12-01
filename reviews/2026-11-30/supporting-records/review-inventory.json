@@ -1,0 +1,5347 @@
+{
+  "schema_version": 1,
+  "hash_algorithm": "git-blob-sha1",
+  "description": "November 30 hosted evidence",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 1226,
+      "blob_sha1": "1a743e6c4f5524a2574ce0363ff22be9e23f05f2"
+    },
+    {
+      "path": "SOURCES.md",
+      "size": 5456,
+      "blob_sha1": "c207a2b53d96adf3359061455370f5ae2494db22"
+    },
+    {
+      "path": "cases/amber-6nom/bmrb-conversion.jsonl",
+      "size": 13300,
+      "blob_sha1": "9d8e06a4f3ea44c6b7dd9041863a5926aaa5b922"
+    },
+    {
+      "path": "cases/amber-6nom/inputs/6NOM.cif",
+      "size": 1293747,
+      "blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d"
+    },
+    {
+      "path": "cases/amber-6nom/inputs/6nom-amber14.prmtop",
+      "size": 464656,
+      "blob_sha1": "083f86eaf49594057786874d098daf797d9c0811"
+    },
+    {
+      "path": "cases/amber-6nom/inputs/6nom-study-distance-subset.RST",
+      "size": 20147,
+      "blob_sha1": "9944eb850a016aa69766385f8e97ce75056a7351"
+    },
+    {
+      "path": "cases/amber-6nom/inputs/bmr30561_3-without-peaks.str",
+      "size": 109618,
+      "blob_sha1": "8d1b3ddb258d451c73f37e322fd1d67d74d67cca"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/http-redacted.jsonl",
+      "size": 4001,
+      "blob_sha1": "fb2c3701f9bb15b319a60fe00b04795bc6ad5dd2"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/log-convert_nmr_data.json",
+      "size": 18777,
+      "blob_sha1": "7922946160c372de182970da7817a5c47e5f28a2"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/nmr_validation.json",
+      "size": 2977,
+      "blob_sha1": "96ca8ce7e06e16ed39ea6235fbd08fcfa3853981"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/observation.json",
+      "size": 266036,
+      "blob_sha1": "1c4650317ed5ef3026e6c8c44f10ed90cc999231"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "b0f4fd65d6d985625b0f3bfbbfbbf50becef310e"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/progress.json",
+      "size": 503,
+      "blob_sha1": "782bc63f879ee772afdd8f1e6b655a51cab83416"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "dc703f9766393ab0eb9260279bc1f7b653c1f9d7"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "fa30cdf0022352582ee1e4ce70127f6dd57883dd"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/download/C_8900073.zip",
+      "size": 522478,
+      "blob_sha1": "fa9d044b2426915e02fed2ee7554cc156114634f"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/download/C_8900073_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/download/C_8900073_nmr-data.nef",
+      "size": 60002,
+      "blob_sha1": "e6f8aec2d0ec0edce6f9fba843d2f9a9f19d97f5"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/download/C_8900073_nmr-data.str",
+      "size": 180878,
+      "blob_sha1": "e87c3105d6f5a7cc4878dd2b9efb153be2a3e8d2"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/download/C_8900073_report.json",
+      "size": 250013,
+      "blob_sha1": "e64828e2c7ef58a28eef9d5d4a382986ef721d30"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/download/C_8900073_report.pdf",
+      "size": 248392,
+      "blob_sha1": "c2595621f37144628c4178f24472f77253a99fae"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/bmrb/C_8900073/manifest.json",
+      "size": 4592,
+      "blob_sha1": "8568530eb07a37cacece178d3c37fcfe17533b8a"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/http-redacted.jsonl",
+      "size": 4337,
+      "blob_sha1": "ff7166605dceeda19e07ae2ac7c574b6ee975eec"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/log-convert_nmr_data.json",
+      "size": 19083,
+      "blob_sha1": "0587cecb04addfa4531ee48e2906430ba24e6faf"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/nmr_validation.json",
+      "size": 2977,
+      "blob_sha1": "96ca8ce7e06e16ed39ea6235fbd08fcfa3853981"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/observation.json",
+      "size": 265884,
+      "blob_sha1": "632ac73a35da436d01ed6a37ec4c6b3908daf676"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "a7657631746c094ac50fd1528c8b75dc6b77ae37"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/progress.json",
+      "size": 503,
+      "blob_sha1": "136930a17225490e67e6d7fe1580139cab02a57e"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "af1c1e6d70c9634d30ec109b16758b5d3fb9ae0e"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "651e23d04fcc5e935ce52bc1ac3074eee7699310"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/download/C_8000375.zip",
+      "size": 530376,
+      "blob_sha1": "054eacca5590f58ed5ac57e99075f8f84b609724"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/download/C_8000375_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/download/C_8000375_nmr-data.nef",
+      "size": 60008,
+      "blob_sha1": "00e08d0e00261e578cedbf6d05bc09e186b7f504"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/download/C_8000375_nmr-data.str",
+      "size": 180884,
+      "blob_sha1": "51b3fb7121a73b924f92e189d748aef89cc31a08"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/download/C_8000375_report.json",
+      "size": 250019,
+      "blob_sha1": "ca5d16ce686605b27f54dd220561d62144a5283e"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/download/C_8000375_report.pdf",
+      "size": 256458,
+      "blob_sha1": "ffa43baca125b0fe094b9802b8a6be44880a598d"
+    },
+    {
+      "path": "cases/amber-6nom/outputs/pdbj/C_8000375/manifest.json",
+      "size": 4592,
+      "blob_sha1": "a034a22751339afe51f4ed18234a3555f72582d3"
+    },
+    {
+      "path": "cases/amber-6nom/pdbj-conversion.jsonl",
+      "size": 16687,
+      "blob_sha1": "b32fb582b91e9654928a55e9293c4ce7a0e54c0c"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/bmrb-conversion.jsonl",
+      "size": 12512,
+      "blob_sha1": "b8145482863d017415e0b1a0ec1c0239c2a49321"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/inputs/1_nnoesy_xpk.xml",
+      "size": 729014,
+      "blob_sha1": "9c06f0dbf65fc76f463b4127b6eb1ffa5e038fcc"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/inputs/5LG9.cif",
+      "size": 3413573,
+      "blob_sha1": "a6def006eacf28a026bdf386794e66ac0d47a7e4"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/inputs/bmr34022_3.str",
+      "size": 315996,
+      "blob_sha1": "0c4aa532d1ecee9d8abae395c6ba88a93bcda7f0"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/coordinate_validation.json",
+      "size": 10458,
+      "blob_sha1": "dbab1a496ab4a378f8ff06cd5e29a4fd3bfcde24"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/http-redacted.jsonl",
+      "size": 3962,
+      "blob_sha1": "1c34bae7c002746609915e797cf3b074ed8699b6"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/log-convert_nmr_data.json",
+      "size": 65527,
+      "blob_sha1": "0ac53acad69f5e3d18dc345d6f1524c22deac872"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/nmr_validation.json",
+      "size": 171013,
+      "blob_sha1": "9f8aff6dc9298629342fd66b8579e2a58a88b914"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/observation.json",
+      "size": 334400,
+      "blob_sha1": "e5248e40df06a586d2d368cc20cbc76bf642b3ea"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/output_files.json",
+      "size": 400,
+      "blob_sha1": "c7164dd4309e049e00888c95cbe08be29e18fe13"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/progress.json",
+      "size": 847,
+      "blob_sha1": "4b7fccfa448721106bb3ef4643384865b5693f99"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1415,
+      "blob_sha1": "9711e80df45013b3d5e4c6021b749b2f8b310452"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/retrieval.json",
+      "size": 236,
+      "blob_sha1": "c12a9664d5817286d692aa42b1df6b830daa2258"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/diagnostics/session.json",
+      "size": 266,
+      "blob_sha1": "6ec73b758df59b718ecaff940e7026d5c3722685"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/bmrb/C_8900074/manifest.json",
+      "size": 3118,
+      "blob_sha1": "64ca421d2d1a268ad3431d7e9692a33e9ad46363"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/coordinate_validation.json",
+      "size": 10458,
+      "blob_sha1": "dbab1a496ab4a378f8ff06cd5e29a4fd3bfcde24"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/http-redacted.jsonl",
+      "size": 6146,
+      "blob_sha1": "58662efc9542e623ab6c411d2ab6968fa464b003"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/log-convert_nmr_data.json",
+      "size": 65683,
+      "blob_sha1": "3b221ee3ede163c78ada501d0fea3d3cf8159ca7"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/nmr_validation.json",
+      "size": 171013,
+      "blob_sha1": "f2bccb67c954f88fc27fc2c1ac0e88e8495f386a"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/observation.json",
+      "size": 334662,
+      "blob_sha1": "168cbe146e729a5dccdf4e1352fe871ca0f27d2e"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/output_files.json",
+      "size": 400,
+      "blob_sha1": "e15ee58dda051082289d668ff1fecbff3093273d"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/progress.json",
+      "size": 847,
+      "blob_sha1": "c1246bb2be64bf07bc18f265b8b90196414a38f2"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1415,
+      "blob_sha1": "9711e80df45013b3d5e4c6021b749b2f8b310452"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/retrieval.json",
+      "size": 232,
+      "blob_sha1": "0ba85cbac58b73aa77356e32470b8cb7d86a09c1"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/diagnostics/session.json",
+      "size": 266,
+      "blob_sha1": "51839495fb921011b2209c14599ed59b6398f1fa"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/outputs/pdbj/C_8000376/manifest.json",
+      "size": 3118,
+      "blob_sha1": "d1767f1051b3af1896e131433bc623aa3e430f21"
+    },
+    {
+      "path": "cases/aria-peaks-5lg9/pdbj-conversion.jsonl",
+      "size": 16432,
+      "blob_sha1": "a0fdc0607e8922aab86a2b98002b5855a3da9b12"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/bmrb-conversion.jsonl",
+      "size": 15591,
+      "blob_sha1": "1ed2f217859c576dfb92e70ef1381f2d4926f5ef"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/inputs/2N7H.cif",
+      "size": 11886530,
+      "blob_sha1": "25d6a097093e672af52224dd52c61d790f771076"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/inputs/archived-native.xml",
+      "size": 475124,
+      "blob_sha1": "30047892affc69f4398594ae0f44b9a834557145"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/inputs/bmr25334_3.str",
+      "size": 152776,
+      "blob_sha1": "66f7726c1bff788abfae3f32ec1a334a253fffd8"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/coordinate_validation.json",
+      "size": 76450,
+      "blob_sha1": "0a141126c5bdb145e323552e07feee8b048ffea4"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/http-redacted.jsonl",
+      "size": 5310,
+      "blob_sha1": "3d947c0c52169492a27ed049298231404b3129ab"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/log-convert_nmr_data.json",
+      "size": 19276,
+      "blob_sha1": "c82eeb286ed7fa8aff17ccd82f5243d5561f4828"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/nmr_validation.json",
+      "size": 3777,
+      "blob_sha1": "7cebd4b6c40d6f328d7e3fc7df36a1ececdcc39b"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/observation.json",
+      "size": 4580562,
+      "blob_sha1": "d64da9147d2a463fd28abd5e4add33bb58932c30"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "1cd4522e61e74c16626aaad3997811096693d8e8"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/progress.json",
+      "size": 547,
+      "blob_sha1": "0b84775ea4c74c86449f16360553d4c111e6a52a"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/retrieval.json",
+      "size": 1216,
+      "blob_sha1": "719022db3133c2a866106e9d58352e036e590f8c"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "b60005d808066f21dc65ef4e1c3f40a430f28d9b"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/download/C_8900075.zip",
+      "size": 3311209,
+      "blob_sha1": "fed01d87c0cbdc13d124e6013732d8273a7dbe5f"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/download/C_8900075_model.cif",
+      "size": 11887150,
+      "blob_sha1": "e39b604025fb736da5d93ad30737bc7e211fa22f"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/download/C_8900075_nmr-data.nef",
+      "size": 404639,
+      "blob_sha1": "c89397757e86f9cbf1ded4f4f4c7117a85efd089"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/download/C_8900075_nmr-data.str",
+      "size": 844446,
+      "blob_sha1": "901da811713d1f7f658ae41311b0cf09e88ac3e3"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/download/C_8900075_report.json",
+      "size": 4950317,
+      "blob_sha1": "8eb1ab05591b2741a430d55967d5607a1dbd8c32"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/download/C_8900075_report.pdf",
+      "size": 463815,
+      "blob_sha1": "71c66a35bc62f7003eb5381690d436eb7da061c9"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/bmrb/C_8900075/manifest.json",
+      "size": 4611,
+      "blob_sha1": "26b7492d30e9af8cae890085ab4f598934581ed3"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/coordinate_validation.json",
+      "size": 76450,
+      "blob_sha1": "0a141126c5bdb145e323552e07feee8b048ffea4"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/http-redacted.jsonl",
+      "size": 14382,
+      "blob_sha1": "56428312c07de39c549fbcde363c88555c61c753"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/log-convert_nmr_data.json",
+      "size": 20794,
+      "blob_sha1": "260bd521255bdbcb91d6cc435830bbeaa4d8ebd1"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/nmr_validation.json",
+      "size": 3777,
+      "blob_sha1": "49676d6919c4c7a38ec53ee7d5465b1f64703f6e"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/observation.json",
+      "size": 4582571,
+      "blob_sha1": "6bd64574f9b99317f30415e4d5c5cea6495a1d28"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "30141059c0f470fb9cfa2b2bfc26f77f080f570f"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/progress.json",
+      "size": 547,
+      "blob_sha1": "faf39f26c8a3cefbe0a62345d18823d60387c152"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "037c3d489cb761bbc4c0b324fc16771b4da42358"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "bf7acf1c0e83dbbfba87ea44df946b156e23d896"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/download/C_8000377.zip",
+      "size": 3317670,
+      "blob_sha1": "679316ca32c6c4019667afbef6fb036b9f0eece1"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/download/C_8000377_model.cif",
+      "size": 11887150,
+      "blob_sha1": "e39b604025fb736da5d93ad30737bc7e211fa22f"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/download/C_8000377_nmr-data.nef",
+      "size": 404645,
+      "blob_sha1": "d5a8521a88a39f826f0bbbd2df9463992cc373ef"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/download/C_8000377_nmr-data.str",
+      "size": 844452,
+      "blob_sha1": "0eb96571157d1f96b8d0b1a17af6e920442675d1"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/download/C_8000377_report.json",
+      "size": 4950381,
+      "blob_sha1": "d2e9bc996a118f30703f0308c3b6378132c19266"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/download/C_8000377_report.pdf",
+      "size": 471454,
+      "blob_sha1": "ea8a8bac0f12ceb3eff4998806ba92f14f46b997"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/outputs/pdbj/C_8000377/manifest.json",
+      "size": 4612,
+      "blob_sha1": "4766693b34c0a502e0da1de6202e2f3b2ba18494"
+    },
+    {
+      "path": "cases/aria-restraint-xml-2n7h/pdbj-conversion.jsonl",
+      "size": 37594,
+      "blob_sha1": "f838517632135f36c0ae03fd287bff14720257a8"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/bmrb-conversion.jsonl",
+      "size": 13826,
+      "blob_sha1": "c20a2e9dbdc43a4d573f1f08b6aba3fcc5f5dda8"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/inputs/2BUG.cif",
+      "size": 3882114,
+      "blob_sha1": "514fab934f614a60ef8b793f5d32a963ae286c31"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/inputs/2bug-aria-native.mr",
+      "size": 2537302,
+      "blob_sha1": "30bd19b3dce6c5f678ca979db96bb69ab2595989"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/inputs/bmr6696_3.str",
+      "size": 218376,
+      "blob_sha1": "6eb796ff0128815bb5166c90a66bcc2f25ecc23c"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/coordinate_validation.json",
+      "size": 16794,
+      "blob_sha1": "43de2e09611bb7306d1eeeba14b8e25f17bbbacd"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/http-redacted.jsonl",
+      "size": 4301,
+      "blob_sha1": "540bc645ab6a7fe8a71c3237cb119e86018c5fd8"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/log-convert_nmr_data.json",
+      "size": 30857,
+      "blob_sha1": "56b028f7b9eba3209dff451ed20c6b600fc8dc6e"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/nmr_validation.json",
+      "size": 9492,
+      "blob_sha1": "451b3cfd956b00979baee5c9677be520c207f432"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/observation.json",
+      "size": 2989009,
+      "blob_sha1": "876d39fdf0b14aace9d1db54f270e78cec2df6ec"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "14aefdeff20d0acd48a8216d6c7ae2ccbc27b518"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/progress.json",
+      "size": 612,
+      "blob_sha1": "76c2fbb95ca2b9ab155313ce7d32a531e77d3f83"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/retrieval.json",
+      "size": 1216,
+      "blob_sha1": "60f4913d9e13604898a665a278f42b01e78ff224"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "983292fce396d0d8613598d7c154dd6a30a32451"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/download/C_8900076.zip",
+      "size": 1706502,
+      "blob_sha1": "46fd3e264d5e62bc534b9fa154e2b956bf1ef576"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/download/C_8900076_model.cif",
+      "size": 3882647,
+      "blob_sha1": "c3a6296b7925dcdc415ee1d59b6a7c7e1bd5a358"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/download/C_8900076_nmr-data.nef",
+      "size": 846155,
+      "blob_sha1": "78e7d04524a34dca114a81336596b24270cde252"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/download/C_8900076_nmr-data.str",
+      "size": 3535878,
+      "blob_sha1": "0cb4a411e1b80f97fc8a5d445c18dbd39bc88eb6"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/download/C_8900076_report.json",
+      "size": 2948715,
+      "blob_sha1": "c9b361229fa8d733d8c0588eb1e6bedf0b4f1c93"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/download/C_8900076_report.pdf",
+      "size": 309335,
+      "blob_sha1": "73ec3ff09b19102581d58171e37e91acbf728ba5"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/bmrb/C_8900076/manifest.json",
+      "size": 4608,
+      "blob_sha1": "66dab5d20f941a7dd90610fea9a3f07fbe0f10d0"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/coordinate_validation.json",
+      "size": 16794,
+      "blob_sha1": "43de2e09611bb7306d1eeeba14b8e25f17bbbacd"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/http-redacted.jsonl",
+      "size": 10517,
+      "blob_sha1": "563780ef93ed12923df7601d9635617f5f4ac529"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/log-convert_nmr_data.json",
+      "size": 32346,
+      "blob_sha1": "928e59944a660d76ea6d233065b9510a3a4fe559"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/nmr_validation.json",
+      "size": 9492,
+      "blob_sha1": "451b3cfd956b00979baee5c9677be520c207f432"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/observation.json",
+      "size": 2990241,
+      "blob_sha1": "82f4aee59cdfc9b6c2786759ee8ec5b8fe72c9ea"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "4f954c03f0666e186066e2ccbebe9f68de72ee5a"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/progress.json",
+      "size": 612,
+      "blob_sha1": "2c3a5e9b4769ccbed73ab3537440517d18842a50"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 6682,
+      "blob_sha1": "07218b987422e86eb6027b151d06cc10cdec0ce3"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "82ef9f8de5c54e092592466d0afbbf010e30726e"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "f2653e5703f721d2bece77aebf68d6c880850069"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/download/C_8000378.zip",
+      "size": 1715113,
+      "blob_sha1": "ba3255a72257785369eb981438ef365b05aa0ed4"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/download/C_8000378_model.cif",
+      "size": 3882647,
+      "blob_sha1": "c3a6296b7925dcdc415ee1d59b6a7c7e1bd5a358"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/download/C_8000378_nmr-data.nef",
+      "size": 846161,
+      "blob_sha1": "560204562c95c1af57811b4ec472ea690e551d0f"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/download/C_8000378_nmr-data.str",
+      "size": 3535884,
+      "blob_sha1": "17d8f21870ede3d84ecb11b3ba0ec17985d948cf"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/download/C_8000378_report.json",
+      "size": 2948721,
+      "blob_sha1": "8a434645ba9326570b750625b942c4227a80d06e"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/download/C_8000378_report.pdf",
+      "size": 317271,
+      "blob_sha1": "85ca81ecb9c171ed3e3c5227f2eeeb1590af0d92"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/outputs/pdbj/C_8000378/manifest.json",
+      "size": 4609,
+      "blob_sha1": "c57315d97b91650371367315030caa34026d5026"
+    },
+    {
+      "path": "cases/aria-restraints-2bug/pdbj-conversion.jsonl",
+      "size": 33456,
+      "blob_sha1": "41fed1a02201eb673432982e57444d7d081b9ece"
+    },
+    {
+      "path": "cases/biosym-2mtx/bmrb-conversion.jsonl",
+      "size": 12440,
+      "blob_sha1": "ad8902412ad385e6631b03bc190dfb99559c17b8"
+    },
+    {
+      "path": "cases/biosym-2mtx/inputs/2MTX.cif",
+      "size": 64429,
+      "blob_sha1": "f7a5c7362fdbb239ee462bc193bf58533f04822a"
+    },
+    {
+      "path": "cases/biosym-2mtx/inputs/2MTX_biosym.mr",
+      "size": 12398,
+      "blob_sha1": "3bc33df863e9027a61bfacb585f1249c673e0a57"
+    },
+    {
+      "path": "cases/biosym-2mtx/inputs/bmr25190_3.str",
+      "size": 55727,
+      "blob_sha1": "87f9afa1cac8caef3eef8ba4010627bbde1d27d6"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/coordinate_validation.json",
+      "size": 1294,
+      "blob_sha1": "40a4610861de55579543c0b698e2dc9bca784d51"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/http-redacted.jsonl",
+      "size": 3620,
+      "blob_sha1": "339a1dbf9b7e51359e972113987c8c0b133b72c6"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/log-convert_nmr_data.json",
+      "size": 18655,
+      "blob_sha1": "8789183e013e7622df0128907e71497c9341a25d"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/nmr_validation.json",
+      "size": 2585,
+      "blob_sha1": "0a72ecacef2b41cd338e2f902071aefa48b280d4"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/observation.json",
+      "size": 90005,
+      "blob_sha1": "34403075adee4568a249f30cfccf57fa7d75cc07"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/output_files.json",
+      "size": 611,
+      "blob_sha1": "16ddeff4e6f7c08f8235595178dd0ab3553724cb"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/progress.json",
+      "size": 496,
+      "blob_sha1": "ac424ba4c918b74b83a8bd542e7f3daa713fbe50"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/retrieval.json",
+      "size": 1209,
+      "blob_sha1": "019b576fc0ae0d040e3f0feaed15b047308862f8"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "25b0b428e8f4519d0c5e08a6bd96036814a7bba8"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/download/C_8900077.zip",
+      "size": 150578,
+      "blob_sha1": "3e5d5646f08a365458f0201379cc631a0c229978"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/download/C_8900077_model.cif",
+      "size": 64713,
+      "blob_sha1": "b57217dbaedd3203c6c395a10b2ed23889ca5e4f"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/download/C_8900077_nmr-data.nef",
+      "size": 26144,
+      "blob_sha1": "348db629a35db62238119d92bf92fc596677da03"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/download/C_8900077_nmr-data.str",
+      "size": 105814,
+      "blob_sha1": "f7cc27ef4d8b9b510cbd24e9953760b51e104afb"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/download/C_8900077_report.json",
+      "size": 81804,
+      "blob_sha1": "af4a8afa4dd5591fdc0ced305fed774f4c36738a"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/download/C_8900077_report.pdf",
+      "size": 134013,
+      "blob_sha1": "e9c81e960193ccbe780383e230e60598a0b4902e"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/bmrb/C_8900077/manifest.json",
+      "size": 4589,
+      "blob_sha1": "19e5941d342d39c66b42ded896b7fac2f3fac391"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/coordinate_validation.json",
+      "size": 1294,
+      "blob_sha1": "40a4610861de55579543c0b698e2dc9bca784d51"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/http-redacted.jsonl",
+      "size": 4628,
+      "blob_sha1": "9c9935c400387c4207c667f22a634f06100d5366"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/log-convert_nmr_data.json",
+      "size": 18810,
+      "blob_sha1": "c5961f6f3d264a271bfe9e3ed58d324ab7f4ad5f"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/nmr_validation.json",
+      "size": 2585,
+      "blob_sha1": "0a72ecacef2b41cd338e2f902071aefa48b280d4"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/observation.json",
+      "size": 90781,
+      "blob_sha1": "68d02b6853a0b90217e36556c39501a6914b20df"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/output_files.json",
+      "size": 611,
+      "blob_sha1": "35050aaed4c1beafbdb5683bc27cad26445f6237"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/progress.json",
+      "size": 496,
+      "blob_sha1": "6c547f9fb7a40604e10609aa129de8a52826f2f5"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/retrieval.json",
+      "size": 1205,
+      "blob_sha1": "8b60d8578aac7ef942225e568c0aa381e77254b2"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "62fcec6ff9aecd0fd7b5c7ac27f2011a410a0359"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/download/C_8000379.zip",
+      "size": 158584,
+      "blob_sha1": "f11c81df3bb5e7183f9ff08fd8dd44826910b998"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/download/C_8000379_model.cif",
+      "size": 64713,
+      "blob_sha1": "b57217dbaedd3203c6c395a10b2ed23889ca5e4f"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/download/C_8000379_nmr-data.nef",
+      "size": 26150,
+      "blob_sha1": "558fe8299e36f12906c6460ea6fd060c6d34a1e3"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/download/C_8000379_nmr-data.str",
+      "size": 105820,
+      "blob_sha1": "a7bd96a59ce611fe67865f44cdcf7bf4a46bfcd2"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/download/C_8000379_report.json",
+      "size": 81810,
+      "blob_sha1": "59cf5139c7566b5a350ae4637f50bf6dd6d1364f"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/download/C_8000379_report.pdf",
+      "size": 142007,
+      "blob_sha1": "fa1942ca9861d59764eca822d0922dddff8532fc"
+    },
+    {
+      "path": "cases/biosym-2mtx/outputs/pdbj/C_8000379/manifest.json",
+      "size": 4589,
+      "blob_sha1": "2cadf96dd6e23defa89910d143fb066c1f7165f0"
+    },
+    {
+      "path": "cases/biosym-2mtx/pdbj-conversion.jsonl",
+      "size": 14246,
+      "blob_sha1": "e9c8fb4c018f5bf366094e2b1ce5f122b9e95d93"
+    },
+    {
+      "path": "cases/ccpn-6nom/bmrb-conversion.jsonl",
+      "size": 19357,
+      "blob_sha1": "69ea7d47c4cd6ab0890799329b2f34d63e436101"
+    },
+    {
+      "path": "cases/ccpn-6nom/inputs/6NOM.cif",
+      "size": 1293747,
+      "blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d"
+    },
+    {
+      "path": "cases/ccpn-6nom/inputs/6nom-ccpn.txt",
+      "size": 70103,
+      "blob_sha1": "f1c01782b00c072a8f6c38672db29119e997753e"
+    },
+    {
+      "path": "cases/ccpn-6nom/inputs/6nom-unambig.tbl",
+      "size": 135787,
+      "blob_sha1": "2e1938fa6fc0b4af9e19d651e61e3a526a4b9575"
+    },
+    {
+      "path": "cases/ccpn-6nom/inputs/bmr30561_3-without-peaks.str",
+      "size": 109618,
+      "blob_sha1": "8d1b3ddb258d451c73f37e322fd1d67d74d67cca"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/earlier-fa7cf315-681e-437d-9afa-0e6583adaa9d-http-redacted.jsonl",
+      "size": 2103,
+      "blob_sha1": "1bbffda7121232231d3a2ff15287eb9ea28e8f90"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/earlier-fa7cf315-681e-437d-9afa-0e6583adaa9d-observation.json",
+      "size": 5495,
+      "blob_sha1": "0173049ee041fed45f17f4e2dd650cc1d355aa2a"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/earlier-fa7cf315-681e-437d-9afa-0e6583adaa9d-retrieval-http-redacted.jsonl",
+      "size": 166,
+      "blob_sha1": "699a523307aacbb6d8c06ef858c80802e2543bf4"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/earlier-fa7cf315-681e-437d-9afa-0e6583adaa9d-retrieval.json",
+      "size": 222,
+      "blob_sha1": "59b20b9dae72f54b2518b2c363214e769cd599dd"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/earlier-fa7cf315-681e-437d-9afa-0e6583adaa9d-session.json",
+      "size": 266,
+      "blob_sha1": "737584c127db847d352aca10954702583c8e334e"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/http-redacted.jsonl",
+      "size": 4149,
+      "blob_sha1": "c73e0847a3c33621a20e972a9b47dcba640fc30c"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/log-convert_nmr_data.json",
+      "size": 64151,
+      "blob_sha1": "df941dd4620a0a517fde7bb2c81ae9707892a7aa"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/nmr_validation.json",
+      "size": 41238,
+      "blob_sha1": "e6ebbee95245ffb083f8c53e8f59bea3311371c8"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/observation.json",
+      "size": 702381,
+      "blob_sha1": "a9439b6be5fa81f61d326b56f5b7e90e1b9baa56"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/output_files.json",
+      "size": 615,
+      "blob_sha1": "2db133900c86d8fdf9f04a66ed49d3155f4ced95"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/progress.json",
+      "size": 602,
+      "blob_sha1": "98845926e74260d12cd7c6a56557f5d016de6e3e"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/retrieval.json",
+      "size": 1213,
+      "blob_sha1": "b9122ab3440bc25fdae5b8636f9a2683fc2501b1"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "a75a343961984429c2938bf562fb87519ea374a9"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/download/C_8900093.zip",
+      "size": 665413,
+      "blob_sha1": "955f2ec7f93882d72441338dbaa8d154e8ccb2bc"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/download/C_8900093_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/download/C_8900093_nmr-data.nef",
+      "size": 101463,
+      "blob_sha1": "000e1d1802350cb543f7596487a93e8090311d9d"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/download/C_8900093_nmr-data.str",
+      "size": 875586,
+      "blob_sha1": "fc5e1c6b1ae022c5e7cb3e6e9f2a2adb9d2e5b09"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/download/C_8900093_report.json",
+      "size": 774129,
+      "blob_sha1": "37fa2124be2a09a0bbd3bd804c569f8786bb108a"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/download/C_8900093_report.pdf",
+      "size": 298066,
+      "blob_sha1": "358c8500ceb766b507b01ead957f7f5656ee22df"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/bmrb/C_8900093/manifest.json",
+      "size": 6375,
+      "blob_sha1": "5d1273f19ab24d2c40380223ffed0fb3f8917c97"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/http-redacted.jsonl",
+      "size": 7173,
+      "blob_sha1": "bf00365f9d3e41bfcdd91adfbc27cc15f245bbbd"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/log-convert_nmr_data.json",
+      "size": 65003,
+      "blob_sha1": "1dcb1cfcb9b6e2cb4687456d12ec7bf47e64bc17"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/nmr_validation.json",
+      "size": 41238,
+      "blob_sha1": "e6ebbee95245ffb083f8c53e8f59bea3311371c8"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/observation.json",
+      "size": 703018,
+      "blob_sha1": "4d9396f4387e1edcd54411a71c37a23e04500e9e"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/output_files.json",
+      "size": 615,
+      "blob_sha1": "68732c7dcca555310a218255977da7962cc45968"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/progress.json",
+      "size": 602,
+      "blob_sha1": "9cf3cdb217872fe7e0597e260f20d60f21f0f24e"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/retrieval.json",
+      "size": 1209,
+      "blob_sha1": "89fe6e592a51f9c471b9c62735c1d666d4d971a1"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "712b7cb310ddc160721b139b2fe048e06dd0f4bb"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/download/C_8000380.zip",
+      "size": 673054,
+      "blob_sha1": "dcdee559eaaa18f2be54aae9c08025b97d726f34"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/download/C_8000380_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/download/C_8000380_nmr-data.nef",
+      "size": 101469,
+      "blob_sha1": "8200ad1cf02ebf6ce22aaa8f299734ceec7aa9ae"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/download/C_8000380_nmr-data.str",
+      "size": 875592,
+      "blob_sha1": "fe3dfed6b9861fdcc80704dc7f375adcd5dbea29"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/download/C_8000380_report.json",
+      "size": 774135,
+      "blob_sha1": "8ffd90f9329d1d9307072adb6b7c151fb2c05370"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/download/C_8000380_report.pdf",
+      "size": 305939,
+      "blob_sha1": "7ac7de203aabb1cdcc721d234a1145ba85f2481a"
+    },
+    {
+      "path": "cases/ccpn-6nom/outputs/pdbj/C_8000380/manifest.json",
+      "size": 4593,
+      "blob_sha1": "4911d9e90446e9e6387bf83b7d81d12fb66fd4d3"
+    },
+    {
+      "path": "cases/ccpn-6nom/pdbj-conversion.jsonl",
+      "size": 19048,
+      "blob_sha1": "1c9dc2449bcc95a03cf27cbf212c650e3d4b602a"
+    },
+    {
+      "path": "cases/cns-2l9r/bmrb-conversion.jsonl",
+      "size": 12791,
+      "blob_sha1": "0ab1b8a0d8e8849c617c784eb91971d9725244eb"
+    },
+    {
+      "path": "cases/cns-2l9r/inputs/00_2l9r.cif",
+      "size": 2138902,
+      "blob_sha1": "5bb079b3ccfab5a69870b3a12f91ad897f4687f1"
+    },
+    {
+      "path": "cases/cns-2l9r/inputs/01_shift-view.str",
+      "size": 131329,
+      "blob_sha1": "20f368bafb43edefe04def25796536e01750e871"
+    },
+    {
+      "path": "cases/cns-2l9r/inputs/02_hbonds.tbl",
+      "size": 3420,
+      "blob_sha1": "18063950af1fc20c8236c12272879646499d5afc"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/coordinate_validation.json",
+      "size": 6004,
+      "blob_sha1": "449c1bb906c76937a99675b8d7a6d0d2719226a7"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/http-redacted.jsonl",
+      "size": 3795,
+      "blob_sha1": "cf06aa2bbae9b7a40afff43de39b84bdf58c5c8f"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/log-convert_nmr_data.json",
+      "size": 18588,
+      "blob_sha1": "668559ee844f608db3622e7c1ae1c4cf27791fc0"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/nmr_validation.json",
+      "size": 1904,
+      "blob_sha1": "eee91a3bb1f9baadbca18ec67db2724afd037b87"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/observation.json",
+      "size": 98654,
+      "blob_sha1": "3a8ae35a55cf522223fea3cb19bea3e8cdf673a1"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "f4fd10cb396a8f10da6758149b90375ad869091e"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/progress.json",
+      "size": 543,
+      "blob_sha1": "d7a8851472d6a880ac47686cbdb9b3b390858be0"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/retrieval.json",
+      "size": 1211,
+      "blob_sha1": "2ae118c72e6afbd211e1f217b698f6d93902f6b6"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "c22a8c3e4cfe514abdf1a803ef93dfebd6cec677"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/download/C_8900079.zip",
+      "size": 672473,
+      "blob_sha1": "58e24030425342f02644af954ab0028191aa85d5"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/download/C_8900079_model.cif",
+      "size": 2139191,
+      "blob_sha1": "a1d9cda21deffead72e52fda4dfad933835d13bc"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/download/C_8900079_nmr-data.nef",
+      "size": 49870,
+      "blob_sha1": "e4b1c7bc7babeed30bd42e0a7f0b136dfc1d1e66"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/download/C_8900079_nmr-data.str",
+      "size": 204233,
+      "blob_sha1": "09c20995a373cd9a8992c446ca71071ca5507c1b"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/download/C_8900079_report.json",
+      "size": 93853,
+      "blob_sha1": "e980a81d085241349d492276cb1ab331d8319a93"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/download/C_8900079_report.pdf",
+      "size": 100132,
+      "blob_sha1": "69977da9c60cab1b78db8e52f71961c96a2a5d8b"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/bmrb/C_8900079/manifest.json",
+      "size": 4588,
+      "blob_sha1": "b1c7d9823203ed97c473b4f42e4b0ac210d69473"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/coordinate_validation.json",
+      "size": 6004,
+      "blob_sha1": "449c1bb906c76937a99675b8d7a6d0d2719226a7"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/http-redacted.jsonl",
+      "size": 6483,
+      "blob_sha1": "79d7623a373a6c1b979722b54621a377d6010511"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/log-convert_nmr_data.json",
+      "size": 18966,
+      "blob_sha1": "5ac96a6c891f8405b9323e937d1ac26db11cd731"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/nmr_validation.json",
+      "size": 1904,
+      "blob_sha1": "eee91a3bb1f9baadbca18ec67db2724afd037b87"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/observation.json",
+      "size": 99103,
+      "blob_sha1": "f2298c99da400a038e39c136db1c65481ec887db"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "094c54fe6b8d48619e131ff79b7781b7c04eb47b"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/progress.json",
+      "size": 543,
+      "blob_sha1": "1fde22a05f71d7803a9454883b6f9f41bf7908f3"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/retrieval.json",
+      "size": 1207,
+      "blob_sha1": "a59edea425e15d868b2978ea1b9a6f06bb10f6fc"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "ab3bdc9823ed2ab4420c95102fdda93f88d71c6f"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/download/C_8000381.zip",
+      "size": 679655,
+      "blob_sha1": "2bdd7cd0b5a47178a6246f3047d4de17580b3698"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/download/C_8000381_model.cif",
+      "size": 2139191,
+      "blob_sha1": "a1d9cda21deffead72e52fda4dfad933835d13bc"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/download/C_8000381_nmr-data.nef",
+      "size": 49876,
+      "blob_sha1": "f1511997d25017bd34d93bc0d8260f5595367c91"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/download/C_8000381_nmr-data.str",
+      "size": 204239,
+      "blob_sha1": "c06c25b5c616b327d5c09be0aee8b159f7850dca"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/download/C_8000381_report.json",
+      "size": 93859,
+      "blob_sha1": "e717cbc816209e2950b82402ddb5c4cb2a21e240"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/download/C_8000381_report.pdf",
+      "size": 107389,
+      "blob_sha1": "ae58ae1b31efd05a52972d5b1002aa02d611419a"
+    },
+    {
+      "path": "cases/cns-2l9r/outputs/pdbj/C_8000381/manifest.json",
+      "size": 4588,
+      "blob_sha1": "004725e2c5a011663e30f183e5fa01718307b7d2"
+    },
+    {
+      "path": "cases/cns-2l9r/pdbj-conversion.jsonl",
+      "size": 17617,
+      "blob_sha1": "fb3313b37445821ea716cb361f1662ba4e8668a2"
+    },
+    {
+      "path": "cases/cyana-6svc/bmrb-conversion.jsonl",
+      "size": 12495,
+      "blob_sha1": "362f22486ac32c40d1d16ab1bfd604553067da7c"
+    },
+    {
+      "path": "cases/cyana-6svc/inputs/4_bundleShort.upl",
+      "size": 69460,
+      "blob_sha1": "cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be"
+    },
+    {
+      "path": "cases/cyana-6svc/inputs/6SVC.cif",
+      "size": 2040680,
+      "blob_sha1": "cb98965833756214254c74ea79454c3b4c2ca153"
+    },
+    {
+      "path": "cases/cyana-6svc/inputs/bmr34432_3.str",
+      "size": 86280,
+      "blob_sha1": "82c0e49993e0223159fc3d029d2f04187278afb5"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/http-redacted.jsonl",
+      "size": 3625,
+      "blob_sha1": "aec12e073ffb7d1fe74cab357de01f016e11e403"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/log-convert_nmr_data.json",
+      "size": 21898,
+      "blob_sha1": "3507e8a3a8f76a975560273a5234bab53ac2b9b8"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/nmr_validation.json",
+      "size": 5334,
+      "blob_sha1": "102cc06616d85daf17f1d8333fe2ebc946a2e664"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/observation.json",
+      "size": 2283096,
+      "blob_sha1": "e6d73f9a1648e25ba2117e6008a6dbea356b82f8"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/output_files.json",
+      "size": 615,
+      "blob_sha1": "0ca64b53a7ad0568fa95fcbfd7951a414ecd483d"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "fa2c35a2919a4a2805d37a0402682e67f869a312"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/retrieval.json",
+      "size": 1213,
+      "blob_sha1": "fc450b852dde195ded9fb458316c46ef80bca75f"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "25c1b3ef50a7c9095f498fcbb6c34241124ea08f"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/download/C_8900080.zip",
+      "size": 774835,
+      "blob_sha1": "b1703c20c7d4dec8e04244f5e38df364c8c9d45a"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/download/C_8900080_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/download/C_8900080_nmr-data.nef",
+      "size": 94618,
+      "blob_sha1": "656280895a4624122964cde423e5e3f97d20bbca"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/download/C_8900080_nmr-data.str",
+      "size": 289124,
+      "blob_sha1": "28d638163839cf46927ac601607ff00e25c96926"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/download/C_8900080_report.json",
+      "size": 2366159,
+      "blob_sha1": "dbdd38a8b043d74a39955bde19973af5eb8c6fd8"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/download/C_8900080_report.pdf",
+      "size": 297319,
+      "blob_sha1": "ae6ca6eb2062645ce7c6eb920bfe55b458b26c2d"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/bmrb/C_8900080/manifest.json",
+      "size": 4595,
+      "blob_sha1": "4dd73d794221cb666ad67f1cc59e112602b9c1f5"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/http-redacted.jsonl",
+      "size": 6313,
+      "blob_sha1": "5f651a5717aed15d29340888b8eb81c6c6b3e04d"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/log-convert_nmr_data.json",
+      "size": 22357,
+      "blob_sha1": "25bb7ecebb9ed5a1a3fa81f11ad9a383f3e75907"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/nmr_validation.json",
+      "size": 5334,
+      "blob_sha1": "102cc06616d85daf17f1d8333fe2ebc946a2e664"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/observation.json",
+      "size": 2283554,
+      "blob_sha1": "10e5fc8ea25219d219edf90d8c219ac122db224b"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/output_files.json",
+      "size": 615,
+      "blob_sha1": "155ea60eaf536d2324590e06ee4ad1d876de695f"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "a2abdec30945e52da091addb05e627a00fbe9f9e"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/retrieval.json",
+      "size": 1209,
+      "blob_sha1": "2e3b40f8f6239ca110c83a1ddc28f7fea7a0bda4"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "23053a69cd3cb9af1e28cb09520684ce5b8fa7f6"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/download/C_8000382.zip",
+      "size": 781832,
+      "blob_sha1": "e0efb5d8769d45cc4731de4825b8eeee7771d4a4"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/download/C_8000382_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/download/C_8000382_nmr-data.nef",
+      "size": 94624,
+      "blob_sha1": "508dd24b8de3b42b8bb0c86abfb76c57acf57db2"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/download/C_8000382_nmr-data.str",
+      "size": 289130,
+      "blob_sha1": "5f7e35d43e9a4502d60c7c3de3596728a96b5ba1"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/download/C_8000382_report.json",
+      "size": 2366165,
+      "blob_sha1": "ab55bcf3eccc82fd30937806a10386a1f76ca6c0"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/download/C_8000382_report.pdf",
+      "size": 305234,
+      "blob_sha1": "5c163786c5ded8746ae5c1608079dc3b8a68e10e"
+    },
+    {
+      "path": "cases/cyana-6svc/outputs/pdbj/C_8000382/manifest.json",
+      "size": 4595,
+      "blob_sha1": "79741cd7286aea2ac59da278e6638bb17e1f65ae"
+    },
+    {
+      "path": "cases/cyana-6svc/pdbj-conversion.jsonl",
+      "size": 17321,
+      "blob_sha1": "ae2986de482ef151e417b93f2ac8390f073b4d33"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/bmrb-conversion.jsonl",
+      "size": 12191,
+      "blob_sha1": "881763366c7f57b9e4f86b42d10f25d0b06e9274"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/inputs/1_cycle7.noa",
+      "size": 105866,
+      "blob_sha1": "2d54df90a8de429f86f7d4b4f7db8475714e7add"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/inputs/6BJF.cif",
+      "size": 433696,
+      "blob_sha1": "8ee4252dd1d7cbf8df0565134e494304f300e3a3"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/inputs/bmr30371_3-without-peaks.str",
+      "size": 45947,
+      "blob_sha1": "e156281954137fbf808da371302a54d035eaf9c3"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/coordinate_validation.json",
+      "size": 833,
+      "blob_sha1": "c08f0280521fb2d3c7978afb9d9ac2a9b130522a"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/http-redacted.jsonl",
+      "size": 3466,
+      "blob_sha1": "3ab3d6a7b4e2fcc89f4e41d85524bfc46efd6bc7"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/log-convert_nmr_data.json",
+      "size": 17545,
+      "blob_sha1": "a9f709974d2a849e13c0427c61c42e36f0aaee50"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/nmr_validation.json",
+      "size": 1746,
+      "blob_sha1": "4bd05576651df43f7cbbd8a89c2e744a6ba37af3"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/observation.json",
+      "size": 202860,
+      "blob_sha1": "b8d3efe9c6993290fbdf58be89b286ed6e3c47cc"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "8554f5566dd27af10b2e80a22aef96b71165d8c0"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/progress.json",
+      "size": 496,
+      "blob_sha1": "d474b32b9f2eb07671c778c37767ee9c57beb08f"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/retrieval.json",
+      "size": 1211,
+      "blob_sha1": "94736ff76bf48d55ddbeb0f5df2cef9280a27425"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "16581ddc09047e236162716fc58359495f222a9c"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/download/C_8900081.zip",
+      "size": 302162,
+      "blob_sha1": "9fa5888f6ff2f6a91837d08925b523cd42cc3651"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/download/C_8900081_model.cif",
+      "size": 433975,
+      "blob_sha1": "794c88e9910da65b76894d4d791e6181703d1e49"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/download/C_8900081_nmr-data.nef",
+      "size": 31838,
+      "blob_sha1": "17d4112e7ee051651d4fa969f6f530a629909597"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/download/C_8900081_nmr-data.str",
+      "size": 107709,
+      "blob_sha1": "267b269b3c66e0cd5bd187a6342969628d00aca0"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/download/C_8900081_report.json",
+      "size": 191806,
+      "blob_sha1": "372af770235a0d82127b4be8e05777ebab5d4f3a"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/download/C_8900081_report.pdf",
+      "size": 238096,
+      "blob_sha1": "e2fe823eab1606711353924087822dbdebe64524"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/bmrb/C_8900081/manifest.json",
+      "size": 4594,
+      "blob_sha1": "e8fa3e956a8c891adea042abe0acb3f52467e5b7"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/coordinate_validation.json",
+      "size": 833,
+      "blob_sha1": "c08f0280521fb2d3c7978afb9d9ac2a9b130522a"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/http-redacted.jsonl",
+      "size": 5482,
+      "blob_sha1": "675252b3975fc84308fd5d89ffc1a573a12892ae"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/log-convert_nmr_data.json",
+      "size": 17920,
+      "blob_sha1": "8da618855aa793dffb4e5453f5acfa728d94b581"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/nmr_validation.json",
+      "size": 1746,
+      "blob_sha1": "4bd05576651df43f7cbbd8a89c2e744a6ba37af3"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/observation.json",
+      "size": 202917,
+      "blob_sha1": "3ecf2c982ad0808782b79f177df7756349052c18"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "bf0bf550501c4b9d3489c1e666876fcba073b58c"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/progress.json",
+      "size": 496,
+      "blob_sha1": "8b3ab7cb2cd6e3fdb04a09f01e91dd4e68b7ba60"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/retrieval.json",
+      "size": 1207,
+      "blob_sha1": "7afeb3d8a81183654c60e48d0ff5f95fc0e24676"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "6493d4d430f36b2434e6f06c2ecef73b79ce4247"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/download/C_8000383.zip",
+      "size": 310166,
+      "blob_sha1": "580144ee64a2d3d96962de580819bd01e8e4fea0"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/download/C_8000383_model.cif",
+      "size": 433975,
+      "blob_sha1": "794c88e9910da65b76894d4d791e6181703d1e49"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/download/C_8000383_nmr-data.nef",
+      "size": 31844,
+      "blob_sha1": "bc28f9964bcde328c10796049a1fa7211b4eea96"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/download/C_8000383_nmr-data.str",
+      "size": 107715,
+      "blob_sha1": "5c59d6a9dba5bcd5e6eb87fb7db04d2aabd54b2f"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/download/C_8000383_report.json",
+      "size": 191812,
+      "blob_sha1": "238f883fa9c9e0e569081e056b46eb065acdacff"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/download/C_8000383_report.pdf",
+      "size": 245915,
+      "blob_sha1": "eeee33c04218106fe189d7bbc39b295db6bc1d97"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/outputs/pdbj/C_8000383/manifest.json",
+      "size": 4594,
+      "blob_sha1": "b0620e4e85cd3b48c60e382c3f3b2616d33caa81"
+    },
+    {
+      "path": "cases/cyana-noa-6bjf/pdbj-conversion.jsonl",
+      "size": 15809,
+      "blob_sha1": "bd7e9809087dd6d4b5f41a9fc3f6aa84c0471d69"
+    },
+    {
+      "path": "cases/dynamo-1d3z/bmrb-conversion.jsonl",
+      "size": 15868,
+      "blob_sha1": "5d4d81a70b2047dea1737dbe3d666090d8e952a8"
+    },
+    {
+      "path": "cases/dynamo-1d3z/inputs/1D3Z.cif",
+      "size": 1116383,
+      "blob_sha1": "df110f0df71b8d4bbce49afe47609837c5a94775"
+    },
+    {
+      "path": "cases/dynamo-1d3z/inputs/bmr5387_3.str",
+      "size": 194606,
+      "blob_sha1": "90548b8cc2e09644bd4a1d627bc70c04ddd96395"
+    },
+    {
+      "path": "cases/dynamo-1d3z/inputs/noes.tab",
+      "size": 886999,
+      "blob_sha1": "05a2e08b7a678c68d5a055b2c931ab6f265a0c05"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/coordinate_validation.json",
+      "size": 7323,
+      "blob_sha1": "98511ed6d848b3a66f82d15f6d70e61ff1df20bd"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/http-redacted.jsonl",
+      "size": 3953,
+      "blob_sha1": "68a0546d4d70dcb703676b6d766f35bff935fd29"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/log-convert_nmr_data.json",
+      "size": 23180,
+      "blob_sha1": "38e8b13f115b436201405352a4b63c11012e4a6b"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/nmr_validation.json",
+      "size": 5584,
+      "blob_sha1": "fb88f92f67b3cfcc37cf6051e4145cec0f8ec260"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/observation.json",
+      "size": 12292796,
+      "blob_sha1": "e0858909e637e2f9d06e9ce2de766436f33cbd3b"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/output_files.json",
+      "size": 618,
+      "blob_sha1": "20e8e0481214caf5f900e5dec59aa177e887355f"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/progress.json",
+      "size": 548,
+      "blob_sha1": "2454acb4afb3678dd66aad07826bfd68d967b53e"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/retrieval.json",
+      "size": 1217,
+      "blob_sha1": "fb5f5e4397cd23d6016ed033d4d18996b4c5a345"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "ce5175fed2c5ae50323c387672d9e99a4be5da39"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/download/C_8900082.zip",
+      "size": 1146879,
+      "blob_sha1": "7b23b76a9024d2f2cb6587fc1aebd64b8f52d0ae"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/download/C_8900082_model.cif",
+      "size": 1116702,
+      "blob_sha1": "fb35678da3581824a9ef84ca8a0fa08f1740296e"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/download/C_8900082_nmr-data.nef",
+      "size": 663717,
+      "blob_sha1": "3a19e4171845d9c4478370dbf82d329aa1851239"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/download/C_8900082_nmr-data.str",
+      "size": 2533592,
+      "blob_sha1": "582eacf25c2ecc7f5cc5072e64991b80471de736"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/download/C_8900082_report.json",
+      "size": 12958509,
+      "blob_sha1": "d358c9713e49dfb78038c7612a990752a5a4a960"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/download/C_8900082_report.pdf",
+      "size": 282103,
+      "blob_sha1": "063f04fe466b6732684ee4ca02ce22788a4d6f92"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/bmrb/C_8900082/manifest.json",
+      "size": 4600,
+      "blob_sha1": "c85a8d21dfcb9e76d86984bc559cadf2c23f80bf"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/coordinate_validation.json",
+      "size": 7323,
+      "blob_sha1": "98511ed6d848b3a66f82d15f6d70e61ff1df20bd"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/http-redacted.jsonl",
+      "size": 8825,
+      "blob_sha1": "c4ad648f4f98f53d21a4ce1668548e2acc93cda6"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/log-convert_nmr_data.json",
+      "size": 24619,
+      "blob_sha1": "441df3c5bdf1feb0677c7142ee6a1fe0dd17790e"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/nmr_validation.json",
+      "size": 5584,
+      "blob_sha1": "fb88f92f67b3cfcc37cf6051e4145cec0f8ec260"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/observation.json",
+      "size": 12293845,
+      "blob_sha1": "02103c2bb3a1f1ee6acf95c8478e3789a1954eed"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/output_files.json",
+      "size": 618,
+      "blob_sha1": "5a0ed4cb791bdd04ccb9edb714a2fce14ee01e78"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/progress.json",
+      "size": 548,
+      "blob_sha1": "0f9dedb406a1de1ad8dfb0c6d5f79f02a228f5df"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/retrieval.json",
+      "size": 1213,
+      "blob_sha1": "f042b682c16a7c27c88081d51f4e4180f499c2fb"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "129c42d1c67973e7300db75fb704e0de43f15bc3"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/download/C_8000384.zip",
+      "size": 1154690,
+      "blob_sha1": "18ec85fbb24978abd7a1fdb0280f2f06f1393f74"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/download/C_8000384_model.cif",
+      "size": 1116702,
+      "blob_sha1": "fb35678da3581824a9ef84ca8a0fa08f1740296e"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/download/C_8000384_nmr-data.nef",
+      "size": 663723,
+      "blob_sha1": "1f360d7cdc86922c849fbe0385ab8665a71cf50b"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/download/C_8000384_nmr-data.str",
+      "size": 2533598,
+      "blob_sha1": "1f5138e2860cbbe9d7aa1760021a62b5c06a8d6b"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/download/C_8000384_report.json",
+      "size": 12958515,
+      "blob_sha1": "b803e33b2cc3c35ffdab14e7ef4d7d8319fc98bb"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/download/C_8000384_report.pdf",
+      "size": 289952,
+      "blob_sha1": "7e24e99c156d3945a09744308bf415046eed5361"
+    },
+    {
+      "path": "cases/dynamo-1d3z/outputs/pdbj/C_8000384/manifest.json",
+      "size": 4600,
+      "blob_sha1": "538ee23f550cb160b947941906597b08cffc85b6"
+    },
+    {
+      "path": "cases/dynamo-1d3z/pdbj-conversion.jsonl",
+      "size": 27466,
+      "blob_sha1": "bc3cec393f7cd469d4324783217d81810a751f42"
+    },
+    {
+      "path": "cases/gromacs-6nom/bmrb-conversion.jsonl",
+      "size": 13003,
+      "blob_sha1": "1ddf49852a2b7968c5abd0206880c09ec9feee7a"
+    },
+    {
+      "path": "cases/gromacs-6nom/inputs/6NOM.cif",
+      "size": 1293747,
+      "blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d"
+    },
+    {
+      "path": "cases/gromacs-6nom/inputs/6nom-atom-map.top",
+      "size": 62791,
+      "blob_sha1": "cc8adf0f7f10af67a5ddba2971b6b5f854f2930d"
+    },
+    {
+      "path": "cases/gromacs-6nom/inputs/6nom-study-distance-subset.itp",
+      "size": 10395,
+      "blob_sha1": "0c104df538be54b0462ed5c50204d3162d4b894e"
+    },
+    {
+      "path": "cases/gromacs-6nom/inputs/bmr30561_3-without-peaks.str",
+      "size": 109618,
+      "blob_sha1": "8d1b3ddb258d451c73f37e322fd1d67d74d67cca"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/http-redacted.jsonl",
+      "size": 3830,
+      "blob_sha1": "9989150159122b19a2c3d980bf29f50733bd9389"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/log-convert_nmr_data.json",
+      "size": 18779,
+      "blob_sha1": "989d3596796360f1e3adcffd62462ab720106f14"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/nmr_validation.json",
+      "size": 2977,
+      "blob_sha1": "96ca8ce7e06e16ed39ea6235fbd08fcfa3853981"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/observation.json",
+      "size": 266023,
+      "blob_sha1": "af3f8849c176f8a30e4f43195492a645f5123afc"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "d26cf67c5ddf6919d9dbd2f5f308295c2d98e94b"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/progress.json",
+      "size": 503,
+      "blob_sha1": "d169e9bd63bf5dfa09e44d769f61900ee0252f95"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "6f24b55bb3b07eae498188309b4cac065cd039a2"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "dcd4dcdc2d167401ca53d52f4974065da6159dbe"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/download/C_8900083.zip",
+      "size": 522757,
+      "blob_sha1": "9bbc9e87f685cf1e2b5d44a83b60d5c53ee00fa5"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/download/C_8900083_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/download/C_8900083_nmr-data.nef",
+      "size": 59480,
+      "blob_sha1": "4b39cce6c192580aa4991a800e3f9fd3c971ebc4"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/download/C_8900083_nmr-data.str",
+      "size": 180358,
+      "blob_sha1": "1523316d5792a3b86be2227aa539534e9af367f0"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/download/C_8900083_report.json",
+      "size": 249869,
+      "blob_sha1": "84718a5576acf3267e587f4234c187ef067886af"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/download/C_8900083_report.pdf",
+      "size": 248692,
+      "blob_sha1": "ff264645e8646c71c68891fdc6b7516b08b74a62"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/bmrb/C_8900083/manifest.json",
+      "size": 4594,
+      "blob_sha1": "6f2a3947144dedcc142c900b263146dc6efce4f8"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/http-redacted.jsonl",
+      "size": 7190,
+      "blob_sha1": "9e90427b0f3deba4ec6c8e3977728b3cc6ad8182"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/log-convert_nmr_data.json",
+      "size": 19154,
+      "blob_sha1": "df858334ca29cdc300a48ce564abc60131ba224d"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/nmr_validation.json",
+      "size": 2977,
+      "blob_sha1": "96ca8ce7e06e16ed39ea6235fbd08fcfa3853981"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/observation.json",
+      "size": 266463,
+      "blob_sha1": "af08b26cffc46ef0fecc8e22110d0dc51c5f62ae"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "9e96531262ba4605b369f300223b76a5d935bf88"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/progress.json",
+      "size": 503,
+      "blob_sha1": "bee5e1fe556af752172008acf66bf0c1b01bae6d"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "05348d129a02d2af4c1407dc16d796a805e9c8eb"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "e7fd6d22ef6e238abe7077d69165b02d8740abc7"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/download/C_8000385.zip",
+      "size": 530400,
+      "blob_sha1": "af0dca250e21d8e07746bce5df9c0feb3b343355"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/download/C_8000385_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/download/C_8000385_nmr-data.nef",
+      "size": 59486,
+      "blob_sha1": "a22b20e635b80814c3602938cf3bfc5f33c18f5c"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/download/C_8000385_nmr-data.str",
+      "size": 180364,
+      "blob_sha1": "29111622d8a50371e49ad7f0a78efec9804c4760"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/download/C_8000385_report.json",
+      "size": 249875,
+      "blob_sha1": "6cf3acf30da71c209835b255f13622997d06bd48"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/download/C_8000385_report.pdf",
+      "size": 256479,
+      "blob_sha1": "0140225b08b2fb8fdf4ab6d448867b62e95ea164"
+    },
+    {
+      "path": "cases/gromacs-6nom/outputs/pdbj/C_8000385/manifest.json",
+      "size": 4594,
+      "blob_sha1": "550d7c73d4ba78f8934e3e6ac18a850ee1131582"
+    },
+    {
+      "path": "cases/gromacs-6nom/pdbj-conversion.jsonl",
+      "size": 21843,
+      "blob_sha1": "9406d28eff2d93c508c6065c8bd59cc0a4e2579e"
+    },
+    {
+      "path": "cases/nef-1pqx/bmrb-conversion.jsonl",
+      "size": 11666,
+      "blob_sha1": "638466f137b6443f5205d90b9aed722db28a821d"
+    },
+    {
+      "path": "cases/nef-1pqx/inputs/1pqx.nef",
+      "size": 317249,
+      "blob_sha1": "d89374457abf3df5ef568209d9a4465b407b37cd"
+    },
+    {
+      "path": "cases/nef-1pqx/inputs/1pqx.pdb",
+      "size": 1193697,
+      "blob_sha1": "8ed5081962dc177851311faf73c441ea30dda61d"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/coordinate_validation.json",
+      "size": 26227,
+      "blob_sha1": "d6706b6a3d2b83d0f9c1d7dc5d2aa6fc30cf3eb8"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/http-redacted.jsonl",
+      "size": 3279,
+      "blob_sha1": "180f8bf77e8f579525b5a981e1d111bdb51a8ab0"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/log-convert_nmr_data.json",
+      "size": 47779,
+      "blob_sha1": "fed15638787a9b61280ff7385906d9f767555929"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/nmr_validation.json",
+      "size": 6299,
+      "blob_sha1": "9d5da0b84a49321a6685cd88c216e6033b1e4c39"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/observation.json",
+      "size": 290739,
+      "blob_sha1": "f8a47772d7bc46e9e03383b333bc5db43e1d025a"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/output_files.json",
+      "size": 398,
+      "blob_sha1": "7e671341466d2e6d1e5720360d9ddaffda584189"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/progress.json",
+      "size": 505,
+      "blob_sha1": "dd72471c0d61ff685fc3d6279ff43046c667f156"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/retrieval.json",
+      "size": 877,
+      "blob_sha1": "db55916b9f3347c68afc1c2c21065251fdbad5b5"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "5544ae2d8ce6069f7df5ca8764a3df57ef993a4b"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/download/C_8900084.zip",
+      "size": 311010,
+      "blob_sha1": "30a8788be50334dcab9b7a2ff5687abaa8e13f6d"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/download/C_8900084_model.cif",
+      "size": 1292460,
+      "blob_sha1": "6878497720f2b8e48d9084102d5c124b330900ca"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/download/C_8900084_nmr-data.str",
+      "size": 4667,
+      "blob_sha1": "6733cddca15361141b86f0f6862b920992bedda6"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/download/C_8900084_report.json",
+      "size": 196239,
+      "blob_sha1": "72b65527976b0f7c92d52d93a7e3f594d86a8e9b"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/bmrb/C_8900084/manifest.json",
+      "size": 4089,
+      "blob_sha1": "6b7a4b2aa6ee5f6edbf84d9dae9a6ef2905b6906"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/coordinate_validation.json",
+      "size": 26227,
+      "blob_sha1": "d6706b6a3d2b83d0f9c1d7dc5d2aa6fc30cf3eb8"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/http-redacted.jsonl",
+      "size": 6303,
+      "blob_sha1": "5bb724848121c675e92a555adf390a83634c4fed"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/log-convert_nmr_data.json",
+      "size": 48997,
+      "blob_sha1": "c7169d6dd9d03f1c1c5b54270f6a9c43029097fe"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/nmr_validation.json",
+      "size": 6299,
+      "blob_sha1": "9d5da0b84a49321a6685cd88c216e6033b1e4c39"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/observation.json",
+      "size": 291392,
+      "blob_sha1": "fbf9bb3635c5cd9444732801ae565672e71c3f04"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/output_files.json",
+      "size": 398,
+      "blob_sha1": "0928ca953693c2cc95b5a3c4a4ee9f08e9d8b9aa"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/progress.json",
+      "size": 505,
+      "blob_sha1": "da06ba34c2bf4e8505bf818f92798118e6f99eb8"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/retrieval.json",
+      "size": 873,
+      "blob_sha1": "530b7c519847d9dabc8c0f62b4374431dd02dd6b"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "74b420def9cdd3cd0447b705adcfb27bc6281c35"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/download/C_8000386.zip",
+      "size": 311016,
+      "blob_sha1": "58985f9cb939c6721049beeddd3f73b339a6ad99"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/download/C_8000386_model.cif",
+      "size": 1292460,
+      "blob_sha1": "6878497720f2b8e48d9084102d5c124b330900ca"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/download/C_8000386_nmr-data.str",
+      "size": 4667,
+      "blob_sha1": "9f1d89bb4abd914938ec0e8d5e993ea5ed1dd110"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/download/C_8000386_report.json",
+      "size": 196245,
+      "blob_sha1": "6b22c786a71ba1fed2591bf780023d11d6f5a3c6"
+    },
+    {
+      "path": "cases/nef-1pqx/outputs/pdbj/C_8000386/manifest.json",
+      "size": 4089,
+      "blob_sha1": "5b27441ed50978a2a5ac1c501bc26d5dfb966129"
+    },
+    {
+      "path": "cases/nef-1pqx/pdbj-conversion.jsonl",
+      "size": 17096,
+      "blob_sha1": "fcef7c78444f75a1d876aa5b2b73865fb44a67d6"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/bmrb-conversion.jsonl",
+      "size": 14969,
+      "blob_sha1": "ea1ad16dec838da80c1a160c2297b976553674b3"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/inputs/8SG2.cif",
+      "size": 5252744,
+      "blob_sha1": "a710e4d5e440f7f75b15b20897a852648dd39d60"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/inputs/8sg2-distance_H-bond.upl",
+      "size": 122618,
+      "blob_sha1": "ec17305199112ffd7819709a1f8ed7c5cb778fcb"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/inputs/8sg2-nmrpipe-peaks.tab",
+      "size": 105067,
+      "blob_sha1": "a7753a59eed57e1ca09e9c821129c4134aa91228"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/inputs/bmr31080_3-without-peaks.str",
+      "size": 420510,
+      "blob_sha1": "2c1dea9b0ff895c6f501bed42dc756304157c03a"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/coordinate_validation.json",
+      "size": 26682,
+      "blob_sha1": "87ed9b0dd9d30d81dd77b610a620540ecc528dcc"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/http-redacted.jsonl",
+      "size": 4839,
+      "blob_sha1": "f40bdd63fcf18ce873a5fba3cc78d2a16a4b7742"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/log-convert_nmr_data.json",
+      "size": 53336,
+      "blob_sha1": "9190769425d138b546856c2468b49f72384b47c2"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/nmr_validation.json",
+      "size": 30937,
+      "blob_sha1": "618cee7f3a880c4cae4b0bee83dbb8e7d651590d"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/observation.json",
+      "size": 3937130,
+      "blob_sha1": "aab4dd2c39f7a386f4159b82b8cdce5d84aca017"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "a0bc4386ecd6fc7ef8b53f762e68aa17162e6688"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/progress.json",
+      "size": 675,
+      "blob_sha1": "3c93a35d418ca5719b1d06cea179ce077ee2f245"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/retrieval.json",
+      "size": 1216,
+      "blob_sha1": "699611af528bbf81350ce3bc9a84c15595063b6c"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "5534b307d72e37fc6cf889eb1ffbfdb446cd56b1"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/download/C_8900085.zip",
+      "size": 1825488,
+      "blob_sha1": "516c423c4498cd939ecbfa72ed2c9d554fbec656"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/download/C_8900085_model.cif",
+      "size": 5252910,
+      "blob_sha1": "56edc20a9e45818cc46085b5cef22b7e3e7379f6"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/download/C_8900085_nmr-data.nef",
+      "size": 520228,
+      "blob_sha1": "384cbdd0c8b77b494bbc0357df108ff6661672fe"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/download/C_8900085_nmr-data.str",
+      "size": 1737661,
+      "blob_sha1": "54e3d25e8dea72c8ecca20b5239acf4c3ef9d68b"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/download/C_8900085_report.json",
+      "size": 4031651,
+      "blob_sha1": "afc93c19c22aaf287d550e1339dc5c9fc63ce291"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/download/C_8900085_report.pdf",
+      "size": 326443,
+      "blob_sha1": "f1a735008cddd4ea004b49026a5d2c95145de434"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/bmrb/C_8900085/manifest.json",
+      "size": 4601,
+      "blob_sha1": "ef038ed8ed99d5fc8289c9f46726375c6056218d"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/coordinate_validation.json",
+      "size": 26682,
+      "blob_sha1": "87ed9b0dd9d30d81dd77b610a620540ecc528dcc"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/http-redacted.jsonl",
+      "size": 14415,
+      "blob_sha1": "7fe9999d941facf5e645f8aae7f64a26ab67c9b9"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/log-convert_nmr_data.json",
+      "size": 55071,
+      "blob_sha1": "9f45bef1b7e054602fe7be900f9939a8aa64d748"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/nmr_validation.json",
+      "size": 30937,
+      "blob_sha1": "3d98bd34556bbfec218cfd182cf31856c0134ebe"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/observation.json",
+      "size": 3939735,
+      "blob_sha1": "41008526b9f3e052e2c61077803737c381b804c3"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "39bb88089da6ed767439c903b64ff8fb150cecb3"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/progress.json",
+      "size": 675,
+      "blob_sha1": "34c6e3783a015df8c03d3186355c4408948b6255"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "1abb492fc7192af8be3da03ef6f0135c62d3055e"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "6525282e6a085d18e7e2678b41b6adaad3582b01"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/download/C_8000387.zip",
+      "size": 1833492,
+      "blob_sha1": "8b85ee07fdfa08205333ffd3a6bc42d8e308a5aa"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/download/C_8000387_model.cif",
+      "size": 5252910,
+      "blob_sha1": "56edc20a9e45818cc46085b5cef22b7e3e7379f6"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/download/C_8000387_nmr-data.nef",
+      "size": 520234,
+      "blob_sha1": "417ae9ffccf627f6ee3bce6fab0d77ae5f4b0e9c"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/download/C_8000387_nmr-data.str",
+      "size": 1737667,
+      "blob_sha1": "8d1556e8017804b0583aaae95ec103cfb53d16c2"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/download/C_8000387_report.json",
+      "size": 4031657,
+      "blob_sha1": "9e7786afebf67b02139668c5640df6c2665d632b"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/download/C_8000387_report.pdf",
+      "size": 334445,
+      "blob_sha1": "a099ecfee68916e6eef5d371665d3f5bfcdd29a7"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/outputs/pdbj/C_8000387/manifest.json",
+      "size": 4602,
+      "blob_sha1": "f9b313a07732378c6b30d135979dc38fe91dc34a"
+    },
+    {
+      "path": "cases/nmrpipe-8sg2/pdbj-conversion.jsonl",
+      "size": 37876,
+      "blob_sha1": "4a26707c4bf28fe8d9e8596245d6d9588f0f761f"
+    },
+    {
+      "path": "cases/nmrview-7uv4/bmrb-conversion.jsonl",
+      "size": 13529,
+      "blob_sha1": "a69e28d01fe73851bdd5cb2bbe11101875e374ae"
+    },
+    {
+      "path": "cases/nmrview-7uv4/inputs/7uv4.cif",
+      "size": 1765292,
+      "blob_sha1": "3a85a14b064ef6d56f4b77449a67396cae594c7c"
+    },
+    {
+      "path": "cases/nmrview-7uv4/inputs/bmr31016_3-without-peaks.str",
+      "size": 114949,
+      "blob_sha1": "283d2b9aeccd184462f73830f87b6f0617944eca"
+    },
+    {
+      "path": "cases/nmrview-7uv4/inputs/noe.tbl",
+      "size": 8632,
+      "blob_sha1": "cc495786e4991acaf0ed0f0680f6aa55d3da7431"
+    },
+    {
+      "path": "cases/nmrview-7uv4/inputs/spectral_peak_list_1.txt",
+      "size": 1960,
+      "blob_sha1": "7c3b3b305869309a305e172b6997bc6929a087ff"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/coordinate_validation.json",
+      "size": 8736,
+      "blob_sha1": "8a5dddbaf1af4cb5afaeff19a2f09089c77d9c48"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/http-redacted.jsonl",
+      "size": 4148,
+      "blob_sha1": "7678bcdef817071827398998f5d9c62f2d5013f3"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/log-convert_nmr_data.json",
+      "size": 31338,
+      "blob_sha1": "09021a87f1df9da29dee3c2effe4e36b70d767dc"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/nmr_validation.json",
+      "size": 18701,
+      "blob_sha1": "c90d104b7c2eefec4b504d77fda604c717352bdd"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/observation.json",
+      "size": 216598,
+      "blob_sha1": "01bd9f6fb4d6f81ae804031cb4781e727857105a"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "60ea312391dcd19b492fc79900cc9614b4ca1c15"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/progress.json",
+      "size": 492,
+      "blob_sha1": "54bda5c5b0c8389f8977c73eb90e5d41f4983559"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "ef58e28f6a867eb53a21c023b988dcd526e68059"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "3a05d8bd69a9f02e71457760eaf8a21b7fcfa9fa"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/download/C_8900086.zip",
+      "size": 607665,
+      "blob_sha1": "55b30a8789a2bf238b2700b445012fc471194499"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/download/C_8900086_model.cif",
+      "size": 1765178,
+      "blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/download/C_8900086_nmr-data.nef",
+      "size": 57737,
+      "blob_sha1": "ab4bb182032bd7d8978089dea4035bb139df622e"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/download/C_8900086_nmr-data.str",
+      "size": 177556,
+      "blob_sha1": "6d4d2732e67e35bb9e31dc2a360a5b11306cb036"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/download/C_8900086_report.json",
+      "size": 215096,
+      "blob_sha1": "f93ff7e2df4a83534147b6dd5ca12e1cb6eb1e88"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/download/C_8900086_report.pdf",
+      "size": 223312,
+      "blob_sha1": "f6b268e81db0c607ae10cc18e5b1f8d655ed5f93"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/bmrb/C_8900086/manifest.json",
+      "size": 4595,
+      "blob_sha1": "c667afb548d652a40f22f34c356c502f57ce81ab"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/coordinate_validation.json",
+      "size": 8736,
+      "blob_sha1": "8a5dddbaf1af4cb5afaeff19a2f09089c77d9c48"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/http-redacted.jsonl",
+      "size": 7340,
+      "blob_sha1": "c812f1362499adad2459469751e5a7efb68510c8"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/log-convert_nmr_data.json",
+      "size": 31863,
+      "blob_sha1": "35f3c4a29500f5d5d3de13e4bea98713eaf43d66"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/nmr_validation.json",
+      "size": 18701,
+      "blob_sha1": "996a859dce8eb5a87c71d60e322b7d0cb71d3e7a"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/observation.json",
+      "size": 217232,
+      "blob_sha1": "23a073d9acca44097c786ebeddcc9c3ee3a8517a"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "537beab70024438f1bdb8dc1d2be88bc0fb98e19"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/progress.json",
+      "size": 492,
+      "blob_sha1": "9360b94ba7a5bc9538e6a4684165d1881ed69cce"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "0c3105c7038783385aa215d12df97f13da1f4093"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "64562b0aaadc3c73a520c3f86ca408c886ac9a43"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/download/C_8000388.zip",
+      "size": 615401,
+      "blob_sha1": "0ff3fa5f5a31064354143f5c23e27aee8069dc08"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/download/C_8000388_model.cif",
+      "size": 1765178,
+      "blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/download/C_8000388_nmr-data.nef",
+      "size": 57743,
+      "blob_sha1": "fc73174205fcd55c1029a2db75f10822ba80dd92"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/download/C_8000388_nmr-data.str",
+      "size": 177562,
+      "blob_sha1": "6e2b7b2405528b201f87b59c435b56624c4048fb"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/download/C_8000388_report.json",
+      "size": 215102,
+      "blob_sha1": "7840d80cc03df2b09321b4a48fefe563fdf9fd76"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/download/C_8000388_report.pdf",
+      "size": 231273,
+      "blob_sha1": "f0745dab7d76ff431d9b74a5b9f88b73b5c403e6"
+    },
+    {
+      "path": "cases/nmrview-7uv4/outputs/pdbj/C_8000388/manifest.json",
+      "size": 4595,
+      "blob_sha1": "f6bcfe2edee278c88661ac4ab27b3730ce4cc484"
+    },
+    {
+      "path": "cases/nmrview-7uv4/pdbj-conversion.jsonl",
+      "size": 19262,
+      "blob_sha1": "35e841c3b0673f3cd34819b5739ca9b2f6e0984c"
+    },
+    {
+      "path": "cases/pales-unmatched/bmrb-conversion.jsonl",
+      "size": 12262,
+      "blob_sha1": "0666193ea102ffa9a739041b1a5a257b2e562021"
+    },
+    {
+      "path": "cases/pales-unmatched/inputs/1D3Z.cif",
+      "size": 1116383,
+      "blob_sha1": "df110f0df71b8d4bbce49afe47609837c5a94775"
+    },
+    {
+      "path": "cases/pales-unmatched/inputs/bmr5387_3.str",
+      "size": 194606,
+      "blob_sha1": "90548b8cc2e09644bd4a1d627bc70c04ddd96395"
+    },
+    {
+      "path": "cases/pales-unmatched/inputs/ubiquitin_rdc.tbl",
+      "size": 3318,
+      "blob_sha1": "2342a441faa5bdd935c83963e1c9fa3b327aefb7"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/coordinate_validation.json",
+      "size": 7323,
+      "blob_sha1": "98511ed6d848b3a66f82d15f6d70e61ff1df20bd"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/http-redacted.jsonl",
+      "size": 3456,
+      "blob_sha1": "b67ba7f352e6143ee08ad57109ef7c2f882db478"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/log-convert_nmr_data.json",
+      "size": 38474,
+      "blob_sha1": "baa382426069ed502ccffc81a0988d454c806832"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/nmr_validation.json",
+      "size": 18836,
+      "blob_sha1": "43870235bb426cf91562e04e2e6d6abd90e46973"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/observation.json",
+      "size": 89810,
+      "blob_sha1": "b74c93883660f9f2c75bdba530ffd96a5677fad2"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "c38c25310e2836f8cf26d86f275bcbb5400b43d0"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/progress.json",
+      "size": 592,
+      "blob_sha1": "2502bf4bded8c6c53b806e68e6200fa569f60750"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "e994caae1dac41a12e3d15ca8e2488a64ce5fc20"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "dc983e7ca8b09707b53ae05be4b84e24fcd7d10e"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/download/C_8900087.zip",
+      "size": 409216,
+      "blob_sha1": "06613935023abd5eae28ee6c8dafb08305d6be1a"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/download/C_8900087_model.cif",
+      "size": 1116702,
+      "blob_sha1": "fb35678da3581824a9ef84ca8a0fa08f1740296e"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/download/C_8900087_nmr-data.nef",
+      "size": 51842,
+      "blob_sha1": "92f15856b10ad0110a20fc0920b4be8430b142c3"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/download/C_8900087_nmr-data.str",
+      "size": 207735,
+      "blob_sha1": "f1420065230e948b819d496dbf351f34d28af4aa"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/download/C_8900087_report.json",
+      "size": 105275,
+      "blob_sha1": "1330dfcf1dc63d9577862415005661d0188246f8"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/download/C_8900087_report.pdf",
+      "size": 108168,
+      "blob_sha1": "1d720904641b7b3205ae4967e9bc483e688e8f74"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/bmrb/C_8900087/manifest.json",
+      "size": 4597,
+      "blob_sha1": "752cb22575d1b0164c1afa6776bfcfc978332016"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/coordinate_validation.json",
+      "size": 7323,
+      "blob_sha1": "98511ed6d848b3a66f82d15f6d70e61ff1df20bd"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/http-redacted.jsonl",
+      "size": 5808,
+      "blob_sha1": "038fecc7d2957d29a1efe62446802e2dd9beff68"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/log-convert_nmr_data.json",
+      "size": 39018,
+      "blob_sha1": "cfd724b2232b968ee57dc9319214b7f7f4076ebf"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/nmr_validation.json",
+      "size": 18836,
+      "blob_sha1": "43870235bb426cf91562e04e2e6d6abd90e46973"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/observation.json",
+      "size": 90267,
+      "blob_sha1": "55be43a74eecfde621492e2e4c3d22e570ecfa62"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "db36f00165513c9028cd442a6b2cd7d0824307ea"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/progress.json",
+      "size": 592,
+      "blob_sha1": "e078cafa100974d2e74d95ca05a03aa8f3be4e42"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "81ac91543afb8ff6da88f0bcdcc701df548254f9"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "a28acff30bde587a575f5a7078362c2b03a792ad"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/download/C_8000389.zip",
+      "size": 417348,
+      "blob_sha1": "bab94c2fab09015b368d72164ed2cea0a36f8066"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/download/C_8000389_model.cif",
+      "size": 1116702,
+      "blob_sha1": "fb35678da3581824a9ef84ca8a0fa08f1740296e"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/download/C_8000389_nmr-data.nef",
+      "size": 51848,
+      "blob_sha1": "d62fd7b1d9a0a82dc02799ccf92f2c3356f97484"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/download/C_8000389_nmr-data.str",
+      "size": 207741,
+      "blob_sha1": "8b32ea906a317fdc5c6898a50c23de71109a2666"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/download/C_8000389_report.json",
+      "size": 105281,
+      "blob_sha1": "c5f4a2d7c8ba214fb1fc79a788b0587a97b7b0b7"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/download/C_8000389_report.pdf",
+      "size": 116186,
+      "blob_sha1": "a2be2016debcd2290f0e147137597ca40d56d2fb"
+    },
+    {
+      "path": "cases/pales-unmatched/outputs/pdbj/C_8000389/manifest.json",
+      "size": 4597,
+      "blob_sha1": "343572450514628af50927a1beb852ae41d6607e"
+    },
+    {
+      "path": "cases/pales-unmatched/pdbj-conversion.jsonl",
+      "size": 16484,
+      "blob_sha1": "1a6d6d02896e01d3be6e03a0866477a2def714a8"
+    },
+    {
+      "path": "cases/pipp-30091/bmrb-conversion.jsonl",
+      "size": 14239,
+      "blob_sha1": "9d0ae9b680f9dbba836a532bfd7532d8f9a75031"
+    },
+    {
+      "path": "cases/pipp-30091/inputs/5JYT.cif",
+      "size": 3128264,
+      "blob_sha1": "ec99f25df7d8e30ee59365fbcc2a17eaee60a0e3"
+    },
+    {
+      "path": "cases/pipp-30091/inputs/bmr30091_3-without-peaks.str",
+      "size": 238971,
+      "blob_sha1": "a9844f2a9f34f59a8bc7ea632aac819ee8761a40"
+    },
+    {
+      "path": "cases/pipp-30091/inputs/c13noesy_v25.PCK",
+      "size": 133467,
+      "blob_sha1": "72939a8fec69e94106a9b7e23750f957b6bb4a5c"
+    },
+    {
+      "path": "cases/pipp-30091/inputs/n15c13noe-square.tbl",
+      "size": 196167,
+      "blob_sha1": "41e0b4aaf6b54d5f44a802ac5ea63c71412690f6"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/coordinate_validation.json",
+      "size": 3411,
+      "blob_sha1": "d878ee08c1ba91ae5c6f83e1f72ab0edd7ddcba0"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/http-redacted.jsonl",
+      "size": 4493,
+      "blob_sha1": "764005019243ea71fb106b48110372e454a2b763"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/log-convert_nmr_data.json",
+      "size": 65863,
+      "blob_sha1": "19142b3e54e9f8f552bd46e7a13fba892eb88e06"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/nmr_validation.json",
+      "size": 301595,
+      "blob_sha1": "a0506a5fdb123f1edd1357da826d07390f028471"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/observation.json",
+      "size": 2301222,
+      "blob_sha1": "b498abd04cda15b650a2c7c8b5011b537486f037"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "f0dc0cd52e6d781ba9b9a0dc80aa5931908b2ffd"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/progress.json",
+      "size": 591,
+      "blob_sha1": "52be28b51571ccdd3d3622aa8e8d48bff9c868c1"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/retrieval.json",
+      "size": 1216,
+      "blob_sha1": "6789eb80dbb87d972f33f4abec02a380e556d6cb"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "e0450216d54cac6b80628c82a59b0327d6e99b8a"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/download/C_8900088.zip",
+      "size": 1307006,
+      "blob_sha1": "ab0841e65b3434515c1dc07146b5fc9191e383f7"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/download/C_8900088_model.cif",
+      "size": 3128558,
+      "blob_sha1": "5c33f5b9d8baa45f833ed68e5b9542ef01e1d11b"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/download/C_8900088_nmr-data.nef",
+      "size": 741390,
+      "blob_sha1": "25ee5ca22ab0b30e0ebf52ee18c92163668fcc29"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/download/C_8900088_nmr-data.str",
+      "size": 2551169,
+      "blob_sha1": "62786ce775b195d60bbb6fcb3cf611ac96c09718"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/download/C_8900088_report.json",
+      "size": 2610694,
+      "blob_sha1": "ec615e0e1206e4e88b1dd5fece018446cdc423ca"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/download/C_8900088_report.pdf",
+      "size": 291874,
+      "blob_sha1": "a9552c120acae6f75b51cb4ff3042595e10ac9c6"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/bmrb/C_8900088/manifest.json",
+      "size": 4599,
+      "blob_sha1": "7c4d626fc36616016015e93f048bd98f08026157"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/coordinate_validation.json",
+      "size": 3411,
+      "blob_sha1": "d878ee08c1ba91ae5c6f83e1f72ab0edd7ddcba0"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/http-redacted.jsonl",
+      "size": 10709,
+      "blob_sha1": "501efba5f004b4094ee1c8eb30fc6aeb61611608"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/log-convert_nmr_data.json",
+      "size": 65741,
+      "blob_sha1": "b61b91504bc75e5fc7a7248e2707259379ed716d"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/nmr_validation.json",
+      "size": 301595,
+      "blob_sha1": "a0506a5fdb123f1edd1357da826d07390f028471"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/observation.json",
+      "size": 2302847,
+      "blob_sha1": "daaa2debef840f8389450134787dca7c9a98b175"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "2a230d031db70b0ac421da96b9dd0b05b37b4f1a"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/progress.json",
+      "size": 591,
+      "blob_sha1": "787126c7f3b748e771df5a7990ed31b86b39a408"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 6682,
+      "blob_sha1": "07218b987422e86eb6027b151d06cc10cdec0ce3"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "bf7c4b3b207555febe07baacf8d878cf9973d6d5"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "83c897890a23af6ae8abd5910370e172c0a135dc"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/download/C_8000390.zip",
+      "size": 1315231,
+      "blob_sha1": "3b0b084c574e5a441650cb961b2381b5c4d3e6be"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/download/C_8000390_model.cif",
+      "size": 3128558,
+      "blob_sha1": "5c33f5b9d8baa45f833ed68e5b9542ef01e1d11b"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/download/C_8000390_nmr-data.nef",
+      "size": 741396,
+      "blob_sha1": "6831d217fe75189444a7fa313fb0bb370701c820"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/download/C_8000390_nmr-data.str",
+      "size": 2551175,
+      "blob_sha1": "a087055a5b9a484f6ba5688ba0e52e1ad32e110f"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/download/C_8000390_report.json",
+      "size": 2610700,
+      "blob_sha1": "0a855a8edbca3d77cbf3920cb859166f7150fcac"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/download/C_8000390_report.pdf",
+      "size": 299874,
+      "blob_sha1": "3e5e165d35bcb945149feff5b335e79ee2ece04c"
+    },
+    {
+      "path": "cases/pipp-30091/outputs/pdbj/C_8000390/manifest.json",
+      "size": 4600,
+      "blob_sha1": "347dab70a5a6d9371a71283862d42442f9fd68af"
+    },
+    {
+      "path": "cases/pipp-30091/pdbj-conversion.jsonl",
+      "size": 33869,
+      "blob_sha1": "c74118b029c4949315953099df7b8f829aa07055"
+    },
+    {
+      "path": "cases/pipp-30093/bmrb-conversion.jsonl",
+      "size": 17896,
+      "blob_sha1": "592b9982d258f217f5b1c953db2b9b91f504f7bf"
+    },
+    {
+      "path": "cases/pipp-30093/inputs/5JYV.cif",
+      "size": 6408269,
+      "blob_sha1": "c36508c6e5317c82f01de2c16c28d1fd4bc87086"
+    },
+    {
+      "path": "cases/pipp-30093/inputs/bmr30093_3-without-peaks.str",
+      "size": 482904,
+      "blob_sha1": "8603f180c31c4710ba8bb3eb003775adffb10586"
+    },
+    {
+      "path": "cases/pipp-30093/inputs/n15noe-square_cika.tbl",
+      "size": 57905,
+      "blob_sha1": "6af7eafbfef50d0ee90df4883705968c9da886e7"
+    },
+    {
+      "path": "cases/pipp-30093/inputs/n15noesy_v8.PCK",
+      "size": 56986,
+      "blob_sha1": "07ad84375e13a4ebfa080df749e671a18382d9dc"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/coordinate_validation.json",
+      "size": 8091,
+      "blob_sha1": "6da20b9c82562c5cc1b3a60a0647adf8b265a54d"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/http-redacted.jsonl",
+      "size": 4996,
+      "blob_sha1": "6ecdb0ab86d266e864453ca8cce3424e917b55a6"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/log-convert_nmr_data.json",
+      "size": 65712,
+      "blob_sha1": "d7afc0cbbfe7556e2ee697ba1bd00d946de227ae"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/nmr_validation.json",
+      "size": 770424,
+      "blob_sha1": "834f1875599412c7dc6626180cfbd273cc0c80c2"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/observation.json",
+      "size": 385739,
+      "blob_sha1": "272120f9b84c7a8d227588c7ec6c0913fff53cd1"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "c7b1072829241ae416a1a8288f0b0e473ffdf002"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/progress.json",
+      "size": 552,
+      "blob_sha1": "4cb1f7fa1e8e9924ada47dc83b4065f8b896b8ad"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/retrieval.json",
+      "size": 1216,
+      "blob_sha1": "05816314c9cf1e6fdd56b3507c810c86151f26a5"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "5d417b09cb03d28646a6da2f69d51a31ef5b137a"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/download/C_8900090.zip",
+      "size": 1834981,
+      "blob_sha1": "e6e98240d272a0ad00f24c7df50f90df262d8491"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/download/C_8900090_model.cif",
+      "size": 6408660,
+      "blob_sha1": "14e9b2356766dc096bc4ba5114f9d06a00b3615e"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/download/C_8900090_nmr-data.nef",
+      "size": 251722,
+      "blob_sha1": "52e722bf5dec4fa4a29fddfe0e8c6ff7cd238c7d"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/download/C_8900090_nmr-data.str",
+      "size": 1348400,
+      "blob_sha1": "83214f3193b0448be214eb65082f6f9705843220"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/download/C_8900090_report.json",
+      "size": 1196360,
+      "blob_sha1": "b0802be96fa8064f53b4da3bf995bd930269f3e3"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/download/C_8900090_report.pdf",
+      "size": 242822,
+      "blob_sha1": "972af3d1b6a0604c877238dc16baf9d30b1e87ea"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/bmrb/C_8900090/manifest.json",
+      "size": 4598,
+      "blob_sha1": "041e48ca776d3762af483f8333e411df1c2e89b4"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/coordinate_validation.json",
+      "size": 8091,
+      "blob_sha1": "6da20b9c82562c5cc1b3a60a0647adf8b265a54d"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/http-redacted.jsonl",
+      "size": 12556,
+      "blob_sha1": "1000ed21eea3bde580bd8f952b3cccdb254eb4fb"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/log-convert_nmr_data.json",
+      "size": 65825,
+      "blob_sha1": "ef80d6a2a261460d6c1ae52b8f27fdb0e5082986"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/nmr_validation.json",
+      "size": 770424,
+      "blob_sha1": "834f1875599412c7dc6626180cfbd273cc0c80c2"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/observation.json",
+      "size": 387940,
+      "blob_sha1": "f06e3a6168d49ea7b9982878d6a4db0e1c7c62fe"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/output_files.json",
+      "size": 617,
+      "blob_sha1": "43347a773f89338753c2ef88b907d18cd0703cb6"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/progress.json",
+      "size": 552,
+      "blob_sha1": "8135c32076d90eb20d0bd71b4e47cd9d948eb646"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "1390f053def13035628ccdbbb0d5e36d8931eedb"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "459c8eeee8d680edd40accc9f519d385b890749e"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/download/C_8000391.zip",
+      "size": 1843039,
+      "blob_sha1": "0c206dbebfd38a4f0dffc8c3beb036cc15a7b8b9"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/download/C_8000391_model.cif",
+      "size": 6408660,
+      "blob_sha1": "14e9b2356766dc096bc4ba5114f9d06a00b3615e"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/download/C_8000391_nmr-data.nef",
+      "size": 251728,
+      "blob_sha1": "65f635c796b9ccc0e5c0b9559dc91136878f3f1b"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/download/C_8000391_nmr-data.str",
+      "size": 1348406,
+      "blob_sha1": "fe23398856c54042510289fb6e247fbda92bebb8"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/download/C_8000391_report.json",
+      "size": 1196366,
+      "blob_sha1": "18ce9e57935207b3eea2945a20670c8f80abc66f"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/download/C_8000391_report.pdf",
+      "size": 250789,
+      "blob_sha1": "efcf8a55f834b4ed66216c297da33be97e4dc962"
+    },
+    {
+      "path": "cases/pipp-30093/outputs/pdbj/C_8000391/manifest.json",
+      "size": 4599,
+      "blob_sha1": "7a6034f88fc2c336d095392b1ec9ad3c60c40cfb"
+    },
+    {
+      "path": "cases/pipp-30093/pdbj-conversion.jsonl",
+      "size": 34368,
+      "blob_sha1": "5a4632d9e64445c393c7106c58c1cc029d50e96f"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/bmrb-conversion.jsonl",
+      "size": 13444,
+      "blob_sha1": "fba3f16422cf7d69c58375ec3f94d14be54e5721"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/inputs/7uv4.cif",
+      "size": 1765292,
+      "blob_sha1": "3a85a14b064ef6d56f4b77449a67396cae594c7c"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/inputs/bmr31016_3-without-peaks.str",
+      "size": 114949,
+      "blob_sha1": "283d2b9aeccd184462f73830f87b6f0617944eca"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/inputs/noe.tbl",
+      "size": 8632,
+      "blob_sha1": "cc495786e4991acaf0ed0f0680f6aa55d3da7431"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/inputs/spectral_peak_list_8.txt",
+      "size": 903,
+      "blob_sha1": "1a4074788e1e3e718871ec2df02d0d91e1722867"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/coordinate_validation.json",
+      "size": 8736,
+      "blob_sha1": "8a5dddbaf1af4cb5afaeff19a2f09089c77d9c48"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/http-redacted.jsonl",
+      "size": 4147,
+      "blob_sha1": "edbf9820aabe20e95b98be2db3dd72a49eac1381"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/log-convert_nmr_data.json",
+      "size": 30500,
+      "blob_sha1": "7d9009abeff496f8a3249f8ac5470c85911170fe"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/nmr_validation.json",
+      "size": 17997,
+      "blob_sha1": "b197689d9ce46798682f5606e1683920c67bcb38"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/observation.json",
+      "size": 216565,
+      "blob_sha1": "e84d09db297ca03493a051111467c34e5098c808"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "07490956a542d70402aba5cad2a27b5d2c5f245c"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/progress.json",
+      "size": 400,
+      "blob_sha1": "c5fd388e0405f1f185d565312ebae03c7079447e"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "760fb6fad0d0519f253d6f8e16c1cc3e03a302fd"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "a2dca78584460737b3936364af82d394c8330491"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/download/C_8900092.zip",
+      "size": 607174,
+      "blob_sha1": "6c3357b95491ca9ac89258884b530180731cfa01"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/download/C_8900092_model.cif",
+      "size": 1765178,
+      "blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/download/C_8900092_nmr-data.nef",
+      "size": 57731,
+      "blob_sha1": "96e80930eb65cbd96007fa05415b124bcfc74e87"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/download/C_8900092_nmr-data.str",
+      "size": 178204,
+      "blob_sha1": "50d255110af4f4603ed740bbae8e3e66ada53f30"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/download/C_8900092_report.json",
+      "size": 217510,
+      "blob_sha1": "8fffc06402722c2f8414a1c8016e0916de52446d"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/download/C_8900092_report.pdf",
+      "size": 223373,
+      "blob_sha1": "7bc918fa187cb568e1794f514dfc3fd45e4e1912"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/bmrb/C_8900092/manifest.json",
+      "size": 4597,
+      "blob_sha1": "c122ec8fdcc9e0394c7756a32839b8561d47fd86"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/coordinate_validation.json",
+      "size": 8736,
+      "blob_sha1": "8a5dddbaf1af4cb5afaeff19a2f09089c77d9c48"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/http-redacted.jsonl",
+      "size": 6667,
+      "blob_sha1": "40ab476550483b62c93287b3a2ed51016675771b"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/log-convert_nmr_data.json",
+      "size": 31036,
+      "blob_sha1": "d853f92a9a12254543efd060b8970c6defd97005"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/nmr_validation.json",
+      "size": 17997,
+      "blob_sha1": "b197689d9ce46798682f5606e1683920c67bcb38"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/observation.json",
+      "size": 217001,
+      "blob_sha1": "3e81e424c8433bc18b1f8a3cf7b1d78e182102b7"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/output_files.json",
+      "size": 503,
+      "blob_sha1": "67f83f5bdfe5f066e700914d39b7a4456e71d1d6"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/progress.json",
+      "size": 400,
+      "blob_sha1": "bc4029fb87d3fe84c2fd79a15c8e00062aee54cc"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "32972e7c572043acb12b4b47abaec295f22e1f9b"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "9b9582a56f8b392a016f85ead6a1ad7d1ad813dc"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/download/C_8000394.zip",
+      "size": 615434,
+      "blob_sha1": "bef277a2988700866e442c77757a06506675c1a1"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/download/C_8000394_model.cif",
+      "size": 1765178,
+      "blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/download/C_8000394_nmr-data.nef",
+      "size": 57737,
+      "blob_sha1": "bb7dbf05ed6c91f8df5bf341df7a8e1034c5a68e"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/download/C_8000394_nmr-data.str",
+      "size": 178210,
+      "blob_sha1": "0aadf316c39ed7b25b98d0d0b20dba9b26df5461"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/download/C_8000394_report.json",
+      "size": 217516,
+      "blob_sha1": "0a892a173c66b2f3fb5b5682cac656c13bc894f2"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/download/C_8000394_report.pdf",
+      "size": 231338,
+      "blob_sha1": "2062c0336b3bd369109de2fef715a2ba7cc25243"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/outputs/pdbj/C_8000394/manifest.json",
+      "size": 4597,
+      "blob_sha1": "1dc62c3e6d38f972028e52609099b1366e1184bb"
+    },
+    {
+      "path": "cases/ponderosa-7uv4/pdbj-conversion.jsonl",
+      "size": 17968,
+      "blob_sha1": "361758bd4a95feb3214c2c1c440dd33325abd593"
+    },
+    {
+      "path": "cases/rosetta-6nom/bmrb-conversion.jsonl",
+      "size": 12243,
+      "blob_sha1": "1e756423beec88ae8a5ac20945ef7204a698728b"
+    },
+    {
+      "path": "cases/rosetta-6nom/inputs/6NOM.cif",
+      "size": 1293747,
+      "blob_sha1": "071894ab301d283b61c58292dd32f7c0f54b147d"
+    },
+    {
+      "path": "cases/rosetta-6nom/inputs/6nom-study-distance-subset.cst",
+      "size": 15734,
+      "blob_sha1": "71fdc8e30972472317950ff0750be88d66973b73"
+    },
+    {
+      "path": "cases/rosetta-6nom/inputs/bmr30561_3-without-peaks.str",
+      "size": 109618,
+      "blob_sha1": "8d1b3ddb258d451c73f37e322fd1d67d74d67cca"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/http-redacted.jsonl",
+      "size": 3485,
+      "blob_sha1": "405b226fee055b7de041369c1805c19c79383fea"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/log-convert_nmr_data.json",
+      "size": 18779,
+      "blob_sha1": "137875d7b0579fa894af5cc3a3e33cae333ba83e"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/nmr_validation.json",
+      "size": 2977,
+      "blob_sha1": "96ca8ce7e06e16ed39ea6235fbd08fcfa3853981"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/observation.json",
+      "size": 265308,
+      "blob_sha1": "c94885e1807e89904005ad9c742ad52b6f11c60d"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "b6473fb5fdd9a3647dcafbd56c50e00d8d18a4ba"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/progress.json",
+      "size": 503,
+      "blob_sha1": "3e52fbc96a9a533d3cd17dfd4bfae048a3acebb6"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "81247d79273d68f5a0e625d8931aa98ef00f6582"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "ed121c352eecfd4196894ac7b46a8f4f72dd29d1"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/download/C_8900094.zip",
+      "size": 521682,
+      "blob_sha1": "1e815221b05491416729e6aaa2f724a80c34e89d"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/download/C_8900094_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/download/C_8900094_nmr-data.nef",
+      "size": 60532,
+      "blob_sha1": "53bec06b479b35e3808097437f9b6364e8a657ed"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/download/C_8900094_nmr-data.str",
+      "size": 181258,
+      "blob_sha1": "fa477127b261e84255c7730cf7cd5de2aa3db631"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/download/C_8900094_report.json",
+      "size": 250021,
+      "blob_sha1": "29f49f178a56d812b68ceef9a561a28662933c4f"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/download/C_8900094_report.pdf",
+      "size": 248251,
+      "blob_sha1": "5adb35832e962c95c599d41114605660922d6df9"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/bmrb/C_8900094/manifest.json",
+      "size": 4594,
+      "blob_sha1": "d75b57bac409d6497d8e65e31c4764fa45c92092"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/coordinate_validation.json",
+      "size": 9711,
+      "blob_sha1": "8475fff8c18035662bff771e03ecfb753db26d73"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/http-redacted.jsonl",
+      "size": 6677,
+      "blob_sha1": "081305f3cb42e89bcb81c82cb0f0f777a8ba0809"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/log-convert_nmr_data.json",
+      "size": 19161,
+      "blob_sha1": "4cf30eb6ba28359f13eb5e09f016133ca54415b9"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/nmr_validation.json",
+      "size": 2977,
+      "blob_sha1": "96ca8ce7e06e16ed39ea6235fbd08fcfa3853981"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/observation.json",
+      "size": 265767,
+      "blob_sha1": "66371570e96d6296d090d5950f6fd9b28b30281a"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "a902c1d2407aa5b6d43e9e809c7f944fa0b8e4ac"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/progress.json",
+      "size": 503,
+      "blob_sha1": "680dae97bf1f31d28f4661afeaab36680f209d96"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "93744cb5d910647fc534a43b8f4bf588ce4d02d0"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "d47a8451ae8bc0a46246fc987ae66f85176bb641"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/download/C_8000395.zip",
+      "size": 531204,
+      "blob_sha1": "ffd47bb85f12f4d1b3e96e5260e984a364fde14e"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/download/C_8000395_model.cif",
+      "size": 1294030,
+      "blob_sha1": "c65a66d9bcf3449c597a39643b73e0b2d4d671d8"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/download/C_8000395_nmr-data.nef",
+      "size": 60538,
+      "blob_sha1": "0aae1130ec8dcb53b574224fdeea3b11cd861333"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/download/C_8000395_nmr-data.str",
+      "size": 181264,
+      "blob_sha1": "ac3bb91e943c84a8ad68a80e11b0b5f9b7e9fd8e"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/download/C_8000395_report.json",
+      "size": 250027,
+      "blob_sha1": "5b085c917b0ac45bbec32fab767f6bf8f4830600"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/download/C_8000395_report.pdf",
+      "size": 256239,
+      "blob_sha1": "363e902fde3c9ba27d0e93e241bbc687bc660f74"
+    },
+    {
+      "path": "cases/rosetta-6nom/outputs/pdbj/C_8000395/manifest.json",
+      "size": 4594,
+      "blob_sha1": "46bf5864bbbce8700f5a23f1d7c2583ccbe670af"
+    },
+    {
+      "path": "cases/rosetta-6nom/pdbj-conversion.jsonl",
+      "size": 20777,
+      "blob_sha1": "1bc7eb4adda5a14e03bebede765bb0579bf8aa88"
+    },
+    {
+      "path": "cases/sparky-6svc/bmrb-conversion.jsonl",
+      "size": 13592,
+      "blob_sha1": "e3dbff0839641720e31ca213c39eba1fdf33a12d"
+    },
+    {
+      "path": "cases/sparky-6svc/inputs/4_bundleShort.upl",
+      "size": 69460,
+      "blob_sha1": "cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be"
+    },
+    {
+      "path": "cases/sparky-6svc/inputs/6SVC.cif",
+      "size": 2040680,
+      "blob_sha1": "cb98965833756214254c74ea79454c3b4c2ca153"
+    },
+    {
+      "path": "cases/sparky-6svc/inputs/C13NOESY_with_ARTINA_volumes.list",
+      "size": 67578,
+      "blob_sha1": "557999b84a16f7ed53d183aba4ad1d66353c4017"
+    },
+    {
+      "path": "cases/sparky-6svc/inputs/bmr34432_3.str",
+      "size": 86280,
+      "blob_sha1": "82c0e49993e0223159fc3d029d2f04187278afb5"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/http-redacted.jsonl",
+      "size": 4154,
+      "blob_sha1": "815e615efd6784df2c7f439f84e179c5ccbaee36"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/log-convert_nmr_data.json",
+      "size": 22101,
+      "blob_sha1": "60b6421860c9ee01040a7b26a49a1b48864281a6"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/nmr_validation.json",
+      "size": 5334,
+      "blob_sha1": "102cc06616d85daf17f1d8333fe2ebc946a2e664"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/observation.json",
+      "size": 2288004,
+      "blob_sha1": "3201f17deb82e1f4b459233ac898f05ec2725bf1"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/output_files.json",
+      "size": 616,
+      "blob_sha1": "6984a2456e3e6824c78968d26da7f3c9f0e61e59"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "de08ef59d24a4b177c12b710a0f0620229478b56"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/retrieval.json",
+      "size": 1214,
+      "blob_sha1": "3ba681a7824bb895da4a891bf80258d119645b71"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "f7089d43c153636c925a041b4f13a707ae884310"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/download/C_8900095.zip",
+      "size": 862815,
+      "blob_sha1": "e9f356db6d8ff61a4ef9280a80ce7edb22959fa8"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/download/C_8900095_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/download/C_8900095_nmr-data.nef",
+      "size": 308385,
+      "blob_sha1": "d78625e6c1fd359c6862258b87b9c3ffa979a81a"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/download/C_8900095_nmr-data.str",
+      "size": 732747,
+      "blob_sha1": "2dc14e9c6df3d4ea879325a2d9d9ae28a33d9807"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/download/C_8900095_report.json",
+      "size": 2372981,
+      "blob_sha1": "8fa57c5b9cf0e3bf2bcdfb11b726fd3f1ef19c46"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/download/C_8900095_report.pdf",
+      "size": 298396,
+      "blob_sha1": "610af8ebf9932891fb9e5af5670a8870ab6c5ed3"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/bmrb/C_8900095/manifest.json",
+      "size": 4597,
+      "blob_sha1": "d0e6fcddd7b6f1aecb512805577b79f62bd8e228"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/http-redacted.jsonl",
+      "size": 8690,
+      "blob_sha1": "0bd5173962fe81a025919f0d6527544ef7d1cf0e"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/log-convert_nmr_data.json",
+      "size": 23202,
+      "blob_sha1": "328fbbbb1bae0e3b67138118c38b5b586c08c063"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/nmr_validation.json",
+      "size": 5334,
+      "blob_sha1": "102cc06616d85daf17f1d8333fe2ebc946a2e664"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/observation.json",
+      "size": 2289032,
+      "blob_sha1": "0864a7a23db8fc5312f07b3595f1f2e5c368a62a"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/output_files.json",
+      "size": 616,
+      "blob_sha1": "e6f495e7202a8a3b1e1aaeb2fa49013509c03b5b"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "ede610289621c12cba298aadbff987984481a539"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/retrieval.json",
+      "size": 1210,
+      "blob_sha1": "03046d65de168984972286005653e9e9e4d5f2a1"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "8fd78e2fa8e59d415ab034c1e62cba2b36289483"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/download/C_8000396.zip",
+      "size": 869708,
+      "blob_sha1": "b2a0085c640209af2cf5661130734eddac3a7983"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/download/C_8000396_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/download/C_8000396_nmr-data.nef",
+      "size": 308391,
+      "blob_sha1": "3647c43ae38954d57a233586013b3eae062a6b81"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/download/C_8000396_nmr-data.str",
+      "size": 732753,
+      "blob_sha1": "1d7bab2f365ca217cefd93a241c21721b3be984a"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/download/C_8000396_report.json",
+      "size": 2372987,
+      "blob_sha1": "5f0f6a2e5946d1efd6a1d68934981f172080fc36"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/download/C_8000396_report.pdf",
+      "size": 306260,
+      "blob_sha1": "764764e8389b10a83e28a95c94947cf8fd9d50a3"
+    },
+    {
+      "path": "cases/sparky-6svc/outputs/pdbj/C_8000396/manifest.json",
+      "size": 4597,
+      "blob_sha1": "be7a6d706ae4215f6d9976dd90878309567f4295"
+    },
+    {
+      "path": "cases/sparky-6svc/pdbj-conversion.jsonl",
+      "size": 27371,
+      "blob_sha1": "351029e463eb5201e719b900e9a597d2f4197c95"
+    },
+    {
+      "path": "cases/sparky-save-6svc/bmrb-conversion.jsonl",
+      "size": 13619,
+      "blob_sha1": "5dc5a39d18ede3694d70fda68025c41bb57a00bd"
+    },
+    {
+      "path": "cases/sparky-save-6svc/inputs/4_bundleShort.upl",
+      "size": 69460,
+      "blob_sha1": "cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be"
+    },
+    {
+      "path": "cases/sparky-save-6svc/inputs/6SVC.cif",
+      "size": 2040680,
+      "blob_sha1": "cb98965833756214254c74ea79454c3b4c2ca153"
+    },
+    {
+      "path": "cases/sparky-save-6svc/inputs/6svc-C13NOESY-position-only.save",
+      "size": 57086,
+      "blob_sha1": "ff492da2b76af7a5095503c03683bd1248497294"
+    },
+    {
+      "path": "cases/sparky-save-6svc/inputs/bmr34432_3.str",
+      "size": 86280,
+      "blob_sha1": "82c0e49993e0223159fc3d029d2f04187278afb5"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/http-redacted.jsonl",
+      "size": 4153,
+      "blob_sha1": "8808bca93543e5879f955bba3c03bad3ba170365"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/log-convert_nmr_data.json",
+      "size": 21898,
+      "blob_sha1": "0306d5caca187ec07d26f632032a03f27640f44b"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/nmr_validation.json",
+      "size": 5334,
+      "blob_sha1": "102cc06616d85daf17f1d8333fe2ebc946a2e664"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/observation.json",
+      "size": 2283882,
+      "blob_sha1": "5c37ecb93c344e2da3ff9a1674b7bcedcc9b8491"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/output_files.json",
+      "size": 615,
+      "blob_sha1": "862851ca5eff585a0708d8e9d98457534d4abc53"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "e0a60b4a76cae974e0cd3032e3e3670c99e12fb5"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/retrieval.json",
+      "size": 1213,
+      "blob_sha1": "2ab5b7f476ffe67d4710c7a0c32922bd45ce2698"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "3084710d2bc1b43c826fe51336b612fd3c82084d"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/download/C_8900096.zip",
+      "size": 775694,
+      "blob_sha1": "5ab3a4d73032e75cf6a4f34b145ee153a29093fe"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/download/C_8900096_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/download/C_8900096_nmr-data.nef",
+      "size": 94618,
+      "blob_sha1": "a18ad5a63b06af74fe3fb30e5b95f91e64857230"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/download/C_8900096_nmr-data.str",
+      "size": 289317,
+      "blob_sha1": "192b23d5107bae4bcdd9b7701ca24b51f1327dec"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/download/C_8900096_report.json",
+      "size": 2366159,
+      "blob_sha1": "f94e597f91fc335bd10ede26fe9595dcde48b79a"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/download/C_8900096_report.pdf",
+      "size": 297618,
+      "blob_sha1": "8c2d7ac9f919ce5c793de46e42146ca7b54cf8eb"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/bmrb/C_8900096/manifest.json",
+      "size": 4601,
+      "blob_sha1": "27d3848c35d443d131112c9d12b852c530ce6ac8"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/http-redacted.jsonl",
+      "size": 8017,
+      "blob_sha1": "fb32694b87d3536c62b79f20e393ad9e9260aef0"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/log-convert_nmr_data.json",
+      "size": 22507,
+      "blob_sha1": "4968b0d2cb0b2f81ad6d01a043292c9601ee734f"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/nmr_validation.json",
+      "size": 5334,
+      "blob_sha1": "102cc06616d85daf17f1d8333fe2ebc946a2e664"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/observation.json",
+      "size": 2285256,
+      "blob_sha1": "205c06c6fcfaac5d13eea98e5e4df0e1411f1227"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/output_files.json",
+      "size": 615,
+      "blob_sha1": "6f11f0a4e1971f9eaf889c1b88a65daeaeebed2f"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "7dad06447aaa18271868a291108342dbfbeb2c2c"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/retrieval.json",
+      "size": 1209,
+      "blob_sha1": "34f074bbbcc2e07329fd8a0f726ce2669ef365c9"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "69a2df4d05af107e207a2a3211ee316141045cb3"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/download/C_8000397.zip",
+      "size": 782830,
+      "blob_sha1": "89b4e6f60d1422a74273fae66566bfde4ccc79bb"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/download/C_8000397_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/download/C_8000397_nmr-data.nef",
+      "size": 94624,
+      "blob_sha1": "6e00ad793407ceb7afbda1423892bd3e29316325"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/download/C_8000397_nmr-data.str",
+      "size": 289323,
+      "blob_sha1": "c9e8bbcf275bfb0071dfe66cfdf69856621b71fc"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/download/C_8000397_report.json",
+      "size": 2366165,
+      "blob_sha1": "2806f2d53b756430be340eab8dea737adf34b2bb"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/download/C_8000397_report.pdf",
+      "size": 305570,
+      "blob_sha1": "05174873239f0e99f23644539980fcd9328da630"
+    },
+    {
+      "path": "cases/sparky-save-6svc/outputs/pdbj/C_8000397/manifest.json",
+      "size": 4601,
+      "blob_sha1": "fd70b8b3462bb0126e62b4a4596d1343985db8bf"
+    },
+    {
+      "path": "cases/sparky-save-6svc/pdbj-conversion.jsonl",
+      "size": 26182,
+      "blob_sha1": "5867bbe51327d7a62b5f8acb89bc43328fb8b1e8"
+    },
+    {
+      "path": "cases/star-6r28/bmrb-conversion.jsonl",
+      "size": 12123,
+      "blob_sha1": "92c0632c2fbbca7a0fc5ca65c5f1b31a14ffb960"
+    },
+    {
+      "path": "cases/star-6r28/inputs/6R28.cif",
+      "size": 854725,
+      "blob_sha1": "72b90a867db5cb4f58388e0b8014f1d9a0ee23f2"
+    },
+    {
+      "path": "cases/star-6r28/inputs/6R28_nmr-data.str",
+      "size": 109044,
+      "blob_sha1": "87762a59bb3436534b20db7702a184b8296b96a0"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/coordinate_validation.json",
+      "size": 16582,
+      "blob_sha1": "deba4fc55d7770d5d4799828bd9be831ab012802"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/http-redacted.jsonl",
+      "size": 3455,
+      "blob_sha1": "6dde0e78982fd657fd7315f7190a60651692d516"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/log-convert_nmr_data.json",
+      "size": 31244,
+      "blob_sha1": "1422d58e5f2e462faaf21141e1c7490929abc6db"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/nmr_validation.json",
+      "size": 15420,
+      "blob_sha1": "aefa0154a7d0db04ade3521faa1562d31bad8aca"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/observation.json",
+      "size": 807502,
+      "blob_sha1": "6394d4a0e3f2389d99eff0a4fdb92c2098de2e03"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "7f619273d57efe40746ff9a584363eb82dc211eb"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/progress.json",
+      "size": 625,
+      "blob_sha1": "dd2bdda44b74eb7859b393eda229d8d66a3abf20"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/retrieval.json",
+      "size": 1211,
+      "blob_sha1": "cd333618195980802a8d68d23388a47663525b10"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "de5ffd25c4672f6417f4911e999b3fc62ddeee41"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/download/C_8900097.zip",
+      "size": 450730,
+      "blob_sha1": "818864a3027ae35d40bfd7afe58906f17c6b9c46"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/download/C_8900097_model.cif",
+      "size": 855213,
+      "blob_sha1": "7925798fffcb09c57bfd1d3ebd61ee284c5c7b1d"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/download/C_8900097_nmr-data.nef",
+      "size": 61010,
+      "blob_sha1": "2dbadaca60355b30018be6905db2d5d3e11cfb70"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/download/C_8900097_nmr-data.str",
+      "size": 175554,
+      "blob_sha1": "6b10ccadfd34a065655862932595c42d5c55ce98"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/download/C_8900097_report.json",
+      "size": 821546,
+      "blob_sha1": "56e24b717f9c7275ad7a751e36a6032213e4db2f"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/download/C_8900097_report.pdf",
+      "size": 285805,
+      "blob_sha1": "4982fe78f3e87e3bd5bb24f6c5ffd9f608944b99"
+    },
+    {
+      "path": "cases/star-6r28/outputs/bmrb/C_8900097/manifest.json",
+      "size": 4592,
+      "blob_sha1": "e3460b0d718514c34613d74a6e9676c52e9a9bad"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/coordinate_validation.json",
+      "size": 16582,
+      "blob_sha1": "deba4fc55d7770d5d4799828bd9be831ab012802"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/http-redacted.jsonl",
+      "size": 6479,
+      "blob_sha1": "641b4ca059e67bbfce9aa9984c8ebcd2e3ed2453"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/log-convert_nmr_data.json",
+      "size": 31575,
+      "blob_sha1": "9d22eb6adf9bf8acf9069e568e773c34de36dd4d"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/nmr_validation.json",
+      "size": 15420,
+      "blob_sha1": "aefa0154a7d0db04ade3521faa1562d31bad8aca"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/observation.json",
+      "size": 808165,
+      "blob_sha1": "667dccd4918cc12c6293088862a8de272d58578f"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "79ed9c14071402799f6007ff72492f1295f99294"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/progress.json",
+      "size": 625,
+      "blob_sha1": "3cb59b68f85267976b88a0c3830d2c1f14ca674b"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 5099,
+      "blob_sha1": "0f1f129911664931eee56673355d080255b85167"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/retrieval.json",
+      "size": 1207,
+      "blob_sha1": "d24fda2808fc8664e1db028d4dcdec8285cc5031"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "0a9ce7d9d6b222a9dcbcdc8c85fed46d31dda823"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/download/C_8000398.zip",
+      "size": 458808,
+      "blob_sha1": "f4dabaab360b33cf3ff4e5a99f6dc7185c7d092a"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/download/C_8000398_model.cif",
+      "size": 855213,
+      "blob_sha1": "7925798fffcb09c57bfd1d3ebd61ee284c5c7b1d"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/download/C_8000398_nmr-data.nef",
+      "size": 61010,
+      "blob_sha1": "df27c27f17309b046c917b3fb256acf62d83e3f5"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/download/C_8000398_nmr-data.str",
+      "size": 175554,
+      "blob_sha1": "bc8310a327fd90ad523df87c48063ab08084d00a"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/download/C_8000398_report.json",
+      "size": 821552,
+      "blob_sha1": "8a4ba5803a0d87edf497429eb322865c0d8b9442"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/download/C_8000398_report.pdf",
+      "size": 293772,
+      "blob_sha1": "3d87f5e7dc043683d6e69d4b4ea32bd00d6c5663"
+    },
+    {
+      "path": "cases/star-6r28/outputs/pdbj/C_8000398/manifest.json",
+      "size": 4592,
+      "blob_sha1": "4cf7e7b83565695f0e0c1d86108f7f3059be4443"
+    },
+    {
+      "path": "cases/star-6r28/pdbj-conversion.jsonl",
+      "size": 23162,
+      "blob_sha1": "9d298abff9c2ba5cb545807174e2e9fd9ea9a730"
+    },
+    {
+      "path": "cases/sybyl-5niq/bmrb-conversion.jsonl",
+      "size": 12590,
+      "blob_sha1": "e2e7f62f71160a0f2d3a81c1fcbdbda23fd09071"
+    },
+    {
+      "path": "cases/sybyl-5niq/inputs/5NIQ.cif",
+      "size": 619747,
+      "blob_sha1": "bb015136d6278f40756c859ec825e8386e20b4da"
+    },
+    {
+      "path": "cases/sybyl-5niq/inputs/Peptide14_exact_atoms_subset.txt",
+      "size": 8893,
+      "blob_sha1": "cc6667d1b51849f6a8a07ecf43c89a45dc4f6784"
+    },
+    {
+      "path": "cases/sybyl-5niq/inputs/bmr34119_3.str",
+      "size": 112116,
+      "blob_sha1": "ca80952cac4c1cbe1204e1852acb9351a2156f9a"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/coordinate_validation.json",
+      "size": 5654,
+      "blob_sha1": "43829841e609f8d0ba41701b6de5d3ff842e5650"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/http-redacted.jsonl",
+      "size": 3639,
+      "blob_sha1": "a358b3a8938770d068b25fc161e2a18b447419b9"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/log-convert_nmr_data.json",
+      "size": 20480,
+      "blob_sha1": "18ece259f80229542803cdcc437f7e5ee5be2fcc"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/nmr_validation.json",
+      "size": 4699,
+      "blob_sha1": "d0887520a6ae1dfd9d9ac9a00ac8dcafce2dfc8d"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/observation.json",
+      "size": 436455,
+      "blob_sha1": "42087b23a36a5a44435170874bf4f32a72ccabfb"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "c59380a4f932498832b556b32e25d394c19cdf07"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/progress.json",
+      "size": 596,
+      "blob_sha1": "026f3d771d1cd0db379d9b592afd978758ff472d"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/retrieval.json",
+      "size": 1211,
+      "blob_sha1": "a1986dadc31ca98b30be1bf5501907bf4c80028f"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "93ad207b502ca2a65216cf0d4a04774aa955d3e1"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/download/C_8900098.zip",
+      "size": 392049,
+      "blob_sha1": "ab7988480ff594c847c959903c7691a7684b9a7d"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/download/C_8900098_model.cif",
+      "size": 620033,
+      "blob_sha1": "b6787370a30a8c90101f153537d71574e1198246"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/download/C_8900098_nmr-data.nef",
+      "size": 48138,
+      "blob_sha1": "244772cfd7394afdfb3a09d22806b0ddebb7dbe8"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/download/C_8900098_nmr-data.str",
+      "size": 186748,
+      "blob_sha1": "7d7f0aeafffc81f97533bef224085adfa371c27d"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/download/C_8900098_report.json",
+      "size": 445974,
+      "blob_sha1": "a6e4f0d5ab76591a6ccc1d559ef1e9e8b93b9aed"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/download/C_8900098_report.pdf",
+      "size": 257758,
+      "blob_sha1": "7594913958b4813acfb81fb9fa3a0ed37b469ecb"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/bmrb/C_8900098/manifest.json",
+      "size": 4591,
+      "blob_sha1": "d23b5e22b3264f84e9883efadd74ce40ce7c0b82"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/coordinate_validation.json",
+      "size": 5654,
+      "blob_sha1": "43829841e609f8d0ba41701b6de5d3ff842e5650"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/http-redacted.jsonl",
+      "size": 6159,
+      "blob_sha1": "6667ce67b9497dc4b38773e8f62bd0c29bf6340b"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/log-convert_nmr_data.json",
+      "size": 20785,
+      "blob_sha1": "ba0518f5d6416f87e5f9bd2ea219c8034f0b8f03"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/nmr_validation.json",
+      "size": 4699,
+      "blob_sha1": "d0887520a6ae1dfd9d9ac9a00ac8dcafce2dfc8d"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/observation.json",
+      "size": 436707,
+      "blob_sha1": "419a0823943e8376ec799ee12f866e2b5c5673d0"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/output_files.json",
+      "size": 613,
+      "blob_sha1": "b2c2f6c7490ac4723e24d9f6dcb8b916cec897bf"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/progress.json",
+      "size": 596,
+      "blob_sha1": "8e16db959836d18b4eaa6d4dbed9b4271aa50bd9"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/retrieval.json",
+      "size": 1207,
+      "blob_sha1": "2f2c55fbf2052f6a716f3e1d9bcc2e0b64fdb093"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "d47371b0870d14ea7e996f5292f95d2175331d71"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/download/C_8000399.zip",
+      "size": 400880,
+      "blob_sha1": "bdc31d4e3f059affa73545e7e18d981eff961736"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/download/C_8000399_model.cif",
+      "size": 620033,
+      "blob_sha1": "b6787370a30a8c90101f153537d71574e1198246"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/download/C_8000399_nmr-data.nef",
+      "size": 48144,
+      "blob_sha1": "32b14e91d0401b2dd6943bbd95f2edb358d2770e"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/download/C_8000399_nmr-data.str",
+      "size": 186754,
+      "blob_sha1": "b4382e32616447378a58203fb414898090686ff3"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/download/C_8000399_report.json",
+      "size": 445980,
+      "blob_sha1": "2d268690b80737a1f4c77da5c981d017d6693a9f"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/download/C_8000399_report.pdf",
+      "size": 265701,
+      "blob_sha1": "3653c1cbc3d42c9f03349b6d98c536efc5472cda"
+    },
+    {
+      "path": "cases/sybyl-5niq/outputs/pdbj/C_8000399/manifest.json",
+      "size": 4591,
+      "blob_sha1": "98fc31f7d935684d22c4d45bb8017093399b503b"
+    },
+    {
+      "path": "cases/sybyl-5niq/pdbj-conversion.jsonl",
+      "size": 19910,
+      "blob_sha1": "64d7d57e6cbe2f46e5a676c75280551089112327"
+    },
+    {
+      "path": "cases/talos-1d3z/bmrb-conversion.jsonl",
+      "size": 12181,
+      "blob_sha1": "93b2a468d43c35258383300d038e9a6f479b8128"
+    },
+    {
+      "path": "cases/talos-1d3z/inputs/1D3Z.cif",
+      "size": 1116383,
+      "blob_sha1": "df110f0df71b8d4bbce49afe47609837c5a94775"
+    },
+    {
+      "path": "cases/talos-1d3z/inputs/1d3z_pred.tab",
+      "size": 6903,
+      "blob_sha1": "a9fd9f616d95e5600ce452e654d53f0e4ee4c195"
+    },
+    {
+      "path": "cases/talos-1d3z/inputs/bmr5387_3.str",
+      "size": 194606,
+      "blob_sha1": "90548b8cc2e09644bd4a1d627bc70c04ddd96395"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/coordinate_validation.json",
+      "size": 7323,
+      "blob_sha1": "98511ed6d848b3a66f82d15f6d70e61ff1df20bd"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/http-redacted.jsonl",
+      "size": 3452,
+      "blob_sha1": "007811f1ad5afbec1256cd59ed6f3226ce69ab58"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/log-convert_nmr_data.json",
+      "size": 22852,
+      "blob_sha1": "20875a7c4af33268dd813f99dd0689adf505a4e3"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/nmr_validation.json",
+      "size": 5584,
+      "blob_sha1": "fb88f92f67b3cfcc37cf6051e4145cec0f8ec260"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/observation.json",
+      "size": 163400,
+      "blob_sha1": "9e9f0844f7c2fcfdd69bb050f14c138c81f5286c"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "87ce4a4d2247fff8bc83ca79264c64368b2b0a01"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/progress.json",
+      "size": 548,
+      "blob_sha1": "dc657311729b1b6a1305be905dcd398f967f1209"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "7d03fbb7e3c3fe03d0c82cc5f3d198e4faa47308"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "14deb001a779baf3f49878fec4a50b218c391749"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/download/C_8900099.zip",
+      "size": 464011,
+      "blob_sha1": "e8f8ecb9ee3b60fa4d3c5a7741f7f119e03be1b0"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/download/C_8900099_model.cif",
+      "size": 1116702,
+      "blob_sha1": "fb35678da3581824a9ef84ca8a0fa08f1740296e"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/download/C_8900099_nmr-data.nef",
+      "size": 71823,
+      "blob_sha1": "82b02ce3b22aef0d84fbff714f3bf0b74b2ed829"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/download/C_8900099_nmr-data.str",
+      "size": 243410,
+      "blob_sha1": "8f9f714d7bcc6946e3cba27e2cb46dcfb6b757fe"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/download/C_8900099_report.json",
+      "size": 148008,
+      "blob_sha1": "6c360fda52cc053cbf785e4c755e981a73eec2ac"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/download/C_8900099_report.pdf",
+      "size": 183022,
+      "blob_sha1": "f14a99d86acc98351944283adc6a0ab85aefb1f2"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/bmrb/C_8900099/manifest.json",
+      "size": 4592,
+      "blob_sha1": "6b01dbba288815aa503e3959553597928be4f2bc"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/coordinate_validation.json",
+      "size": 7323,
+      "blob_sha1": "98511ed6d848b3a66f82d15f6d70e61ff1df20bd"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/http-redacted.jsonl",
+      "size": 5972,
+      "blob_sha1": "e38a455a66b8bfc388e7fd6a9a8f4d7a3521a4de"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/log-convert_nmr_data.json",
+      "size": 23388,
+      "blob_sha1": "2f6aa94282b180090268b63ea2af11f5b12e2d9d"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/nmr_validation.json",
+      "size": 5584,
+      "blob_sha1": "fb88f92f67b3cfcc37cf6051e4145cec0f8ec260"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/observation.json",
+      "size": 163847,
+      "blob_sha1": "a94a1272d83c4ec6184bcfcd9cc1c221ed0cf172"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "58a8fc5a691b4be771dc06e51d4b725fa1ee3819"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/progress.json",
+      "size": 548,
+      "blob_sha1": "3fb4db9565764582af9706fd93145855b9d1bbed"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 3516,
+      "blob_sha1": "33f1269bdba2edf37175497c6dda65681f84345b"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "4bcb3d37c82b9b63d2217a971df4e8b7d43a8187"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/diagnostics/session.json",
+      "size": 268,
+      "blob_sha1": "77faa6708d1ff494b39e878f41329ef3e601ee08"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/download/C_8000400.zip",
+      "size": 472170,
+      "blob_sha1": "2bab731a1afe4c2ce951cefc88afe97ef9283efa"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/download/C_8000400_model.cif",
+      "size": 1116702,
+      "blob_sha1": "fb35678da3581824a9ef84ca8a0fa08f1740296e"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/download/C_8000400_nmr-data.nef",
+      "size": 71829,
+      "blob_sha1": "f4a9e4e6d432151f172e6746dcb06bc947b18005"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/download/C_8000400_nmr-data.str",
+      "size": 243416,
+      "blob_sha1": "fdb1772f9ab3026657264dab633958ef03209d84"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/download/C_8000400_report.json",
+      "size": 148014,
+      "blob_sha1": "53be743b6c247cadce3b6496373b9535ec9ae2db"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/download/C_8000400_report.pdf",
+      "size": 191012,
+      "blob_sha1": "557c5cbfe3d33b61c4d550ae930e8420625fd8b7"
+    },
+    {
+      "path": "cases/talos-1d3z/outputs/pdbj/C_8000400/manifest.json",
+      "size": 4592,
+      "blob_sha1": "67a29b4ac2a6a47380b558e243d3d5721792f8fd"
+    },
+    {
+      "path": "cases/talos-1d3z/pdbj-conversion.jsonl",
+      "size": 19499,
+      "blob_sha1": "feb581df120f9df1eaf6b3e724944f39685b6df0"
+    },
+    {
+      "path": "cases/xeasy-6svc/bmrb-conversion.jsonl",
+      "size": 14318,
+      "blob_sha1": "a58c4338c1f0528c4c5e9154ea5444bf3728d467"
+    },
+    {
+      "path": "cases/xeasy-6svc/inputs/4_bundleShort.upl",
+      "size": 69460,
+      "blob_sha1": "cefd7cdb3c69e3ff9d58b8f06dbc9fe5efdd33be"
+    },
+    {
+      "path": "cases/xeasy-6svc/inputs/6SVC.cif",
+      "size": 2040680,
+      "blob_sha1": "cb98965833756214254c74ea79454c3b4c2ca153"
+    },
+    {
+      "path": "cases/xeasy-6svc/inputs/ARTINA_strong.prot",
+      "size": 11253,
+      "blob_sha1": "fa46f757a2f41bca9fadc5d2d3e6ea65eed16f04"
+    },
+    {
+      "path": "cases/xeasy-6svc/inputs/C13NOESY_assigned.peaks",
+      "size": 116328,
+      "blob_sha1": "673826c1dd627875ae6d1677e5e031edb098a829"
+    },
+    {
+      "path": "cases/xeasy-6svc/inputs/bmr34432_3.str",
+      "size": 86280,
+      "blob_sha1": "82c0e49993e0223159fc3d029d2f04187278afb5"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/http-redacted.jsonl",
+      "size": 4491,
+      "blob_sha1": "422e52e5f892db1e91ad1cdf7d3600df54030648"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/log-convert_nmr_data.json",
+      "size": 25065,
+      "blob_sha1": "484ea4da5aec9dd8c4a8978948f86d8410f14e08"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/nmr_validation.json",
+      "size": 10748,
+      "blob_sha1": "2e6b038799ddbb6c7f97de0111041f4c5256b009"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/observation.json",
+      "size": 2327465,
+      "blob_sha1": "87137af8083ce162d714cccd00c16f11b0c4f11a"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/output_files.json",
+      "size": 616,
+      "blob_sha1": "ddf79ccc1e44d005e97e4aef34504608ce3b51a7"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "b3ee60aac6250da4cc771b0030d7bfaf102ab0b4"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/retrieval.json",
+      "size": 1214,
+      "blob_sha1": "67227dbf9bc6d42e0c5e4b74fd265c5dd691db2a"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "ce3107bf53318b67878b460c3090b318477510d3"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/download/C_8900100.zip",
+      "size": 886620,
+      "blob_sha1": "28ecf6fe322ba1d78523f669e111defc197bafb5"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/download/C_8900100_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/download/C_8900100_nmr-data.nef",
+      "size": 333041,
+      "blob_sha1": "6ab61592ee43ca072ca8e67b3dcca79036afb850"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/download/C_8900100_nmr-data.str",
+      "size": 789678,
+      "blob_sha1": "566b152e0e69d55d5e1aedd7d20cf9195d3f660e"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/download/C_8900100_report.json",
+      "size": 2410136,
+      "blob_sha1": "bd33991cd58de1abe092ee239429372748bc76ab"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/download/C_8900100_report.pdf",
+      "size": 316333,
+      "blob_sha1": "2344561410844154e1527706c0d5d8c573dad938"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/bmrb/C_8900100/manifest.json",
+      "size": 4597,
+      "blob_sha1": "3eb5a3beca4e2c6c28167e745f06ca044f045885"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/coordinate_validation.json",
+      "size": 16924,
+      "blob_sha1": "b3dda98c9e982a01bd586b62ca613d1855852d74"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/http-redacted.jsonl",
+      "size": 8187,
+      "blob_sha1": "922c7f6bca2cbf0eb90da370b032d80ac1d0f780"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/log-convert_nmr_data.json",
+      "size": 25687,
+      "blob_sha1": "c94212ea90bd873839a481f266b4dac2b41fbc03"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/nmr_validation.json",
+      "size": 10748,
+      "blob_sha1": "2e6b038799ddbb6c7f97de0111041f4c5256b009"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/observation.json",
+      "size": 2329005,
+      "blob_sha1": "0de65c4efeebb06e7a79337d632a5b4a67699c2a"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/output_files.json",
+      "size": 616,
+      "blob_sha1": "48e2520b6a6b598dea879eff05fd4a77ebbfcf7c"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/progress.json",
+      "size": 545,
+      "blob_sha1": "aeeb6037eb4e882918ae6d4109710f0614197c65"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/retrieval.json",
+      "size": 1210,
+      "blob_sha1": "7ce7e22607f54544cdf2c8e0fcab62bd3ffe5a22"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "2e5464c29a7c605bf40fff24a01ca217221cef46"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/download/C_8000401.zip",
+      "size": 895718,
+      "blob_sha1": "0c58f0cf3a65ff9c4019d51d758607fb33ce68f1"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/download/C_8000401_model.cif",
+      "size": 2040966,
+      "blob_sha1": "eef6e981bacd60087123dadd63a45ba75471ed81"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/download/C_8000401_nmr-data.nef",
+      "size": 333047,
+      "blob_sha1": "f13404ead48ce0f3195f5991c78e637eb46dff5e"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/download/C_8000401_nmr-data.str",
+      "size": 789684,
+      "blob_sha1": "e15e37518990a5bc2af0608d46fd9437db7f49a1"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/download/C_8000401_report.json",
+      "size": 2410142,
+      "blob_sha1": "6d659c7d93fd83d419739a1c0d16c131316a0c03"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/download/C_8000401_report.pdf",
+      "size": 324234,
+      "blob_sha1": "fc4a94ddf6551ceb67472db28f4d4356d64fd229"
+    },
+    {
+      "path": "cases/xeasy-6svc/outputs/pdbj/C_8000401/manifest.json",
+      "size": 4597,
+      "blob_sha1": "fa064a83ddb5ef6e39885e3e51be9408681f0262"
+    },
+    {
+      "path": "cases/xeasy-6svc/pdbj-conversion.jsonl",
+      "size": 20965,
+      "blob_sha1": "b0d541dfd917f56cf4fdfc2004e6ea270d4723dc"
+    },
+    {
+      "path": "cases/xplor-7uv4/bmrb-conversion.jsonl",
+      "size": 12358,
+      "blob_sha1": "3c9c0cc587f1c4f1b827163029e984a87b8892a1"
+    },
+    {
+      "path": "cases/xplor-7uv4/inputs/7uv4.cif",
+      "size": 1765292,
+      "blob_sha1": "3a85a14b064ef6d56f4b77449a67396cae594c7c"
+    },
+    {
+      "path": "cases/xplor-7uv4/inputs/bmr31016_3-without-peaks.str",
+      "size": 114949,
+      "blob_sha1": "283d2b9aeccd184462f73830f87b6f0617944eca"
+    },
+    {
+      "path": "cases/xplor-7uv4/inputs/noe.tbl",
+      "size": 8632,
+      "blob_sha1": "cc495786e4991acaf0ed0f0680f6aa55d3da7431"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/coordinate_validation.json",
+      "size": 8736,
+      "blob_sha1": "8a5dddbaf1af4cb5afaeff19a2f09089c77d9c48"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/http-redacted.jsonl",
+      "size": 3629,
+      "blob_sha1": "9419c074091a30641869ea76d0c3c218afe6a6a0"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/log-convert_nmr_data.json",
+      "size": 30447,
+      "blob_sha1": "fefb650352712856b828ee123e34c1abeaed18c0"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/nmr_validation.json",
+      "size": 17997,
+      "blob_sha1": "b197689d9ce46798682f5606e1683920c67bcb38"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/observation.json",
+      "size": 213208,
+      "blob_sha1": "dd8b87db2b9aea6a67372fb4b99bc5517d8aaa96"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "c83fefe7a3bcd44d728f32de13e987ebe6fb5aa2"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/progress.json",
+      "size": 400,
+      "blob_sha1": "fadf24946e0ead9f8cfc79f1b3783e0a207c25a0"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/retrieval.json",
+      "size": 1212,
+      "blob_sha1": "7888d06ccdaec03c2cba15692184e796ad2bdbca"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "151b8dcc83d1f0ee5885b5a026b6ad1d662b3991"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/download/C_8900101.zip",
+      "size": 603151,
+      "blob_sha1": "33e5b58af74fe350e4ba77cf29b72721f89fcf21"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/download/C_8900101_model.cif",
+      "size": 1765178,
+      "blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/download/C_8900101_nmr-data.nef",
+      "size": 53944,
+      "blob_sha1": "ebf4427c7b92675f8df08ecc363cb11313179c6e"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/download/C_8900101_nmr-data.str",
+      "size": 169892,
+      "blob_sha1": "b9d1a176b49c45401006503a5a75d8633c484d39"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/download/C_8900101_report.json",
+      "size": 212268,
+      "blob_sha1": "812806811852236730e7573e50eabb0b3effaa84"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/download/C_8900101_report.pdf",
+      "size": 222551,
+      "blob_sha1": "67752d57bb6cf9a6f5d72f94b4ca80e1e82184ff"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/bmrb/C_8900101/manifest.json",
+      "size": 4593,
+      "blob_sha1": "766c481b4843c2c2a514a27ed1aecd063a44ab4a"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/coordinate_validation.json",
+      "size": 8736,
+      "blob_sha1": "8a5dddbaf1af4cb5afaeff19a2f09089c77d9c48"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/http-redacted.jsonl",
+      "size": 6653,
+      "blob_sha1": "447e83b166a166df2c73c7e977045ea0c164482e"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/log-convert_model.json",
+      "size": 28,
+      "blob_sha1": "ce8be69df4b3f9f890ae788d15afc3274353477a"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/log-convert_nmr_data.json",
+      "size": 30899,
+      "blob_sha1": "1f6c415d1bd7e92d60936c11a7e1fbb6e5a640d6"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/nmr_validation.json",
+      "size": 17997,
+      "blob_sha1": "b197689d9ce46798682f5606e1683920c67bcb38"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/observation.json",
+      "size": 213666,
+      "blob_sha1": "aabf1c617b3a33479485fadd557af81bb8b3432b"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/output_files.json",
+      "size": 614,
+      "blob_sha1": "1df9126da68b50985d294fd0461a81e46c1dec55"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/progress.json",
+      "size": 400,
+      "blob_sha1": "c56db5ee2583c4181ef9cbd560e6774bab7842de"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/retrieval-http-redacted.jsonl",
+      "size": 1933,
+      "blob_sha1": "0a74f6e5a864c14a661daac8132e3c99a4d356b7"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/retrieval.json",
+      "size": 1208,
+      "blob_sha1": "722465a3fbf7acf4e449e84e4302cd01815bb708"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/diagnostics/session.json",
+      "size": 269,
+      "blob_sha1": "a1a10eac69c18dc9975d9fdfa75d71663eef440a"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/download/C_8000402.zip",
+      "size": 611570,
+      "blob_sha1": "8fbe1e09d8274f949c6349b31e3f2d14cce975f1"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/download/C_8000402_model.cif",
+      "size": 1765178,
+      "blob_sha1": "f1eaf2ecc1fad23265e4e3a11f62011f06654494"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/download/C_8000402_nmr-data.nef",
+      "size": 53950,
+      "blob_sha1": "8162c68d8feb50193ef9aa1810b8b58430078f6a"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/download/C_8000402_nmr-data.str",
+      "size": 169898,
+      "blob_sha1": "e00ab6998eaca870f16e2f0857ba5452313b0a9a"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/download/C_8000402_report.json",
+      "size": 212274,
+      "blob_sha1": "050c30ba805bde474b3cd4030e1d2377282d2253"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/download/C_8000402_report.pdf",
+      "size": 230509,
+      "blob_sha1": "99e587356ac3ff351c7ba08b469156dd80d0a0bd"
+    },
+    {
+      "path": "cases/xplor-7uv4/outputs/pdbj/C_8000402/manifest.json",
+      "size": 4593,
+      "blob_sha1": "48309da3184e6b393c9159e58ae7956753c4a803"
+    },
+    {
+      "path": "cases/xplor-7uv4/pdbj-conversion.jsonl",
+      "size": 17788,
+      "blob_sha1": "9d86696d40e17adf0a1682438865dcde8daf1f71"
+    },
+    {
+      "path": "service-selectors.json",
+      "size": 3933,
+      "blob_sha1": "02c38a5d955051ad0ca4b4cbdcfebf27ec9c278e"
+    }
+  ]
+}

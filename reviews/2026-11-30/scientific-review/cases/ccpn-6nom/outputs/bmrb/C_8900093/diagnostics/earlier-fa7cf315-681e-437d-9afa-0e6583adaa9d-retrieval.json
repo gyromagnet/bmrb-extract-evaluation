@@ -1,0 +1,10 @@
+{
+  "conversion_id": null,
+  "instance": "bmrb_production",
+  "session_status": "uploading",
+  "download": {
+    "status": "unavailable",
+    "reason": "HTTP 500"
+  },
+  "captured_at": "2026-12-01T04:23:27.044913+00:00"
+}

@@ -1,0 +1,108 @@
+{
+  "case": "aria-peaks-5lg9",
+  "evidence_class": "native extract",
+  "inputs": [
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 3413573,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/5LG9.cif",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/5LG9.cif",
+      "operation": "byte_copy",
+      "original_source_url": "https://files.rcsb.org/download/5LG9.cif",
+      "path": "inputs/5LG9.cif",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "coordinates",
+      "selector": "co-cif",
+      "sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/inputs/5LG9.cif",
+      "source_kind": "archive_copy",
+      "source_sha256": "cca83eedd79e1ae9c131e06eaae3df16079098598c4145f5caaf0f21055ea487",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": null,
+      "bytes": 315996,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/bmr34022_3.str",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/bmr34022_3.str",
+      "operation": "byte_copy",
+      "original_source_url": "https://bmrb.io/rest/bmrb/34022/nmr-star3",
+      "path": "inputs/bmr34022_3.str",
+      "producer": "See original entry and archive for companion file producer",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "assigned_chemical_shifts",
+      "selector": "nm-shi",
+      "sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/inputs/bmr34022_3.str",
+      "source_kind": "archive_copy",
+      "source_sha256": "f4b045074b3b2999a28d478eba093dcca44eb26ed8a2ce67a0e59ec1c0b90360",
+      "transformations": "Byte copy of the staged source. Upstream file provenance follows the source manifest."
+    },
+    {
+      "acquisition": {
+        "method": "Copied from staged corpus",
+        "staged_on": "2026-11-19",
+        "upstream_date": "See source evidence when recorded"
+      },
+      "archive_member": "nnoesy_xpk.xml",
+      "bytes": 729014,
+      "historical_repository_path": "review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/1_nnoesy_xpk.xml",
+      "historical_source_url": "https://raw.githubusercontent.com/gyromagnet/bmrb-extract-evaluation/b3d3068ff6da3cfb094a5d59a613c7ac611e84d3/review-packets/pdbj-2026-11-05/blocked-attempts/5lg9-aria-peaks/inputs/1_nnoesy_xpk.xml",
+      "operation": "byte_copy",
+      "original_source_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/nmr_restraints/lg/5lg9.mr.gz",
+      "path": "inputs/1_nnoesy_xpk.xml",
+      "producer": "ARIA peak XML",
+      "relationship": "Proposed same-study companion. See the case provenance for the source relationship and limitations.",
+      "removed_saveframes": [],
+      "role": "spectral_peak_list",
+      "selector": "nm-pea-ari",
+      "sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/inputs/1_nnoesy_xpk.xml",
+      "source_kind": "extracted",
+      "source_sha256": "e35cc2a603b39b541da7aa6aaf21bc3ec4a4c302106bb5eee035890b2ae058d8",
+      "transformations": "Byte copy of the staged archive extraction. See parent and linked historical packet for original extraction details.",
+      "verified_archive_extraction": {
+        "decompressed_byte_range_half_open": [
+          1922,
+          730936
+        ],
+        "parent": "source-packets/2026-11-19/aria-peaks-5lg9/acquired-2026-11-19/5lg9.mr.gz"
+      }
+    }
+  ],
+  "references": [
+    {
+      "bytes": 1061,
+      "sha256": "bbf8bf0bfd3fa9e8b92f6ecd5cd4884cff6f88151028f5a10990eaa6433458fb",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/parents/sources/extraction-provenance.json"
+    },
+    {
+      "bytes": 1155,
+      "sha256": "ee2ee7742339afddcb2d6fcc0e7d32ba58db9ca99210154c79610c26ded492a8",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/parents/sources/provenance.json"
+    },
+    {
+      "bytes": 477308,
+      "sha256": "a7a0d386d85dfb05743a437d5b9c74af649caa268467a1b25573d296990fb946",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/acquired-2026-11-19/5lg9.mr.gz"
+    },
+    {
+      "bytes": 451,
+      "sha256": "d1abad0fa44d834f2896f75112695aac0c03c0e49260676d6e847d71a88f9194",
+      "source": "source-packets/2026-11-19/aria-peaks-5lg9/acquired-2026-11-19/acquisition.json"
+    }
+  ],
+  "study": "5LG9/34022"
+}

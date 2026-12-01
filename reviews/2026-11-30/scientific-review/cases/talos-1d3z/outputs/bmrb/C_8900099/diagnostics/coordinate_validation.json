@@ -1,0 +1,430 @@
+{
+  "available": true,
+  "metrics": [
+    {
+      "columns": [
+        "Model #",
+        "Atom 1",
+        "Atom 2",
+        "Distance (Å)"
+      ],
+      "count": 18,
+      "description": "The following atoms were found to be less than 2.2 Å apart and are considered too close unless they are covalently bonded.",
+      "key": "close_contact",
+      "label": "Close contacts",
+      "rows": [
+        [
+          "1",
+          "A:MET:1:H3",
+          "A:VAL:17:O",
+          "1.51"
+        ],
+        [
+          "2",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.57"
+        ],
+        [
+          "2",
+          "A:LYS:27:HZ2",
+          "A:ASP:52:OD2",
+          "1.59"
+        ],
+        [
+          "3",
+          "A:THR:55:HG1",
+          "A:ASP:58:OD2",
+          "1.59"
+        ],
+        [
+          "4",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.56"
+        ],
+        [
+          "5",
+          "A:LYS:27:HZ2",
+          "A:ASP:52:OD2",
+          "1.54"
+        ],
+        [
+          "5",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.57"
+        ],
+        [
+          "6",
+          "A:GLU:18:H",
+          "A:ASP:21:OD2",
+          "1.57"
+        ],
+        [
+          "6",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.60"
+        ],
+        [
+          "7",
+          "A:MET:1:H1",
+          "A:VAL:17:O",
+          "1.51"
+        ],
+        [
+          "8",
+          "A:MET:1:H1",
+          "A:VAL:17:O",
+          "1.46"
+        ],
+        [
+          "8",
+          "A:THR:22:HG1",
+          "A:ASN:25:OD1",
+          "1.54"
+        ],
+        [
+          "8",
+          "A:LYS:27:HZ1",
+          "A:ASP:52:OD2",
+          "1.55"
+        ],
+        [
+          "8",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.56"
+        ],
+        [
+          "8",
+          "A:GLN:62:O",
+          "A:SER:65:HG",
+          "1.59"
+        ],
+        [
+          "9",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.57"
+        ],
+        [
+          "10",
+          "A:PHE:4:O",
+          "A:LEU:67:H",
+          "1.57"
+        ],
+        [
+          "10",
+          "A:MET:1:H3",
+          "A:VAL:17:O",
+          "1.60"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "Phi (°)",
+        "Psi (°)"
+      ],
+      "count": 2,
+      "description": "The following backbone torsion (Ramachandran) outliers were identified.",
+      "key": "torsion",
+      "label": "Torsion (Ramachandran) outliers",
+      "rows": [
+        [
+          "7",
+          "A",
+          "ARG:74",
+          "60.02",
+          "82.37"
+        ],
+        [
+          "8",
+          "A",
+          "ARG:72",
+          "-105.33",
+          "74.50"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "Model #",
+        "Auth_asym_ID",
+        "Residue",
+        "RMSD (Å)",
+        "Type"
+      ],
+      "count": 37,
+      "description": "The following planarity outliers were identified.",
+      "key": "planes",
+      "label": "Planarity outliers",
+      "rows": [
+        [
+          "1",
+          "A",
+          "ARG:54",
+          "0.147",
+          "SIDE CHAIN"
+        ],
+        [
+          "1",
+          "A",
+          "ARG:72",
+          "0.246",
+          "SIDE CHAIN"
+        ],
+        [
+          "1",
+          "A",
+          "ARG:74",
+          "0.303",
+          "SIDE CHAIN"
+        ],
+        [
+          "2",
+          "A",
+          "ARG:42",
+          "0.307",
+          "SIDE CHAIN"
+        ],
+        [
+          "2",
+          "A",
+          "ARG:54",
+          "0.156",
+          "SIDE CHAIN"
+        ],
+        [
+          "2",
+          "A",
+          "ARG:72",
+          "0.284",
+          "SIDE CHAIN"
+        ],
+        [
+          "2",
+          "A",
+          "ARG:74",
+          "0.293",
+          "SIDE CHAIN"
+        ],
+        [
+          "3",
+          "A",
+          "ARG:42",
+          "0.226",
+          "SIDE CHAIN"
+        ],
+        [
+          "3",
+          "A",
+          "ARG:54",
+          "0.178",
+          "SIDE CHAIN"
+        ],
+        [
+          "3",
+          "A",
+          "ARG:72",
+          "0.298",
+          "SIDE CHAIN"
+        ],
+        [
+          "3",
+          "A",
+          "ARG:74",
+          "0.292",
+          "SIDE CHAIN"
+        ],
+        [
+          "4",
+          "A",
+          "ARG:42",
+          "0.303",
+          "SIDE CHAIN"
+        ],
+        [
+          "4",
+          "A",
+          "ARG:72",
+          "0.308",
+          "SIDE CHAIN"
+        ],
+        [
+          "5",
+          "A",
+          "ARG:42",
+          "0.298",
+          "SIDE CHAIN"
+        ],
+        [
+          "5",
+          "A",
+          "ARG:54",
+          "0.280",
+          "SIDE CHAIN"
+        ],
+        [
+          "5",
+          "A",
+          "ARG:72",
+          "0.210",
+          "SIDE CHAIN"
+        ],
+        [
+          "5",
+          "A",
+          "ARG:74",
+          "0.186",
+          "SIDE CHAIN"
+        ],
+        [
+          "6",
+          "A",
+          "ARG:42",
+          "0.168",
+          "SIDE CHAIN"
+        ],
+        [
+          "6",
+          "A",
+          "ARG:54",
+          "0.236",
+          "SIDE CHAIN"
+        ],
+        [
+          "6",
+          "A",
+          "ARG:72",
+          "0.134",
+          "SIDE CHAIN"
+        ],
+        [
+          "6",
+          "A",
+          "ARG:74",
+          "0.301",
+          "SIDE CHAIN"
+        ],
+        [
+          "7",
+          "A",
+          "ARG:42",
+          "0.096",
+          "SIDE CHAIN"
+        ],
+        [
+          "7",
+          "A",
+          "ARG:54",
+          "0.161",
+          "SIDE CHAIN"
+        ],
+        [
+          "7",
+          "A",
+          "ARG:72",
+          "0.245",
+          "SIDE CHAIN"
+        ],
+        [
+          "7",
+          "A",
+          "ARG:74",
+          "0.291",
+          "SIDE CHAIN"
+        ],
+        [
+          "8",
+          "A",
+          "ARG:42",
+          "0.079",
+          "SIDE CHAIN"
+        ],
+        [
+          "8",
+          "A",
+          "ARG:54",
+          "0.189",
+          "SIDE CHAIN"
+        ],
+        [
+          "8",
+          "A",
+          "ARG:72",
+          "0.192",
+          "SIDE CHAIN"
+        ],
+        [
+          "8",
+          "A",
+          "ARG:74",
+          "0.298",
+          "SIDE CHAIN"
+        ],
+        [
+          "9",
+          "A",
+          "ARG:42",
+          "0.106",
+          "SIDE CHAIN"
+        ],
+        [
+          "9",
+          "A",
+          "ARG:54",
+          "0.171",
+          "SIDE CHAIN"
+        ],
+        [
+          "9",
+          "A",
+          "ARG:72",
+          "0.255",
+          "SIDE CHAIN"
+        ],
+        [
+          "9",
+          "A",
+          "ARG:74",
+          "0.299",
+          "SIDE CHAIN"
+        ],
+        [
+          "10",
+          "A",
+          "ARG:42",
+          "0.122",
+          "SIDE CHAIN"
+        ],
+        [
+          "10",
+          "A",
+          "ARG:54",
+          "0.189",
+          "SIDE CHAIN"
+        ],
+        [
+          "10",
+          "A",
+          "ARG:72",
+          "0.270",
+          "SIDE CHAIN"
+        ],
+        [
+          "10",
+          "A",
+          "ARG:74",
+          "0.293",
+          "SIDE CHAIN"
+        ]
+      ]
+    }
+  ]
+}
